@@ -4,12 +4,15 @@
   import { getLevel, setLevel, getVoiceRate, setVoiceRate } from '../lib/progress'
   import { exportProgress, importProgress } from '../lib/export'
   import { saveBackup } from '../lib/backup'
+  import { getAiConfig, setAiConfig } from '../lib/ai'
   import { LEVELS, type Level } from '../content/types'
 
   let { onDone }: { onDone: () => void } = $props()
   let level = $state<Level>('A0'), rate = $state(0.9), msg = $state('')
+  let aiUrl = $state(''), aiToken = $state('')
 
-  onMount(async () => { level = await getLevel(); rate = await getVoiceRate() })
+  onMount(async () => { level = await getLevel(); rate = await getVoiceRate(); const c = await getAiConfig(); aiUrl = c.url; aiToken = c.token })
+  async function saveAi() { await setAiConfig({ url: aiUrl, token: aiToken }); msg = 'Réglages IA enregistrés (jamais inclus dans la sauvegarde).' }
 
   async function doExport() {
     const r = await saveBackup(await exportProgress(), `holo-voyage-${new Date().toISOString().slice(0, 10)}.json`)
@@ -30,6 +33,11 @@
 <Panel title="Vitesse de la voix : {rate.toFixed(1)}×">
   <input type="range" min="0.6" max="1.2" step="0.1" bind:value={rate} onchange={() => setVoiceRate(rate)} aria-label="Vitesse de la voix" />
 </Panel>
+<Panel title="Conversation IA">
+  <label class="field">Adresse du proxy<input bind:value={aiUrl} placeholder="https://…workers.dev/chat" autocomplete="off" /></label>
+  <label class="field">Jeton<input type="password" bind:value={aiToken} autocomplete="off" /></label>
+  <button class="btn" onclick={saveAi}>Enregistrer</button>
+</Panel>
 <Panel title="Sauvegarde">
   <div class="seg">
     <button class="btn" onclick={doExport}>⇩ Exporter</button>
@@ -40,6 +48,8 @@
 <button class="btn" onclick={onDone}>‹ Retour</button>
 
 <style>
+  .field { display: grid; gap: 4px; margin-bottom: 8px; font-size: 14px; color: var(--muted); }
+  .field input { min-height: 48px; background: #04111a; color: var(--text); border: 1px solid var(--line); padding: 0 12px; font: inherit; font-size: 16px; }
   .seg { display: grid; grid-auto-flow: column; gap: 8px; }
   .on { background: #4fd8ff55; color: var(--hi); }
   .amb { color: var(--c2); font-size: 13px; }

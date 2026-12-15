@@ -6,12 +6,13 @@
   import Review from './screens/Review.svelte'
   import Settings from './screens/Settings.svelte'
   import Placement from './screens/Placement.svelte'
+  import Chat from './screens/Chat.svelte'
   import { isPlaced } from './lib/progress'
   import { db, requestPersistence } from './lib/db'
   import { unlockAudio, warmAudio } from './lib/audio'
   import { listScenarios } from './content'
 
-  let screen = $state<'home' | 'session' | 'review' | 'settings' | 'placement'>('home')
+  let screen = $state<'home' | 'session' | 'review' | 'settings' | 'placement' | 'chat'>('home')
   let run = $state({ id: '' })
   let ready = $state(false)
   let error = $state('')
@@ -38,11 +39,13 @@
   {:else if !ready}
     <p class="muted">Chargement…</p>
   {:else if screen === 'home'}
-    <Home onPlay={(r) => { unlockAudio(); run = r; screen = 'session' }} onReview={go('review')} onSettings={go('settings')} />
+    <Home onPlay={(r) => { unlockAudio(); run = r; screen = 'session' }} onChat={(r) => { run = r; screen = 'chat' }} onReview={go('review')} onSettings={go('settings')} />
   {:else if screen === 'session'}
     {#key run.id}<Session {run} onDone={go('home')} />{/key}
   {:else if screen === 'review'}
     <Review onDone={go('home')} />
+  {:else if screen === 'chat'}
+    <Chat {run} onDone={go('home')} />
   {:else if screen === 'placement'}
     <Placement onDone={go('home')} />
   {:else}

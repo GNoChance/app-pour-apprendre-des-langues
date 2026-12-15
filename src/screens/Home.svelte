@@ -7,7 +7,7 @@
   import { listScenarios } from '../content'
   import { getStamps, BOSS_ID, bossUnlocked, isUnlocked } from '../lib/journey'
 
-  let { onPlay, onReview, onSettings }: { onPlay: (run: { id: string }) => void; onReview: () => void; onSettings: () => void } = $props()
+  let { onPlay, onChat, onReview, onSettings }: { onPlay: (run: { id: string }) => void; onChat: (run: { id: string }) => void; onReview: () => void; onSettings: () => void } = $props()
   let xp = $state(0), level = $state('A0'), acquired = $state(0), due = $state(0), stamps = $state<string[]>([]), selected = $state('')
   const scenarios = listScenarios()
 
@@ -33,6 +33,7 @@
 <p class="muted center">{acquired} phrase{acquired > 1 ? 's' : ''} que tu sais dire seul</p>
 
 <button class="btn btn-primary" onclick={() => onPlay({ id: selected })} disabled={!selected}>▶ Jouer : {label}</button>
+<button class="btn" onclick={() => onChat({ id: selected })} disabled={!selected || selected === BOSS_ID}>💬 Parler à l'IA</button>
 <button class="btn" onclick={onReview} disabled={due === 0}>{due === 0 ? 'Rien à revoir' : `${due} mot${due > 1 ? 's' : ''} à revoir · 1 min`}</button>
 <button class="btn" onclick={onSettings}>{empty ? '⚙ Réglages · restaurer une sauvegarde' : '⚙ Réglages'}</button>
 
