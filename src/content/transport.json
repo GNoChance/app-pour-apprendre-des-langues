@@ -1,0 +1,315 @@
+{
+  "id": "transport",
+  "title": "Dans les transports",
+  "lang": "en",
+  "icon": "🚆",
+  "order": 4,
+  "variants": {
+    "A0": [
+      {
+        "id": "transport-01",
+        "en": "Where is the train station?",
+        "fr": "Où est la gare ?",
+        "audio": "transport-01.mp3",
+        "hint": "Where is the train station?",
+        "vocab": [
+          "station"
+        ]
+      },
+      {
+        "id": "transport-02",
+        "en": "One ticket to the city center, please.",
+        "fr": "Un billet pour le centre-ville, s'il vous plaît.",
+        "audio": "transport-02.mp3",
+        "hint": "One ticket to the city center, please.",
+        "vocab": [
+          "ticket"
+        ]
+      },
+      {
+        "id": "transport-03",
+        "en": "How much is it?",
+        "fr": "Combien ça coûte ?",
+        "audio": "transport-03.mp3",
+        "hint": "How much is it?",
+        "vocab": [
+          "how much"
+        ]
+      },
+      {
+        "id": "transport-04",
+        "en": "Which platform does it leave from?",
+        "fr": "De quel quai part-il ?",
+        "audio": "transport-04.mp3",
+        "hint": "Which platform does it leave from?",
+        "vocab": [
+          "platform"
+        ]
+      },
+      {
+        "id": "transport-05",
+        "en": "Does this bus go to the airport?",
+        "fr": "Ce bus va-t-il à l'aéroport ?",
+        "audio": "transport-05.mp3",
+        "hint": "Does this bus go to the airport?",
+        "vocab": [
+          "bus"
+        ]
+      },
+      {
+        "id": "transport-06",
+        "en": "Is this seat taken?",
+        "fr": "Cette place est-elle prise ?",
+        "audio": "transport-06.mp3",
+        "hint": "Is this seat taken?",
+        "vocab": [
+          "taken"
+        ]
+      },
+      {
+        "id": "transport-07",
+        "en": "Where should I get off?",
+        "fr": "Où dois-je descendre ?",
+        "audio": "transport-07.mp3",
+        "hint": "Where should I get off?",
+        "vocab": [
+          "get off"
+        ]
+      },
+      {
+        "id": "transport-08",
+        "en": "Can you tell me when we arrive?",
+        "fr": "Pouvez-vous me dire quand on arrive ?",
+        "audio": "transport-08.mp3",
+        "hint": "Can you tell me when we arrive?",
+        "vocab": [
+          "arrive"
+        ]
+      },
+      {
+        "id": "transport-09",
+        "en": "To this address, please.",
+        "fr": "À cette adresse, s'il vous plaît.",
+        "audio": "transport-09.mp3",
+        "hint": "To this address, please.",
+        "vocab": [
+          "address"
+        ]
+      },
+      {
+        "id": "transport-10",
+        "en": "How long does it take?",
+        "fr": "Combien de temps ça prend ?",
+        "audio": "transport-10.mp3",
+        "hint": "How long does it take?",
+        "vocab": [
+          "how long"
+        ]
+      }
+    ],
+    "A1": [
+      {
+        "id": "transport-01",
+        "en": "Where is the train station?",
+        "fr": "Où est la gare ?",
+        "audio": "transport-01.mp3",
+        "hint": "Where is the …",
+        "vocab": [
+          "station"
+        ]
+      },
+      {
+        "id": "transport-02",
+        "en": "One ticket to the city center, please.",
+        "fr": "Un billet pour le centre-ville, s'il vous plaît.",
+        "audio": "transport-02.mp3",
+        "hint": "One ticket to …",
+        "vocab": [
+          "ticket"
+        ]
+      },
+      {
+        "id": "transport-03",
+        "en": "How much is it?",
+        "fr": "Combien ça coûte ?",
+        "audio": "transport-03.mp3",
+        "hint": "How much is …",
+        "vocab": [
+          "how much"
+        ]
+      },
+      {
+        "id": "transport-04",
+        "en": "Which platform does it leave from?",
+        "fr": "De quel quai part-il ?",
+        "audio": "transport-04.mp3",
+        "hint": "Which platform does …",
+        "vocab": [
+          "platform"
+        ]
+      },
+      {
+        "id": "transport-05",
+        "en": "Does this bus go to the airport?",
+        "fr": "Ce bus va-t-il à l'aéroport ?",
+        "audio": "transport-05.mp3",
+        "hint": "Does this bus …",
+        "vocab": [
+          "bus"
+        ]
+      },
+      {
+        "id": "transport-06",
+        "en": "Is this seat taken?",
+        "fr": "Cette place est-elle prise ?",
+        "audio": "transport-06.mp3",
+        "hint": "Is this seat …",
+        "vocab": [
+          "taken"
+        ]
+      },
+      {
+        "id": "transport-07",
+        "en": "Where should I get off?",
+        "fr": "Où dois-je descendre ?",
+        "audio": "transport-07.mp3",
+        "hint": "Where should I …",
+        "vocab": [
+          "get off"
+        ]
+      },
+      {
+        "id": "transport-08",
+        "en": "Can you tell me when we arrive?",
+        "fr": "Pouvez-vous me dire quand on arrive ?",
+        "audio": "transport-08.mp3",
+        "hint": "Can you tell …",
+        "vocab": [
+          "arrive"
+        ]
+      },
+      {
+        "id": "transport-09",
+        "en": "To this address, please.",
+        "fr": "À cette adresse, s'il vous plaît.",
+        "audio": "transport-09.mp3",
+        "hint": "To this address, …",
+        "vocab": [
+          "address"
+        ]
+      },
+      {
+        "id": "transport-10",
+        "en": "How long does it take?",
+        "fr": "Combien de temps ça prend ?",
+        "audio": "transport-10.mp3",
+        "hint": "How long does …",
+        "vocab": [
+          "how long"
+        ]
+      }
+    ],
+    "A2": [
+      {
+        "id": "transport-01",
+        "en": "Where is the train station?",
+        "fr": "Où est la gare ?",
+        "audio": "transport-01.mp3",
+        "hint": "",
+        "vocab": [
+          "station"
+        ]
+      },
+      {
+        "id": "transport-02",
+        "en": "One ticket to the city center, please.",
+        "fr": "Un billet pour le centre-ville, s'il vous plaît.",
+        "audio": "transport-02.mp3",
+        "hint": "",
+        "vocab": [
+          "ticket"
+        ]
+      },
+      {
+        "id": "transport-03",
+        "en": "How much is it?",
+        "fr": "Combien ça coûte ?",
+        "audio": "transport-03.mp3",
+        "hint": "",
+        "vocab": [
+          "how much"
+        ]
+      },
+      {
+        "id": "transport-04",
+        "en": "Which platform does it leave from?",
+        "fr": "De quel quai part-il ?",
+        "audio": "transport-04.mp3",
+        "hint": "",
+        "vocab": [
+          "platform"
+        ]
+      },
+      {
+        "id": "transport-05",
+        "en": "Does this bus go to the airport?",
+        "fr": "Ce bus va-t-il à l'aéroport ?",
+        "audio": "transport-05.mp3",
+        "hint": "",
+        "vocab": [
+          "bus"
+        ]
+      },
+      {
+        "id": "transport-06",
+        "en": "Is this seat taken?",
+        "fr": "Cette place est-elle prise ?",
+        "audio": "transport-06.mp3",
+        "hint": "",
+        "vocab": [
+          "taken"
+        ]
+      },
+      {
+        "id": "transport-07",
+        "en": "Where should I get off?",
+        "fr": "Où dois-je descendre ?",
+        "audio": "transport-07.mp3",
+        "hint": "",
+        "vocab": [
+          "get off"
+        ]
+      },
+      {
+        "id": "transport-08",
+        "en": "Can you tell me when we arrive?",
+        "fr": "Pouvez-vous me dire quand on arrive ?",
+        "audio": "transport-08.mp3",
+        "hint": "",
+        "vocab": [
+          "arrive"
+        ]
+      },
+      {
+        "id": "transport-09",
+        "en": "To this address, please.",
+        "fr": "À cette adresse, s'il vous plaît.",
+        "audio": "transport-09.mp3",
+        "hint": "",
+        "vocab": [
+          "address"
+        ]
+      },
+      {
+        "id": "transport-10",
+        "en": "How long does it take?",
+        "fr": "Combien de temps ça prend ?",
+        "audio": "transport-10.mp3",
+        "hint": "",
+        "vocab": [
+          "how long"
+        ]
+      }
+    ]
+  }
+}

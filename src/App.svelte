@@ -5,11 +5,15 @@
   import Session from './screens/Session.svelte'
   import Review from './screens/Review.svelte'
   import Settings from './screens/Settings.svelte'
+  import Placement from './screens/Placement.svelte'
+  import Chat from './screens/Chat.svelte'
+  import { isPlaced } from './lib/progress'
   import { db, requestPersistence } from './lib/db'
   import { unlockAudio, warmAudio } from './lib/audio'
   import { listScenarios } from './content'
 
-  let screen = $state<'home' | 'session' | 'review' | 'settings'>('home')
+  let screen = $state<'home' | 'session' | 'review' | 'settings' | 'placement' | 'chat'>('home')
+  let run = $state({ id: '' })
   let ready = $state(false)
   let error = $state('')
 
@@ -19,6 +23,7 @@
       void requestPersistence()
       const files = listScenarios().flatMap((s) => Object.values(s.variants).flat().map((p) => p.audio))
       void warmAudio([...new Set(files)])
+      if (!(await isPlaced())) screen = 'placement'
       ready = true
     } catch (e) {
       error = `Impossible de démarrer : ${(e as Error).message}. Si le message parle de stockage, le mode privé est peut-être actif.`
@@ -34,11 +39,15 @@
   {:else if !ready}
     <p class="muted">Chargement…</p>
   {:else if screen === 'home'}
-    <Home onPlay={go('session')} onReview={go('review')} onSettings={go('settings')} />
+    <Home onPlay={(r) => { unlockAudio(); run = r; screen = 'session' }} onChat={(r) => { unlockAudio(); run = r; screen = 'chat' }} onReview={go('review')} onSettings={go('settings')} />
   {:else if screen === 'session'}
-    <Session onDone={go('home')} />
+    {#key run.id}<Session {run} onDone={go('home')} />{/key}
   {:else if screen === 'review'}
     <Review onDone={go('home')} />
+  {:else if screen === 'chat'}
+    <Chat {run} onDone={go('home')} />
+  {:else if screen === 'placement'}
+    <Placement onDone={go('home')} />
   {:else}
     <Settings onDone={go('home')} />
   {/if}

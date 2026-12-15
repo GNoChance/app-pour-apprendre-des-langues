@@ -1,0 +1,315 @@
+{
+  "id": "urgence",
+  "title": "En cas de problème",
+  "lang": "en",
+  "icon": "🆘",
+  "order": 5,
+  "variants": {
+    "A0": [
+      {
+        "id": "urgence-01",
+        "en": "I need help.",
+        "fr": "J'ai besoin d'aide.",
+        "audio": "urgence-01.mp3",
+        "hint": "I need help.",
+        "vocab": [
+          "help"
+        ]
+      },
+      {
+        "id": "urgence-02",
+        "en": "Call an ambulance, please.",
+        "fr": "Appelez une ambulance, s'il vous plaît.",
+        "audio": "urgence-02.mp3",
+        "hint": "Call an ambulance, please.",
+        "vocab": [
+          "ambulance"
+        ]
+      },
+      {
+        "id": "urgence-03",
+        "en": "I lost my passport.",
+        "fr": "J'ai perdu mon passeport.",
+        "audio": "urgence-03.mp3",
+        "hint": "I lost my passport.",
+        "vocab": [
+          "lost"
+        ]
+      },
+      {
+        "id": "urgence-04",
+        "en": "My wallet was stolen.",
+        "fr": "On m'a volé mon portefeuille.",
+        "audio": "urgence-04.mp3",
+        "hint": "My wallet was stolen.",
+        "vocab": [
+          "stolen"
+        ]
+      },
+      {
+        "id": "urgence-05",
+        "en": "Where is the nearest pharmacy?",
+        "fr": "Où est la pharmacie la plus proche ?",
+        "audio": "urgence-05.mp3",
+        "hint": "Where is the nearest pharmacy?",
+        "vocab": [
+          "pharmacy"
+        ]
+      },
+      {
+        "id": "urgence-06",
+        "en": "I don't feel well.",
+        "fr": "Je ne me sens pas bien.",
+        "audio": "urgence-06.mp3",
+        "hint": "I don't feel well.",
+        "vocab": [
+          "feel well"
+        ]
+      },
+      {
+        "id": "urgence-07",
+        "en": "I'm allergic to penicillin.",
+        "fr": "Je suis allergique à la pénicilline.",
+        "audio": "urgence-07.mp3",
+        "hint": "I'm allergic to penicillin.",
+        "vocab": [
+          "allergic"
+        ]
+      },
+      {
+        "id": "urgence-08",
+        "en": "Where is the police station?",
+        "fr": "Où est le commissariat ?",
+        "audio": "urgence-08.mp3",
+        "hint": "Where is the police station?",
+        "vocab": [
+          "police"
+        ]
+      },
+      {
+        "id": "urgence-09",
+        "en": "Do you speak French?",
+        "fr": "Parlez-vous français ?",
+        "audio": "urgence-09.mp3",
+        "hint": "Do you speak French?",
+        "vocab": [
+          "speak"
+        ]
+      },
+      {
+        "id": "urgence-10",
+        "en": "Could you speak more slowly?",
+        "fr": "Pourriez-vous parler plus lentement ?",
+        "audio": "urgence-10.mp3",
+        "hint": "Could you speak more slowly?",
+        "vocab": [
+          "slowly"
+        ]
+      }
+    ],
+    "A1": [
+      {
+        "id": "urgence-01",
+        "en": "I need help.",
+        "fr": "J'ai besoin d'aide.",
+        "audio": "urgence-01.mp3",
+        "hint": "I need help. …",
+        "vocab": [
+          "help"
+        ]
+      },
+      {
+        "id": "urgence-02",
+        "en": "Call an ambulance, please.",
+        "fr": "Appelez une ambulance, s'il vous plaît.",
+        "audio": "urgence-02.mp3",
+        "hint": "Call an ambulance, …",
+        "vocab": [
+          "ambulance"
+        ]
+      },
+      {
+        "id": "urgence-03",
+        "en": "I lost my passport.",
+        "fr": "J'ai perdu mon passeport.",
+        "audio": "urgence-03.mp3",
+        "hint": "I lost my …",
+        "vocab": [
+          "lost"
+        ]
+      },
+      {
+        "id": "urgence-04",
+        "en": "My wallet was stolen.",
+        "fr": "On m'a volé mon portefeuille.",
+        "audio": "urgence-04.mp3",
+        "hint": "My wallet was …",
+        "vocab": [
+          "stolen"
+        ]
+      },
+      {
+        "id": "urgence-05",
+        "en": "Where is the nearest pharmacy?",
+        "fr": "Où est la pharmacie la plus proche ?",
+        "audio": "urgence-05.mp3",
+        "hint": "Where is the …",
+        "vocab": [
+          "pharmacy"
+        ]
+      },
+      {
+        "id": "urgence-06",
+        "en": "I don't feel well.",
+        "fr": "Je ne me sens pas bien.",
+        "audio": "urgence-06.mp3",
+        "hint": "I don't feel …",
+        "vocab": [
+          "feel well"
+        ]
+      },
+      {
+        "id": "urgence-07",
+        "en": "I'm allergic to penicillin.",
+        "fr": "Je suis allergique à la pénicilline.",
+        "audio": "urgence-07.mp3",
+        "hint": "I'm allergic to …",
+        "vocab": [
+          "allergic"
+        ]
+      },
+      {
+        "id": "urgence-08",
+        "en": "Where is the police station?",
+        "fr": "Où est le commissariat ?",
+        "audio": "urgence-08.mp3",
+        "hint": "Where is the …",
+        "vocab": [
+          "police"
+        ]
+      },
+      {
+        "id": "urgence-09",
+        "en": "Do you speak French?",
+        "fr": "Parlez-vous français ?",
+        "audio": "urgence-09.mp3",
+        "hint": "Do you speak …",
+        "vocab": [
+          "speak"
+        ]
+      },
+      {
+        "id": "urgence-10",
+        "en": "Could you speak more slowly?",
+        "fr": "Pourriez-vous parler plus lentement ?",
+        "audio": "urgence-10.mp3",
+        "hint": "Could you speak …",
+        "vocab": [
+          "slowly"
+        ]
+      }
+    ],
+    "A2": [
+      {
+        "id": "urgence-01",
+        "en": "I need help.",
+        "fr": "J'ai besoin d'aide.",
+        "audio": "urgence-01.mp3",
+        "hint": "",
+        "vocab": [
+          "help"
+        ]
+      },
+      {
+        "id": "urgence-02",
+        "en": "Call an ambulance, please.",
+        "fr": "Appelez une ambulance, s'il vous plaît.",
+        "audio": "urgence-02.mp3",
+        "hint": "",
+        "vocab": [
+          "ambulance"
+        ]
+      },
+      {
+        "id": "urgence-03",
+        "en": "I lost my passport.",
+        "fr": "J'ai perdu mon passeport.",
+        "audio": "urgence-03.mp3",
+        "hint": "",
+        "vocab": [
+          "lost"
+        ]
+      },
+      {
+        "id": "urgence-04",
+        "en": "My wallet was stolen.",
+        "fr": "On m'a volé mon portefeuille.",
+        "audio": "urgence-04.mp3",
+        "hint": "",
+        "vocab": [
+          "stolen"
+        ]
+      },
+      {
+        "id": "urgence-05",
+        "en": "Where is the nearest pharmacy?",
+        "fr": "Où est la pharmacie la plus proche ?",
+        "audio": "urgence-05.mp3",
+        "hint": "",
+        "vocab": [
+          "pharmacy"
+        ]
+      },
+      {
+        "id": "urgence-06",
+        "en": "I don't feel well.",
+        "fr": "Je ne me sens pas bien.",
+        "audio": "urgence-06.mp3",
+        "hint": "",
+        "vocab": [
+          "feel well"
+        ]
+      },
+      {
+        "id": "urgence-07",
+        "en": "I'm allergic to penicillin.",
+        "fr": "Je suis allergique à la pénicilline.",
+        "audio": "urgence-07.mp3",
+        "hint": "",
+        "vocab": [
+          "allergic"
+        ]
+      },
+      {
+        "id": "urgence-08",
+        "en": "Where is the police station?",
+        "fr": "Où est le commissariat ?",
+        "audio": "urgence-08.mp3",
+        "hint": "",
+        "vocab": [
+          "police"
+        ]
+      },
+      {
+        "id": "urgence-09",
+        "en": "Do you speak French?",
+        "fr": "Parlez-vous français ?",
+        "audio": "urgence-09.mp3",
+        "hint": "",
+        "vocab": [
+          "speak"
+        ]
+      },
+      {
+        "id": "urgence-10",
+        "en": "Could you speak more slowly?",
+        "fr": "Pourriez-vous parler plus lentement ?",
+        "audio": "urgence-10.mp3",
+        "hint": "",
+        "vocab": [
+          "slowly"
+        ]
+      }
+    ]
+  }
+}

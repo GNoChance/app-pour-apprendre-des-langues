@@ -1,5 +1,5 @@
 import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest'
-import { playPhrase } from './audio'
+import { playPhrase, unlockAudio } from './audio'
 import type { Phrase } from '../content/types'
 
 const phrase: Phrase = { id: 'airport-05', en: 'Window or aisle?', fr: 'Hublot ou couloir ?', audio: 'airport-05.mp3', hint: '', vocab: [] }
@@ -8,6 +8,8 @@ class FakeAudio {
   static fail = false
   static last: FakeAudio
   playbackRate = 1
+  paused = false
+  pause() { this.paused = true }
   constructor(public src: string) { FakeAudio.last = this }
   play() { return FakeAudio.fail ? Promise.reject(new Error('NotAllowedError')) : Promise.resolve() }
 }
@@ -24,6 +26,19 @@ beforeEach(() => {
 })
 afterEach(() => vi.unstubAllGlobals())
 
+describe('lecture sans MP3 et déverrouillage iOS', () => {
+  it('amorce la synthèse vocale au premier tap (énoncé vide)', () => {
+    unlockAudio()
+    expect(spoken).toHaveLength(1)
+    expect(spoken[0].text).toBe('')
+  })
+  it('une phrase sans fichier audio passe directement par la synthèse', async () => {
+    const before = FakeAudio.last
+    expect(await playPhrase({ ...phrase, audio: '' })).toBe('tts')
+    expect(FakeAudio.last).toBe(before)
+  })
+})
+
 describe('playPhrase', () => {
   it('joue le MP3 et renvoie "mp3"', async () => {
     expect(await playPhrase(phrase)).toBe('mp3')
@@ -39,6 +54,12 @@ describe('playPhrase', () => {
     FakeAudio.fail = true
     vi.stubGlobal('speechSynthesis', undefined)
     await expect(playPhrase(phrase)).resolves.toBe('none')
+  })
+  it('arrête la lecture précédente avant d\'en lancer une autre', async () => {
+    await playPhrase(phrase)
+    const first = FakeAudio.last
+    await playPhrase({ ...phrase, audio: 'airport-06.mp3' })
+    expect(first.paused).toBe(true)
   })
   it('applique la vitesse demandée', async () => {
     await playPhrase(phrase, { rate: 0.8 })

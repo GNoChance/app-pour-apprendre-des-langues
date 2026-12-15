@@ -40,5 +40,21 @@ export function validateScenario(data: unknown): Scenario {
     }
     variants[lvl] = phrases
   }
-  return { id, title, lang: 'en', variants }
+  const icon = typeof data.icon === 'string' && data.icon ? data.icon : '◆'
+  const order = typeof data.order === 'number' ? data.order : 99
+  return { id, title, lang: 'en', icon, order, variants }
+}
+
+/** Les ids de phrases servent de clé de progression : ils doivent être uniques dans toute l'appli. */
+export function assertUniqueIds(scenarios: Scenario[]): void {
+  const seen = new Map<string, string>()
+  for (const s of scenarios) {
+    for (const list of Object.values(s.variants)) {
+      for (const p of list) {
+        const owner = seen.get(p.id)
+        if (owner && owner !== s.id) throw new Error(`id dupliqué « ${p.id} » entre « ${owner} » et « ${s.id} »`)
+        seen.set(p.id, s.id)
+      }
+    }
+  }
 }

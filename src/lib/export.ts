@@ -1,17 +1,20 @@
 import type { Card } from 'ts-fsrs'
-import { db, type MetaRow } from './db'
+import { db, type ExtraRow, type MetaRow } from './db'
 import { LEVELS, type Level } from '../content/types'
 
 const VERSION = 1
 
-type Dump = { version: number; exportedAt: string; cards: { id: string; card: Card }[]; meta: MetaRow[] }
+type Dump = { version: number; exportedAt: string; cards: { id: string; card: Card }[]; meta: MetaRow[]; extra?: ExtraRow[] }
+
+const PRIVATE_KEYS = ['ai']
 
 export async function exportProgress(): Promise<string> {
   const dump: Dump = {
     version: VERSION,
     exportedAt: new Date().toISOString(),
     cards: (await db.cards.toArray()).map(({ id, card }) => ({ id, card })),
-    meta: await db.meta.toArray(),
+    meta: (await db.meta.toArray()).filter((m) => !PRIVATE_KEYS.includes(m.key)),
+    extra: await db.extra.toArray(),
   }
   return JSON.stringify(dump)
 }
@@ -28,6 +31,13 @@ function cleanMeta(raw: unknown[]): MetaRow[] {
       if (!LEVELS.includes(value as Level)) throw new Error('fichier invalide : level')
     } else if (key === 'rate') {
       if (typeof value !== 'number' || value < 0.5 || value > 1.5) throw new Error('fichier invalide : rate')
+    } else if (key === 'stamps') {
+      if (!Array.isArray(value) || value.some((x) => typeof x !== 'string')) throw new Error('fichier invalide : stamps')
+    } else if (key === 'history') {
+      const ok = Array.isArray(value) && value.every((r) => r && LEVELS.includes(r.level) && Number.isFinite(r.clean) && Number.isFinite(r.total) && r.total >= 0 && r.clean >= 0 && r.clean <= r.total)
+      if (!ok) throw new Error('fichier invalide : history')
+    } else if (key === 'placed') {
+      if (typeof value !== 'boolean') throw new Error('fichier invalide : placed')
     } else continue
     out.push({ key, value })
   }
@@ -48,10 +58,16 @@ export async function importProgress(json: string): Promise<void> {
     return { id, card: c, due: c.due.getTime() }
   })
   const meta = cleanMeta(d.meta)
-  await db.transaction('rw', db.cards, db.meta, async () => {
+  const extra = (Array.isArray(d.extra) ? d.extra : []).filter((x): x is ExtraRow => !!x && typeof x.id === 'string' && typeof x.en === 'string' && typeof x.fr === 'string')
+  await db.transaction('rw', db.cards, db.meta, db.extra, async () => {
     await db.cards.clear()
+    const ai = await db.meta.get('ai')
     await db.meta.clear()
+    if (ai) await db.meta.put(ai)
+    await db.extra.clear()
+    await db.extra.bulkPut(extra)
     await db.cards.bulkPut(cards)
     await db.meta.bulkPut(meta)
+    await db.meta.put({ key: 'placed', value: true })
   })
 }

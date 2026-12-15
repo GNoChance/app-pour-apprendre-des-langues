@@ -5,19 +5,29 @@
   import { startSession, scoreStep, comboAfter, hintAvailable, type StepState } from '../lib/session'
   import { getLevel, getVoiceRate, addXp } from '../lib/progress'
   import { reviewCard } from '../lib/srs'
+  import { completeRun, buildBoss, BOSS_ID } from '../lib/journey'
+  import { recordRun, getHistory, nextLevel } from '../lib/level'
+  import { setLevel } from '../lib/progress'
+  import type { Level } from '../content/types'
   import { playPhrase } from '../lib/audio'
   import { guard } from '../lib/busy'
+  import { listenOnce, similarity, speechSupported, MATCH_THRESHOLD } from '../lib/speech'
 
-  let { onDone }: { onDone: () => void } = $props()
+  let { run, onDone }: { run: { id: string }; onDone: () => void } = $props()
+  let level = $state<Level>('A0'), title = $state(''), stamp = $state(false), newLevel = $state<Level | null>(null)
   let steps = $state<StepState[]>([])
   let i = $state(0)
   let xp = $state(0), combo = $state(0), clean = $state(0)
   let rate = 0.9
+  let micOk = $state(speechSupported()), listening = $state(false), heard = $state(''), micMsg = $state('')
   let hintShown = $state(false), revealed = $state(false), finished = $state(false)
 
   onMount(async () => {
-    steps = startSession(listScenarios()[0], await getLevel())
+    level = await getLevel()
     rate = await getVoiceRate()
+    const all = listScenarios()
+    if (run.id === BOSS_ID) { title = 'Boss · Test voyage'; steps = buildBoss(all) }
+    else { const sc = all.find((s) => s.id === run.id) ?? all[0]; title = sc.title; steps = startSession(sc, level) }
   })
 
   const step = $derived(steps[i])
@@ -37,14 +47,42 @@
     await reviewCard(step.phrase.id, rating)
     await addXp(earned)
     hintShown = false; revealed = false
-    if (i + 1 >= steps.length) finished = true; else i++
+    if (i + 1 >= steps.length) await finish(); else i++
   })
+
+  async function speak() {
+    if (listening) return
+    listening = true; heard = ''; micMsg = ''
+    const s = step
+    try {
+      heard = await listenOnce()
+      if (step !== s) { heard = ''; return }
+      if (similarity(step.phrase.en, heard) >= MATCH_THRESHOLD) { heard = ''; await done(false) }
+      else { step.used.repeated = true; micMsg = 'Pas tout à fait : réécoute et réessaie.' }
+    } catch (e) {
+      const code = (e as Error).message
+      if (code === 'not-allowed' || code === 'service-not-allowed' || code === 'unsupported') { micOk = false; micMsg = "Micro indisponible : utilise « Je l'ai dit »." }
+      else micMsg = "Je n'ai rien entendu, réessaie."
+    } finally { listening = false }
+  }
+
+  async function finish() {
+    stamp = await completeRun(run.id, clean, steps.length)
+    if (run.id !== BOSS_ID) {
+      await recordRun({ level, clean, total: steps.length })
+      const nl = nextLevel(await getHistory(), level)
+      if (nl !== level) { await setLevel(nl); newLevel = nl }
+    }
+    finished = true
+  }
 </script>
 
 {#if finished}
   <Panel title="Étape terminée">
-    <h1 class="hud-title">Aéroport</h1>
+    <h1 class="hud-title">{title}</h1>
     <p class="big">+{xp} XP · {clean}/{steps.length} sans aide</p>
+    {#if stamp}<p class="ok">🛂 Tampon gagné !</p>{:else}<p class="muted">Il faut 80 % sans aide pour le tampon : rejoue pour l'obtenir.</p>{/if}
+    {#if newLevel}<p class="amb">Niveau de langue : {newLevel}</p>{/if}
   </Panel>
   <button class="btn btn-primary" onclick={onDone}>▶ Continuer</button>
 {:else if step}
@@ -56,6 +94,9 @@
     {#if step.mode === 'free' && !revealed}<p class="mono muted">Dis la phrase à voix haute.</p>{/if}
   </Panel>
   <button class="btn" onclick={listen}>🔊 Écouter</button>
+  {#if micOk}<button class="btn" onclick={speak} disabled={listening}>🎙 {listening ? "J'écoute…" : 'Parler'}</button>{/if}
+  {#if heard}<p class="mono amb">J'ai entendu : « {heard} »</p>{/if}
+  {#if micMsg}<p class="mono muted" role="status">{micMsg}</p>{/if}
   <button class="btn btn-primary" onclick={() => done(false)}>✓ Je l'ai dit</button>
   <div class="help">
     <button class="btn" onclick={repeat}>⟲ Répéter</button>
@@ -75,5 +116,6 @@
   .help { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; }
   .help .btn { padding: 8px 4px; font-size: 11px; }
   .easy { opacity: 0.8; }
+  .ok { color: var(--ok); font-size: 22px; margin: 8px 0 0; }
   .big { font-size: 22px; margin: 8px 0 0; color: var(--title); }
 </style>

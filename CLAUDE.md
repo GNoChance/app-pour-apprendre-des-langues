@@ -11,8 +11,10 @@ Vite + Svelte 5 + TypeScript, vite-plugin-pwa, Dexie (IndexedDB), `ts-fsrs` (ré
 ## Commandes
 `npm install` · `npm run dev` · `npm run build` · `npm test` (Vitest) · `npm run check` (svelte-check) · `npm run audio` (génère les MP3 manquants, besoin de `pip install edge-tts`). Aperçu du build : `npx vite preview`.
 
-## Arborescence prévue
-`src/` (app Svelte), `src/content/` (scénarios JSON par niveau), `src/lib/` (fsrs, niveau, audio), `public/audio/` (MP3), `worker/` (proxy IA), `scripts/` (génération audio), `docs/`.
+## Arborescence
+`src/screens/` (Home, Session, Chat, Review, Placement, Settings), `src/components/` (Panel, Orbit), `src/content/` (scénarios JSON : airport, restaurant, hotel, transport, urgence), `src/lib/` (srs, level, journey, audio, speech, ai, export…), `public/audio/` (MP3), `worker/` (proxy IA Cloudflare, testé en simulation), `scripts/` (audio, icônes), `docs/` (spec, plans, `iphone-checklist.md`, `ia-setup.md`).
+
+État : étapes 1-3 codées (local, IA texte, voix). Reste : déploiement Cloudflare Pages + Worker, puis tests sur iPhone réel.
 
 ## Conventions
 - Étapes : 1 cœur local hors-ligne, 2 conversation IA texte, 3 voix. Ne pas sauter d'étape.

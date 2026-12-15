@@ -14,5 +14,7 @@ export type Scenario = {
   id: string
   title: string
   lang: 'en'
+  icon: string
+  order: number
   variants: Record<Level, Phrase[]>
 }

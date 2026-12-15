@@ -10,3 +10,6 @@ Prérequis : l'app servie en HTTPS (ex. Cloudflare Pages) ; iOS 16.4+ ; ouvrir d
 5. Réglages → Exporter : le fichier JSON se télécharge ; Importer le même fichier : « Progression importée ».
 6. Réglages → Importer un fichier quelconque (photo, texte) : message d'erreur, progression intacte.
 7. Noter tout problème (audio muet, perte de données après quelques jours) dans une issue.
+8. Session : bouton « Parler » (si présent) — accepter le micro ; dire la phrase : l'étape se valide si la reconnaissance la retrouve. Si le micro est refusé ou absent en mode installé, utiliser « Je l'ai dit » (normal).
+9. Conversation IA (après `docs/ia-setup.md`) : la réplique est lue à voix haute ; sinon, vérifier la synthèse vocale iOS et le réseau.
+10. Test de placement au tout premier lancement, tampon après 80 % sans aide, déblocage de l'étape suivante.

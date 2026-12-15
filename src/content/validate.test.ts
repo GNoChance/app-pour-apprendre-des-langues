@@ -38,3 +38,29 @@ describe('listScenarios', () => {
     expect(listScenarios().map((s) => s.id)).toContain('airport')
   })
 })
+
+import { assertUniqueIds } from './validate'
+describe('assertUniqueIds (entre scénarios)', () => {
+  const sc = () => validateScenario(clone())
+  it('accepte des scénarios aux ids distincts', () => {
+    const a = sc(); const b = { ...sc(), id: 'autre' }
+    for (const l of ['A0', 'A1', 'A2'] as const) b.variants[l] = b.variants[l].map((p) => ({ ...p, id: p.id.replace('airport', 'autre') }))
+    expect(() => assertUniqueIds([a, b])).not.toThrow()
+  })
+  it('refuse deux scénarios qui partagent un id de phrase', () => {
+    expect(() => assertUniqueIds([sc(), { ...sc(), id: 'copie' }])).toThrow(/dupliqu/)
+  })
+})
+
+describe('métadonnées d\'affichage', () => {
+  it('icon et order ont des valeurs par défaut', () => {
+    const d = clone(); delete d.icon; delete d.order
+    const s = validateScenario(d)
+    expect(typeof s.icon).toBe('string')
+    expect(typeof s.order).toBe('number')
+  })
+  it('tous les scénarios livrés ont des ordres distincts', () => {
+    const o = listScenarios().map((s) => s.order)
+    expect(new Set(o).size).toBe(o.length)
+  })
+})
