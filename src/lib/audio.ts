@@ -3,6 +3,7 @@ import type { Phrase } from '../content/types'
 export type PlayResult = 'mp3' | 'tts' | 'none'
 
 let unlocked = false
+let current: HTMLAudioElement | undefined
 
 /** À appeler au premier tap : iOS refuse l'audio avant un geste de l'utilisateur. */
 export function unlockAudio(): void {
@@ -20,7 +21,9 @@ export function unlockAudio(): void {
 export async function playPhrase(phrase: Phrase, opts: { rate?: number } = {}): Promise<PlayResult> {
   const rate = opts.rate ?? 1
   try {
+    current?.pause()
     const a = new Audio(`/audio/${phrase.audio}`)
+    current = a
     a.playbackRate = rate
     await a.play()
     return 'mp3'

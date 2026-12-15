@@ -8,6 +8,8 @@ class FakeAudio {
   static fail = false
   static last: FakeAudio
   playbackRate = 1
+  paused = false
+  pause() { this.paused = true }
   constructor(public src: string) { FakeAudio.last = this }
   play() { return FakeAudio.fail ? Promise.reject(new Error('NotAllowedError')) : Promise.resolve() }
 }
@@ -39,6 +41,12 @@ describe('playPhrase', () => {
     FakeAudio.fail = true
     vi.stubGlobal('speechSynthesis', undefined)
     await expect(playPhrase(phrase)).resolves.toBe('none')
+  })
+  it('arrête la lecture précédente avant d\'en lancer une autre', async () => {
+    await playPhrase(phrase)
+    const first = FakeAudio.last
+    await playPhrase({ ...phrase, audio: 'airport-06.mp3' })
+    expect(first.paused).toBe(true)
   })
   it('applique la vitesse demandée', async () => {
     await playPhrase(phrase, { rate: 0.8 })
