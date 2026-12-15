@@ -10,16 +10,28 @@ export async function addXp(n: number): Promise<number> {
   return total
 }
 
-import { LEVELS, type Level } from '../content/types'
+import { LANGS, LEVELS, type Lang, type Level } from '../content/types'
 
-export async function getLevel(): Promise<Level> {
-  const v = (await db.meta.get('level'))?.value
+/** Clé de réglage propre à une langue (l'anglais garde les clés historiques). */
+export const langKey = (base: string, lang: Lang = 'en') => (lang === 'en' ? base : `${base}:${lang}`)
+
+export async function getLang(): Promise<Lang> {
+  const v = (await db.meta.get('lang'))?.value
+  return LANGS.includes(v as Lang) ? (v as Lang) : 'en'
+}
+
+export async function setLang(lang: Lang): Promise<void> {
+  await db.meta.put({ key: 'lang', value: lang })
+}
+
+export async function getLevel(lang: Lang = 'en'): Promise<Level> {
+  const v = (await db.meta.get(langKey('level', lang)))?.value
   return LEVELS.includes(v as Level) ? (v as Level) : 'A0'
 }
 
-export async function setLevel(level: Level): Promise<void> {
-  await db.meta.put({ key: 'level', value: level })
-  await db.meta.delete('history')
+export async function setLevel(level: Level, lang: Lang = 'en'): Promise<void> {
+  await db.meta.put({ key: langKey('level', lang), value: level })
+  await db.meta.delete(langKey('history', lang))
 }
 
 export async function getVoiceRate(): Promise<number> {
@@ -30,10 +42,10 @@ export async function setVoiceRate(rate: number): Promise<void> {
   await db.meta.put({ key: 'rate', value: rate })
 }
 
-export async function isPlaced(): Promise<boolean> {
-  return (await db.meta.get('placed'))?.value === true
+export async function isPlaced(lang: Lang = 'en'): Promise<boolean> {
+  return (await db.meta.get(langKey('placed', lang)))?.value === true
 }
 
-export async function setPlaced(): Promise<void> {
-  await db.meta.put({ key: 'placed', value: true })
+export async function setPlaced(lang: Lang = 'en'): Promise<void> {
+  await db.meta.put({ key: langKey('placed', lang), value: true })
 }

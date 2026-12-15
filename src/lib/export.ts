@@ -1,6 +1,6 @@
 import type { Card } from 'ts-fsrs'
 import { db, type ExtraRow, type MetaRow } from './db'
-import { LEVELS, type Level } from '../content/types'
+import { LANGS, LEVELS, type Lang, type Level } from '../content/types'
 
 const VERSION = 1
 
@@ -24,8 +24,15 @@ const revive = (c: Card): Card => ({ ...c, due: new Date(c.due), last_review: c.
 function cleanMeta(raw: unknown[]): MetaRow[] {
   const out: MetaRow[] = []
   for (const r of raw) {
-    const { key, value } = (r ?? {}) as MetaRow
-    if (key === 'xp') {
+    const { key: rawKey, value } = (r ?? {}) as MetaRow
+    const [key, suffix] = String(rawKey).split(':')
+    if (suffix !== undefined && (!['level', 'history', 'placed'].includes(key) || !LANGS.includes(suffix as Lang) || suffix === 'en')) {
+      if (['level', 'history', 'placed'].includes(key)) throw new Error(`fichier invalide : ${key}`)
+      continue
+    }
+    if (key === 'lang') {
+      if (!LANGS.includes(value as Lang)) throw new Error('fichier invalide : lang')
+    } else if (key === 'xp') {
       if (typeof value !== 'number' || !Number.isFinite(value) || value < 0) throw new Error('fichier invalide : xp')
     } else if (key === 'level') {
       if (!LEVELS.includes(value as Level)) throw new Error('fichier invalide : level')
@@ -39,7 +46,7 @@ function cleanMeta(raw: unknown[]): MetaRow[] {
     } else if (key === 'placed') {
       if (typeof value !== 'boolean') throw new Error('fichier invalide : placed')
     } else continue
-    out.push({ key, value })
+    out.push({ key: rawKey, value })
   }
   return out
 }
@@ -68,6 +75,9 @@ export async function importProgress(json: string): Promise<void> {
     await db.extra.bulkPut(extra)
     await db.cards.bulkPut(cards)
     await db.meta.bulkPut(meta)
-    await db.meta.put({ key: 'placed', value: true })
+    for (const k of ['placed', ...LANGS.filter((l) => l !== 'en').map((l) => `placed:${l}`)]) {
+      const lang = k.split(':')[1] as Lang | undefined
+      if (meta.some((m) => m.key === (lang ? `level:${lang}` : 'level')) || !lang) await db.meta.put({ key: k, value: true })
+    }
   })
 }

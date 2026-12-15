@@ -1,4 +1,4 @@
-import { LEVELS, type Phrase, type Scenario } from './types'
+import { LANGS, LEVELS, type Lang, type Phrase, type Scenario } from './types'
 
 const isObj = (v: unknown): v is Record<string, unknown> => typeof v === 'object' && v !== null && !Array.isArray(v)
 
@@ -8,12 +8,13 @@ function str(o: Record<string, unknown>, key: string, where: string, allowEmpty 
   return v
 }
 
-function phrase(raw: unknown, where: string): Phrase {
+function phrase(raw: unknown, where: string, lang: Lang): Phrase {
   if (!isObj(raw)) throw new Error(`${where} n'est pas un objet`)
   const vocab = raw.vocab
   if (!Array.isArray(vocab) || vocab.some((x) => typeof x !== 'string')) throw new Error(`${where}.vocab doit être une liste de textes`)
   return {
     id: str(raw, 'id', where),
+    lang,
     en: str(raw, 'en', where),
     fr: str(raw, 'fr', where),
     audio: str(raw, 'audio', where),
@@ -26,13 +27,15 @@ export function validateScenario(data: unknown): Scenario {
   if (!isObj(data)) throw new Error('scénario invalide : objet attendu')
   const id = str(data, 'id', 'scenario')
   const title = str(data, 'title', 'scenario')
-  if (data.lang !== 'en') throw new Error('scenario.lang doit valoir "en"')
+  if (!LANGS.includes(data.lang as Lang)) throw new Error(`scenario.lang doit valoir ${LANGS.join(', ')}`)
+  const lang = data.lang as Lang
+  if (lang !== 'en' && !id.startsWith(`${lang}-`)) throw new Error(`scenario.id doit être préfixé par « ${lang}- » (pas de collision entre langues)`)
   if (!isObj(data.variants)) throw new Error('scenario.variants manquant')
   const variants = {} as Scenario['variants']
   for (const lvl of LEVELS) {
     const list = data.variants[lvl]
     if (!Array.isArray(list) || list.length === 0) throw new Error(`variants.${lvl} manquante ou vide`)
-    const phrases = list.map((p, i) => phrase(p, `variants.${lvl}[${i}]`))
+    const phrases = list.map((p, i) => phrase(p, `variants.${lvl}[${i}]`, lang))
     const seen = new Set<string>()
     for (const p of phrases) {
       if (seen.has(p.id)) throw new Error(`variants.${lvl} : id dupliqué « ${p.id} »`)
@@ -42,7 +45,7 @@ export function validateScenario(data: unknown): Scenario {
   }
   const icon = typeof data.icon === 'string' && data.icon ? data.icon : '◆'
   const order = typeof data.order === 'number' ? data.order : 99
-  return { id, title, lang: 'en', icon, order, variants }
+  return { id, title, lang, icon, order, variants }
 }
 
 /** Les ids de phrases servent de clé de progression : ils doivent être uniques dans toute l'appli. */

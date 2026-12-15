@@ -1,4 +1,5 @@
-import { LEVELS, type Level, type Phrase } from '../content/types'
+import { LEVELS, type Lang, type Level, type Phrase } from '../content/types'
+import { langKey } from './progress'
 import { db } from './db'
 import { shuffle, type Rng } from './rand'
 
@@ -17,14 +18,14 @@ export function nextLevel(history: Run[], current: Level): Level {
   return current
 }
 
-export async function getHistory(): Promise<Run[]> {
-  const v = (await db.meta.get('history'))?.value
+export async function getHistory(lang: Lang = 'en'): Promise<Run[]> {
+  const v = (await db.meta.get(langKey('history', lang)))?.value
   return Array.isArray(v) ? (v as Run[]) : []
 }
 
-export async function recordRun(run: Run): Promise<void> {
-  const h = [...(await getHistory()), run].slice(-5)
-  await db.meta.put({ key: 'history', value: h })
+export async function recordRun(run: Run, lang: Lang = 'en'): Promise<void> {
+  const h = [...(await getHistory(lang)), run].slice(-5)
+  await db.meta.put({ key: langKey('history', lang), value: h })
 }
 
 export type PlacementItem = { phrase: Phrase; options: string[]; answerIndex: number }

@@ -1,0 +1,315 @@
+{
+  "id": "es-urgence",
+  "title": "En cas de problème",
+  "lang": "es",
+  "icon": "🆘",
+  "order": 5,
+  "variants": {
+    "A0": [
+      {
+        "id": "es-urgence-01",
+        "en": "Necesito ayuda.",
+        "fr": "J'ai besoin d'aide.",
+        "audio": "es-urgence-01.mp3",
+        "hint": "Necesito ayuda.",
+        "vocab": [
+          "Necesito"
+        ]
+      },
+      {
+        "id": "es-urgence-02",
+        "en": "Llame a una ambulancia, por favor.",
+        "fr": "Appelez une ambulance, s'il vous plaît.",
+        "audio": "es-urgence-02.mp3",
+        "hint": "Llame a una ambulancia, por favor.",
+        "vocab": [
+          "ambulancia"
+        ]
+      },
+      {
+        "id": "es-urgence-03",
+        "en": "He perdido mi pasaporte.",
+        "fr": "J'ai perdu mon passeport.",
+        "audio": "es-urgence-03.mp3",
+        "hint": "He perdido mi pasaporte.",
+        "vocab": [
+          "pasaporte"
+        ]
+      },
+      {
+        "id": "es-urgence-04",
+        "en": "Me han robado la cartera.",
+        "fr": "On m'a volé mon portefeuille.",
+        "audio": "es-urgence-04.mp3",
+        "hint": "Me han robado la cartera.",
+        "vocab": [
+          "cartera"
+        ]
+      },
+      {
+        "id": "es-urgence-05",
+        "en": "¿Dónde está la farmacia más cercana?",
+        "fr": "Où est la pharmacie la plus proche ?",
+        "audio": "es-urgence-05.mp3",
+        "hint": "¿Dónde está la farmacia más cercana?",
+        "vocab": [
+          "farmacia"
+        ]
+      },
+      {
+        "id": "es-urgence-06",
+        "en": "No me encuentro bien.",
+        "fr": "Je ne me sens pas bien.",
+        "audio": "es-urgence-06.mp3",
+        "hint": "No me encuentro bien.",
+        "vocab": [
+          "encuentro"
+        ]
+      },
+      {
+        "id": "es-urgence-07",
+        "en": "Soy alérgico a la penicilina.",
+        "fr": "Je suis allergique à la pénicilline.",
+        "audio": "es-urgence-07.mp3",
+        "hint": "Soy alérgico a la penicilina.",
+        "vocab": [
+          "penicilina"
+        ]
+      },
+      {
+        "id": "es-urgence-08",
+        "en": "¿Dónde está la comisaría?",
+        "fr": "Où est le commissariat ?",
+        "audio": "es-urgence-08.mp3",
+        "hint": "¿Dónde está la comisaría?",
+        "vocab": [
+          "comisaría"
+        ]
+      },
+      {
+        "id": "es-urgence-09",
+        "en": "¿Habla francés?",
+        "fr": "Parlez-vous français ?",
+        "audio": "es-urgence-09.mp3",
+        "hint": "¿Habla francés?",
+        "vocab": [
+          "francés"
+        ]
+      },
+      {
+        "id": "es-urgence-10",
+        "en": "¿Podría hablar más despacio?",
+        "fr": "Pourriez-vous parler plus lentement ?",
+        "audio": "es-urgence-10.mp3",
+        "hint": "¿Podría hablar más despacio?",
+        "vocab": [
+          "despacio"
+        ]
+      }
+    ],
+    "A1": [
+      {
+        "id": "es-urgence-01",
+        "en": "Necesito ayuda.",
+        "fr": "J'ai besoin d'aide.",
+        "audio": "es-urgence-01.mp3",
+        "hint": "Necesito ayuda. …",
+        "vocab": [
+          "Necesito"
+        ]
+      },
+      {
+        "id": "es-urgence-02",
+        "en": "Llame a una ambulancia, por favor.",
+        "fr": "Appelez une ambulance, s'il vous plaît.",
+        "audio": "es-urgence-02.mp3",
+        "hint": "Llame a una …",
+        "vocab": [
+          "ambulancia"
+        ]
+      },
+      {
+        "id": "es-urgence-03",
+        "en": "He perdido mi pasaporte.",
+        "fr": "J'ai perdu mon passeport.",
+        "audio": "es-urgence-03.mp3",
+        "hint": "He perdido mi …",
+        "vocab": [
+          "pasaporte"
+        ]
+      },
+      {
+        "id": "es-urgence-04",
+        "en": "Me han robado la cartera.",
+        "fr": "On m'a volé mon portefeuille.",
+        "audio": "es-urgence-04.mp3",
+        "hint": "Me han robado …",
+        "vocab": [
+          "cartera"
+        ]
+      },
+      {
+        "id": "es-urgence-05",
+        "en": "¿Dónde está la farmacia más cercana?",
+        "fr": "Où est la pharmacie la plus proche ?",
+        "audio": "es-urgence-05.mp3",
+        "hint": "¿Dónde está la …",
+        "vocab": [
+          "farmacia"
+        ]
+      },
+      {
+        "id": "es-urgence-06",
+        "en": "No me encuentro bien.",
+        "fr": "Je ne me sens pas bien.",
+        "audio": "es-urgence-06.mp3",
+        "hint": "No me encuentro …",
+        "vocab": [
+          "encuentro"
+        ]
+      },
+      {
+        "id": "es-urgence-07",
+        "en": "Soy alérgico a la penicilina.",
+        "fr": "Je suis allergique à la pénicilline.",
+        "audio": "es-urgence-07.mp3",
+        "hint": "Soy alérgico a …",
+        "vocab": [
+          "penicilina"
+        ]
+      },
+      {
+        "id": "es-urgence-08",
+        "en": "¿Dónde está la comisaría?",
+        "fr": "Où est le commissariat ?",
+        "audio": "es-urgence-08.mp3",
+        "hint": "¿Dónde está la …",
+        "vocab": [
+          "comisaría"
+        ]
+      },
+      {
+        "id": "es-urgence-09",
+        "en": "¿Habla francés?",
+        "fr": "Parlez-vous français ?",
+        "audio": "es-urgence-09.mp3",
+        "hint": "¿Habla francés? …",
+        "vocab": [
+          "francés"
+        ]
+      },
+      {
+        "id": "es-urgence-10",
+        "en": "¿Podría hablar más despacio?",
+        "fr": "Pourriez-vous parler plus lentement ?",
+        "audio": "es-urgence-10.mp3",
+        "hint": "¿Podría hablar más …",
+        "vocab": [
+          "despacio"
+        ]
+      }
+    ],
+    "A2": [
+      {
+        "id": "es-urgence-01",
+        "en": "Necesito ayuda.",
+        "fr": "J'ai besoin d'aide.",
+        "audio": "es-urgence-01.mp3",
+        "hint": "",
+        "vocab": [
+          "Necesito"
+        ]
+      },
+      {
+        "id": "es-urgence-02",
+        "en": "Llame a una ambulancia, por favor.",
+        "fr": "Appelez une ambulance, s'il vous plaît.",
+        "audio": "es-urgence-02.mp3",
+        "hint": "",
+        "vocab": [
+          "ambulancia"
+        ]
+      },
+      {
+        "id": "es-urgence-03",
+        "en": "He perdido mi pasaporte.",
+        "fr": "J'ai perdu mon passeport.",
+        "audio": "es-urgence-03.mp3",
+        "hint": "",
+        "vocab": [
+          "pasaporte"
+        ]
+      },
+      {
+        "id": "es-urgence-04",
+        "en": "Me han robado la cartera.",
+        "fr": "On m'a volé mon portefeuille.",
+        "audio": "es-urgence-04.mp3",
+        "hint": "",
+        "vocab": [
+          "cartera"
+        ]
+      },
+      {
+        "id": "es-urgence-05",
+        "en": "¿Dónde está la farmacia más cercana?",
+        "fr": "Où est la pharmacie la plus proche ?",
+        "audio": "es-urgence-05.mp3",
+        "hint": "",
+        "vocab": [
+          "farmacia"
+        ]
+      },
+      {
+        "id": "es-urgence-06",
+        "en": "No me encuentro bien.",
+        "fr": "Je ne me sens pas bien.",
+        "audio": "es-urgence-06.mp3",
+        "hint": "",
+        "vocab": [
+          "encuentro"
+        ]
+      },
+      {
+        "id": "es-urgence-07",
+        "en": "Soy alérgico a la penicilina.",
+        "fr": "Je suis allergique à la pénicilline.",
+        "audio": "es-urgence-07.mp3",
+        "hint": "",
+        "vocab": [
+          "penicilina"
+        ]
+      },
+      {
+        "id": "es-urgence-08",
+        "en": "¿Dónde está la comisaría?",
+        "fr": "Où est le commissariat ?",
+        "audio": "es-urgence-08.mp3",
+        "hint": "",
+        "vocab": [
+          "comisaría"
+        ]
+      },
+      {
+        "id": "es-urgence-09",
+        "en": "¿Habla francés?",
+        "fr": "Parlez-vous français ?",
+        "audio": "es-urgence-09.mp3",
+        "hint": "",
+        "vocab": [
+          "francés"
+        ]
+      },
+      {
+        "id": "es-urgence-10",
+        "en": "¿Podría hablar más despacio?",
+        "fr": "Pourriez-vous parler plus lentement ?",
+        "audio": "es-urgence-10.mp3",
+        "hint": "",
+        "vocab": [
+          "despacio"
+        ]
+      }
+    ]
+  }
+}

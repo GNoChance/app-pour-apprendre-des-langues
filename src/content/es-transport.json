@@ -1,0 +1,315 @@
+{
+  "id": "es-transport",
+  "title": "Dans les transports",
+  "lang": "es",
+  "icon": "🚆",
+  "order": 4,
+  "variants": {
+    "A0": [
+      {
+        "id": "es-transport-01",
+        "en": "¿Dónde está la estación de tren?",
+        "fr": "Où est la gare ?",
+        "audio": "es-transport-01.mp3",
+        "hint": "¿Dónde está la estación de tren?",
+        "vocab": [
+          "estación"
+        ]
+      },
+      {
+        "id": "es-transport-02",
+        "en": "Un billete para el centro, por favor.",
+        "fr": "Un billet pour le centre-ville, s'il vous plaît.",
+        "audio": "es-transport-02.mp3",
+        "hint": "Un billete para el centro, por favor.",
+        "vocab": [
+          "billete"
+        ]
+      },
+      {
+        "id": "es-transport-03",
+        "en": "¿Cuánto cuesta?",
+        "fr": "Combien ça coûte ?",
+        "audio": "es-transport-03.mp3",
+        "hint": "¿Cuánto cuesta?",
+        "vocab": [
+          "Cuánto"
+        ]
+      },
+      {
+        "id": "es-transport-04",
+        "en": "¿De qué andén sale?",
+        "fr": "De quel quai part-il ?",
+        "audio": "es-transport-04.mp3",
+        "hint": "¿De qué andén sale?",
+        "vocab": [
+          "andén"
+        ]
+      },
+      {
+        "id": "es-transport-05",
+        "en": "¿Este autobús va al aeropuerto?",
+        "fr": "Ce bus va-t-il à l'aéroport ?",
+        "audio": "es-transport-05.mp3",
+        "hint": "¿Este autobús va al aeropuerto?",
+        "vocab": [
+          "aeropuerto"
+        ]
+      },
+      {
+        "id": "es-transport-06",
+        "en": "¿Está ocupado este asiento?",
+        "fr": "Cette place est-elle prise ?",
+        "audio": "es-transport-06.mp3",
+        "hint": "¿Está ocupado este asiento?",
+        "vocab": [
+          "ocupado"
+        ]
+      },
+      {
+        "id": "es-transport-07",
+        "en": "¿Dónde debo bajarme?",
+        "fr": "Où dois-je descendre ?",
+        "audio": "es-transport-07.mp3",
+        "hint": "¿Dónde debo bajarme?",
+        "vocab": [
+          "bajarme"
+        ]
+      },
+      {
+        "id": "es-transport-08",
+        "en": "¿Puede avisarme cuando lleguemos?",
+        "fr": "Pouvez-vous me dire quand on arrive ?",
+        "audio": "es-transport-08.mp3",
+        "hint": "¿Puede avisarme cuando lleguemos?",
+        "vocab": [
+          "lleguemos"
+        ]
+      },
+      {
+        "id": "es-transport-09",
+        "en": "A esta dirección, por favor.",
+        "fr": "À cette adresse, s'il vous plaît.",
+        "audio": "es-transport-09.mp3",
+        "hint": "A esta dirección, por favor.",
+        "vocab": [
+          "dirección"
+        ]
+      },
+      {
+        "id": "es-transport-10",
+        "en": "¿Cuánto se tarda?",
+        "fr": "Combien de temps ça prend ?",
+        "audio": "es-transport-10.mp3",
+        "hint": "¿Cuánto se tarda?",
+        "vocab": [
+          "Cuánto"
+        ]
+      }
+    ],
+    "A1": [
+      {
+        "id": "es-transport-01",
+        "en": "¿Dónde está la estación de tren?",
+        "fr": "Où est la gare ?",
+        "audio": "es-transport-01.mp3",
+        "hint": "¿Dónde está la …",
+        "vocab": [
+          "estación"
+        ]
+      },
+      {
+        "id": "es-transport-02",
+        "en": "Un billete para el centro, por favor.",
+        "fr": "Un billet pour le centre-ville, s'il vous plaît.",
+        "audio": "es-transport-02.mp3",
+        "hint": "Un billete para …",
+        "vocab": [
+          "billete"
+        ]
+      },
+      {
+        "id": "es-transport-03",
+        "en": "¿Cuánto cuesta?",
+        "fr": "Combien ça coûte ?",
+        "audio": "es-transport-03.mp3",
+        "hint": "¿Cuánto cuesta? …",
+        "vocab": [
+          "Cuánto"
+        ]
+      },
+      {
+        "id": "es-transport-04",
+        "en": "¿De qué andén sale?",
+        "fr": "De quel quai part-il ?",
+        "audio": "es-transport-04.mp3",
+        "hint": "¿De qué andén …",
+        "vocab": [
+          "andén"
+        ]
+      },
+      {
+        "id": "es-transport-05",
+        "en": "¿Este autobús va al aeropuerto?",
+        "fr": "Ce bus va-t-il à l'aéroport ?",
+        "audio": "es-transport-05.mp3",
+        "hint": "¿Este autobús va …",
+        "vocab": [
+          "aeropuerto"
+        ]
+      },
+      {
+        "id": "es-transport-06",
+        "en": "¿Está ocupado este asiento?",
+        "fr": "Cette place est-elle prise ?",
+        "audio": "es-transport-06.mp3",
+        "hint": "¿Está ocupado este …",
+        "vocab": [
+          "ocupado"
+        ]
+      },
+      {
+        "id": "es-transport-07",
+        "en": "¿Dónde debo bajarme?",
+        "fr": "Où dois-je descendre ?",
+        "audio": "es-transport-07.mp3",
+        "hint": "¿Dónde debo bajarme? …",
+        "vocab": [
+          "bajarme"
+        ]
+      },
+      {
+        "id": "es-transport-08",
+        "en": "¿Puede avisarme cuando lleguemos?",
+        "fr": "Pouvez-vous me dire quand on arrive ?",
+        "audio": "es-transport-08.mp3",
+        "hint": "¿Puede avisarme cuando …",
+        "vocab": [
+          "lleguemos"
+        ]
+      },
+      {
+        "id": "es-transport-09",
+        "en": "A esta dirección, por favor.",
+        "fr": "À cette adresse, s'il vous plaît.",
+        "audio": "es-transport-09.mp3",
+        "hint": "A esta dirección, …",
+        "vocab": [
+          "dirección"
+        ]
+      },
+      {
+        "id": "es-transport-10",
+        "en": "¿Cuánto se tarda?",
+        "fr": "Combien de temps ça prend ?",
+        "audio": "es-transport-10.mp3",
+        "hint": "¿Cuánto se tarda? …",
+        "vocab": [
+          "Cuánto"
+        ]
+      }
+    ],
+    "A2": [
+      {
+        "id": "es-transport-01",
+        "en": "¿Dónde está la estación de tren?",
+        "fr": "Où est la gare ?",
+        "audio": "es-transport-01.mp3",
+        "hint": "",
+        "vocab": [
+          "estación"
+        ]
+      },
+      {
+        "id": "es-transport-02",
+        "en": "Un billete para el centro, por favor.",
+        "fr": "Un billet pour le centre-ville, s'il vous plaît.",
+        "audio": "es-transport-02.mp3",
+        "hint": "",
+        "vocab": [
+          "billete"
+        ]
+      },
+      {
+        "id": "es-transport-03",
+        "en": "¿Cuánto cuesta?",
+        "fr": "Combien ça coûte ?",
+        "audio": "es-transport-03.mp3",
+        "hint": "",
+        "vocab": [
+          "Cuánto"
+        ]
+      },
+      {
+        "id": "es-transport-04",
+        "en": "¿De qué andén sale?",
+        "fr": "De quel quai part-il ?",
+        "audio": "es-transport-04.mp3",
+        "hint": "",
+        "vocab": [
+          "andén"
+        ]
+      },
+      {
+        "id": "es-transport-05",
+        "en": "¿Este autobús va al aeropuerto?",
+        "fr": "Ce bus va-t-il à l'aéroport ?",
+        "audio": "es-transport-05.mp3",
+        "hint": "",
+        "vocab": [
+          "aeropuerto"
+        ]
+      },
+      {
+        "id": "es-transport-06",
+        "en": "¿Está ocupado este asiento?",
+        "fr": "Cette place est-elle prise ?",
+        "audio": "es-transport-06.mp3",
+        "hint": "",
+        "vocab": [
+          "ocupado"
+        ]
+      },
+      {
+        "id": "es-transport-07",
+        "en": "¿Dónde debo bajarme?",
+        "fr": "Où dois-je descendre ?",
+        "audio": "es-transport-07.mp3",
+        "hint": "",
+        "vocab": [
+          "bajarme"
+        ]
+      },
+      {
+        "id": "es-transport-08",
+        "en": "¿Puede avisarme cuando lleguemos?",
+        "fr": "Pouvez-vous me dire quand on arrive ?",
+        "audio": "es-transport-08.mp3",
+        "hint": "",
+        "vocab": [
+          "lleguemos"
+        ]
+      },
+      {
+        "id": "es-transport-09",
+        "en": "A esta dirección, por favor.",
+        "fr": "À cette adresse, s'il vous plaît.",
+        "audio": "es-transport-09.mp3",
+        "hint": "",
+        "vocab": [
+          "dirección"
+        ]
+      },
+      {
+        "id": "es-transport-10",
+        "en": "¿Cuánto se tarda?",
+        "fr": "Combien de temps ça prend ?",
+        "audio": "es-transport-10.mp3",
+        "hint": "",
+        "vocab": [
+          "Cuánto"
+        ]
+      }
+    ]
+  }
+}

@@ -1,5 +1,5 @@
 import { listScenarios } from '../content'
-import type { Phrase } from '../content/types'
+import type { Lang, Phrase } from '../content/types'
 import { db } from './db'
 import { dueCards, reviewCard } from './srs'
 
@@ -11,12 +11,12 @@ function hash(s: string): string {
   return h.toString(36)
 }
 
-const toPhrase = (r: { id: string; en: string; fr: string }): Phrase => ({ ...r, audio: '', hint: '', vocab: [] })
+const toPhrase = (r: { id: string; en: string; fr: string; lang?: Lang }): Phrase => ({ ...r, audio: '', hint: '', vocab: [] })
 
 /** Une phrase proposée par l'IA : stockée une fois, puis programmée à la révision. */
-export async function addExtraPhrase(p: { en: string; fr: string }): Promise<Phrase> {
-  const id = `ai-${hash(norm(p.en))}`
-  const row = { id, en: p.en.trim(), fr: p.fr.trim() }
+export async function addExtraPhrase(p: { en: string; fr: string }, lang: Lang = 'en'): Promise<Phrase> {
+  const id = `ai-${lang}-${hash(norm(p.en))}`
+  const row = { id, lang, en: p.en.trim(), fr: p.fr.trim() }
   if (!(await db.extra.get(id))) await db.extra.put(row)
   await reviewCard(id, 'again')
   return toPhrase((await db.extra.get(id))!)

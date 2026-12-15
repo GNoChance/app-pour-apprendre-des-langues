@@ -2,7 +2,7 @@ import Dexie, { type Table } from 'dexie'
 import type { Card } from 'ts-fsrs'
 
 export type CardRow = { id: string; card: Card; due: number }
-export type ExtraRow = { id: string; en: string; fr: string }
+export type ExtraRow = { id: string; en: string; fr: string; lang?: 'en' | 'it' | 'es' }
 export type MetaRow = { key: string; value: unknown }
 
 class AppDB extends Dexie {

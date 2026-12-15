@@ -70,3 +70,17 @@ describe('proxy IA', () => {
     expect(await r.text()).not.toContain('sk-SECRET')
   })
 })
+
+describe('langue du jeu de rôle', () => {
+  it('demande à l\'IA de jouer en italien', async () => {
+    const f = llm(good)
+    await handle(req({ json: { ...body, lang: 'it' } }), env(), f)
+    const sent = JSON.parse((f.mock.calls[0][1] as RequestInit).body as string)
+    expect(sent.system).toContain('italien')
+  })
+  it('retombe sur l\'anglais si la langue est inconnue', async () => {
+    const f = llm(good)
+    await handle(req({ json: { ...body, lang: 'xx' } }), env(), f)
+    expect(JSON.parse((f.mock.calls[0][1] as RequestInit).body as string).system).toContain('anglais')
+  })
+})
