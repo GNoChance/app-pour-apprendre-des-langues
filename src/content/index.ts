@@ -12,3 +12,11 @@ export function listScenarios(): Scenario[] {
     }
   })
 }
+
+export function findPhrase(id: string) {
+  for (const s of listScenarios()) for (const list of Object.values(s.variants)) {
+    const p = list.find((x) => x.id === id)
+    if (p) return p
+  }
+  return undefined
+}

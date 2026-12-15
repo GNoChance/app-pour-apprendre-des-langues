@@ -9,3 +9,21 @@ export async function addXp(n: number): Promise<number> {
   await db.meta.put({ key: 'xp', value: total })
   return total
 }
+
+import type { Level } from '../content/types'
+
+export async function getLevel(): Promise<Level> {
+  return ((await db.meta.get('level'))?.value as Level | undefined) ?? 'A0'
+}
+
+export async function setLevel(level: Level): Promise<void> {
+  await db.meta.put({ key: 'level', value: level })
+}
+
+export async function getVoiceRate(): Promise<number> {
+  return ((await db.meta.get('rate'))?.value as number | undefined) ?? 0.9
+}
+
+export async function setVoiceRate(rate: number): Promise<void> {
+  await db.meta.put({ key: 'rate', value: rate })
+}
