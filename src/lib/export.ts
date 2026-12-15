@@ -28,6 +28,13 @@ function cleanMeta(raw: unknown[]): MetaRow[] {
       if (!LEVELS.includes(value as Level)) throw new Error('fichier invalide : level')
     } else if (key === 'rate') {
       if (typeof value !== 'number' || value < 0.5 || value > 1.5) throw new Error('fichier invalide : rate')
+    } else if (key === 'stamps') {
+      if (!Array.isArray(value) || value.some((x) => typeof x !== 'string')) throw new Error('fichier invalide : stamps')
+    } else if (key === 'history') {
+      const ok = Array.isArray(value) && value.every((r) => r && LEVELS.includes(r.level) && Number.isFinite(r.clean) && Number.isFinite(r.total) && r.total >= 0 && r.clean >= 0 && r.clean <= r.total)
+      if (!ok) throw new Error('fichier invalide : history')
+    } else if (key === 'placed') {
+      if (typeof value !== 'boolean') throw new Error('fichier invalide : placed')
     } else continue
     out.push({ key, value })
   }

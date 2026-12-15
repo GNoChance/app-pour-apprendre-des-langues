@@ -49,3 +49,18 @@ describe('import : validation des réglages', () => {
     expect(await db.meta.count()).toBe(1)
   })
 })
+
+describe('import : parcours conservé', () => {
+  const dump = (meta: unknown[]) => JSON.stringify({ version: 1, cards: [], meta })
+  it('garde tampons, historique et placement', async () => {
+    const run = { level: 'A1', clean: 8, total: 10 }
+    await importProgress(dump([{ key: 'stamps', value: ['airport'] }, { key: 'history', value: [run] }, { key: 'placed', value: true }]))
+    expect((await db.meta.get('stamps'))?.value).toEqual(['airport'])
+    expect((await db.meta.get('history'))?.value).toEqual([run])
+    expect((await db.meta.get('placed'))?.value).toBe(true)
+  })
+  it('refuse des tampons mal formés', async () => {
+    await expect(importProgress(dump([{ key: 'stamps', value: 'airport' }]))).rejects.toThrow(/stamps/)
+    await expect(importProgress(dump([{ key: 'history', value: [{ level: 'B2', clean: 1, total: 2 }] }]))).rejects.toThrow(/history/)
+  })
+})

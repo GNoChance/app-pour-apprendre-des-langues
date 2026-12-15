@@ -28,3 +28,11 @@ export async function getVoiceRate(): Promise<number> {
 export async function setVoiceRate(rate: number): Promise<void> {
   await db.meta.put({ key: 'rate', value: rate })
 }
+
+export async function isPlaced(): Promise<boolean> {
+  return (await db.meta.get('placed'))?.value === true
+}
+
+export async function setPlaced(): Promise<void> {
+  await db.meta.put({ key: 'placed', value: true })
+}
