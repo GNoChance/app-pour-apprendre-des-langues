@@ -3,12 +3,23 @@
 Projet démarré le 2026-12-15 — à compléter par /demarrage
 
 ## Pitch
+PWA perso (iPhone) pour apprendre l'anglais en débutant, par situations de voyage, audio d'abord, comme un jeu (carte-orbite, XP, tampons de passeport, boss). Sans pub, sans vies ni série punitive. Le niveau (A0-A2) s'adapte à la compréhension. Design complet : `docs/superpowers/specs/2026-12-15-app-langues-design.md`.
 
 ## Stack
+Vite + Svelte 5 + TypeScript, vite-plugin-pwa, Dexie (IndexedDB), `ts-fsrs` (répétition espacée), MP3 pré-générés (iOS). Hébergement Cloudflare Pages ; proxy IA en Cloudflare Worker à l'étape 2. Pas de compte, données sur l'appareil + export JSON.
 
 ## Commandes
+`npm install` · `npm run dev` · `npm run build` · `npm test` (Vitest) · `npm run check` (svelte-check) · `npm run audio` (génère les MP3 manquants, besoin de `pip install edge-tts`). Aperçu du build : `npx vite preview`.
+
+## Arborescence prévue
+`src/` (app Svelte), `src/content/` (scénarios JSON par niveau), `src/lib/` (fsrs, niveau, audio), `public/audio/` (MP3), `worker/` (proxy IA), `scripts/` (génération audio), `docs/`.
 
 ## Conventions
+- Étapes : 1 cœur local hors-ligne, 2 conversation IA texte, 3 voix. Ne pas sauter d'étape.
+- Contenu séparé du code (JSON), langue apprise paramétrable.
+- DA HoloHQ : fond `#020509`, cyan `#4fd8ff`, ambre `#ffb547`, vert `#4ade80` ; Rajdhani + JetBrains Mono ; panneaux biseautés ; respecter `prefers-reduced-motion`.
+- Anti-objectifs : pas de pub, pas de vies, pas de série qui retombe à zéro, pas de notification culpabilisante.
+- Agents de brainstorming dans `.claude/agents/` : ceo, avocat-du-diable, dev-front, dev-back, ux-ui, porte-parole.
 
 ## Règles de travail (économie de tokens)
 - Poser une question courte plutôt qu'explorer le repo à l'aveugle. Lire des extraits ciblés, ne pas réécrire un fichier entier.

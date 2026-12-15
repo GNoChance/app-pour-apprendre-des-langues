@@ -1,0 +1,60 @@
+import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest'
+import { playPhrase } from './audio'
+import type { Phrase } from '../content/types'
+
+const phrase: Phrase = { id: 'airport-05', en: 'Window or aisle?', fr: 'Hublot ou couloir ?', audio: 'airport-05.mp3', hint: '', vocab: [] }
+
+class FakeAudio {
+  static fail = false
+  static last: FakeAudio
+  playbackRate = 1
+  constructor(public src: string) { FakeAudio.last = this }
+  play() { return FakeAudio.fail ? Promise.reject(new Error('NotAllowedError')) : Promise.resolve() }
+}
+class FakeUtterance { lang = ''; rate = 1; constructor(public text: string) {} }
+
+let spoken: FakeUtterance[] = []
+
+beforeEach(() => {
+  FakeAudio.fail = false
+  spoken = []
+  vi.stubGlobal('Audio', FakeAudio)
+  vi.stubGlobal('SpeechSynthesisUtterance', FakeUtterance)
+  vi.stubGlobal('speechSynthesis', { cancel: () => {}, speak: (u: FakeUtterance) => spoken.push(u) })
+})
+afterEach(() => vi.unstubAllGlobals())
+
+describe('playPhrase', () => {
+  it('joue le MP3 et renvoie "mp3"', async () => {
+    expect(await playPhrase(phrase)).toBe('mp3')
+    expect(FakeAudio.last.src).toBe('/audio/airport-05.mp3')
+  })
+  it('bascule sur la synthèse en en-US si le MP3 échoue', async () => {
+    FakeAudio.fail = true
+    expect(await playPhrase(phrase)).toBe('tts')
+    expect(spoken[0].lang).toBe('en-US')
+    expect(spoken[0].text).toBe('Window or aisle?')
+  })
+  it('renvoie "none" sans exception si rien n\'est disponible', async () => {
+    FakeAudio.fail = true
+    vi.stubGlobal('speechSynthesis', undefined)
+    await expect(playPhrase(phrase)).resolves.toBe('none')
+  })
+  it('applique la vitesse demandée', async () => {
+    await playPhrase(phrase, { rate: 0.8 })
+    expect(FakeAudio.last.playbackRate).toBe(0.8)
+    FakeAudio.fail = true
+    await playPhrase(phrase, { rate: 0.8 })
+    expect(spoken[0].rate).toBe(0.8)
+  })
+})
+
+import { warmAudio } from './audio'
+describe('warmAudio', () => {
+  it('télécharge chaque MP3 et compte les réussites, sans lever d\'erreur', async () => {
+    const fetchMock = vi.fn().mockResolvedValueOnce({ ok: true }).mockRejectedValueOnce(new Error('offline'))
+    vi.stubGlobal('fetch', fetchMock)
+    expect(await warmAudio(['a.mp3', 'b.mp3'])).toBe(1)
+    expect(fetchMock).toHaveBeenCalledWith('/audio/a.mp3')
+  })
+})

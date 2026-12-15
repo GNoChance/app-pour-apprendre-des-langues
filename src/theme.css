@@ -1,0 +1,86 @@
+@import '@fontsource/rajdhani/500.css';
+@import '@fontsource/rajdhani/700.css';
+@import '@fontsource/jetbrains-mono/400.css';
+@import '@fontsource/jetbrains-mono/600.css';
+
+:root {
+  --bg: #020509;
+  --bg-glow: #0c3247;
+  --panel-a: #0b2a3a;
+  --panel-b: #04111a;
+  --line: #4fd8ff55;
+  --text: #cfefff;
+  --title: #eafaff;
+  --muted: #7fb3c7;
+  --c: #4fd8ff;
+  --c2: #ffb547;
+  --ok: #4ade80;
+  --err: #f87171;
+  --hi: #ffffff;
+  --font-ui: 'Rajdhani', 'Segoe UI', system-ui, sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, Consolas, monospace;
+}
+
+* { box-sizing: border-box; }
+
+html, body { margin: 0; min-height: 100%; }
+
+body {
+  background:
+    radial-gradient(#4fd8ff22 1px, transparent 1.5px) 0 0 / 16px 16px,
+    radial-gradient(circle at 50% 35%, var(--bg-glow) 0%, var(--bg) 70%) fixed;
+  background-color: var(--bg);
+  color: var(--text);
+  font-family: var(--font-ui);
+  font-weight: 500;
+  font-size: 18px;
+  -webkit-tap-highlight-color: transparent;
+}
+
+.btn {
+  background: #4fd8ff17;
+  border: 1px solid var(--c);
+  color: var(--title);
+  padding: 12px 16px;
+  min-height: 48px;
+  cursor: pointer;
+  font-family: var(--font-mono);
+  font-size: 13px;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  box-shadow: 0 0 12px #4fd8ff44, inset 0 0 10px #4fd8ff22;
+}
+.btn:focus-visible { outline: 2px solid var(--c2); outline-offset: 2px; }
+.btn:disabled { opacity: 0.5; box-shadow: none; }
+.btn-primary { background: #4fd8ff40; color: var(--hi); font-weight: 600; text-shadow: 0 0 8px var(--c); width: 100%; min-height: 56px; }
+
+.label {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  color: var(--c);
+  margin: 0 0 8px;
+}
+.label::before { content: '◢ '; }
+
+.hud-title {
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--title);
+  text-shadow: 0 0 12px #4fd8ffaa;
+  animation: flick 5s infinite;
+  margin: 0;
+}
+@keyframes flick { 0%, 92%, 100% { opacity: 1 } 93% { opacity: 0.4 } 94% { opacity: 1 } 96% { opacity: 0.6 } }
+
+.muted { color: var(--muted); }
+.mono { font-family: var(--font-mono); }
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation: none !important; transition: none !important; }
+}
