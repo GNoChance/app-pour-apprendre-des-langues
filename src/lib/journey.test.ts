@@ -53,3 +53,9 @@ describe('boss', () => {
     expect(await getStamps()).toContain(BOSS_ID)
   })
 })
+
+describe('déblocage durable', () => {
+  it('une étape déjà tamponnée reste ouverte même si l\'ordre des étapes change', () => {
+    expect(isUnlocked(sc, [sc[3].id], sc[3].id)).toBe(true)
+  })
+})

@@ -16,11 +16,17 @@ export function unlockAudio(): void {
   } catch {
     /* sans effet */
   }
+  try {
+    // iOS n'autorise la synthèse vocale qu'après un premier énoncé lancé pendant un geste.
+    if (typeof speechSynthesis !== 'undefined' && typeof SpeechSynthesisUtterance !== 'undefined') speechSynthesis.speak(new SpeechSynthesisUtterance(''))
+  } catch {
+    /* sans effet */
+  }
 }
 
 export async function playPhrase(phrase: Phrase, opts: { rate?: number } = {}): Promise<PlayResult> {
   const rate = opts.rate ?? 1
-  try {
+  if (phrase.audio) try {
     current?.pause()
     const a = new Audio(`/audio/${phrase.audio}`)
     current = a

@@ -1,5 +1,5 @@
 import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest'
-import { playPhrase } from './audio'
+import { playPhrase, unlockAudio } from './audio'
 import type { Phrase } from '../content/types'
 
 const phrase: Phrase = { id: 'airport-05', en: 'Window or aisle?', fr: 'Hublot ou couloir ?', audio: 'airport-05.mp3', hint: '', vocab: [] }
@@ -25,6 +25,19 @@ beforeEach(() => {
   vi.stubGlobal('speechSynthesis', { cancel: () => {}, speak: (u: FakeUtterance) => spoken.push(u) })
 })
 afterEach(() => vi.unstubAllGlobals())
+
+describe('lecture sans MP3 et déverrouillage iOS', () => {
+  it('amorce la synthèse vocale au premier tap (énoncé vide)', () => {
+    unlockAudio()
+    expect(spoken).toHaveLength(1)
+    expect(spoken[0].text).toBe('')
+  })
+  it('une phrase sans fichier audio passe directement par la synthèse', async () => {
+    const before = FakeAudio.last
+    expect(await playPhrase({ ...phrase, audio: '' })).toBe('tts')
+    expect(FakeAudio.last).toBe(before)
+  })
+})
 
 describe('playPhrase', () => {
   it('joue le MP3 et renvoie "mp3"', async () => {

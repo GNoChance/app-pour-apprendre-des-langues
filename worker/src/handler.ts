@@ -1,7 +1,7 @@
 export const DAILY_LIMIT = 30
 export const MODEL = 'claude-haiku-5-5'
 
-export interface KV { get(key: string): Promise<string | null>; put(key: string, value: string): Promise<void> }
+export interface KV { get(key: string): Promise<string | null>; put(key: string, value: string, opts?: { expirationTtl?: number }): Promise<void> }
 export interface Env { APP_TOKEN: string; ANTHROPIC_API_KEY: string; ALLOWED_ORIGIN: string; QUOTA: KV }
 
 type Turn = { role: 'user' | 'assistant'; text: string }
@@ -60,21 +60,24 @@ export async function handle(req: Request, env: Env, doFetch: Fetch = fetch): Pr
   const used = Number((await env.QUOTA.get(key)) ?? '0')
   if (used >= DAILY_LIMIT) return json(env, 429, { error: `plafond de ${DAILY_LIMIT} messages atteint pour aujourd'hui` })
 
+  // Compté avant l'appel amont : une réponse illisible a déjà coûté de l'argent.
+  await env.QUOTA.put(key, String(used + 1), { expirationTtl: 172800 })
+
   let res: Response
   try {
     res = await doFetch('https://api.anthropic.com/v1/messages', {
       method: 'POST',
       headers: { 'content-type': 'application/json', 'x-api-key': env.ANTHROPIC_API_KEY, 'anthropic-version': '2023-06-01' },
-      body: JSON.stringify({ model: MODEL, max_tokens: 400, system: SYSTEM(scenario, level), messages: [...history, { role: 'user', content: userText }] }),
+      body: JSON.stringify({ model: MODEL, max_tokens: 800, system: SYSTEM(scenario, level), messages: [...history, { role: 'user', content: userText }] }),
     })
   } catch { return json(env, 502, { error: 'service IA injoignable' }) }
   if (!res.ok) return json(env, 502, { error: 'erreur du service IA' })
 
-  const data = (await res.json()) as { content?: { type: string; text?: string }[] }
+  let data: { content?: { type: string; text?: string }[] }
+  try { data = (await res.json()) as typeof data } catch { return json(env, 502, { error: 'réponse IA illisible' }) }
   const text = data.content?.find((c) => c.type === 'text')?.text ?? ''
   const out = clean(extractJson(text))
   if (!out) return json(env, 502, { error: 'réponse IA illisible' })
 
-  await env.QUOTA.put(key, String(used + 1))
   return json(env, 200, out)
 }

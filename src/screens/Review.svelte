@@ -1,8 +1,8 @@
 <script lang="ts">
   import { onMount } from 'svelte'
   import Panel from '../components/Panel.svelte'
-  import { dueCards, reviewCard } from '../lib/srs'
-  import { findAnyPhrase } from '../lib/extra'
+  import { reviewCard } from '../lib/srs'
+  import { duePhrases } from '../lib/extra'
   import { playPhrase } from '../lib/audio'
   import { guard } from '../lib/busy'
   import { getVoiceRate } from '../lib/progress'
@@ -15,8 +15,7 @@
 
   onMount(async () => {
     rateVoice = await getVoiceRate()
-    const found = await Promise.all((await dueCards()).map((id) => findAnyPhrase(id)))
-    queue = found.filter((p): p is Phrase => !!p)
+    queue = await duePhrases()
   })
   const cur = $derived(queue[0])
   const rate = guard(async (r: 'again' | 'good') => { await reviewCard(cur.id, r); shown = false; queue = queue.slice(1) })

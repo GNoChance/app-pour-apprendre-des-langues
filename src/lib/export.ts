@@ -68,5 +68,6 @@ export async function importProgress(json: string): Promise<void> {
     await db.extra.bulkPut(extra)
     await db.cards.bulkPut(cards)
     await db.meta.bulkPut(meta)
+    await db.meta.put({ key: 'placed', value: true })
   })
 }

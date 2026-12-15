@@ -68,3 +68,14 @@ describe('phrases venues de l\'IA', () => {
     expect((await findAnyPhrase(p.id))?.fr).toBe('Porte')
   })
 })
+
+import { duePhrases } from './extra'
+import { reviewCard } from './srs'
+describe('cartes orphelines', () => {
+  it('duePhrases ignore les cartes dont la phrase n\'existe plus', async () => {
+    await reviewCard('fantome-99', 'again')
+    const p = await addExtraPhrase({ en: 'Gate', fr: 'Porte' })
+    const due = await duePhrases(new Date(Date.now() + 3600_000))
+    expect(due.map((x) => x.id)).toEqual([p.id])
+  })
+})

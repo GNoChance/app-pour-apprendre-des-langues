@@ -39,7 +39,7 @@
   {:else if !ready}
     <p class="muted">Chargement…</p>
   {:else if screen === 'home'}
-    <Home onPlay={(r) => { unlockAudio(); run = r; screen = 'session' }} onChat={(r) => { run = r; screen = 'chat' }} onReview={go('review')} onSettings={go('settings')} />
+    <Home onPlay={(r) => { unlockAudio(); run = r; screen = 'session' }} onChat={(r) => { unlockAudio(); run = r; screen = 'chat' }} onReview={go('review')} onSettings={go('settings')} />
   {:else if screen === 'session'}
     {#key run.id}<Session {run} onDone={go('home')} />{/key}
   {:else if screen === 'review'}

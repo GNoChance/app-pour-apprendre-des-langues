@@ -21,6 +21,7 @@ export async function completeRun(id: string, clean: number, total: number): Pro
 }
 
 export function isUnlocked(scenarios: Scenario[], stamps: string[], id: string): boolean {
+  if (stamps.includes(id)) return true
   const i = scenarios.findIndex((s) => s.id === id)
   if (i <= 0) return i === 0
   return stamps.includes(scenarios[i - 1].id)

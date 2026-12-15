@@ -36,7 +36,8 @@ export function buildPlacement(phrases: Phrase[], rng: Rng = Math.random): Place
   const pool = shuffle(phrases, rng)
   const chosen = pool.slice(0, PLACEMENT_SIZE)
   return chosen.map((phrase) => {
-    const others = shuffle(pool.filter((p) => p.fr !== phrase.fr), rng).slice(0, 2).map((p) => p.fr)
+    const frs = [...new Set(pool.map((p) => p.fr))].filter((fr) => fr !== phrase.fr)
+    const others = shuffle(frs, rng).slice(0, 2)
     const options = shuffle([phrase.fr, ...others], rng)
     return { phrase, options, answerIndex: options.indexOf(phrase.fr) }
   })

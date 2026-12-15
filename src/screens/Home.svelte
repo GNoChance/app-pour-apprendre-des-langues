@@ -3,7 +3,8 @@
   import Panel from '../components/Panel.svelte'
   import Orbit from '../components/Orbit.svelte'
   import { getXp, getLevel } from '../lib/progress'
-  import { acquiredCount, dueCards } from '../lib/srs'
+  import { acquiredCount } from '../lib/srs'
+  import { duePhrases } from '../lib/extra'
   import { listScenarios } from '../content'
   import { getStamps, BOSS_ID, bossUnlocked, isUnlocked } from '../lib/journey'
 
@@ -12,7 +13,7 @@
   const scenarios = listScenarios()
 
   onMount(async () => {
-    xp = await getXp(); level = await getLevel(); acquired = await acquiredCount(); due = (await dueCards()).length
+    xp = await getXp(); level = await getLevel(); acquired = await acquiredCount(); due = (await duePhrases()).length
     stamps = await getStamps()
     const cur = scenarios.find((s) => isUnlocked(scenarios, stamps, s.id) && !stamps.includes(s.id))
     selected = cur?.id ?? (bossUnlocked(scenarios, stamps) ? BOSS_ID : scenarios[0].id)

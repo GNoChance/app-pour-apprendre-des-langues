@@ -19,6 +19,7 @@ export async function getLevel(): Promise<Level> {
 
 export async function setLevel(level: Level): Promise<void> {
   await db.meta.put({ key: 'level', value: level })
+  await db.meta.delete('history')
 }
 
 export async function getVoiceRate(): Promise<number> {

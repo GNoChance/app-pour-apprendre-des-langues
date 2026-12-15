@@ -58,3 +58,18 @@ describe('test de placement', () => {
     expect(levelFromPlacement(0, 0)).toBe('A0')
   })
 })
+
+import { setLevel } from './progress'
+describe('changement de niveau', () => {
+  beforeEach(async () => { await db.meta.clear() })
+  it('repart d\'un historique vierge (pas de va-et-vient)', async () => {
+    for (let i = 0; i < 3; i++) await recordRun(run('A0', 9))
+    await setLevel('A1')
+    expect(await getHistory()).toEqual([])
+  })
+  it('placement : pas deux choix identiques quand deux phrases ont la même traduction', () => {
+    const mk = (id: string, fr: string) => ({ id, en: id, fr, audio: '', hint: '', vocab: [] })
+    const pool = [mk('a', 'Un'), mk('b', 'Un'), mk('c', 'Deux'), mk('d', 'Trois'), mk('e', 'Quatre'), mk('f', 'Cinq'), mk('g', 'Six'), mk('h', 'Sept'), mk('i', 'Huit')]
+    for (const it of buildPlacement(pool, () => 0.5)) expect(new Set(it.options).size).toBe(3)
+  })
+})

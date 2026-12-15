@@ -53,8 +53,10 @@
   async function speak() {
     if (listening) return
     listening = true; heard = ''; micMsg = ''
+    const s = step
     try {
       heard = await listenOnce()
+      if (step !== s) { heard = ''; return }
       if (similarity(step.phrase.en, heard) >= MATCH_THRESHOLD) { heard = ''; await done(false) }
       else { step.used.repeated = true; micMsg = 'Pas tout à fait : réécoute et réessaie.' }
     } catch (e) {

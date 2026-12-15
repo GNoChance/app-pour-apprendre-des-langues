@@ -1,7 +1,7 @@
 import { listScenarios } from '../content'
 import type { Phrase } from '../content/types'
 import { db } from './db'
-import { reviewCard } from './srs'
+import { dueCards, reviewCard } from './srs'
 
 const norm = (s: string) => s.trim().toLowerCase().replace(/\s+/g, ' ')
 
@@ -29,4 +29,10 @@ export async function findAnyPhrase(id: string): Promise<Phrase | undefined> {
   }
   const row = await db.extra.get(id)
   return row ? toPhrase(row) : undefined
+}
+
+/** Phrases à revoir dont le contenu existe encore (les cartes orphelines sont ignorées). */
+export async function duePhrases(now: Date = new Date()): Promise<Phrase[]> {
+  const found = await Promise.all((await dueCards(now)).map((id) => findAnyPhrase(id)))
+  return found.filter((p): p is Phrase => !!p)
 }

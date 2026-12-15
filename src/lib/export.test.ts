@@ -46,7 +46,8 @@ describe('import : validation des réglages', () => {
   })
   it('ignore les clés inconnues', async () => {
     await importProgress(dump([{ key: 'xp', value: 50 }, { key: 'autre', value: 1 }]))
-    expect(await db.meta.count()).toBe(1)
+    expect((await db.meta.get('xp'))?.value).toBe(50)
+    expect(await db.meta.get('autre')).toBeUndefined()
   })
 })
 
@@ -62,5 +63,12 @@ describe('import : parcours conservé', () => {
   it('refuse des tampons mal formés', async () => {
     await expect(importProgress(dump([{ key: 'stamps', value: 'airport' }]))).rejects.toThrow(/stamps/)
     await expect(importProgress(dump([{ key: 'history', value: [{ level: 'B2', clean: 1, total: 2 }] }]))).rejects.toThrow(/history/)
+  })
+})
+
+describe('import d\'une sauvegarde ancienne', () => {
+  it('ne relance pas le test de placement (placed forcé à vrai)', async () => {
+    await importProgress(JSON.stringify({ version: 1, cards: [], meta: [{ key: 'level', value: 'A1' }] }))
+    expect((await db.meta.get('placed'))?.value).toBe(true)
   })
 })

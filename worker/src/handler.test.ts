@@ -38,6 +38,21 @@ describe('proxy IA', () => {
     const r = await handle(req(), env(), llm('pas du json'))
     expect(r.status).toBe(502)
   })
+  it('compte une requête même si la réponse du modèle est illisible (coût déjà engagé)', async () => {
+    const e = env(); const f = llm('pas du json')
+    for (let i = 0; i < DAILY_LIMIT; i++) expect((await handle(req(), e, f)).status).toBe(502)
+    expect((await handle(req(), e, f)).status).toBe(429)
+  })
+  it('renvoie 502 avec les en-têtes CORS si la réponse amont n\'est pas du JSON', async () => {
+    const r = await handle(req(), env(), vi.fn().mockResolvedValue(new Response('<html>oops</html>', { status: 200 })))
+    expect(r.status).toBe(502)
+    expect(r.headers.get('access-control-allow-origin')).toBe('https://app.example')
+  })
+  it('expire les compteurs de quota (TTL)', async () => {
+    const put = vi.fn(); const e = env({ QUOTA: { get: async () => null, put } })
+    await handle(req(), e, llm(good))
+    expect(put.mock.calls[0][2]).toMatchObject({ expirationTtl: expect.any(Number) })
+  })
   it('accepte un JSON entouré de texte ou de balises', async () => {
     const r = await handle(req(), env(), llm('```json\n' + good + '\n```'))
     expect(r.status).toBe(200)
