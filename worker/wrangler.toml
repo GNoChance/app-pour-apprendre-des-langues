@@ -3,7 +3,7 @@ main = "src/index.ts"
 compatibility_date = "2026-12-01"
 
 [vars]
-ALLOWED_ORIGIN = "https://CHANGE-ME.pages.dev"
+ALLOWED_ORIGIN = "https://holo-voyage.brainrots-duels.workers.dev"
 
 # Créer le KV : npx wrangler kv namespace create QUOTA, puis coller l'id ci-dessous.
 [[kv_namespaces]]

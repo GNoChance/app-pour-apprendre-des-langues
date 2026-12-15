@@ -6,15 +6,15 @@ Projet démarré le 2026-12-15 — à compléter par /demarrage
 PWA perso (iPhone) pour apprendre l'anglais, l'italien et l'espagnol en débutant, par situations de voyage, audio d'abord, comme un jeu (carte-orbite, XP, tampons de passeport, boss). Sans pub, sans vies ni série punitive. Le niveau (A0-A2) s'adapte à la compréhension. Design complet : `docs/superpowers/specs/2026-12-15-app-langues-design.md`.
 
 ## Stack
-Vite + Svelte 5 + TypeScript, vite-plugin-pwa, Dexie (IndexedDB), `ts-fsrs` (répétition espacée), MP3 pré-générés (iOS). Hébergement Cloudflare Pages ; proxy IA en Cloudflare Worker à l'étape 2. Pas de compte, données sur l'appareil + export JSON.
+Vite + Svelte 5 + TypeScript, vite-plugin-pwa, Dexie (IndexedDB), `ts-fsrs` (répétition espacée), MP3 pré-générés (iOS). Hébergement Cloudflare (Worker avec assets statiques) ; proxy IA en Cloudflare Worker à l'étape 2. Pas de compte, données sur l'appareil + export JSON.
 
 ## Commandes
-`npm install` · `npm run dev` · `npm run build` · `npm test` (Vitest) · `npm run check` (svelte-check) · `npm run audio` (génère les MP3 manquants, besoin de `pip install edge-tts`). Aperçu du build : `npx vite preview`.
+`npm install` · `npm run dev` · `npm run build` · `npm test` (Vitest) · `npm run check` (svelte-check) · `npm run audio` (génère les MP3 manquants, besoin de `pip install edge-tts`). Aperçu du build : `npx vite preview`. Déploiement : `npm run build && npx wrangler@4 deploy` (config `wrangler.jsonc`, fichiers statiques de `dist/`) → https://holo-voyage.brainrots-duels.workers.dev. Ne pas lancer `wrangler pages project create` : il réécrit `vite.config.ts` et `package.json`.
 
 ## Arborescence
 `src/screens/` (Home, Session, Chat, Review, Placement, Settings), `src/components/` (Panel, Orbit), `src/content/` (scénarios JSON : airport, restaurant, hotel, transport, urgence), `src/lib/` (srs, level, journey, audio, speech, ai, export…), `public/audio/` (MP3), `worker/` (proxy IA Cloudflare, testé en simulation), `scripts/` (audio, icônes), `docs/` (spec, plans, `iphone-checklist.md`, `ia-setup.md`).
 
-État : étapes 1-3 codées (local, IA texte, voix). Reste : déploiement Cloudflare Pages + Worker, puis tests sur iPhone réel.
+État : étapes 1-3 codées (local, IA texte, voix). App déployée. Reste : Worker IA (clé API + jeton, `docs/ia-setup.md`), puis tests sur iPhone réel.
 
 ## Conventions
 - Étapes : 1 cœur local hors-ligne, 2 conversation IA texte, 3 voix. Ne pas sauter d'étape.
