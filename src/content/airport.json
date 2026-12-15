@@ -1,0 +1,322 @@
+{
+  "id": "airport",
+  "title": "À l'aéroport",
+  "lang": "en",
+  "variants": {
+    "A0": [
+      {
+        "id": "airport-01",
+        "en": "Good morning! Passport, please.",
+        "fr": "Bonjour ! Passeport, s'il vous plaît.",
+        "audio": "airport-01.mp3",
+        "hint": "Good morning! Passport, please.",
+        "vocab": [
+          "passport"
+        ]
+      },
+      {
+        "id": "airport-02",
+        "en": "Here is my passport.",
+        "fr": "Voici mon passeport.",
+        "audio": "airport-02.mp3",
+        "hint": "Here is my passport.",
+        "vocab": [
+          "passport"
+        ]
+      },
+      {
+        "id": "airport-03",
+        "en": "Where are you flying to?",
+        "fr": "Où allez-vous ?",
+        "audio": "airport-03.mp3",
+        "hint": "Where are you flying to?",
+        "vocab": [
+          "flying"
+        ]
+      },
+      {
+        "id": "airport-04",
+        "en": "I'm flying to London.",
+        "fr": "Je vais à Londres.",
+        "audio": "airport-04.mp3",
+        "hint": "I'm flying to London.",
+        "vocab": [
+          "flying"
+        ]
+      },
+      {
+        "id": "airport-05",
+        "en": "Window or aisle?",
+        "fr": "Hublot ou couloir ?",
+        "audio": "airport-05.mp3",
+        "hint": "Window or aisle?",
+        "vocab": [
+          "window",
+          "aisle"
+        ]
+      },
+      {
+        "id": "airport-06",
+        "en": "I'd like a window seat.",
+        "fr": "Je voudrais un siège côté fenêtre.",
+        "audio": "airport-06.mp3",
+        "hint": "I'd like a window seat.",
+        "vocab": [
+          "seat",
+          "window"
+        ]
+      },
+      {
+        "id": "airport-07",
+        "en": "Do you have any bags to check?",
+        "fr": "Avez-vous des bagages à enregistrer ?",
+        "audio": "airport-07.mp3",
+        "hint": "Do you have any bags to check?",
+        "vocab": [
+          "bags",
+          "check"
+        ]
+      },
+      {
+        "id": "airport-08",
+        "en": "Just one suitcase.",
+        "fr": "Juste une valise.",
+        "audio": "airport-08.mp3",
+        "hint": "Just one suitcase.",
+        "vocab": [
+          "suitcase"
+        ]
+      },
+      {
+        "id": "airport-09",
+        "en": "Here is your boarding pass.",
+        "fr": "Voici votre carte d'embarquement.",
+        "audio": "airport-09.mp3",
+        "hint": "Here is your boarding pass.",
+        "vocab": [
+          "boarding pass"
+        ]
+      },
+      {
+        "id": "airport-10",
+        "en": "Which gate is it?",
+        "fr": "Quelle est la porte ?",
+        "audio": "airport-10.mp3",
+        "hint": "Which gate is it?",
+        "vocab": [
+          "gate"
+        ]
+      }
+    ],
+    "A1": [
+      {
+        "id": "airport-01",
+        "en": "Good morning! Passport, please.",
+        "fr": "Bonjour ! Passeport, s'il vous plaît.",
+        "audio": "airport-01.mp3",
+        "hint": "Good morning! Passport, …",
+        "vocab": [
+          "passport"
+        ]
+      },
+      {
+        "id": "airport-02",
+        "en": "Here is my passport.",
+        "fr": "Voici mon passeport.",
+        "audio": "airport-02.mp3",
+        "hint": "Here is my …",
+        "vocab": [
+          "passport"
+        ]
+      },
+      {
+        "id": "airport-03",
+        "en": "Where are you flying to?",
+        "fr": "Où allez-vous ?",
+        "audio": "airport-03.mp3",
+        "hint": "Where are you …",
+        "vocab": [
+          "flying"
+        ]
+      },
+      {
+        "id": "airport-04",
+        "en": "I'm flying to London.",
+        "fr": "Je vais à Londres.",
+        "audio": "airport-04.mp3",
+        "hint": "I'm flying to …",
+        "vocab": [
+          "flying"
+        ]
+      },
+      {
+        "id": "airport-05",
+        "en": "Window or aisle?",
+        "fr": "Hublot ou couloir ?",
+        "audio": "airport-05.mp3",
+        "hint": "Window or aisle? …",
+        "vocab": [
+          "window",
+          "aisle"
+        ]
+      },
+      {
+        "id": "airport-06",
+        "en": "I'd like a window seat.",
+        "fr": "Je voudrais un siège côté fenêtre.",
+        "audio": "airport-06.mp3",
+        "hint": "I'd like a …",
+        "vocab": [
+          "seat",
+          "window"
+        ]
+      },
+      {
+        "id": "airport-07",
+        "en": "Do you have any bags to check?",
+        "fr": "Avez-vous des bagages à enregistrer ?",
+        "audio": "airport-07.mp3",
+        "hint": "Do you have …",
+        "vocab": [
+          "bags",
+          "check"
+        ]
+      },
+      {
+        "id": "airport-08",
+        "en": "Just one suitcase.",
+        "fr": "Juste une valise.",
+        "audio": "airport-08.mp3",
+        "hint": "Just one suitcase. …",
+        "vocab": [
+          "suitcase"
+        ]
+      },
+      {
+        "id": "airport-09",
+        "en": "Here is your boarding pass.",
+        "fr": "Voici votre carte d'embarquement.",
+        "audio": "airport-09.mp3",
+        "hint": "Here is your …",
+        "vocab": [
+          "boarding pass"
+        ]
+      },
+      {
+        "id": "airport-10",
+        "en": "Which gate is it?",
+        "fr": "Quelle est la porte ?",
+        "audio": "airport-10.mp3",
+        "hint": "Which gate is …",
+        "vocab": [
+          "gate"
+        ]
+      }
+    ],
+    "A2": [
+      {
+        "id": "airport-01",
+        "en": "Good morning! Passport, please.",
+        "fr": "Bonjour ! Passeport, s'il vous plaît.",
+        "audio": "airport-01.mp3",
+        "hint": "",
+        "vocab": [
+          "passport"
+        ]
+      },
+      {
+        "id": "airport-02",
+        "en": "Here is my passport.",
+        "fr": "Voici mon passeport.",
+        "audio": "airport-02.mp3",
+        "hint": "",
+        "vocab": [
+          "passport"
+        ]
+      },
+      {
+        "id": "airport-03",
+        "en": "Where are you flying to?",
+        "fr": "Où allez-vous ?",
+        "audio": "airport-03.mp3",
+        "hint": "",
+        "vocab": [
+          "flying"
+        ]
+      },
+      {
+        "id": "airport-04",
+        "en": "I'm flying to London.",
+        "fr": "Je vais à Londres.",
+        "audio": "airport-04.mp3",
+        "hint": "",
+        "vocab": [
+          "flying"
+        ]
+      },
+      {
+        "id": "airport-05",
+        "en": "Window or aisle?",
+        "fr": "Hublot ou couloir ?",
+        "audio": "airport-05.mp3",
+        "hint": "",
+        "vocab": [
+          "window",
+          "aisle"
+        ]
+      },
+      {
+        "id": "airport-06",
+        "en": "I'd like a window seat.",
+        "fr": "Je voudrais un siège côté fenêtre.",
+        "audio": "airport-06.mp3",
+        "hint": "",
+        "vocab": [
+          "seat",
+          "window"
+        ]
+      },
+      {
+        "id": "airport-07",
+        "en": "Do you have any bags to check?",
+        "fr": "Avez-vous des bagages à enregistrer ?",
+        "audio": "airport-07.mp3",
+        "hint": "",
+        "vocab": [
+          "bags",
+          "check"
+        ]
+      },
+      {
+        "id": "airport-08",
+        "en": "Just one suitcase.",
+        "fr": "Juste une valise.",
+        "audio": "airport-08.mp3",
+        "hint": "",
+        "vocab": [
+          "suitcase"
+        ]
+      },
+      {
+        "id": "airport-09",
+        "en": "Here is your boarding pass.",
+        "fr": "Voici votre carte d'embarquement.",
+        "audio": "airport-09.mp3",
+        "hint": "",
+        "vocab": [
+          "boarding pass"
+        ]
+      },
+      {
+        "id": "airport-10",
+        "en": "Which gate is it?",
+        "fr": "Quelle est la porte ?",
+        "audio": "airport-10.mp3",
+        "hint": "",
+        "vocab": [
+          "gate"
+        ]
+      }
+    ]
+  }
+}
