@@ -18,6 +18,7 @@
   async function doImport(e: Event) {
     const file = (e.target as HTMLInputElement).files?.[0]
     if (!file) return
+    if (!confirm('Importer remplace toute ta progression actuelle. Continuer ?')) { (e.target as HTMLInputElement).value = ''; return }
     try { await importProgress(await file.text()); level = await getLevel(); rate = await getVoiceRate(); msg = 'Progression importée.' } catch (err) { msg = (err as Error).message }
   }
 </script>
