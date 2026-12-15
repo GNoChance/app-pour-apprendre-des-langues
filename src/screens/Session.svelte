@@ -11,6 +11,7 @@
   import type { Level } from '../content/types'
   import { playPhrase } from '../lib/audio'
   import { guard } from '../lib/busy'
+  import { listenOnce, similarity, speechSupported, MATCH_THRESHOLD } from '../lib/speech'
 
   let { run, onDone }: { run: { id: string }; onDone: () => void } = $props()
   let level = $state<Level>('A0'), title = $state(''), stamp = $state(false), newLevel = $state<Level | null>(null)
@@ -18,6 +19,7 @@
   let i = $state(0)
   let xp = $state(0), combo = $state(0), clean = $state(0)
   let rate = 0.9
+  let micOk = $state(speechSupported()), listening = $state(false), heard = $state(''), micMsg = $state('')
   let hintShown = $state(false), revealed = $state(false), finished = $state(false)
 
   onMount(async () => {
@@ -48,6 +50,20 @@
     if (i + 1 >= steps.length) await finish(); else i++
   })
 
+  async function speak() {
+    if (listening) return
+    listening = true; heard = ''; micMsg = ''
+    try {
+      heard = await listenOnce()
+      if (similarity(step.phrase.en, heard) >= MATCH_THRESHOLD) { heard = ''; await done(false) }
+      else { step.used.repeated = true; micMsg = 'Pas tout à fait : réécoute et réessaie.' }
+    } catch (e) {
+      const code = (e as Error).message
+      if (code === 'not-allowed' || code === 'service-not-allowed' || code === 'unsupported') { micOk = false; micMsg = "Micro indisponible : utilise « Je l'ai dit »." }
+      else micMsg = "Je n'ai rien entendu, réessaie."
+    } finally { listening = false }
+  }
+
   async function finish() {
     stamp = await completeRun(run.id, clean, steps.length)
     if (run.id !== BOSS_ID) {
@@ -76,6 +92,9 @@
     {#if step.mode === 'free' && !revealed}<p class="mono muted">Dis la phrase à voix haute.</p>{/if}
   </Panel>
   <button class="btn" onclick={listen}>🔊 Écouter</button>
+  {#if micOk}<button class="btn" onclick={speak} disabled={listening}>🎙 {listening ? "J'écoute…" : 'Parler'}</button>{/if}
+  {#if heard}<p class="mono amb">J'ai entendu : « {heard} »</p>{/if}
+  {#if micMsg}<p class="mono muted" role="status">{micMsg}</p>{/if}
   <button class="btn btn-primary" onclick={() => done(false)}>✓ Je l'ai dit</button>
   <div class="help">
     <button class="btn" onclick={repeat}>⟲ Répéter</button>
