@@ -41,3 +41,10 @@ describe('répétition espacée', () => {
     expect(await dueCards(T0)).not.toContain('p1')
   })
 })
+
+describe('phrase acquise : pas trop tôt', () => {
+  it('« easy » sur une carte neuve ne la rend pas acquise', async () => {
+    await reviewCard('p9', 'easy', T0)
+    expect(await isAcquired('p9')).toBe(false)
+  })
+})

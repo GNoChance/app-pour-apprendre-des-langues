@@ -10,10 +10,11 @@ export async function addXp(n: number): Promise<number> {
   return total
 }
 
-import type { Level } from '../content/types'
+import { LEVELS, type Level } from '../content/types'
 
 export async function getLevel(): Promise<Level> {
-  return ((await db.meta.get('level'))?.value as Level | undefined) ?? 'A0'
+  const v = (await db.meta.get('level'))?.value
+  return LEVELS.includes(v as Level) ? (v as Level) : 'A0'
 }
 
 export async function setLevel(level: Level): Promise<void> {

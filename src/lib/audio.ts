@@ -39,3 +39,17 @@ export async function playPhrase(phrase: Phrase, opts: { rate?: number } = {}): 
     return 'none'
   }
 }
+
+/** Précharge les MP3 (via le service worker, qui gère les requêtes Range d'iOS) pour le hors-ligne. */
+export async function warmAudio(files: string[]): Promise<number> {
+  let ok = 0
+  for (const f of files) {
+    try {
+      const r = await fetch(`/audio/${f}`)
+      if (r.ok) ok++
+    } catch {
+      /* hors-ligne : on réessaiera plus tard */
+    }
+  }
+  return ok
+}

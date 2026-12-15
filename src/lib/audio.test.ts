@@ -48,3 +48,13 @@ describe('playPhrase', () => {
     expect(spoken[0].rate).toBe(0.8)
   })
 })
+
+import { warmAudio } from './audio'
+describe('warmAudio', () => {
+  it('télécharge chaque MP3 et compte les réussites, sans lever d\'erreur', async () => {
+    const fetchMock = vi.fn().mockResolvedValueOnce({ ok: true }).mockRejectedValueOnce(new Error('offline'))
+    vi.stubGlobal('fetch', fetchMock)
+    expect(await warmAudio(['a.mp3', 'b.mp3'])).toBe(1)
+    expect(fetchMock).toHaveBeenCalledWith('/audio/a.mp3')
+  })
+})

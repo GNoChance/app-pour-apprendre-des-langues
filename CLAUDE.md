@@ -9,7 +9,7 @@ PWA perso (iPhone) pour apprendre l'anglais en débutant, par situations de voya
 Vite + Svelte 5 + TypeScript, vite-plugin-pwa, Dexie (IndexedDB), `ts-fsrs` (répétition espacée), MP3 pré-générés (iOS). Hébergement Cloudflare Pages ; proxy IA en Cloudflare Worker à l'étape 2. Pas de compte, données sur l'appareil + export JSON.
 
 ## Commandes
-À définir au scaffolding (prévu : `npm install`, `npm run dev`, `npm run build`, `npm test`).
+`npm install` · `npm run dev` · `npm run build` · `npm test` (Vitest) · `npm run check` (svelte-check) · `npm run audio` (génère les MP3 manquants, besoin de `pip install edge-tts`). Aperçu du build : `npx vite preview`.
 
 ## Arborescence prévue
 `src/` (app Svelte), `src/content/` (scénarios JSON par niveau), `src/lib/` (fsrs, niveau, audio), `public/audio/` (MP3), `worker/` (proxy IA), `scripts/` (génération audio), `docs/`.

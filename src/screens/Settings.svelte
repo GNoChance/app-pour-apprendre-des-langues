@@ -3,6 +3,7 @@
   import Panel from '../components/Panel.svelte'
   import { getLevel, setLevel, getVoiceRate, setVoiceRate } from '../lib/progress'
   import { exportProgress, importProgress } from '../lib/export'
+  import { saveBackup } from '../lib/backup'
   import { LEVELS, type Level } from '../content/types'
 
   let { onDone }: { onDone: () => void } = $props()
@@ -11,18 +12,13 @@
   onMount(async () => { level = await getLevel(); rate = await getVoiceRate() })
 
   async function doExport() {
-    const blob = new Blob([await exportProgress()], { type: 'application/json' })
-    const a = document.createElement('a')
-    a.href = URL.createObjectURL(blob)
-    a.download = `holo-voyage-${new Date().toISOString().slice(0, 10)}.json`
-    a.click()
-    URL.revokeObjectURL(a.href)
-    msg = 'Progression exportée.'
+    const r = await saveBackup(await exportProgress(), `holo-voyage-${new Date().toISOString().slice(0, 10)}.json`)
+    msg = r === 'cancelled' ? 'Export annulé.' : r === 'shared' ? 'Sauvegarde envoyée via le partage.' : 'Fichier téléchargé : vérifie le dossier Téléchargements.'
   }
   async function doImport(e: Event) {
     const file = (e.target as HTMLInputElement).files?.[0]
     if (!file) return
-    try { await importProgress(await file.text()); msg = 'Progression importée.' } catch (err) { msg = (err as Error).message }
+    try { await importProgress(await file.text()); level = await getLevel(); rate = await getVoiceRate(); msg = 'Progression importée.' } catch (err) { msg = (err as Error).message }
   }
 </script>
 
@@ -36,7 +32,7 @@
 <Panel title="Sauvegarde">
   <div class="seg">
     <button class="btn" onclick={doExport}>⇩ Exporter</button>
-    <label class="btn">⇧ Importer<input type="file" accept="application/json" onchange={doImport} hidden /></label>
+    <label class="btn">⇧ Importer<input type="file" accept="application/json,.json" onchange={doImport} hidden /></label>
   </div>
   {#if msg}<p class="mono amb" role="status">{msg}</p>{/if}
 </Panel>

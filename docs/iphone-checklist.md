@@ -2,6 +2,7 @@
 
 Prérequis : l'app servie en HTTPS (ex. Cloudflare Pages) ; iOS 16.4+ ; ouvrir dans Safari.
 
+0. Ouvrir l'app **deux fois** avec du réseau avant le mode avion : les MP3 sont mis en cache au 2e lancement.
 1. Partager → « Sur l'écran d'accueil », puis ouvrir l'app depuis l'icône (mode installé).
 2. Premier tap sur « Jouer » : l'audio de la 1re phrase se lance (déverrouillage iOS).
 3. Faire une session complète : le bilan XP s'affiche, des mots apparaissent dans « à revoir ».

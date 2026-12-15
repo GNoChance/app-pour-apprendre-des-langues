@@ -4,17 +4,21 @@
   import { dueCards, reviewCard } from '../lib/srs'
   import { findPhrase } from '../content'
   import { playPhrase } from '../lib/audio'
+  import { guard } from '../lib/busy'
+  import { getVoiceRate } from '../lib/progress'
   import type { Phrase } from '../content/types'
 
   let { onDone }: { onDone: () => void } = $props()
   let queue = $state<Phrase[]>([])
   let shown = $state(false)
+  let rateVoice = 0.9
 
   onMount(async () => {
+    rateVoice = await getVoiceRate()
     queue = (await dueCards()).map((id) => findPhrase(id)).filter((p): p is Phrase => !!p)
   })
   const cur = $derived(queue[0])
-  async function rate(r: 'again' | 'good') { await reviewCard(cur.id, r); shown = false; queue = queue.slice(1) }
+  const rate = guard(async (r: 'again' | 'good') => { await reviewCard(cur.id, r); shown = false; queue = queue.slice(1) })
 </script>
 
 {#if cur}
@@ -22,7 +26,7 @@
     <p class="fr">{cur.fr}</p>
     {#if shown}<p class="en">{cur.en}</p>{/if}
   </Panel>
-  <button class="btn" onclick={() => { shown = true; void playPhrase(cur) }}>🔊 Voir et écouter</button>
+  <button class="btn" onclick={() => { shown = true; void playPhrase(cur, { rate: rateVoice }) }}>🔊 Voir et écouter</button>
   <div class="row">
     <button class="btn" onclick={() => rate('again')}>✗ Raté</button>
     <button class="btn btn-primary" onclick={() => rate('good')}>✓ Su</button>

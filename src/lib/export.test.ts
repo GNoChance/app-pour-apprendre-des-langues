@@ -32,3 +32,20 @@ describe('export / import de la progression', () => {
     expect(await db.cards.count()).toBe(1)
   })
 })
+
+describe('import : validation des réglages', () => {
+  const dump = (meta: unknown[]) => JSON.stringify({ version: 1, cards: [], meta })
+  it('refuse un niveau inconnu sans toucher aux données', async () => {
+    await reviewCard('p1', 'good', T0)
+    await expect(importProgress(dump([{ key: 'level', value: 'B1' }]))).rejects.toThrow(/level/)
+    expect(await db.cards.count()).toBe(1)
+  })
+  it('refuse un XP négatif ou non numérique', async () => {
+    await expect(importProgress(dump([{ key: 'xp', value: -5 }]))).rejects.toThrow(/xp/)
+    await expect(importProgress(dump([{ key: 'xp', value: 'beaucoup' }]))).rejects.toThrow(/xp/)
+  })
+  it('ignore les clés inconnues', async () => {
+    await importProgress(dump([{ key: 'xp', value: 50 }, { key: 'autre', value: 1 }]))
+    expect(await db.meta.count()).toBe(1)
+  })
+})

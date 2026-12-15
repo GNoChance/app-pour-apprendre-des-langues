@@ -25,3 +25,8 @@ export function startSession(scenario: Scenario, level: Level): StepState[] {
     used: { hint: false, unknown: false, repeated: false },
   }))
 }
+
+/** L'indice n'existe qu'en mode « hint » et s'il y a un texte à montrer. */
+export function hintAvailable(step: Pick<StepState, 'mode' | 'phrase'>): boolean {
+  return step.mode === 'hint' && step.phrase.hint.trim() !== ''
+}

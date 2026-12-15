@@ -1,5 +1,6 @@
 import type { Card } from 'ts-fsrs'
 import { db, type MetaRow } from './db'
+import { LEVELS, type Level } from '../content/types'
 
 const VERSION = 1
 
@@ -17,6 +18,22 @@ export async function exportProgress(): Promise<string> {
 
 const revive = (c: Card): Card => ({ ...c, due: new Date(c.due), last_review: c.last_review ? new Date(c.last_review) : undefined })
 
+function cleanMeta(raw: unknown[]): MetaRow[] {
+  const out: MetaRow[] = []
+  for (const r of raw) {
+    const { key, value } = (r ?? {}) as MetaRow
+    if (key === 'xp') {
+      if (typeof value !== 'number' || !Number.isFinite(value) || value < 0) throw new Error('fichier invalide : xp')
+    } else if (key === 'level') {
+      if (!LEVELS.includes(value as Level)) throw new Error('fichier invalide : level')
+    } else if (key === 'rate') {
+      if (typeof value !== 'number' || value < 0.5 || value > 1.5) throw new Error('fichier invalide : rate')
+    } else continue
+    out.push({ key, value })
+  }
+  return out
+}
+
 export async function importProgress(json: string): Promise<void> {
   let data: unknown
   try { data = JSON.parse(json) } catch { throw new Error('fichier invalide : JSON illisible') }
@@ -30,10 +47,11 @@ export async function importProgress(json: string): Promise<void> {
     if (Number.isNaN(c.due.getTime())) throw new Error('fichier invalide : date de carte illisible')
     return { id, card: c, due: c.due.getTime() }
   })
+  const meta = cleanMeta(d.meta)
   await db.transaction('rw', db.cards, db.meta, async () => {
     await db.cards.clear()
     await db.meta.clear()
     await db.cards.bulkPut(cards)
-    await db.meta.bulkPut(d.meta as MetaRow[])
+    await db.meta.bulkPut(meta)
   })
 }

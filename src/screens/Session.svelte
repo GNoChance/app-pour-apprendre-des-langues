@@ -2,10 +2,11 @@
   import { onMount } from 'svelte'
   import Panel from '../components/Panel.svelte'
   import { listScenarios } from '../content'
-  import { startSession, scoreStep, comboAfter, type StepState } from '../lib/session'
+  import { startSession, scoreStep, comboAfter, hintAvailable, type StepState } from '../lib/session'
   import { getLevel, getVoiceRate, addXp } from '../lib/progress'
   import { reviewCard } from '../lib/srs'
   import { playPhrase } from '../lib/audio'
+  import { guard } from '../lib/busy'
 
   let { onDone }: { onDone: () => void } = $props()
   let steps = $state<StepState[]>([])
@@ -27,18 +28,17 @@
   function hint() { step.used.hint = true; hintShown = true }
   function unknown() { step.used.unknown = true; revealed = true; void listen() }
 
-  async function done(easy: boolean) {
+  const done = guard(async (easy: boolean) => {
     const { rating, xp: gain } = scoreStep(step.used, easy)
     combo = comboAfter(combo, rating)
     if (rating === 'good' || rating === 'easy') clean++
-    xp += gain + (combo >= 3 ? 5 : 0)
+    const earned = gain + (combo >= 3 ? 5 : 0)
+    xp += earned
     await reviewCard(step.phrase.id, rating)
-    next()
-  }
-  async function next() {
+    await addXp(earned)
     hintShown = false; revealed = false
-    if (i + 1 >= steps.length) { await addXp(xp); finished = true } else { i++; }
-  }
+    if (i + 1 >= steps.length) finished = true; else i++
+  })
 </script>
 
 {#if finished}
@@ -59,11 +59,12 @@
   <button class="btn btn-primary" onclick={() => done(false)}>✓ Je l'ai dit</button>
   <div class="help">
     <button class="btn" onclick={repeat}>⟲ Répéter</button>
-    <button class="btn" onclick={hint} disabled={step.mode === 'give'}>◢ Indice</button>
+    <button class="btn" onclick={hint} disabled={!hintAvailable(step)}>◢ Indice</button>
     <button class="btn" onclick={unknown}>? Je ne sais pas</button>
   </div>
   {#if revealed}<button class="btn" onclick={() => done(false)}>Suite ›</button>{/if}
-  <button class="btn easy" onclick={() => done(true)}>Facile</button>
+  {#if step.mode !== 'give'}<button class="btn easy" onclick={() => done(true)}>Facile</button>{/if}
+  <button class="btn" onclick={onDone}>‹ Quitter (l'XP gagnée est gardée)</button>
 {/if}
 
 <style>

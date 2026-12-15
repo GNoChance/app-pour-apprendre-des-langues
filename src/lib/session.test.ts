@@ -38,3 +38,20 @@ describe('niveau', () => {
     expect(await getLevel()).toBe('A2')
   })
 })
+
+import { hintAvailable } from './session'
+describe('hintAvailable', () => {
+  const p = (hint: string) => ({ en: '', fr: '', id: 'x', audio: '', vocab: [], hint })
+  it('vrai seulement en mode hint avec un indice non vide', () => {
+    expect(hintAvailable({ mode: 'hint', phrase: p("I'd like …") })).toBe(true)
+    expect(hintAvailable({ mode: 'hint', phrase: p('') })).toBe(false)
+    expect(hintAvailable({ mode: 'free', phrase: p('abc') })).toBe(false)
+    expect(hintAvailable({ mode: 'give', phrase: p('abc') })).toBe(false)
+  })
+})
+describe('niveau corrompu', () => {
+  it('retombe sur A0 si la valeur stockée est inconnue', async () => {
+    await db.meta.put({ key: 'level', value: 'B1' })
+    expect(await getLevel()).toBe('A0')
+  })
+})

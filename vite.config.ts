@@ -24,7 +24,7 @@ export default defineConfig({
         ],
       },
       workbox: {
-        globPatterns: ['**/*.{js,css,html,woff2,woff,png,svg,json,mp3}'],
+        globPatterns: ['**/*.{js,css,html,woff2,woff,png,svg,json}'],
         runtimeCaching: [
           {
             urlPattern: /\/audio\/.*\.mp3$/,

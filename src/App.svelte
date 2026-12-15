@@ -6,7 +6,8 @@
   import Review from './screens/Review.svelte'
   import Settings from './screens/Settings.svelte'
   import { db, requestPersistence } from './lib/db'
-  import { unlockAudio } from './lib/audio'
+  import { unlockAudio, warmAudio } from './lib/audio'
+  import { listScenarios } from './content'
 
   let screen = $state<'home' | 'session' | 'review' | 'settings'>('home')
   let ready = $state(false)
@@ -16,9 +17,11 @@
     try {
       await db.open()
       void requestPersistence()
+      const files = listScenarios().flatMap((s) => Object.values(s.variants).flat().map((p) => p.audio))
+      void warmAudio([...new Set(files)])
       ready = true
-    } catch {
-      error = "Le stockage du navigateur est indisponible (mode privé ?). La progression ne pourra pas être sauvegardée."
+    } catch (e) {
+      error = `Impossible de démarrer : ${(e as Error).message}. Si le message parle de stockage, le mode privé est peut-être actif.`
     }
   })
 
