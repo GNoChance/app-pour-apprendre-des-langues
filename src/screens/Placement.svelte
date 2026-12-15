@@ -1,25 +1,25 @@
 <script lang="ts">
   import Panel from '../components/Panel.svelte'
-  import { listScenarios } from '../content'
+  import { scenariosFor } from '../content'
   import { buildPlacement, levelFromPlacement, PLACEMENT_SIZE } from '../lib/level'
   import { playPhrase } from '../lib/audio'
   import { setLevel, setPlaced } from '../lib/progress'
   import { guard } from '../lib/busy'
-  import type { Level } from '../content/types'
+  import type { Lang, Level } from '../content/types'
 
-  let { onDone }: { onDone: () => void } = $props()
-  const items = buildPlacement(listScenarios().flatMap((s) => s.variants.A0))
+  let { lang, onDone }: { lang: Lang; onDone: () => void } = $props()
+  const items = buildPlacement(scenariosFor(lang).flatMap((s) => s.variants.A0))
   let i = $state(0), correct = $state(0), result = $state<Level | null>(null)
 
   const answer = guard(async (idx: number | null) => {
     if (idx !== null && idx === items[i].answerIndex) correct++
     if (i + 1 >= items.length) {
       result = levelFromPlacement(correct, items.length)
-      await setLevel(result)
-      await setPlaced()
+      await setLevel(result, lang)
+      await setPlaced(lang)
     } else i++
   })
-  const skip = guard(async () => { await setPlaced(); onDone() })
+  const skip = guard(async () => { await setPlaced(lang); onDone() })
 </script>
 
 {#if result}

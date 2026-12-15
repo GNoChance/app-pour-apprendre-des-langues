@@ -3,42 +3,49 @@
   import Panel from '../components/Panel.svelte'
   import Orbit from '../components/Orbit.svelte'
   import { getXp, getLevel } from '../lib/progress'
+  import { LANGS, LANG_INFO, type Lang } from '../content/types'
   import { acquiredCount } from '../lib/srs'
   import { duePhrases } from '../lib/extra'
-  import { listScenarios } from '../content'
-  import { getStamps, BOSS_ID, bossUnlocked, isUnlocked } from '../lib/journey'
+  import { scenariosFor } from '../content'
+  import { getStamps, bossId, bossUnlocked, isUnlocked } from '../lib/journey'
 
-  let { onPlay, onChat, onReview, onSettings }: { onPlay: (run: { id: string }) => void; onChat: (run: { id: string }) => void; onReview: () => void; onSettings: () => void } = $props()
+  let { lang, onLang, onPlay, onChat, onReview, onSettings }: { lang: Lang; onLang: (l: Lang) => void; onPlay: (run: { id: string; lang: Lang }) => void; onChat: (run: { id: string; lang: Lang }) => void; onReview: () => void; onSettings: () => void } = $props()
   let xp = $state(0), level = $state('A0'), acquired = $state(0), due = $state(0), stamps = $state<string[]>([]), selected = $state('')
-  const scenarios = listScenarios()
+  const scenarios = scenariosFor(lang)
+  const boss = bossId(lang)
 
   onMount(async () => {
-    xp = await getXp(); level = await getLevel(); acquired = await acquiredCount(); due = (await duePhrases()).length
+    xp = await getXp(); level = await getLevel(lang); acquired = await acquiredCount(); due = (await duePhrases()).length
     stamps = await getStamps()
     const cur = scenarios.find((s) => isUnlocked(scenarios, stamps, s.id) && !stamps.includes(s.id))
-    selected = cur?.id ?? (bossUnlocked(scenarios, stamps) ? BOSS_ID : scenarios[0].id)
+    selected = cur?.id ?? (bossUnlocked(scenarios, stamps) ? boss : scenarios[0].id)
   })
   const lvlXp = $derived(xp % 1000)
   const empty = $derived(xp === 0 && acquired === 0 && stamps.length === 0)
-  const label = $derived(selected === BOSS_ID ? 'Boss : test voyage' : (scenarios.find((s) => s.id === selected)?.title ?? ''))
+  const label = $derived(selected === boss ? 'Boss : test voyage' : (scenarios.find((s) => s.id === selected)?.title ?? ''))
 </script>
+
+<div class="langs" role="group" aria-label="Langue apprise">{#each LANGS as l}<button class="btn" class:on={l === lang} onclick={() => onLang(l)} aria-pressed={l === lang}>{LANG_INFO[l].flag} {LANG_INFO[l].name}</button>{/each}</div>
 
 <Panel title="Pilote · niveau {Math.floor(xp / 1000) + 1}">
   <div class="hud mono"><span>XP {lvlXp} / 1000</span><span>LANGUE {level}</span></div>
   <div class="bar"><i style="width:{lvlXp / 10}%"></i></div>
 </Panel>
 
-<Orbit {scenarios} {stamps} {selected} onSelect={(id) => (selected = id)} />
+<Orbit {scenarios} {stamps} {selected} {boss} onSelect={(id) => (selected = id)} />
 
-<div class="pass" aria-label="Passeport">{#each scenarios as s}<span class:off={!stamps.includes(s.id)}>{s.icon}</span>{/each}<span class:off={!stamps.includes(BOSS_ID)}>👹</span></div>
+<div class="pass" aria-label="Passeport">{#each scenarios as s}<span class:off={!stamps.includes(s.id)}>{s.icon}</span>{/each}<span class:off={!stamps.includes(boss)}>👹</span></div>
 <p class="muted center">{acquired} phrase{acquired > 1 ? 's' : ''} que tu sais dire seul</p>
 
-<button class="btn btn-primary" onclick={() => onPlay({ id: selected })} disabled={!selected}>▶ Jouer : {label}</button>
-<button class="btn" onclick={() => onChat({ id: selected })} disabled={!selected || selected === BOSS_ID}>💬 Parler à l'IA</button>
+<button class="btn btn-primary" onclick={() => onPlay({ id: selected, lang })} disabled={!selected}>▶ Jouer : {label}</button>
+<button class="btn" onclick={() => onChat({ id: selected, lang })} disabled={!selected || selected === boss}>💬 Parler à l'IA</button>
 <button class="btn" onclick={onReview} disabled={due === 0}>{due === 0 ? 'Rien à revoir' : `${due} mot${due > 1 ? 's' : ''} à revoir · 1 min`}</button>
 <button class="btn" onclick={onSettings}>{empty ? '⚙ Réglages · restaurer une sauvegarde' : '⚙ Réglages'}</button>
 
 <style>
+  .langs { display: grid; grid-template-columns: repeat(3, 1fr); gap: 6px; }
+  .langs .btn { padding: 8px 4px; font-size: 11px; }
+  .langs .on { background: #4fd8ff55; color: var(--hi); }
   .hud { display: flex; justify-content: space-between; font-size: 12px; color: var(--c2); }
   .bar { height: 8px; border: 1px solid var(--c); margin-top: 6px; }
   .bar i { display: block; height: 100%; background: linear-gradient(90deg, #4fd8ff66, var(--c)); box-shadow: 0 0 8px var(--c); }

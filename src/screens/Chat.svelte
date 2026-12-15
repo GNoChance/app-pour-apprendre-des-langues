@@ -7,30 +7,31 @@
   import { getLevel } from '../lib/progress'
   import { playPhrase } from '../lib/audio'
   import { guard } from '../lib/busy'
-  import type { Level } from '../content/types'
+  import type { Lang, Level } from '../content/types'
 
-  let { run, onDone }: { run: { id: string }; onDone: () => void } = $props()
+  let { run, onDone }: { run: { id: string; lang: Lang }; onDone: () => void } = $props()
   const scenario = listScenarios().find((s) => s.id === run.id) ?? listScenarios()[0]
+  const OPENERS: Record<Lang, string[]> = { en: ['Hello!', 'Good morning!', 'Excuse me.'], it: ['Buongiorno!', 'Salve!', 'Scusi.'], es: ['¡Hola!', '¡Buenos días!', 'Disculpe.'] }
   let level = $state<Level>('A0')
   let turns = $state<{ role: 'user' | 'assistant'; text: string }[]>([])
   let last = $state<AiReply | null>(null)
-  let suggestions = $state<string[]>(['Hello!', 'Good morning!', 'Excuse me.'])
+  let suggestions = $state<string[]>(OPENERS[scenario.lang])
   let input = $state(''), error = $state(''), learned = $state(0)
 
-  onMount(async () => { level = await getLevel() })
+  onMount(async () => { level = await getLevel(scenario.lang) })
 
   const send = guard(async (text: string) => {
     const userText = text.trim()
     if (!userText) return
     error = ''
     try {
-      const r = await askAi(await getAiConfig(), { scenario: scenario.title, level, history: turns, userText })
+      const r = await askAi(await getAiConfig(), { scenario: scenario.title, lang: scenario.lang, level, history: turns, userText })
       turns = [...turns, { role: 'user', text: userText }, { role: 'assistant', text: r.reply }]
       last = r
       suggestions = r.suggestions
       input = ''
-      for (const m of r.missed) { await addExtraPhrase(m); learned++ }
-      void playPhrase({ id: '', en: r.reply, fr: '', audio: '', hint: '', vocab: [] })
+      for (const m of r.missed) { await addExtraPhrase(m, scenario.lang); learned++ }
+      void playPhrase({ id: '', lang: scenario.lang, en: r.reply, fr: '', audio: '', hint: '', vocab: [] })
     } catch (e) { error = (e as Error).message }
   })
 </script>

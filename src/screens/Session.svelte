@@ -1,19 +1,19 @@
 <script lang="ts">
   import { onMount } from 'svelte'
   import Panel from '../components/Panel.svelte'
-  import { listScenarios } from '../content'
+  import { scenariosFor } from '../content'
   import { startSession, scoreStep, comboAfter, hintAvailable, type StepState } from '../lib/session'
   import { getLevel, getVoiceRate, addXp } from '../lib/progress'
   import { reviewCard } from '../lib/srs'
-  import { completeRun, buildBoss, BOSS_ID } from '../lib/journey'
+  import { completeRun, buildBoss, bossId } from '../lib/journey'
   import { recordRun, getHistory, nextLevel } from '../lib/level'
   import { setLevel } from '../lib/progress'
-  import type { Level } from '../content/types'
+  import type { Lang, Level } from '../content/types'
   import { playPhrase } from '../lib/audio'
   import { guard } from '../lib/busy'
   import { listenOnce, similarity, speechSupported, MATCH_THRESHOLD } from '../lib/speech'
 
-  let { run, onDone }: { run: { id: string }; onDone: () => void } = $props()
+  let { run, onDone }: { run: { id: string; lang: Lang }; onDone: () => void } = $props()
   let level = $state<Level>('A0'), title = $state(''), stamp = $state(false), newLevel = $state<Level | null>(null)
   let steps = $state<StepState[]>([])
   let i = $state(0)
@@ -23,10 +23,10 @@
   let hintShown = $state(false), revealed = $state(false), finished = $state(false)
 
   onMount(async () => {
-    level = await getLevel()
+    level = await getLevel(run.lang)
     rate = await getVoiceRate()
-    const all = listScenarios()
-    if (run.id === BOSS_ID) { title = 'Boss · Test voyage'; steps = buildBoss(all) }
+    const all = scenariosFor(run.lang)
+    if (run.id === bossId(run.lang)) { title = 'Boss · Test voyage'; steps = buildBoss(all) }
     else { const sc = all.find((s) => s.id === run.id) ?? all[0]; title = sc.title; steps = startSession(sc, level) }
   })
 
@@ -55,7 +55,7 @@
     listening = true; heard = ''; micMsg = ''
     const s = step
     try {
-      heard = await listenOnce()
+      heard = await listenOnce(run.lang)
       if (step !== s) { heard = ''; return }
       if (similarity(step.phrase.en, heard) >= MATCH_THRESHOLD) { heard = ''; await done(false) }
       else { step.used.repeated = true; micMsg = 'Pas tout à fait : réécoute et réessaie.' }
@@ -68,10 +68,10 @@
 
   async function finish() {
     stamp = await completeRun(run.id, clean, steps.length)
-    if (run.id !== BOSS_ID) {
-      await recordRun({ level, clean, total: steps.length })
-      const nl = nextLevel(await getHistory(), level)
-      if (nl !== level) { await setLevel(nl); newLevel = nl }
+    if (run.id !== bossId(run.lang)) {
+      await recordRun({ level, clean, total: steps.length }, run.lang)
+      const nl = nextLevel(await getHistory(run.lang), level)
+      if (nl !== level) { await setLevel(nl, run.lang); newLevel = nl }
     }
     finished = true
   }
