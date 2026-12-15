@@ -1,0 +1,34 @@
+{
+  "name": "app-pour-apprendre-des-langues",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "check": "svelte-check --tsconfig ./tsconfig.json",
+    "lint": "svelte-check --tsconfig ./tsconfig.json --threshold error",
+    "test": "vitest run",
+    "audio": "node scripts/gen-audio.mjs"
+  },
+  "devDependencies": {
+    "@sveltejs/vite-plugin-svelte": "^7.3.3",
+    "@tsconfig/svelte": "^5.0.9",
+    "@types/node": "^26.6.12",
+    "fake-indexeddb": "^6.2.9",
+    "jsdom": "^29.1.1",
+    "svelte": "^5.61.1",
+    "svelte-check": "^4.8.1",
+    "typescript": "^6.0.3",
+    "vite": "^8.4.4",
+    "vite-plugin-pwa": "^2.0.0",
+    "vitest": "^5.1.2"
+  },
+  "dependencies": {
+    "@fontsource/jetbrains-mono": "^5.3.1",
+    "@fontsource/rajdhani": "^5.3.1",
+    "dexie": "^4.4.7",
+    "ts-fsrs": "^6.0.1"
+  }
+}
