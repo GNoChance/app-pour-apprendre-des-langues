@@ -3,7 +3,7 @@
 Projet démarré le 2026-12-15 — à compléter par /demarrage
 
 ## Pitch
-PWA perso (iPhone) pour apprendre l'anglais en débutant, par situations de voyage, audio d'abord, comme un jeu (carte-orbite, XP, tampons de passeport, boss). Sans pub, sans vies ni série punitive. Le niveau (A0-A2) s'adapte à la compréhension. Design complet : `docs/superpowers/specs/2026-12-15-app-langues-design.md`.
+PWA perso (iPhone) pour apprendre l'anglais, l'italien et l'espagnol en débutant, par situations de voyage, audio d'abord, comme un jeu (carte-orbite, XP, tampons de passeport, boss). Sans pub, sans vies ni série punitive. Le niveau (A0-A2) s'adapte à la compréhension. Design complet : `docs/superpowers/specs/2026-12-15-app-langues-design.md`.
 
 ## Stack
 Vite + Svelte 5 + TypeScript, vite-plugin-pwa, Dexie (IndexedDB), `ts-fsrs` (répétition espacée), MP3 pré-générés (iOS). Hébergement Cloudflare Pages ; proxy IA en Cloudflare Worker à l'étape 2. Pas de compte, données sur l'appareil + export JSON.
@@ -18,7 +18,7 @@ Vite + Svelte 5 + TypeScript, vite-plugin-pwa, Dexie (IndexedDB), `ts-fsrs` (ré
 
 ## Conventions
 - Étapes : 1 cœur local hors-ligne, 2 conversation IA texte, 3 voix. Ne pas sauter d'étape.
-- Contenu séparé du code (JSON), langue apprise paramétrable.
+- Contenu séparé du code (JSON) : 5 scénarios x 3 langues (ids `it-…`, `es-…` hors anglais). Le champ `en` d'une phrase = texte dans la langue apprise (nom historique). Niveau, placement, historique : une clé par langue (`level:it`…) ; XP et tampons communs. Ajouter une langue : `LANG_INFO` (types.ts), 5 JSON, `npm run audio`.
 - DA HoloHQ : fond `#020509`, cyan `#4fd8ff`, ambre `#ffb547`, vert `#4ade80` ; Rajdhani + JetBrains Mono ; panneaux biseautés ; respecter `prefers-reduced-motion`.
 - Anti-objectifs : pas de pub, pas de vies, pas de série qui retombe à zéro, pas de notification culpabilisante.
 - Agents de brainstorming dans `.claude/agents/` : ceo, avocat-du-diable, dev-front, dev-back, ux-ui, porte-parole.

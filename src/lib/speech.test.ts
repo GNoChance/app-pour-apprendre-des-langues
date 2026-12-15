@@ -55,3 +55,20 @@ describe('listenOnce', () => {
     await expect(listenOnce()).rejects.toThrow(/unsupported/)
   })
 })
+
+describe('accents et langues', () => {
+  it('ignore les accents et la ponctuation espagnole', () => {
+    expect(similarity('¿Dónde está la estación?', 'donde esta la estacion')).toBe(1)
+  })
+  it('compare correctement l\'italien accentué', () => {
+    expect(similarity("Dov'è la stazione?", 'dove la stazione')).toBeGreaterThan(0.5)
+    expect(similarity('Qual è il gate?', 'qual e il gate')).toBe(1)
+  })
+  it('écoute dans la langue demandée', async () => {
+    let lang = ''
+    FakeRec.script = (r) => { lang = r.lang; r.onresult?.({ results: [[{ transcript: 'hola' }]] }) }
+    vi.stubGlobal('window', { SpeechRecognition: FakeRec })
+    await listenOnce('es')
+    expect(lang).toBe('es-ES')
+  })
+})

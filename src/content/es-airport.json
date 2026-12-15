@@ -1,0 +1,315 @@
+{
+  "id": "es-airport",
+  "title": "À l'aéroport",
+  "lang": "es",
+  "icon": "✈️",
+  "order": 1,
+  "variants": {
+    "A0": [
+      {
+        "id": "es-airport-01",
+        "en": "¡Buenos días! Pasaporte, por favor.",
+        "fr": "Bonjour ! Passeport, s'il vous plaît.",
+        "audio": "es-airport-01.mp3",
+        "hint": "¡Buenos días! Pasaporte, por favor.",
+        "vocab": [
+          "Pasaporte"
+        ]
+      },
+      {
+        "id": "es-airport-02",
+        "en": "Aquí tiene mi pasaporte.",
+        "fr": "Voici mon passeport.",
+        "audio": "es-airport-02.mp3",
+        "hint": "Aquí tiene mi pasaporte.",
+        "vocab": [
+          "pasaporte"
+        ]
+      },
+      {
+        "id": "es-airport-03",
+        "en": "¿A dónde viaja?",
+        "fr": "Où allez-vous ?",
+        "audio": "es-airport-03.mp3",
+        "hint": "¿A dónde viaja?",
+        "vocab": [
+          "dónde"
+        ]
+      },
+      {
+        "id": "es-airport-04",
+        "en": "Viajo a Londres.",
+        "fr": "Je vais à Londres.",
+        "audio": "es-airport-04.mp3",
+        "hint": "Viajo a Londres.",
+        "vocab": [
+          "Londres"
+        ]
+      },
+      {
+        "id": "es-airport-05",
+        "en": "¿Ventana o pasillo?",
+        "fr": "Hublot ou couloir ?",
+        "audio": "es-airport-05.mp3",
+        "hint": "¿Ventana o pasillo?",
+        "vocab": [
+          "Ventana"
+        ]
+      },
+      {
+        "id": "es-airport-06",
+        "en": "Quisiera un asiento de ventana.",
+        "fr": "Je voudrais un siège côté fenêtre.",
+        "audio": "es-airport-06.mp3",
+        "hint": "Quisiera un asiento de ventana.",
+        "vocab": [
+          "Quisiera"
+        ]
+      },
+      {
+        "id": "es-airport-07",
+        "en": "¿Tiene equipaje para facturar?",
+        "fr": "Avez-vous des bagages à enregistrer ?",
+        "audio": "es-airport-07.mp3",
+        "hint": "¿Tiene equipaje para facturar?",
+        "vocab": [
+          "equipaje"
+        ]
+      },
+      {
+        "id": "es-airport-08",
+        "en": "Solo una maleta.",
+        "fr": "Juste une valise.",
+        "audio": "es-airport-08.mp3",
+        "hint": "Solo una maleta.",
+        "vocab": [
+          "maleta"
+        ]
+      },
+      {
+        "id": "es-airport-09",
+        "en": "Aquí tiene su tarjeta de embarque.",
+        "fr": "Voici votre carte d'embarquement.",
+        "audio": "es-airport-09.mp3",
+        "hint": "Aquí tiene su tarjeta de embarque.",
+        "vocab": [
+          "embarque"
+        ]
+      },
+      {
+        "id": "es-airport-10",
+        "en": "¿Cuál es la puerta de embarque?",
+        "fr": "Quelle est la porte ?",
+        "audio": "es-airport-10.mp3",
+        "hint": "¿Cuál es la puerta de embarque?",
+        "vocab": [
+          "embarque"
+        ]
+      }
+    ],
+    "A1": [
+      {
+        "id": "es-airport-01",
+        "en": "¡Buenos días! Pasaporte, por favor.",
+        "fr": "Bonjour ! Passeport, s'il vous plaît.",
+        "audio": "es-airport-01.mp3",
+        "hint": "¡Buenos días! Pasaporte, …",
+        "vocab": [
+          "Pasaporte"
+        ]
+      },
+      {
+        "id": "es-airport-02",
+        "en": "Aquí tiene mi pasaporte.",
+        "fr": "Voici mon passeport.",
+        "audio": "es-airport-02.mp3",
+        "hint": "Aquí tiene mi …",
+        "vocab": [
+          "pasaporte"
+        ]
+      },
+      {
+        "id": "es-airport-03",
+        "en": "¿A dónde viaja?",
+        "fr": "Où allez-vous ?",
+        "audio": "es-airport-03.mp3",
+        "hint": "¿A dónde viaja? …",
+        "vocab": [
+          "dónde"
+        ]
+      },
+      {
+        "id": "es-airport-04",
+        "en": "Viajo a Londres.",
+        "fr": "Je vais à Londres.",
+        "audio": "es-airport-04.mp3",
+        "hint": "Viajo a Londres. …",
+        "vocab": [
+          "Londres"
+        ]
+      },
+      {
+        "id": "es-airport-05",
+        "en": "¿Ventana o pasillo?",
+        "fr": "Hublot ou couloir ?",
+        "audio": "es-airport-05.mp3",
+        "hint": "¿Ventana o pasillo? …",
+        "vocab": [
+          "Ventana"
+        ]
+      },
+      {
+        "id": "es-airport-06",
+        "en": "Quisiera un asiento de ventana.",
+        "fr": "Je voudrais un siège côté fenêtre.",
+        "audio": "es-airport-06.mp3",
+        "hint": "Quisiera un asiento …",
+        "vocab": [
+          "Quisiera"
+        ]
+      },
+      {
+        "id": "es-airport-07",
+        "en": "¿Tiene equipaje para facturar?",
+        "fr": "Avez-vous des bagages à enregistrer ?",
+        "audio": "es-airport-07.mp3",
+        "hint": "¿Tiene equipaje para …",
+        "vocab": [
+          "equipaje"
+        ]
+      },
+      {
+        "id": "es-airport-08",
+        "en": "Solo una maleta.",
+        "fr": "Juste une valise.",
+        "audio": "es-airport-08.mp3",
+        "hint": "Solo una maleta. …",
+        "vocab": [
+          "maleta"
+        ]
+      },
+      {
+        "id": "es-airport-09",
+        "en": "Aquí tiene su tarjeta de embarque.",
+        "fr": "Voici votre carte d'embarquement.",
+        "audio": "es-airport-09.mp3",
+        "hint": "Aquí tiene su …",
+        "vocab": [
+          "embarque"
+        ]
+      },
+      {
+        "id": "es-airport-10",
+        "en": "¿Cuál es la puerta de embarque?",
+        "fr": "Quelle est la porte ?",
+        "audio": "es-airport-10.mp3",
+        "hint": "¿Cuál es la …",
+        "vocab": [
+          "embarque"
+        ]
+      }
+    ],
+    "A2": [
+      {
+        "id": "es-airport-01",
+        "en": "¡Buenos días! Pasaporte, por favor.",
+        "fr": "Bonjour ! Passeport, s'il vous plaît.",
+        "audio": "es-airport-01.mp3",
+        "hint": "",
+        "vocab": [
+          "Pasaporte"
+        ]
+      },
+      {
+        "id": "es-airport-02",
+        "en": "Aquí tiene mi pasaporte.",
+        "fr": "Voici mon passeport.",
+        "audio": "es-airport-02.mp3",
+        "hint": "",
+        "vocab": [
+          "pasaporte"
+        ]
+      },
+      {
+        "id": "es-airport-03",
+        "en": "¿A dónde viaja?",
+        "fr": "Où allez-vous ?",
+        "audio": "es-airport-03.mp3",
+        "hint": "",
+        "vocab": [
+          "dónde"
+        ]
+      },
+      {
+        "id": "es-airport-04",
+        "en": "Viajo a Londres.",
+        "fr": "Je vais à Londres.",
+        "audio": "es-airport-04.mp3",
+        "hint": "",
+        "vocab": [
+          "Londres"
+        ]
+      },
+      {
+        "id": "es-airport-05",
+        "en": "¿Ventana o pasillo?",
+        "fr": "Hublot ou couloir ?",
+        "audio": "es-airport-05.mp3",
+        "hint": "",
+        "vocab": [
+          "Ventana"
+        ]
+      },
+      {
+        "id": "es-airport-06",
+        "en": "Quisiera un asiento de ventana.",
+        "fr": "Je voudrais un siège côté fenêtre.",
+        "audio": "es-airport-06.mp3",
+        "hint": "",
+        "vocab": [
+          "Quisiera"
+        ]
+      },
+      {
+        "id": "es-airport-07",
+        "en": "¿Tiene equipaje para facturar?",
+        "fr": "Avez-vous des bagages à enregistrer ?",
+        "audio": "es-airport-07.mp3",
+        "hint": "",
+        "vocab": [
+          "equipaje"
+        ]
+      },
+      {
+        "id": "es-airport-08",
+        "en": "Solo una maleta.",
+        "fr": "Juste une valise.",
+        "audio": "es-airport-08.mp3",
+        "hint": "",
+        "vocab": [
+          "maleta"
+        ]
+      },
+      {
+        "id": "es-airport-09",
+        "en": "Aquí tiene su tarjeta de embarque.",
+        "fr": "Voici votre carte d'embarquement.",
+        "audio": "es-airport-09.mp3",
+        "hint": "",
+        "vocab": [
+          "embarque"
+        ]
+      },
+      {
+        "id": "es-airport-10",
+        "en": "¿Cuál es la puerta de embarque?",
+        "fr": "Quelle est la porte ?",
+        "audio": "es-airport-10.mp3",
+        "hint": "",
+        "vocab": [
+          "embarque"
+        ]
+      }
+    ]
+  }
+}

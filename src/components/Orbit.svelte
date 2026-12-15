@@ -1,8 +1,8 @@
 <script lang="ts">
   import type { Scenario } from '../content/types'
-  import { isUnlocked, bossUnlocked, BOSS_ID } from '../lib/journey'
+  import { isUnlocked, bossUnlocked } from '../lib/journey'
 
-  let { scenarios, stamps, selected, onSelect }: { scenarios: Scenario[]; stamps: string[]; selected: string; onSelect: (id: string) => void } = $props()
+  let { scenarios, stamps, selected, boss, onSelect }: { scenarios: Scenario[]; stamps: string[]; selected: string; boss: string; onSelect: (id: string) => void } = $props()
 
   const pos = (i: number, n: number) => {
     const a = ((-90 + (360 / n) * i) * Math.PI) / 180
@@ -17,7 +17,7 @@
     <ellipse cx="50" cy="50" rx="38" ry="38" fill="none" stroke="#4fd8ff55" stroke-width="0.4" />
     <ellipse cx="50" cy="50" rx="22" ry="22" fill="none" stroke="#4fd8ff33" stroke-width="0.3" />
   </svg>
-  <button class="core" class:open={bossOpen} class:sel={selected === BOSS_ID} disabled={!bossOpen} onclick={() => onSelect(BOSS_ID)} aria-label="Boss : test voyage">
+  <button class="core" class:open={bossOpen} class:sel={selected === boss} disabled={!bossOpen} onclick={() => onSelect(boss)} aria-label="Boss : test voyage">
     <span>👹</span><small>BOSS</small>
   </button>
   {#each scenarios as s, i (s.id)}

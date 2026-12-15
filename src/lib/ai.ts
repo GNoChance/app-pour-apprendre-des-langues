@@ -1,8 +1,8 @@
-import type { Level } from '../content/types'
+import type { Lang, Level } from '../content/types'
 import { db } from './db'
 
 export type AiConfig = { url: string; token: string }
-export type AiInput = { scenario: string; level: Level; history: { role: 'user' | 'assistant'; text: string }[]; userText: string }
+export type AiInput = { scenario: string; lang?: Lang; level: Level; history: { role: 'user' | 'assistant'; text: string }[]; userText: string }
 export type AiReply = {
   reply: string
   corrections: { wrong: string; right: string; note_fr?: string }[]

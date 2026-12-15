@@ -1,0 +1,315 @@
+{
+  "id": "it-urgence",
+  "title": "En cas de problème",
+  "lang": "it",
+  "icon": "🆘",
+  "order": 5,
+  "variants": {
+    "A0": [
+      {
+        "id": "it-urgence-01",
+        "en": "Ho bisogno di aiuto.",
+        "fr": "J'ai besoin d'aide.",
+        "audio": "it-urgence-01.mp3",
+        "hint": "Ho bisogno di aiuto.",
+        "vocab": [
+          "bisogno"
+        ]
+      },
+      {
+        "id": "it-urgence-02",
+        "en": "Chiami un'ambulanza, per favore.",
+        "fr": "Appelez une ambulance, s'il vous plaît.",
+        "audio": "it-urgence-02.mp3",
+        "hint": "Chiami un'ambulanza, per favore.",
+        "vocab": [
+          "un'ambulanza"
+        ]
+      },
+      {
+        "id": "it-urgence-03",
+        "en": "Ho perso il passaporto.",
+        "fr": "J'ai perdu mon passeport.",
+        "audio": "it-urgence-03.mp3",
+        "hint": "Ho perso il passaporto.",
+        "vocab": [
+          "passaporto"
+        ]
+      },
+      {
+        "id": "it-urgence-04",
+        "en": "Mi hanno rubato il portafoglio.",
+        "fr": "On m'a volé mon portefeuille.",
+        "audio": "it-urgence-04.mp3",
+        "hint": "Mi hanno rubato il portafoglio.",
+        "vocab": [
+          "portafoglio"
+        ]
+      },
+      {
+        "id": "it-urgence-05",
+        "en": "Dov'è la farmacia più vicina?",
+        "fr": "Où est la pharmacie la plus proche ?",
+        "audio": "it-urgence-05.mp3",
+        "hint": "Dov'è la farmacia più vicina?",
+        "vocab": [
+          "farmacia"
+        ]
+      },
+      {
+        "id": "it-urgence-06",
+        "en": "Non mi sento bene.",
+        "fr": "Je ne me sens pas bien.",
+        "audio": "it-urgence-06.mp3",
+        "hint": "Non mi sento bene.",
+        "vocab": [
+          "sento"
+        ]
+      },
+      {
+        "id": "it-urgence-07",
+        "en": "Sono allergico alla penicillina.",
+        "fr": "Je suis allergique à la pénicilline.",
+        "audio": "it-urgence-07.mp3",
+        "hint": "Sono allergico alla penicillina.",
+        "vocab": [
+          "penicillina"
+        ]
+      },
+      {
+        "id": "it-urgence-08",
+        "en": "Dov'è il commissariato?",
+        "fr": "Où est le commissariat ?",
+        "audio": "it-urgence-08.mp3",
+        "hint": "Dov'è il commissariato?",
+        "vocab": [
+          "commissariato"
+        ]
+      },
+      {
+        "id": "it-urgence-09",
+        "en": "Parla francese?",
+        "fr": "Parlez-vous français ?",
+        "audio": "it-urgence-09.mp3",
+        "hint": "Parla francese?",
+        "vocab": [
+          "francese"
+        ]
+      },
+      {
+        "id": "it-urgence-10",
+        "en": "Potrebbe parlare più lentamente?",
+        "fr": "Pourriez-vous parler plus lentement ?",
+        "audio": "it-urgence-10.mp3",
+        "hint": "Potrebbe parlare più lentamente?",
+        "vocab": [
+          "lentamente"
+        ]
+      }
+    ],
+    "A1": [
+      {
+        "id": "it-urgence-01",
+        "en": "Ho bisogno di aiuto.",
+        "fr": "J'ai besoin d'aide.",
+        "audio": "it-urgence-01.mp3",
+        "hint": "Ho bisogno di …",
+        "vocab": [
+          "bisogno"
+        ]
+      },
+      {
+        "id": "it-urgence-02",
+        "en": "Chiami un'ambulanza, per favore.",
+        "fr": "Appelez une ambulance, s'il vous plaît.",
+        "audio": "it-urgence-02.mp3",
+        "hint": "Chiami un'ambulanza, per …",
+        "vocab": [
+          "un'ambulanza"
+        ]
+      },
+      {
+        "id": "it-urgence-03",
+        "en": "Ho perso il passaporto.",
+        "fr": "J'ai perdu mon passeport.",
+        "audio": "it-urgence-03.mp3",
+        "hint": "Ho perso il …",
+        "vocab": [
+          "passaporto"
+        ]
+      },
+      {
+        "id": "it-urgence-04",
+        "en": "Mi hanno rubato il portafoglio.",
+        "fr": "On m'a volé mon portefeuille.",
+        "audio": "it-urgence-04.mp3",
+        "hint": "Mi hanno rubato …",
+        "vocab": [
+          "portafoglio"
+        ]
+      },
+      {
+        "id": "it-urgence-05",
+        "en": "Dov'è la farmacia più vicina?",
+        "fr": "Où est la pharmacie la plus proche ?",
+        "audio": "it-urgence-05.mp3",
+        "hint": "Dov'è la farmacia …",
+        "vocab": [
+          "farmacia"
+        ]
+      },
+      {
+        "id": "it-urgence-06",
+        "en": "Non mi sento bene.",
+        "fr": "Je ne me sens pas bien.",
+        "audio": "it-urgence-06.mp3",
+        "hint": "Non mi sento …",
+        "vocab": [
+          "sento"
+        ]
+      },
+      {
+        "id": "it-urgence-07",
+        "en": "Sono allergico alla penicillina.",
+        "fr": "Je suis allergique à la pénicilline.",
+        "audio": "it-urgence-07.mp3",
+        "hint": "Sono allergico alla …",
+        "vocab": [
+          "penicillina"
+        ]
+      },
+      {
+        "id": "it-urgence-08",
+        "en": "Dov'è il commissariato?",
+        "fr": "Où est le commissariat ?",
+        "audio": "it-urgence-08.mp3",
+        "hint": "Dov'è il commissariato? …",
+        "vocab": [
+          "commissariato"
+        ]
+      },
+      {
+        "id": "it-urgence-09",
+        "en": "Parla francese?",
+        "fr": "Parlez-vous français ?",
+        "audio": "it-urgence-09.mp3",
+        "hint": "Parla francese? …",
+        "vocab": [
+          "francese"
+        ]
+      },
+      {
+        "id": "it-urgence-10",
+        "en": "Potrebbe parlare più lentamente?",
+        "fr": "Pourriez-vous parler plus lentement ?",
+        "audio": "it-urgence-10.mp3",
+        "hint": "Potrebbe parlare più …",
+        "vocab": [
+          "lentamente"
+        ]
+      }
+    ],
+    "A2": [
+      {
+        "id": "it-urgence-01",
+        "en": "Ho bisogno di aiuto.",
+        "fr": "J'ai besoin d'aide.",
+        "audio": "it-urgence-01.mp3",
+        "hint": "",
+        "vocab": [
+          "bisogno"
+        ]
+      },
+      {
+        "id": "it-urgence-02",
+        "en": "Chiami un'ambulanza, per favore.",
+        "fr": "Appelez une ambulance, s'il vous plaît.",
+        "audio": "it-urgence-02.mp3",
+        "hint": "",
+        "vocab": [
+          "un'ambulanza"
+        ]
+      },
+      {
+        "id": "it-urgence-03",
+        "en": "Ho perso il passaporto.",
+        "fr": "J'ai perdu mon passeport.",
+        "audio": "it-urgence-03.mp3",
+        "hint": "",
+        "vocab": [
+          "passaporto"
+        ]
+      },
+      {
+        "id": "it-urgence-04",
+        "en": "Mi hanno rubato il portafoglio.",
+        "fr": "On m'a volé mon portefeuille.",
+        "audio": "it-urgence-04.mp3",
+        "hint": "",
+        "vocab": [
+          "portafoglio"
+        ]
+      },
+      {
+        "id": "it-urgence-05",
+        "en": "Dov'è la farmacia più vicina?",
+        "fr": "Où est la pharmacie la plus proche ?",
+        "audio": "it-urgence-05.mp3",
+        "hint": "",
+        "vocab": [
+          "farmacia"
+        ]
+      },
+      {
+        "id": "it-urgence-06",
+        "en": "Non mi sento bene.",
+        "fr": "Je ne me sens pas bien.",
+        "audio": "it-urgence-06.mp3",
+        "hint": "",
+        "vocab": [
+          "sento"
+        ]
+      },
+      {
+        "id": "it-urgence-07",
+        "en": "Sono allergico alla penicillina.",
+        "fr": "Je suis allergique à la pénicilline.",
+        "audio": "it-urgence-07.mp3",
+        "hint": "",
+        "vocab": [
+          "penicillina"
+        ]
+      },
+      {
+        "id": "it-urgence-08",
+        "en": "Dov'è il commissariato?",
+        "fr": "Où est le commissariat ?",
+        "audio": "it-urgence-08.mp3",
+        "hint": "",
+        "vocab": [
+          "commissariato"
+        ]
+      },
+      {
+        "id": "it-urgence-09",
+        "en": "Parla francese?",
+        "fr": "Parlez-vous français ?",
+        "audio": "it-urgence-09.mp3",
+        "hint": "",
+        "vocab": [
+          "francese"
+        ]
+      },
+      {
+        "id": "it-urgence-10",
+        "en": "Potrebbe parlare più lentamente?",
+        "fr": "Pourriez-vous parler plus lentement ?",
+        "audio": "it-urgence-10.mp3",
+        "hint": "",
+        "vocab": [
+          "lentamente"
+        ]
+      }
+    ]
+  }
+}

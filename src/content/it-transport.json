@@ -1,0 +1,315 @@
+{
+  "id": "it-transport",
+  "title": "Dans les transports",
+  "lang": "it",
+  "icon": "🚆",
+  "order": 4,
+  "variants": {
+    "A0": [
+      {
+        "id": "it-transport-01",
+        "en": "Dov'è la stazione?",
+        "fr": "Où est la gare ?",
+        "audio": "it-transport-01.mp3",
+        "hint": "Dov'è la stazione?",
+        "vocab": [
+          "stazione"
+        ]
+      },
+      {
+        "id": "it-transport-02",
+        "en": "Un biglietto per il centro, per favore.",
+        "fr": "Un billet pour le centre-ville, s'il vous plaît.",
+        "audio": "it-transport-02.mp3",
+        "hint": "Un biglietto per il centro, per favore.",
+        "vocab": [
+          "biglietto"
+        ]
+      },
+      {
+        "id": "it-transport-03",
+        "en": "Quanto costa?",
+        "fr": "Combien ça coûte ?",
+        "audio": "it-transport-03.mp3",
+        "hint": "Quanto costa?",
+        "vocab": [
+          "Quanto"
+        ]
+      },
+      {
+        "id": "it-transport-04",
+        "en": "Da quale binario parte?",
+        "fr": "De quel quai part-il ?",
+        "audio": "it-transport-04.mp3",
+        "hint": "Da quale binario parte?",
+        "vocab": [
+          "binario"
+        ]
+      },
+      {
+        "id": "it-transport-05",
+        "en": "Questo autobus va all'aeroporto?",
+        "fr": "Ce bus va-t-il à l'aéroport ?",
+        "audio": "it-transport-05.mp3",
+        "hint": "Questo autobus va all'aeroporto?",
+        "vocab": [
+          "all'aeroporto"
+        ]
+      },
+      {
+        "id": "it-transport-06",
+        "en": "È occupato questo posto?",
+        "fr": "Cette place est-elle prise ?",
+        "audio": "it-transport-06.mp3",
+        "hint": "È occupato questo posto?",
+        "vocab": [
+          "occupato"
+        ]
+      },
+      {
+        "id": "it-transport-07",
+        "en": "Dove devo scendere?",
+        "fr": "Où dois-je descendre ?",
+        "audio": "it-transport-07.mp3",
+        "hint": "Dove devo scendere?",
+        "vocab": [
+          "scendere"
+        ]
+      },
+      {
+        "id": "it-transport-08",
+        "en": "Può dirmi quando arriviamo?",
+        "fr": "Pouvez-vous me dire quand on arrive ?",
+        "audio": "it-transport-08.mp3",
+        "hint": "Può dirmi quando arriviamo?",
+        "vocab": [
+          "arriviamo"
+        ]
+      },
+      {
+        "id": "it-transport-09",
+        "en": "A questo indirizzo, per favore.",
+        "fr": "À cette adresse, s'il vous plaît.",
+        "audio": "it-transport-09.mp3",
+        "hint": "A questo indirizzo, per favore.",
+        "vocab": [
+          "indirizzo"
+        ]
+      },
+      {
+        "id": "it-transport-10",
+        "en": "Quanto ci vuole?",
+        "fr": "Combien de temps ça prend ?",
+        "audio": "it-transport-10.mp3",
+        "hint": "Quanto ci vuole?",
+        "vocab": [
+          "Quanto"
+        ]
+      }
+    ],
+    "A1": [
+      {
+        "id": "it-transport-01",
+        "en": "Dov'è la stazione?",
+        "fr": "Où est la gare ?",
+        "audio": "it-transport-01.mp3",
+        "hint": "Dov'è la stazione? …",
+        "vocab": [
+          "stazione"
+        ]
+      },
+      {
+        "id": "it-transport-02",
+        "en": "Un biglietto per il centro, per favore.",
+        "fr": "Un billet pour le centre-ville, s'il vous plaît.",
+        "audio": "it-transport-02.mp3",
+        "hint": "Un biglietto per …",
+        "vocab": [
+          "biglietto"
+        ]
+      },
+      {
+        "id": "it-transport-03",
+        "en": "Quanto costa?",
+        "fr": "Combien ça coûte ?",
+        "audio": "it-transport-03.mp3",
+        "hint": "Quanto costa? …",
+        "vocab": [
+          "Quanto"
+        ]
+      },
+      {
+        "id": "it-transport-04",
+        "en": "Da quale binario parte?",
+        "fr": "De quel quai part-il ?",
+        "audio": "it-transport-04.mp3",
+        "hint": "Da quale binario …",
+        "vocab": [
+          "binario"
+        ]
+      },
+      {
+        "id": "it-transport-05",
+        "en": "Questo autobus va all'aeroporto?",
+        "fr": "Ce bus va-t-il à l'aéroport ?",
+        "audio": "it-transport-05.mp3",
+        "hint": "Questo autobus va …",
+        "vocab": [
+          "all'aeroporto"
+        ]
+      },
+      {
+        "id": "it-transport-06",
+        "en": "È occupato questo posto?",
+        "fr": "Cette place est-elle prise ?",
+        "audio": "it-transport-06.mp3",
+        "hint": "È occupato questo …",
+        "vocab": [
+          "occupato"
+        ]
+      },
+      {
+        "id": "it-transport-07",
+        "en": "Dove devo scendere?",
+        "fr": "Où dois-je descendre ?",
+        "audio": "it-transport-07.mp3",
+        "hint": "Dove devo scendere? …",
+        "vocab": [
+          "scendere"
+        ]
+      },
+      {
+        "id": "it-transport-08",
+        "en": "Può dirmi quando arriviamo?",
+        "fr": "Pouvez-vous me dire quand on arrive ?",
+        "audio": "it-transport-08.mp3",
+        "hint": "Può dirmi quando …",
+        "vocab": [
+          "arriviamo"
+        ]
+      },
+      {
+        "id": "it-transport-09",
+        "en": "A questo indirizzo, per favore.",
+        "fr": "À cette adresse, s'il vous plaît.",
+        "audio": "it-transport-09.mp3",
+        "hint": "A questo indirizzo, …",
+        "vocab": [
+          "indirizzo"
+        ]
+      },
+      {
+        "id": "it-transport-10",
+        "en": "Quanto ci vuole?",
+        "fr": "Combien de temps ça prend ?",
+        "audio": "it-transport-10.mp3",
+        "hint": "Quanto ci vuole? …",
+        "vocab": [
+          "Quanto"
+        ]
+      }
+    ],
+    "A2": [
+      {
+        "id": "it-transport-01",
+        "en": "Dov'è la stazione?",
+        "fr": "Où est la gare ?",
+        "audio": "it-transport-01.mp3",
+        "hint": "",
+        "vocab": [
+          "stazione"
+        ]
+      },
+      {
+        "id": "it-transport-02",
+        "en": "Un biglietto per il centro, per favore.",
+        "fr": "Un billet pour le centre-ville, s'il vous plaît.",
+        "audio": "it-transport-02.mp3",
+        "hint": "",
+        "vocab": [
+          "biglietto"
+        ]
+      },
+      {
+        "id": "it-transport-03",
+        "en": "Quanto costa?",
+        "fr": "Combien ça coûte ?",
+        "audio": "it-transport-03.mp3",
+        "hint": "",
+        "vocab": [
+          "Quanto"
+        ]
+      },
+      {
+        "id": "it-transport-04",
+        "en": "Da quale binario parte?",
+        "fr": "De quel quai part-il ?",
+        "audio": "it-transport-04.mp3",
+        "hint": "",
+        "vocab": [
+          "binario"
+        ]
+      },
+      {
+        "id": "it-transport-05",
+        "en": "Questo autobus va all'aeroporto?",
+        "fr": "Ce bus va-t-il à l'aéroport ?",
+        "audio": "it-transport-05.mp3",
+        "hint": "",
+        "vocab": [
+          "all'aeroporto"
+        ]
+      },
+      {
+        "id": "it-transport-06",
+        "en": "È occupato questo posto?",
+        "fr": "Cette place est-elle prise ?",
+        "audio": "it-transport-06.mp3",
+        "hint": "",
+        "vocab": [
+          "occupato"
+        ]
+      },
+      {
+        "id": "it-transport-07",
+        "en": "Dove devo scendere?",
+        "fr": "Où dois-je descendre ?",
+        "audio": "it-transport-07.mp3",
+        "hint": "",
+        "vocab": [
+          "scendere"
+        ]
+      },
+      {
+        "id": "it-transport-08",
+        "en": "Può dirmi quando arriviamo?",
+        "fr": "Pouvez-vous me dire quand on arrive ?",
+        "audio": "it-transport-08.mp3",
+        "hint": "",
+        "vocab": [
+          "arriviamo"
+        ]
+      },
+      {
+        "id": "it-transport-09",
+        "en": "A questo indirizzo, per favore.",
+        "fr": "À cette adresse, s'il vous plaît.",
+        "audio": "it-transport-09.mp3",
+        "hint": "",
+        "vocab": [
+          "indirizzo"
+        ]
+      },
+      {
+        "id": "it-transport-10",
+        "en": "Quanto ci vuole?",
+        "fr": "Combien de temps ça prend ?",
+        "audio": "it-transport-10.mp3",
+        "hint": "",
+        "vocab": [
+          "Quanto"
+        ]
+      }
+    ]
+  }
+}

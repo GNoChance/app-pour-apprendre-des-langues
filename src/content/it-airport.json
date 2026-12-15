@@ -1,0 +1,315 @@
+{
+  "id": "it-airport",
+  "title": "À l'aéroport",
+  "lang": "it",
+  "icon": "✈️",
+  "order": 1,
+  "variants": {
+    "A0": [
+      {
+        "id": "it-airport-01",
+        "en": "Buongiorno! Passaporto, per favore.",
+        "fr": "Bonjour ! Passeport, s'il vous plaît.",
+        "audio": "it-airport-01.mp3",
+        "hint": "Buongiorno! Passaporto, per favore.",
+        "vocab": [
+          "Buongiorno"
+        ]
+      },
+      {
+        "id": "it-airport-02",
+        "en": "Ecco il mio passaporto.",
+        "fr": "Voici mon passeport.",
+        "audio": "it-airport-02.mp3",
+        "hint": "Ecco il mio passaporto.",
+        "vocab": [
+          "passaporto"
+        ]
+      },
+      {
+        "id": "it-airport-03",
+        "en": "Dove viaggia?",
+        "fr": "Où allez-vous ?",
+        "audio": "it-airport-03.mp3",
+        "hint": "Dove viaggia?",
+        "vocab": [
+          "viaggia"
+        ]
+      },
+      {
+        "id": "it-airport-04",
+        "en": "Vado a Londra.",
+        "fr": "Je vais à Londres.",
+        "audio": "it-airport-04.mp3",
+        "hint": "Vado a Londra.",
+        "vocab": [
+          "Londra"
+        ]
+      },
+      {
+        "id": "it-airport-05",
+        "en": "Finestrino o corridoio?",
+        "fr": "Hublot ou couloir ?",
+        "audio": "it-airport-05.mp3",
+        "hint": "Finestrino o corridoio?",
+        "vocab": [
+          "Finestrino"
+        ]
+      },
+      {
+        "id": "it-airport-06",
+        "en": "Vorrei un posto vicino al finestrino.",
+        "fr": "Je voudrais un siège côté fenêtre.",
+        "audio": "it-airport-06.mp3",
+        "hint": "Vorrei un posto vicino al finestrino.",
+        "vocab": [
+          "finestrino"
+        ]
+      },
+      {
+        "id": "it-airport-07",
+        "en": "Ha bagagli da registrare?",
+        "fr": "Avez-vous des bagages à enregistrer ?",
+        "audio": "it-airport-07.mp3",
+        "hint": "Ha bagagli da registrare?",
+        "vocab": [
+          "registrare"
+        ]
+      },
+      {
+        "id": "it-airport-08",
+        "en": "Solo una valigia.",
+        "fr": "Juste une valise.",
+        "audio": "it-airport-08.mp3",
+        "hint": "Solo una valigia.",
+        "vocab": [
+          "valigia"
+        ]
+      },
+      {
+        "id": "it-airport-09",
+        "en": "Ecco la sua carta d'imbarco.",
+        "fr": "Voici votre carte d'embarquement.",
+        "audio": "it-airport-09.mp3",
+        "hint": "Ecco la sua carta d'imbarco.",
+        "vocab": [
+          "d'imbarco"
+        ]
+      },
+      {
+        "id": "it-airport-10",
+        "en": "Qual è il gate?",
+        "fr": "Quelle est la porte ?",
+        "audio": "it-airport-10.mp3",
+        "hint": "Qual è il gate?",
+        "vocab": [
+          "Qual"
+        ]
+      }
+    ],
+    "A1": [
+      {
+        "id": "it-airport-01",
+        "en": "Buongiorno! Passaporto, per favore.",
+        "fr": "Bonjour ! Passeport, s'il vous plaît.",
+        "audio": "it-airport-01.mp3",
+        "hint": "Buongiorno! Passaporto, per …",
+        "vocab": [
+          "Buongiorno"
+        ]
+      },
+      {
+        "id": "it-airport-02",
+        "en": "Ecco il mio passaporto.",
+        "fr": "Voici mon passeport.",
+        "audio": "it-airport-02.mp3",
+        "hint": "Ecco il mio …",
+        "vocab": [
+          "passaporto"
+        ]
+      },
+      {
+        "id": "it-airport-03",
+        "en": "Dove viaggia?",
+        "fr": "Où allez-vous ?",
+        "audio": "it-airport-03.mp3",
+        "hint": "Dove viaggia? …",
+        "vocab": [
+          "viaggia"
+        ]
+      },
+      {
+        "id": "it-airport-04",
+        "en": "Vado a Londra.",
+        "fr": "Je vais à Londres.",
+        "audio": "it-airport-04.mp3",
+        "hint": "Vado a Londra. …",
+        "vocab": [
+          "Londra"
+        ]
+      },
+      {
+        "id": "it-airport-05",
+        "en": "Finestrino o corridoio?",
+        "fr": "Hublot ou couloir ?",
+        "audio": "it-airport-05.mp3",
+        "hint": "Finestrino o corridoio? …",
+        "vocab": [
+          "Finestrino"
+        ]
+      },
+      {
+        "id": "it-airport-06",
+        "en": "Vorrei un posto vicino al finestrino.",
+        "fr": "Je voudrais un siège côté fenêtre.",
+        "audio": "it-airport-06.mp3",
+        "hint": "Vorrei un posto …",
+        "vocab": [
+          "finestrino"
+        ]
+      },
+      {
+        "id": "it-airport-07",
+        "en": "Ha bagagli da registrare?",
+        "fr": "Avez-vous des bagages à enregistrer ?",
+        "audio": "it-airport-07.mp3",
+        "hint": "Ha bagagli da …",
+        "vocab": [
+          "registrare"
+        ]
+      },
+      {
+        "id": "it-airport-08",
+        "en": "Solo una valigia.",
+        "fr": "Juste une valise.",
+        "audio": "it-airport-08.mp3",
+        "hint": "Solo una valigia. …",
+        "vocab": [
+          "valigia"
+        ]
+      },
+      {
+        "id": "it-airport-09",
+        "en": "Ecco la sua carta d'imbarco.",
+        "fr": "Voici votre carte d'embarquement.",
+        "audio": "it-airport-09.mp3",
+        "hint": "Ecco la sua …",
+        "vocab": [
+          "d'imbarco"
+        ]
+      },
+      {
+        "id": "it-airport-10",
+        "en": "Qual è il gate?",
+        "fr": "Quelle est la porte ?",
+        "audio": "it-airport-10.mp3",
+        "hint": "Qual è il …",
+        "vocab": [
+          "Qual"
+        ]
+      }
+    ],
+    "A2": [
+      {
+        "id": "it-airport-01",
+        "en": "Buongiorno! Passaporto, per favore.",
+        "fr": "Bonjour ! Passeport, s'il vous plaît.",
+        "audio": "it-airport-01.mp3",
+        "hint": "",
+        "vocab": [
+          "Buongiorno"
+        ]
+      },
+      {
+        "id": "it-airport-02",
+        "en": "Ecco il mio passaporto.",
+        "fr": "Voici mon passeport.",
+        "audio": "it-airport-02.mp3",
+        "hint": "",
+        "vocab": [
+          "passaporto"
+        ]
+      },
+      {
+        "id": "it-airport-03",
+        "en": "Dove viaggia?",
+        "fr": "Où allez-vous ?",
+        "audio": "it-airport-03.mp3",
+        "hint": "",
+        "vocab": [
+          "viaggia"
+        ]
+      },
+      {
+        "id": "it-airport-04",
+        "en": "Vado a Londra.",
+        "fr": "Je vais à Londres.",
+        "audio": "it-airport-04.mp3",
+        "hint": "",
+        "vocab": [
+          "Londra"
+        ]
+      },
+      {
+        "id": "it-airport-05",
+        "en": "Finestrino o corridoio?",
+        "fr": "Hublot ou couloir ?",
+        "audio": "it-airport-05.mp3",
+        "hint": "",
+        "vocab": [
+          "Finestrino"
+        ]
+      },
+      {
+        "id": "it-airport-06",
+        "en": "Vorrei un posto vicino al finestrino.",
+        "fr": "Je voudrais un siège côté fenêtre.",
+        "audio": "it-airport-06.mp3",
+        "hint": "",
+        "vocab": [
+          "finestrino"
+        ]
+      },
+      {
+        "id": "it-airport-07",
+        "en": "Ha bagagli da registrare?",
+        "fr": "Avez-vous des bagages à enregistrer ?",
+        "audio": "it-airport-07.mp3",
+        "hint": "",
+        "vocab": [
+          "registrare"
+        ]
+      },
+      {
+        "id": "it-airport-08",
+        "en": "Solo una valigia.",
+        "fr": "Juste une valise.",
+        "audio": "it-airport-08.mp3",
+        "hint": "",
+        "vocab": [
+          "valigia"
+        ]
+      },
+      {
+        "id": "it-airport-09",
+        "en": "Ecco la sua carta d'imbarco.",
+        "fr": "Voici votre carte d'embarquement.",
+        "audio": "it-airport-09.mp3",
+        "hint": "",
+        "vocab": [
+          "d'imbarco"
+        ]
+      },
+      {
+        "id": "it-airport-10",
+        "en": "Qual è il gate?",
+        "fr": "Quelle est la porte ?",
+        "audio": "it-airport-10.mp3",
+        "hint": "",
+        "vocab": [
+          "Qual"
+        ]
+      }
+    ]
+  }
+}

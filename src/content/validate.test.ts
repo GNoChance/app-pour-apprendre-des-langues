@@ -59,8 +59,21 @@ describe('métadonnées d\'affichage', () => {
     expect(typeof s.icon).toBe('string')
     expect(typeof s.order).toBe('number')
   })
-  it('tous les scénarios livrés ont des ordres distincts', () => {
-    const o = listScenarios().map((s) => s.order)
-    expect(new Set(o).size).toBe(o.length)
+})
+
+describe('langues', () => {
+  it('refuse une langue inconnue', () => {
+    const d = clone(); d.lang = 'de'
+    expect(() => validateScenario(d)).toThrow(/lang/)
+  })
+  it('accepte it et es, et marque chaque phrase avec sa langue', () => {
+    const d = clone(); d.lang = 'it'; d.id = 'it-airport'
+    const s = validateScenario(d)
+    expect(s.lang).toBe('it')
+    expect(s.variants.A0[0].lang).toBe('it')
+  })
+  it('exige un id préfixé par la langue hors anglais (pas de collision)', () => {
+    const d = clone(); d.lang = 'es'
+    expect(() => validateScenario(d)).toThrow(/préfix/)
   })
 })

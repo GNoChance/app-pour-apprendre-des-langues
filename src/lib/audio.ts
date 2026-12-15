@@ -1,4 +1,4 @@
-import type { Phrase } from '../content/types'
+import { LANG_INFO, type Phrase } from '../content/types'
 
 export type PlayResult = 'mp3' | 'tts' | 'none'
 
@@ -39,7 +39,7 @@ export async function playPhrase(phrase: Phrase, opts: { rate?: number } = {}): 
   try {
     if (typeof speechSynthesis === 'undefined' || typeof SpeechSynthesisUtterance === 'undefined') return 'none'
     const u = new SpeechSynthesisUtterance(phrase.en)
-    u.lang = 'en-US'
+    u.lang = LANG_INFO[phrase.lang ?? 'en'].tts
     u.rate = rate
     speechSynthesis.cancel()
     speechSynthesis.speak(u)

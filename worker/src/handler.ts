@@ -16,9 +16,11 @@ const cors = (env: Env): Record<string, string> => ({
 const json = (env: Env, status: number, data: unknown) =>
   new Response(JSON.stringify(data), { status, headers: { ...cors(env), 'content-type': 'application/json' } })
 
-const SYSTEM = (scenario: string, level: string) => `Tu es un interlocuteur de jeu de rôle pour un débutant francophone qui apprend l'anglais pour voyager. Scénario : « ${scenario} ». Niveau du joueur : ${level} (A0 = phrases de 3 à 6 mots, vocabulaire de base ; A1 = phrases simples ; A2 = phrases courantes).
-Joue ton rôle (agent, serveur, réceptionniste…) en anglais simple et bienveillant, une réplique courte à la fois.
-Réponds UNIQUEMENT par un objet JSON, sans texte autour : {"reply": "ta réplique en anglais", "corrections": [{"wrong": "...", "right": "...", "note_fr": "explication courte en français"}], "missed": [{"en": "mot ou phrase à retenir", "fr": "traduction"}], "suggestions": ["3 réponses courtes possibles du joueur, en anglais"]}.
+const LANG_NAMES: Record<string, string> = { en: 'anglais', it: 'italien', es: 'espagnol' }
+
+const SYSTEM = (scenario: string, level: string, lang: string) => `Tu es un interlocuteur de jeu de rôle pour un débutant francophone qui apprend l'${LANG_NAMES[lang]} pour voyager. Scénario : « ${scenario} ». Niveau du joueur : ${level} (A0 = phrases de 3 à 6 mots, vocabulaire de base ; A1 = phrases simples ; A2 = phrases courantes).
+Joue ton rôle (agent, serveur, réceptionniste…) en ${LANG_NAMES[lang]} simple et bienveillant, une réplique courte à la fois.
+Réponds UNIQUEMENT par un objet JSON, sans texte autour : {"reply": "ta réplique en ${LANG_NAMES[lang]}", "corrections": [{"wrong": "...", "right": "...", "note_fr": "explication courte en français"}], "missed": [{"en": "mot ou phrase à retenir", "fr": "traduction"}], "suggestions": ["3 réponses courtes possibles du joueur, en ${LANG_NAMES[lang]}"]}.
 « corrections » : seulement les vraies erreurs du dernier message du joueur (vide sinon). « missed » : au plus 2 éléments utiles à réviser.`
 
 export function extractJson(text: string): Record<string, unknown> | null {
@@ -46,12 +48,13 @@ export async function handle(req: Request, env: Env, doFetch: Fetch = fetch): Pr
   if (req.method !== 'POST') return json(env, 405, { error: 'méthode non autorisée' })
   if (!env.APP_TOKEN || req.headers.get('x-app-token') !== env.APP_TOKEN) return json(env, 401, { error: 'jeton invalide' })
 
-  let input: { scenario?: unknown; level?: unknown; history?: unknown; userText?: unknown }
+  let input: { scenario?: unknown; lang?: unknown; level?: unknown; history?: unknown; userText?: unknown }
   try { input = await req.json() } catch { return json(env, 400, { error: 'JSON illisible' }) }
   const userText = typeof input.userText === 'string' ? input.userText.trim().slice(0, 300) : ''
   if (!userText) return json(env, 400, { error: 'message vide' })
   const scenario = typeof input.scenario === 'string' ? input.scenario.slice(0, 80) : 'voyage'
   const level = ['A0', 'A1', 'A2'].includes(input.level as string) ? (input.level as string) : 'A0'
+  const lang = typeof input.lang === 'string' && input.lang in LANG_NAMES ? input.lang : 'en'
   const history = (Array.isArray(input.history) ? (input.history as Turn[]) : [])
     .filter((t) => t && (t.role === 'user' || t.role === 'assistant') && typeof t.text === 'string')
     .slice(-12).map((t) => ({ role: t.role, content: t.text.slice(0, 300) }))
@@ -68,7 +71,7 @@ export async function handle(req: Request, env: Env, doFetch: Fetch = fetch): Pr
     res = await doFetch('https://api.anthropic.com/v1/messages', {
       method: 'POST',
       headers: { 'content-type': 'application/json', 'x-api-key': env.ANTHROPIC_API_KEY, 'anthropic-version': '2023-06-01' },
-      body: JSON.stringify({ model: MODEL, max_tokens: 800, system: SYSTEM(scenario, level), messages: [...history, { role: 'user', content: userText }] }),
+      body: JSON.stringify({ model: MODEL, max_tokens: 800, system: SYSTEM(scenario, level, lang), messages: [...history, { role: 'user', content: userText }] }),
     })
   } catch { return json(env, 502, { error: 'service IA injoignable' }) }
   if (!res.ok) return json(env, 502, { error: 'erreur du service IA' })

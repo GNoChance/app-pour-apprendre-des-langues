@@ -79,3 +79,11 @@ describe('warmAudio', () => {
     expect(fetchMock).toHaveBeenCalledWith('/audio/a.mp3')
   })
 })
+
+describe('synthèse dans la langue de la phrase', () => {
+  it('utilise it-IT pour une phrase italienne', async () => {
+    FakeAudio.fail = true
+    await playPhrase({ ...phrase, lang: 'it', en: 'Vado a Londra.' })
+    expect(spoken.at(-1)!.lang).toBe('it-IT')
+  })
+})

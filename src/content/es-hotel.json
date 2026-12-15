@@ -1,0 +1,315 @@
+{
+  "id": "es-hotel",
+  "title": "À l'hôtel",
+  "lang": "es",
+  "icon": "🏨",
+  "order": 3,
+  "variants": {
+    "A0": [
+      {
+        "id": "es-hotel-01",
+        "en": "Tengo una reserva.",
+        "fr": "J'ai une réservation.",
+        "audio": "es-hotel-01.mp3",
+        "hint": "Tengo una reserva.",
+        "vocab": [
+          "reserva"
+        ]
+      },
+      {
+        "id": "es-hotel-02",
+        "en": "Está a nombre de Martin.",
+        "fr": "C'est au nom de Martin.",
+        "audio": "es-hotel-02.mp3",
+        "hint": "Está a nombre de Martin.",
+        "vocab": [
+          "nombre"
+        ]
+      },
+      {
+        "id": "es-hotel-03",
+        "en": "¿A qué hora es el desayuno?",
+        "fr": "À quelle heure est le petit-déjeuner ?",
+        "audio": "es-hotel-03.mp3",
+        "hint": "¿A qué hora es el desayuno?",
+        "vocab": [
+          "desayuno"
+        ]
+      },
+      {
+        "id": "es-hotel-04",
+        "en": "¿Hay wifi?",
+        "fr": "Y a-t-il du Wi-Fi ?",
+        "audio": "es-hotel-04.mp3",
+        "hint": "¿Hay wifi?",
+        "vocab": [
+          "wifi"
+        ]
+      },
+      {
+        "id": "es-hotel-05",
+        "en": "¿Podría salir más tarde?",
+        "fr": "Pourrais-je partir plus tard ?",
+        "audio": "es-hotel-05.mp3",
+        "hint": "¿Podría salir más tarde?",
+        "vocab": [
+          "Podría"
+        ]
+      },
+      {
+        "id": "es-hotel-06",
+        "en": "El aire acondicionado no funciona.",
+        "fr": "La climatisation ne marche pas.",
+        "audio": "es-hotel-06.mp3",
+        "hint": "El aire acondicionado no funciona.",
+        "vocab": [
+          "acondicionado"
+        ]
+      },
+      {
+        "id": "es-hotel-07",
+        "en": "¿Podría llamarme un taxi?",
+        "fr": "Pourriez-vous m'appeler un taxi ?",
+        "audio": "es-hotel-07.mp3",
+        "hint": "¿Podría llamarme un taxi?",
+        "vocab": [
+          "llamarme"
+        ]
+      },
+      {
+        "id": "es-hotel-08",
+        "en": "¿Puedo dejar mi equipaje aquí?",
+        "fr": "Puis-je laisser mes bagages ici ?",
+        "audio": "es-hotel-08.mp3",
+        "hint": "¿Puedo dejar mi equipaje aquí?",
+        "vocab": [
+          "equipaje"
+        ]
+      },
+      {
+        "id": "es-hotel-09",
+        "en": "¿Cuál es la contraseña del wifi?",
+        "fr": "Quel est le mot de passe du Wi-Fi ?",
+        "audio": "es-hotel-09.mp3",
+        "hint": "¿Cuál es la contraseña del wifi?",
+        "vocab": [
+          "contraseña"
+        ]
+      },
+      {
+        "id": "es-hotel-10",
+        "en": "Gracias, hemos disfrutado de nuestra estancia.",
+        "fr": "Merci, nous avons apprécié notre séjour.",
+        "audio": "es-hotel-10.mp3",
+        "hint": "Gracias, hemos disfrutado de nuestra estancia.",
+        "vocab": [
+          "disfrutado"
+        ]
+      }
+    ],
+    "A1": [
+      {
+        "id": "es-hotel-01",
+        "en": "Tengo una reserva.",
+        "fr": "J'ai une réservation.",
+        "audio": "es-hotel-01.mp3",
+        "hint": "Tengo una reserva. …",
+        "vocab": [
+          "reserva"
+        ]
+      },
+      {
+        "id": "es-hotel-02",
+        "en": "Está a nombre de Martin.",
+        "fr": "C'est au nom de Martin.",
+        "audio": "es-hotel-02.mp3",
+        "hint": "Está a nombre …",
+        "vocab": [
+          "nombre"
+        ]
+      },
+      {
+        "id": "es-hotel-03",
+        "en": "¿A qué hora es el desayuno?",
+        "fr": "À quelle heure est le petit-déjeuner ?",
+        "audio": "es-hotel-03.mp3",
+        "hint": "¿A qué hora …",
+        "vocab": [
+          "desayuno"
+        ]
+      },
+      {
+        "id": "es-hotel-04",
+        "en": "¿Hay wifi?",
+        "fr": "Y a-t-il du Wi-Fi ?",
+        "audio": "es-hotel-04.mp3",
+        "hint": "¿Hay wifi? …",
+        "vocab": [
+          "wifi"
+        ]
+      },
+      {
+        "id": "es-hotel-05",
+        "en": "¿Podría salir más tarde?",
+        "fr": "Pourrais-je partir plus tard ?",
+        "audio": "es-hotel-05.mp3",
+        "hint": "¿Podría salir más …",
+        "vocab": [
+          "Podría"
+        ]
+      },
+      {
+        "id": "es-hotel-06",
+        "en": "El aire acondicionado no funciona.",
+        "fr": "La climatisation ne marche pas.",
+        "audio": "es-hotel-06.mp3",
+        "hint": "El aire acondicionado …",
+        "vocab": [
+          "acondicionado"
+        ]
+      },
+      {
+        "id": "es-hotel-07",
+        "en": "¿Podría llamarme un taxi?",
+        "fr": "Pourriez-vous m'appeler un taxi ?",
+        "audio": "es-hotel-07.mp3",
+        "hint": "¿Podría llamarme un …",
+        "vocab": [
+          "llamarme"
+        ]
+      },
+      {
+        "id": "es-hotel-08",
+        "en": "¿Puedo dejar mi equipaje aquí?",
+        "fr": "Puis-je laisser mes bagages ici ?",
+        "audio": "es-hotel-08.mp3",
+        "hint": "¿Puedo dejar mi …",
+        "vocab": [
+          "equipaje"
+        ]
+      },
+      {
+        "id": "es-hotel-09",
+        "en": "¿Cuál es la contraseña del wifi?",
+        "fr": "Quel est le mot de passe du Wi-Fi ?",
+        "audio": "es-hotel-09.mp3",
+        "hint": "¿Cuál es la …",
+        "vocab": [
+          "contraseña"
+        ]
+      },
+      {
+        "id": "es-hotel-10",
+        "en": "Gracias, hemos disfrutado de nuestra estancia.",
+        "fr": "Merci, nous avons apprécié notre séjour.",
+        "audio": "es-hotel-10.mp3",
+        "hint": "Gracias, hemos disfrutado …",
+        "vocab": [
+          "disfrutado"
+        ]
+      }
+    ],
+    "A2": [
+      {
+        "id": "es-hotel-01",
+        "en": "Tengo una reserva.",
+        "fr": "J'ai une réservation.",
+        "audio": "es-hotel-01.mp3",
+        "hint": "",
+        "vocab": [
+          "reserva"
+        ]
+      },
+      {
+        "id": "es-hotel-02",
+        "en": "Está a nombre de Martin.",
+        "fr": "C'est au nom de Martin.",
+        "audio": "es-hotel-02.mp3",
+        "hint": "",
+        "vocab": [
+          "nombre"
+        ]
+      },
+      {
+        "id": "es-hotel-03",
+        "en": "¿A qué hora es el desayuno?",
+        "fr": "À quelle heure est le petit-déjeuner ?",
+        "audio": "es-hotel-03.mp3",
+        "hint": "",
+        "vocab": [
+          "desayuno"
+        ]
+      },
+      {
+        "id": "es-hotel-04",
+        "en": "¿Hay wifi?",
+        "fr": "Y a-t-il du Wi-Fi ?",
+        "audio": "es-hotel-04.mp3",
+        "hint": "",
+        "vocab": [
+          "wifi"
+        ]
+      },
+      {
+        "id": "es-hotel-05",
+        "en": "¿Podría salir más tarde?",
+        "fr": "Pourrais-je partir plus tard ?",
+        "audio": "es-hotel-05.mp3",
+        "hint": "",
+        "vocab": [
+          "Podría"
+        ]
+      },
+      {
+        "id": "es-hotel-06",
+        "en": "El aire acondicionado no funciona.",
+        "fr": "La climatisation ne marche pas.",
+        "audio": "es-hotel-06.mp3",
+        "hint": "",
+        "vocab": [
+          "acondicionado"
+        ]
+      },
+      {
+        "id": "es-hotel-07",
+        "en": "¿Podría llamarme un taxi?",
+        "fr": "Pourriez-vous m'appeler un taxi ?",
+        "audio": "es-hotel-07.mp3",
+        "hint": "",
+        "vocab": [
+          "llamarme"
+        ]
+      },
+      {
+        "id": "es-hotel-08",
+        "en": "¿Puedo dejar mi equipaje aquí?",
+        "fr": "Puis-je laisser mes bagages ici ?",
+        "audio": "es-hotel-08.mp3",
+        "hint": "",
+        "vocab": [
+          "equipaje"
+        ]
+      },
+      {
+        "id": "es-hotel-09",
+        "en": "¿Cuál es la contraseña del wifi?",
+        "fr": "Quel est le mot de passe du Wi-Fi ?",
+        "audio": "es-hotel-09.mp3",
+        "hint": "",
+        "vocab": [
+          "contraseña"
+        ]
+      },
+      {
+        "id": "es-hotel-10",
+        "en": "Gracias, hemos disfrutado de nuestra estancia.",
+        "fr": "Merci, nous avons apprécié notre séjour.",
+        "audio": "es-hotel-10.mp3",
+        "hint": "",
+        "vocab": [
+          "disfrutado"
+        ]
+      }
+    ]
+  }
+}

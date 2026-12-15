@@ -5,13 +5,13 @@
   import { exportProgress, importProgress } from '../lib/export'
   import { saveBackup } from '../lib/backup'
   import { getAiConfig, setAiConfig } from '../lib/ai'
-  import { LEVELS, type Level } from '../content/types'
+  import { LANG_INFO, LEVELS, type Lang, type Level } from '../content/types'
 
-  let { onDone }: { onDone: () => void } = $props()
+  let { lang, onDone }: { lang: Lang; onDone: () => void } = $props()
   let level = $state<Level>('A0'), rate = $state(0.9), msg = $state('')
   let aiUrl = $state(''), aiToken = $state('')
 
-  onMount(async () => { level = await getLevel(); rate = await getVoiceRate(); const c = await getAiConfig(); aiUrl = c.url; aiToken = c.token })
+  onMount(async () => { level = await getLevel(lang); rate = await getVoiceRate(); const c = await getAiConfig(); aiUrl = c.url; aiToken = c.token })
   async function saveAi() { await setAiConfig({ url: aiUrl, token: aiToken }); msg = 'Réglages IA enregistrés (jamais inclus dans la sauvegarde).' }
 
   async function doExport() {
@@ -22,12 +22,12 @@
     const file = (e.target as HTMLInputElement).files?.[0]
     if (!file) return
     if (!confirm('Importer remplace toute ta progression actuelle. Continuer ?')) { (e.target as HTMLInputElement).value = ''; return }
-    try { await importProgress(await file.text()); level = await getLevel(); rate = await getVoiceRate(); msg = 'Progression importée.' } catch (err) { msg = (err as Error).message }
+    try { await importProgress(await file.text()); level = await getLevel(lang); rate = await getVoiceRate(); msg = 'Progression importée.' } catch (err) { msg = (err as Error).message }
   }
 </script>
 
-<Panel title="Niveau">
-  <div class="seg">{#each LEVELS as l}<button class="btn" class:on={level === l} onclick={() => { level = l; void setLevel(l) }}>{l}</button>{/each}</div>
+<Panel title="Niveau · {LANG_INFO[lang].name}">
+  <div class="seg">{#each LEVELS as l}<button class="btn" class:on={level === l} onclick={() => { level = l; void setLevel(l, lang) }}>{l}</button>{/each}</div>
   <p class="muted">A0 : la phrase est donnée · A1 : indices · A2 : libre.</p>
 </Panel>
 <Panel title="Vitesse de la voix : {rate.toFixed(1)}×">

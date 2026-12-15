@@ -1,4 +1,4 @@
-import type { Scenario } from '../content/types'
+import type { Lang, Scenario } from '../content/types'
 import { db } from './db'
 import { shuffle, type Rng } from './rand'
 import type { StepState } from './session'
@@ -6,6 +6,7 @@ import type { StepState } from './session'
 export const STAMP_THRESHOLD = 0.8
 export const BOSS_ID = 'boss'
 export const BOSS_STEPS = 10
+export const bossId = (lang: Lang = 'en') => (lang === 'en' ? BOSS_ID : `${BOSS_ID}-${lang}`)
 
 export async function getStamps(): Promise<string[]> {
   const v = (await db.meta.get('stamps'))?.value
