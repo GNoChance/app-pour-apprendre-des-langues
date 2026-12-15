@@ -1,16 +1,22 @@
 import type { Scenario } from './types'
-import { validateScenario } from './validate'
+import { assertUniqueIds, validateScenario } from './validate'
 
 const files = import.meta.glob('./*.json', { eager: true, import: 'default' })
 
+let cache: Scenario[] | undefined
+
 export function listScenarios(): Scenario[] {
-  return Object.entries(files).map(([path, data]) => {
+  if (cache) return cache
+  const all = Object.entries(files).map(([path, data]) => {
     try {
       return validateScenario(data)
     } catch (e) {
       throw new Error(`${path} : ${(e as Error).message}`)
     }
   })
+  assertUniqueIds(all)
+  cache = all.sort((a, b) => a.order - b.order)
+  return cache
 }
 
 export function findPhrase(id: string) {

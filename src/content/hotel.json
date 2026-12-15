@@ -1,0 +1,315 @@
+{
+  "id": "hotel",
+  "title": "À l'hôtel",
+  "lang": "en",
+  "icon": "🏨",
+  "order": 3,
+  "variants": {
+    "A0": [
+      {
+        "id": "hotel-01",
+        "en": "I have a reservation.",
+        "fr": "J'ai une réservation.",
+        "audio": "hotel-01.mp3",
+        "hint": "I have a reservation.",
+        "vocab": [
+          "reservation"
+        ]
+      },
+      {
+        "id": "hotel-02",
+        "en": "It's under the name Martin.",
+        "fr": "C'est au nom de Martin.",
+        "audio": "hotel-02.mp3",
+        "hint": "It's under the name Martin.",
+        "vocab": [
+          "under the name"
+        ]
+      },
+      {
+        "id": "hotel-03",
+        "en": "What time is breakfast?",
+        "fr": "À quelle heure est le petit-déjeuner ?",
+        "audio": "hotel-03.mp3",
+        "hint": "What time is breakfast?",
+        "vocab": [
+          "breakfast"
+        ]
+      },
+      {
+        "id": "hotel-04",
+        "en": "Is there Wi-Fi?",
+        "fr": "Y a-t-il du Wi-Fi ?",
+        "audio": "hotel-04.mp3",
+        "hint": "Is there Wi-Fi?",
+        "vocab": [
+          "Wi-Fi"
+        ]
+      },
+      {
+        "id": "hotel-05",
+        "en": "Could I have a late check-out?",
+        "fr": "Pourrais-je partir plus tard ?",
+        "audio": "hotel-05.mp3",
+        "hint": "Could I have a late check-out?",
+        "vocab": [
+          "check-out"
+        ]
+      },
+      {
+        "id": "hotel-06",
+        "en": "The air conditioning doesn't work.",
+        "fr": "La climatisation ne marche pas.",
+        "audio": "hotel-06.mp3",
+        "hint": "The air conditioning doesn't work.",
+        "vocab": [
+          "air conditioning"
+        ]
+      },
+      {
+        "id": "hotel-07",
+        "en": "Could you call me a taxi?",
+        "fr": "Pourriez-vous m'appeler un taxi ?",
+        "audio": "hotel-07.mp3",
+        "hint": "Could you call me a taxi?",
+        "vocab": [
+          "taxi"
+        ]
+      },
+      {
+        "id": "hotel-08",
+        "en": "Can I leave my luggage here?",
+        "fr": "Puis-je laisser mes bagages ici ?",
+        "audio": "hotel-08.mp3",
+        "hint": "Can I leave my luggage here?",
+        "vocab": [
+          "luggage"
+        ]
+      },
+      {
+        "id": "hotel-09",
+        "en": "What's the Wi-Fi password?",
+        "fr": "Quel est le mot de passe du Wi-Fi ?",
+        "audio": "hotel-09.mp3",
+        "hint": "What's the Wi-Fi password?",
+        "vocab": [
+          "password"
+        ]
+      },
+      {
+        "id": "hotel-10",
+        "en": "Thank you, we enjoyed our stay.",
+        "fr": "Merci, nous avons apprécié notre séjour.",
+        "audio": "hotel-10.mp3",
+        "hint": "Thank you, we enjoyed our stay.",
+        "vocab": [
+          "stay"
+        ]
+      }
+    ],
+    "A1": [
+      {
+        "id": "hotel-01",
+        "en": "I have a reservation.",
+        "fr": "J'ai une réservation.",
+        "audio": "hotel-01.mp3",
+        "hint": "I have a …",
+        "vocab": [
+          "reservation"
+        ]
+      },
+      {
+        "id": "hotel-02",
+        "en": "It's under the name Martin.",
+        "fr": "C'est au nom de Martin.",
+        "audio": "hotel-02.mp3",
+        "hint": "It's under the …",
+        "vocab": [
+          "under the name"
+        ]
+      },
+      {
+        "id": "hotel-03",
+        "en": "What time is breakfast?",
+        "fr": "À quelle heure est le petit-déjeuner ?",
+        "audio": "hotel-03.mp3",
+        "hint": "What time is …",
+        "vocab": [
+          "breakfast"
+        ]
+      },
+      {
+        "id": "hotel-04",
+        "en": "Is there Wi-Fi?",
+        "fr": "Y a-t-il du Wi-Fi ?",
+        "audio": "hotel-04.mp3",
+        "hint": "Is there Wi-Fi? …",
+        "vocab": [
+          "Wi-Fi"
+        ]
+      },
+      {
+        "id": "hotel-05",
+        "en": "Could I have a late check-out?",
+        "fr": "Pourrais-je partir plus tard ?",
+        "audio": "hotel-05.mp3",
+        "hint": "Could I have …",
+        "vocab": [
+          "check-out"
+        ]
+      },
+      {
+        "id": "hotel-06",
+        "en": "The air conditioning doesn't work.",
+        "fr": "La climatisation ne marche pas.",
+        "audio": "hotel-06.mp3",
+        "hint": "The air conditioning …",
+        "vocab": [
+          "air conditioning"
+        ]
+      },
+      {
+        "id": "hotel-07",
+        "en": "Could you call me a taxi?",
+        "fr": "Pourriez-vous m'appeler un taxi ?",
+        "audio": "hotel-07.mp3",
+        "hint": "Could you call …",
+        "vocab": [
+          "taxi"
+        ]
+      },
+      {
+        "id": "hotel-08",
+        "en": "Can I leave my luggage here?",
+        "fr": "Puis-je laisser mes bagages ici ?",
+        "audio": "hotel-08.mp3",
+        "hint": "Can I leave …",
+        "vocab": [
+          "luggage"
+        ]
+      },
+      {
+        "id": "hotel-09",
+        "en": "What's the Wi-Fi password?",
+        "fr": "Quel est le mot de passe du Wi-Fi ?",
+        "audio": "hotel-09.mp3",
+        "hint": "What's the Wi-Fi …",
+        "vocab": [
+          "password"
+        ]
+      },
+      {
+        "id": "hotel-10",
+        "en": "Thank you, we enjoyed our stay.",
+        "fr": "Merci, nous avons apprécié notre séjour.",
+        "audio": "hotel-10.mp3",
+        "hint": "Thank you, we …",
+        "vocab": [
+          "stay"
+        ]
+      }
+    ],
+    "A2": [
+      {
+        "id": "hotel-01",
+        "en": "I have a reservation.",
+        "fr": "J'ai une réservation.",
+        "audio": "hotel-01.mp3",
+        "hint": "",
+        "vocab": [
+          "reservation"
+        ]
+      },
+      {
+        "id": "hotel-02",
+        "en": "It's under the name Martin.",
+        "fr": "C'est au nom de Martin.",
+        "audio": "hotel-02.mp3",
+        "hint": "",
+        "vocab": [
+          "under the name"
+        ]
+      },
+      {
+        "id": "hotel-03",
+        "en": "What time is breakfast?",
+        "fr": "À quelle heure est le petit-déjeuner ?",
+        "audio": "hotel-03.mp3",
+        "hint": "",
+        "vocab": [
+          "breakfast"
+        ]
+      },
+      {
+        "id": "hotel-04",
+        "en": "Is there Wi-Fi?",
+        "fr": "Y a-t-il du Wi-Fi ?",
+        "audio": "hotel-04.mp3",
+        "hint": "",
+        "vocab": [
+          "Wi-Fi"
+        ]
+      },
+      {
+        "id": "hotel-05",
+        "en": "Could I have a late check-out?",
+        "fr": "Pourrais-je partir plus tard ?",
+        "audio": "hotel-05.mp3",
+        "hint": "",
+        "vocab": [
+          "check-out"
+        ]
+      },
+      {
+        "id": "hotel-06",
+        "en": "The air conditioning doesn't work.",
+        "fr": "La climatisation ne marche pas.",
+        "audio": "hotel-06.mp3",
+        "hint": "",
+        "vocab": [
+          "air conditioning"
+        ]
+      },
+      {
+        "id": "hotel-07",
+        "en": "Could you call me a taxi?",
+        "fr": "Pourriez-vous m'appeler un taxi ?",
+        "audio": "hotel-07.mp3",
+        "hint": "",
+        "vocab": [
+          "taxi"
+        ]
+      },
+      {
+        "id": "hotel-08",
+        "en": "Can I leave my luggage here?",
+        "fr": "Puis-je laisser mes bagages ici ?",
+        "audio": "hotel-08.mp3",
+        "hint": "",
+        "vocab": [
+          "luggage"
+        ]
+      },
+      {
+        "id": "hotel-09",
+        "en": "What's the Wi-Fi password?",
+        "fr": "Quel est le mot de passe du Wi-Fi ?",
+        "audio": "hotel-09.mp3",
+        "hint": "",
+        "vocab": [
+          "password"
+        ]
+      },
+      {
+        "id": "hotel-10",
+        "en": "Thank you, we enjoyed our stay.",
+        "fr": "Merci, nous avons apprécié notre séjour.",
+        "audio": "hotel-10.mp3",
+        "hint": "",
+        "vocab": [
+          "stay"
+        ]
+      }
+    ]
+  }
+}
