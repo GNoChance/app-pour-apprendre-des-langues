@@ -1,4 +1,4 @@
-{"id":"it-directions","title":"Demander son chemin","lang":"it","icon":"🧭","order":11,"cefr":"A2","phrases":[
+{"id":"it-directions","title":"Demander son chemin","lang":"it","icon":"🧭","order":11,"cefr":"A2","first":"me","phrases":[
 {"id":"it-directions-01","en":"Scusi, sa dov'è la stazione centrale?","fr":"Excusez-moi, savez-vous où est la gare centrale ?","audio":"it-directions-01.mp3","hint":"Scusi, sa dov'è …","vocab":["dov'è","stazione"]},
 {"id":"it-directions-02","en":"Certo! Vada dritto e poi giri a destra.","fr":"Bien sûr ! Allez tout droit puis tournez à droite.","audio":"it-directions-02.mp3","hint":"Certo! Vada dritto …","vocab":["dritto","a destra"]},
 {"id":"it-directions-03","en":"È lontano da qui? Sono a piedi.","fr":"C'est loin d'ici ? Je suis à pied.","audio":"it-directions-03.mp3","hint":"È lontano da …","vocab":["lontano","a piedi"]},

@@ -1,12 +1,14 @@
-{"id":"ru-transport","title":"Dans les transports","lang":"ru","icon":"🚆","order":4,"cefr":"A1","phrases":[
+{"id":"ru-transport","title":"Dans les transports","lang":"ru","icon":"🚆","order":4,"cefr":"A1","first":"other","phrases":[
+{"id":"ru-transport-11","en":"Здравствуйте! Чем могу помочь?","fr":"Bonjour, je peux vous aider ?","audio":"ru-transport-11.mp3","hint":"Здравствуйте! …","vocab":["Здравствуйте","помочь"],"rom":"Zdravstvuyte! Chem mogu pomoch'?"},
 {"id":"ru-transport-01","en":"Где здесь вокзал?","fr":"Où est la gare ?","audio":"ru-transport-01.mp3","hint":"Где …","vocab":["вокзал"],"rom":"Gde zdes' vokzal?"},
+{"id":"ru-transport-12","en":"Вон там, слева.","fr":"C'est là-bas, à gauche.","audio":"ru-transport-12.mp3","hint":"Вон там, …","vocab":["там","слева"],"rom":"Von tam, sleva."},
 {"id":"ru-transport-02","en":"Один билет до центра, пожалуйста.","fr":"Un billet pour le centre-ville, s'il vous plaît.","audio":"ru-transport-02.mp3","hint":"Один билет …","vocab":["билет","центра"],"rom":"Odin bilet do tsentra, pozhaluysta."},
+{"id":"ru-transport-13","en":"Вот ваш билет.","fr":"Voici votre billet.","audio":"ru-transport-13.mp3","hint":"Вот ваш …","vocab":["билет"],"rom":"Vot vash bilet."},
 {"id":"ru-transport-03","en":"Сколько это стоит?","fr":"Combien ça coûte ?","audio":"ru-transport-03.mp3","hint":"Сколько …","vocab":["стоит"],"rom":"Skol'ko eto stoit?"},
+{"id":"ru-transport-14","en":"Пятьсот рублей, пожалуйста.","fr":"Cinq cents roubles, s'il vous plaît.","audio":"ru-transport-14.mp3","hint":"Пятьсот …","vocab":["Пятьсот","рублей"],"rom":"Pyat'sot rubley, pozhaluysta."},
 {"id":"ru-transport-04","en":"С какого пути отправляется поезд?","fr":"De quel quai part le train ?","audio":"ru-transport-04.mp3","hint":"С какого пути …","vocab":["пути","отправляется"],"rom":"S kakogo puti otpravlyaetsya poezd?"},
+{"id":"ru-transport-15","en":"Со второго пути.","fr":"Du quai numéro deux.","audio":"ru-transport-15.mp3","hint":"Со второго …","vocab":["второго","пути"],"rom":"So vtorogo puti."},
 {"id":"ru-transport-05","en":"Этот автобус идёт в аэропорт?","fr":"Ce bus va à l'aéroport ?","audio":"ru-transport-05.mp3","hint":"Этот автобус …","vocab":["автобус","аэропорт"],"rom":"Etot avtobus idyot v aeroport?"},
-{"id":"ru-transport-06","en":"Это место свободно?","fr":"Cette place est-elle libre ?","audio":"ru-transport-06.mp3","hint":"Это …","vocab":["место","свободно"],"rom":"Eto mesto svobodno?"},
-{"id":"ru-transport-07","en":"Где мне выходить?","fr":"Où dois-je descendre ?","audio":"ru-transport-07.mp3","hint":"Где …","vocab":["выходить"],"rom":"Gde mne vykhodit'?"},
-{"id":"ru-transport-08","en":"Скажите, когда мы приедем, пожалуйста.","fr":"Dites-moi quand nous arrivons, s'il vous plaît.","audio":"ru-transport-08.mp3","hint":"Скажите, когда …","vocab":["Скажите","приедем"],"rom":"Skazhite, kogda my priedem, pozhaluysta."},
-{"id":"ru-transport-09","en":"По этому адресу, пожалуйста.","fr":"À cette adresse, s'il vous plaît.","audio":"ru-transport-09.mp3","hint":"По этому …","vocab":["адресу"],"rom":"Po etomu adresu, pozhaluysta."},
-{"id":"ru-transport-10","en":"Сколько времени ехать?","fr":"Combien de temps dure le trajet ?","audio":"ru-transport-10.mp3","hint":"Сколько …","vocab":["времени","ехать"],"rom":"Skol'ko vremeni ekhat'?"}
+{"id":"ru-transport-16","en":"Нет, садитесь на десятый автобус.","fr":"Non, prenez le bus numéro dix.","audio":"ru-transport-16.mp3","hint":"Нет, садитесь …","vocab":["садитесь","десятый"],"rom":"Net, sadites' na desyatyy avtobus."},
+{"id":"ru-transport-07","en":"Где мне выходить?","fr":"Où dois-je descendre ?","audio":"ru-transport-07.mp3","hint":"Где …","vocab":["выходить"],"rom":"Gde mne vykhodit'?"}
 ]}

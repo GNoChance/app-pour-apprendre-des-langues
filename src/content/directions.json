@@ -1,4 +1,4 @@
-{"id":"directions","title":"Demander son chemin","lang":"en","icon":"🧭","order":11,"cefr":"A2","phrases":[
+{"id":"directions","title":"Demander son chemin","lang":"en","icon":"🧭","order":11,"cefr":"A2","first":"me","phrases":[
 {"id":"directions-01","en":"Excuse me, where is the train station?","fr":"Excusez-moi, où est la gare ?","audio":"directions-01.mp3","hint":"Excuse me, where …","vocab":["where","station"]},
 {"id":"directions-02","en":"It's not far. Go straight down this street.","fr":"Ce n'est pas loin. Allez tout droit dans cette rue.","audio":"directions-02.mp3","hint":"It's not far. Go …","vocab":["far","straight"]},
 {"id":"directions-03","en":"How long does it take? I have a heavy bag.","fr":"Il faut combien de temps ? J'ai un sac lourd.","audio":"directions-03.mp3","hint":"How long does it …","vocab":["heavy","bag"]},

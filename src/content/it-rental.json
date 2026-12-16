@@ -1,4 +1,4 @@
-{"id":"it-rental","title":"Louer un logement","lang":"it","icon":"🏠","order":21,"cefr":"B1","phrases":[
+{"id":"it-rental","title":"Louer un logement","lang":"it","icon":"🏠","order":21,"cefr":"B1","first":"me","phrases":[
 {"id":"it-rental-01","en":"Buongiorno, ho visto l'annuncio per l'appartamento in via Garibaldi. È ancora disponibile?","fr":"Bonjour, j'ai vu l'annonce pour l'appartement via Garibaldi. Est-il encore disponible ?","audio":"it-rental-01.mp3","hint":"Buongiorno, ho visto l'annuncio …","vocab":["annuncio","disponibile"]},
 {"id":"it-rental-02","en":"Sì, è libero da subito. Ha già visto le foto?","fr":"Oui, il est libre tout de suite. Avez-vous déjà vu les photos ?","audio":"it-rental-02.mp3","hint":"Sì, è libero …","vocab":["libero","foto"]},
 {"id":"it-rental-03","en":"Sì, ma vorrei visitarlo perché le foto non mostrano il balcone.","fr":"Oui, mais j'aimerais le visiter parce que les photos ne montrent pas le balcon.","audio":"it-rental-03.mp3","hint":"Sì, ma vorrei visitarlo …","vocab":["visitarlo","balcone"]},

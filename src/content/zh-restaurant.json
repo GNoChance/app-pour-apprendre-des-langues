@@ -5,7 +5,20 @@
  "icon": "🍽️",
  "order": 2,
  "cefr": "A1",
+ "first": "other",
  "phrases": [
+  {
+   "id": "zh-restaurant-11",
+   "en": "晚上好！有什么可以帮您？",
+   "fr": "Bonsoir ! Je peux vous aider ?",
+   "audio": "zh-restaurant-11.mp3",
+   "hint": "晚上好…",
+   "vocab": [
+    "晚上好",
+    "帮"
+   ],
+   "rom": "Wǎnshang hǎo! Yǒu shénme kěyǐ bāng nín?"
+  },
   {
    "id": "zh-restaurant-01",
    "en": "请给我们一张两人桌。",
@@ -16,6 +29,17 @@
     "两人桌"
    ],
    "rom": "Qǐng gěi wǒmen yì zhāng liǎng rén zhuō."
+  },
+  {
+   "id": "zh-restaurant-12",
+   "en": "好的，请跟我来。",
+   "fr": "Bien sûr, suivez-moi.",
+   "audio": "zh-restaurant-12.mp3",
+   "hint": "好的，请…",
+   "vocab": [
+    "跟我来"
+   ],
+   "rom": "Hǎo de, qǐng gēn wǒ lái."
   },
   {
    "id": "zh-restaurant-02",
@@ -29,6 +53,17 @@
    "rom": "Kěyǐ kàn yíxià càidān ma?"
   },
   {
+   "id": "zh-restaurant-13",
+   "en": "给您菜单。",
+   "fr": "Voici la carte.",
+   "audio": "zh-restaurant-13.mp3",
+   "hint": "给您…",
+   "vocab": [
+    "菜单"
+   ],
+   "rom": "Gěi nín càidān."
+  },
+  {
    "id": "zh-restaurant-03",
    "en": "您有什么推荐的吗？",
    "fr": "Qu'est-ce que vous me recommandez ?",
@@ -40,15 +75,16 @@
    "rom": "Nín yǒu shénme tuījiàn de ma?"
   },
   {
-   "id": "zh-restaurant-04",
-   "en": "我想要鸡肉。",
-   "fr": "Je voudrais le poulet.",
-   "audio": "zh-restaurant-04.mp3",
-   "hint": "我想…",
+   "id": "zh-restaurant-14",
+   "en": "鸡肉很好吃。",
+   "fr": "Le poulet est très bon.",
+   "audio": "zh-restaurant-14.mp3",
+   "hint": "鸡肉…",
    "vocab": [
-    "鸡肉"
+    "鸡肉",
+    "好吃"
    ],
-   "rom": "Wǒ xiǎng yào jīròu."
+   "rom": "Jīròu hěn hǎochī."
   },
   {
    "id": "zh-restaurant-05",
@@ -62,26 +98,16 @@
    "rom": "Zhège lǐmiàn yǒu jiānguǒ ma?"
   },
   {
-   "id": "zh-restaurant-06",
-   "en": "请给我一杯水。",
-   "fr": "Un verre d'eau, s'il vous plaît.",
-   "audio": "zh-restaurant-06.mp3",
-   "hint": "请给…",
+   "id": "zh-restaurant-15",
+   "en": "没有，里面没有坚果。",
+   "fr": "Non, il n'y a pas de noix.",
+   "audio": "zh-restaurant-15.mp3",
+   "hint": "没有，里面…",
    "vocab": [
-    "水"
+    "没有",
+    "坚果"
    ],
-   "rom": "Qǐng gěi wǒ yì bēi shuǐ."
-  },
-  {
-   "id": "zh-restaurant-07",
-   "en": "这个真好吃！",
-   "fr": "C'est délicieux !",
-   "audio": "zh-restaurant-07.mp3",
-   "hint": "这个…",
-   "vocab": [
-    "好吃"
-   ],
-   "rom": "Zhège zhēn hǎochī!"
+   "rom": "Méiyǒu, lǐmiàn méiyǒu jiānguǒ."
   },
   {
    "id": "zh-restaurant-08",
@@ -95,6 +121,17 @@
    "rom": "Fúwùyuán, mǎidān."
   },
   {
+   "id": "zh-restaurant-16",
+   "en": "这是您的账单。",
+   "fr": "Voici votre addition.",
+   "audio": "zh-restaurant-16.mp3",
+   "hint": "这是您的…",
+   "vocab": [
+    "账单"
+   ],
+   "rom": "Zhè shì nín de zhàngdān."
+  },
+  {
    "id": "zh-restaurant-09",
    "en": "可以刷卡吗？",
    "fr": "Puis-je payer par carte ?",
@@ -104,17 +141,6 @@
     "刷卡"
    ],
    "rom": "Kěyǐ shuā kǎ ma?"
-  },
-  {
-   "id": "zh-restaurant-10",
-   "en": "不用找钱了。",
-   "fr": "Gardez la monnaie.",
-   "audio": "zh-restaurant-10.mp3",
-   "hint": "不用…",
-   "vocab": [
-    "找钱"
-   ],
-   "rom": "Búyòng zhǎo qián le."
   }
  ]
 }

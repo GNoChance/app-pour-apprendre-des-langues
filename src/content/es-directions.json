@@ -1,4 +1,4 @@
-{"id":"es-directions","title":"Demander son chemin","lang":"es","icon":"🧭","order":11,"cefr":"A2","phrases":[
+{"id":"es-directions","title":"Demander son chemin","lang":"es","icon":"🧭","order":11,"cefr":"A2","first":"me","phrases":[
 {"id":"es-directions-01","en":"Perdone, ¿sabe dónde está la estación?","fr":"Excusez-moi, vous savez où est la gare ?","audio":"es-directions-01.mp3","hint":"Perdone, ¿sabe dónde …","vocab":["estación"]},
 {"id":"es-directions-02","en":"Sí, siga recto y gire a la derecha.","fr":"Oui, continuez tout droit et tournez à droite.","audio":"es-directions-02.mp3","hint":"Sí, siga recto …","vocab":["recto","derecha"]},
 {"id":"es-directions-03","en":"¿Está lejos de aquí andando?","fr":"C'est loin d'ici à pied ?","audio":"es-directions-03.mp3","hint":"¿Está lejos …","vocab":["lejos","andando"]},

@@ -48,9 +48,11 @@
     now?.scrollIntoView({ block: 'nearest' })
     if (step?.role === 'other') void listen()
   }
-  function enter() { unlockAudio(); started = true; void arrive() }
+  /** Un double toucher ne doit pas tomber sur les boutons de l'étape suivante. */
+  let shownAt = 0
+  const tooSoon = () => Date.now() - shownAt < 350
+  function enter() { unlockAudio(); shownAt = Date.now(); started = true; void arrive() }
 
-  function repeat() { step.used.repeated = true; void listen() }
   function hint() { step.used.hint = true; hintShown = true }
   function unknown() { step.used.unknown = true; revealed = true; void listen() }
 
@@ -67,24 +69,25 @@
   async function advance() {
     hintShown = false; revealed = false; picked = null; heard = ''; micMsg = ''
     if (i + 1 >= steps.length) await finish()
-    else { i++; await arrive() }
+    else { shownAt = Date.now(); i++; await arrive() }
   }
 
   /** Ma réplique est dite (ou « je ne sais pas ») : on note et on avance. */
   const done = guard(async (easy: boolean) => {
-    if (!step || step.role !== 'me') return
+    if (!step || step.role !== 'me' || tooSoon()) return
     await score(step, easy)
     await advance()
   })
 
   /** Réplique du personnage : un seul choix, noté tout de suite ; « Suite » fait avancer. */
   const choose = guard(async (k: number) => {
-    if (!step || step.role !== 'other' || picked !== null) return
+    if (!step || step.role !== 'other' || picked !== null || tooSoon()) return
     picked = k
+    shownAt = Date.now()
     step.used.unknown = k !== step.answerIndex
     await score(step, false)
   })
-  const next = guard(async () => { if (picked !== null) await advance() })
+  const next = guard(async () => { if (picked !== null && !tooSoon()) await advance() })
 
   async function speak() {
     if (listening) return
@@ -140,7 +143,7 @@
 
   {#each steps.slice(0, i) as past (past.phrase.id)}
     <Bubble role={past.role} {avatar}>
-      <button class="said" onclick={() => replay(past)} aria-label="Réécouter">
+      <button class="said" onclick={() => replay(past)} title="Réécouter">
         <span class="en" dir={LANG_INFO[run.lang].rtl ? 'rtl' : 'auto'}>{past.phrase.en}</span>
         <span class="muted">{past.phrase.fr}</span>
       </button>
@@ -180,7 +183,7 @@
         {#if micOk}<button class="mic" onclick={speak} disabled={listening} aria-label={listening ? "J'écoute" : 'Parler'}>{listening ? '…' : '🎙'}</button>{/if}
         <button class="btn btn-primary" onclick={() => done(false)}>{revealed ? 'Suite ›' : "✓ Je l'ai dit"}</button>
         <div class="help">
-          <button class="btn" onclick={repeat}>🔊 Écouter</button>
+          <button class="btn" onclick={listen}>🔊 Écouter</button>
           <button class="btn" onclick={hint} disabled={!hintAvailable(step)}>◢ Indice</button>
           <button class="btn" onclick={unknown}>? Je ne sais pas</button>
         </div>

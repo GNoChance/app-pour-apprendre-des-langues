@@ -1,12 +1,14 @@
-{"id":"ar-restaurant","title":"Au restaurant","lang":"ar","icon":"🍽️","order":2,"cefr":"A1","phrases":[
+{"id":"ar-restaurant","title":"Au restaurant","lang":"ar","icon":"🍽️","order":2,"cefr":"A1","first":"other","phrases":[
+{"id":"ar-restaurant-11","en":"مساء الخير، هل يمكنني مساعدتك؟","fr":"Bonsoir, je peux vous aider ?","audio":"ar-restaurant-11.mp3","hint":"مساء الخير …","vocab":["مساء الخير","مساعدتك"],"rom":"masa' al-khayr, hal yumkinuni musa'adatuk?"},
 {"id":"ar-restaurant-01","en":"طاولة لشخصين من فضلك.","fr":"Une table pour deux, s'il vous plaît.","audio":"ar-restaurant-01.mp3","hint":"طاولة لشخصين …","vocab":["طاولة","لشخصين"],"rom":"tawila li-shakhsayn min fadlik."},
+{"id":"ar-restaurant-12","en":"بالتأكيد، تفضل معي.","fr":"Bien sûr, suivez-moi.","audio":"ar-restaurant-12.mp3","hint":"بالتأكيد …","vocab":["بالتأكيد","تفضل"],"rom":"bit-ta'kid, tafaddal ma'i."},
 {"id":"ar-restaurant-02","en":"هل يمكنني رؤية القائمة؟","fr":"Puis-je voir la carte ?","audio":"ar-restaurant-02.mp3","hint":"هل يمكنني …","vocab":["القائمة"],"rom":"hal yumkinuni ru'yat al-qa'ima?"},
+{"id":"ar-restaurant-13","en":"تفضل، هذه هي القائمة.","fr":"Voici la carte.","audio":"ar-restaurant-13.mp3","hint":"تفضل …","vocab":["القائمة"],"rom":"tafaddal, hadhihi hiya al-qa'ima."},
 {"id":"ar-restaurant-03","en":"ماذا تنصحني أن آكل؟","fr":"Que me conseillez-vous de manger ?","audio":"ar-restaurant-03.mp3","hint":"ماذا تنصحني …","vocab":["تنصحني"],"rom":"madha tansahuni an akul?"},
-{"id":"ar-restaurant-04","en":"سآخذ طبق الدجاج من فضلك.","fr":"Je prendrai le plat de poulet, s'il vous plaît.","audio":"ar-restaurant-04.mp3","hint":"سآخذ طبق …","vocab":["سآخذ","الدجاج"],"rom":"sa-akhudh tabaq ad-dajaj min fadlik."},
+{"id":"ar-restaurant-14","en":"الدجاج لذيذ جدا.","fr":"Le poulet est très bon.","audio":"ar-restaurant-14.mp3","hint":"الدجاج …","vocab":["الدجاج","لذيذ"],"rom":"ad-dajaj ladhidh jiddan."},
 {"id":"ar-restaurant-05","en":"هل يحتوي على مكسرات؟","fr":"Est-ce que ça contient des noix ?","audio":"ar-restaurant-05.mp3","hint":"هل يحتوي …","vocab":["يحتوي","مكسرات"],"rom":"hal yahtawi ala mukassarat?"},
-{"id":"ar-restaurant-06","en":"ماء من فضلك.","fr":"De l'eau, s'il vous plaît.","audio":"ar-restaurant-06.mp3","hint":"ماء …","vocab":["ماء"],"rom":"ma' min fadlik."},
-{"id":"ar-restaurant-07","en":"هذا لذيذ جدا!","fr":"C'est délicieux !","audio":"ar-restaurant-07.mp3","hint":"هذا …","vocab":["لذيذ"],"rom":"hadha ladhidh jiddan!"},
+{"id":"ar-restaurant-15","en":"لا، لا يحتوي على مكسرات.","fr":"Non, il n'y a pas de noix.","audio":"ar-restaurant-15.mp3","hint":"لا، …","vocab":["يحتوي","مكسرات"],"rom":"la, la yahtawi ala mukassarat."},
 {"id":"ar-restaurant-08","en":"الحساب من فضلك.","fr":"L'addition, s'il vous plaît.","audio":"ar-restaurant-08.mp3","hint":"الحساب …","vocab":["الحساب"],"rom":"al-hisab min fadlik."},
-{"id":"ar-restaurant-09","en":"هل أستطيع الدفع بالبطاقة؟","fr":"Puis-je payer par carte ?","audio":"ar-restaurant-09.mp3","hint":"هل أستطيع …","vocab":["الدفع","بالبطاقة"],"rom":"hal astati' ad-daf' bil-bitaqa?"},
-{"id":"ar-restaurant-10","en":"تفضل، احتفظ بالباقي.","fr":"Tenez, gardez la monnaie.","audio":"ar-restaurant-10.mp3","hint":"تفضل، …","vocab":["بالباقي"],"rom":"tafaddal, ihtafiz bil-baqi."}
+{"id":"ar-restaurant-16","en":"تفضل، هذا هو الحساب.","fr":"Voici votre addition.","audio":"ar-restaurant-16.mp3","hint":"تفضل …","vocab":["الحساب"],"rom":"tafaddal, hadha huwa al-hisab."},
+{"id":"ar-restaurant-09","en":"هل أستطيع الدفع بالبطاقة؟","fr":"Puis-je payer par carte ?","audio":"ar-restaurant-09.mp3","hint":"هل أستطيع …","vocab":["الدفع","بالبطاقة"],"rom":"hal astati' ad-daf' bil-bitaqa?"}
 ]}

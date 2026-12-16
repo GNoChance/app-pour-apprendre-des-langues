@@ -74,9 +74,20 @@
   },
   {
    "id": "pl-doctor-07",
+   "en": "Zmierzę Panu temperaturę i osłucham płuca. Proszę głęboko oddychać.",
+   "fr": "Je vais prendre votre température et écouter vos poumons. Respirez profondément.",
+   "audio": "pl-doctor-07.mp3",
+   "hint": "Zmierzę Panu temperaturę…",
+   "vocab": [
+    "Zmierzę",
+    "oddychać"
+   ]
+  },
+  {
+   "id": "pl-doctor-08",
    "en": "Czy to może być coś poważnego? Zwykle prawie w ogóle nie choruję.",
    "fr": "Est-ce que ça peut être grave ? D'habitude, je ne suis presque jamais malade.",
-   "audio": "pl-doctor-07.mp3",
+   "audio": "pl-doctor-08.mp3",
    "hint": "Czy to może być coś…",
    "vocab": [
     "Zwykle",
@@ -84,10 +95,10 @@
    ]
   },
   {
-   "id": "pl-doctor-08",
+   "id": "pl-doctor-09",
    "en": "To nic poważnego, choć wyraźnie jest Pan wyczerpany. Czy ma Pan dużo stresu?",
    "fr": "Rien de grave, mais vous êtes visiblement épuisé. Êtes-vous très stressé ?",
-   "audio": "pl-doctor-08.mp3",
+   "audio": "pl-doctor-09.mp3",
    "hint": "To nic poważnego, choć wyraźnie…",
    "vocab": [
     "poważnego",
@@ -95,10 +106,10 @@
    ]
   },
   {
-   "id": "pl-doctor-09",
+   "id": "pl-doctor-10",
    "en": "Tak, pracuję po dwanaście godzin dziennie, bo brakuje nam ludzi w firmie.",
    "fr": "Oui, je travaille douze heures par jour parce qu'on manque de personnel.",
-   "audio": "pl-doctor-09.mp3",
+   "audio": "pl-doctor-10.mp3",
    "hint": "Tak, pracuję po dwanaście…",
    "vocab": [
     "pracuję",
@@ -106,36 +117,25 @@
    ]
   },
   {
-   "id": "pl-doctor-10",
-   "en": "Przepiszę coś mocniejszego, ale naprawdę musi Pan odpocząć.",
-   "fr": "Je vais prescrire quelque chose de plus fort, mais il faut vraiment vous reposer.",
-   "audio": "pl-doctor-10.mp3",
+   "id": "pl-doctor-11",
+   "en": "Przepiszę coś mocniejszego, dwa razy dziennie po jedzeniu. Ale naprawdę musi Pan odpocząć.",
+   "fr": "Je vais vous prescrire quelque chose de plus fort, deux fois par jour après les repas. Mais il faut vraiment vous reposer.",
+   "audio": "pl-doctor-11.mp3",
    "hint": "Przepiszę coś mocniejszego,…",
    "vocab": [
     "Przepiszę",
-    "mocniejszego"
-   ]
-  },
-  {
-   "id": "pl-doctor-11",
-   "en": "Jak często mam brać te tabletki i czy mają skutki uboczne?",
-   "fr": "À quelle fréquence prendre ces comprimés, et ont-ils des effets secondaires ?",
-   "audio": "pl-doctor-11.mp3",
-   "hint": "Jak często mam brać…",
-   "vocab": [
-    "tabletki",
-    "uboczne"
+    "odpocząć"
    ]
   },
   {
    "id": "pl-doctor-12",
-   "en": "Dwa razy dziennie po jedzeniu. Jeśli do piątku nie będzie lepiej, proszę zadzwonić.",
-   "fr": "Deux fois par jour après les repas. Si ça ne va pas mieux d'ici vendredi, appelez-moi.",
+   "en": "Dziękuję. Jeśli do piątku nie będzie lepiej, zadzwonię.",
+   "fr": "Merci. Si ça ne va pas mieux d'ici vendredi, j'appellerai.",
    "audio": "pl-doctor-12.mp3",
-   "hint": "Dwa razy dziennie po jedzeniu.…",
+   "hint": "Dziękuję. Jeśli do piątku…",
    "vocab": [
-    "jedzeniu",
-    "zadzwonić"
+    "piątku",
+    "zadzwonię"
    ]
   }
  ]

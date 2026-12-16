@@ -1,12 +1,14 @@
-{"id":"ro-transport","title":"Dans les transports","lang":"ro","icon":"🚆","order":4,"cefr":"A1","phrases":[
+{"id":"ro-transport","title":"Dans les transports","lang":"ro","icon":"🚆","order":4,"cefr":"A1","first":"other","phrases":[
+ {"id":"ro-transport-11","en":"Bună ziua, cu ce vă pot ajuta?","fr":"Bonjour, je peux vous aider ?","audio":"ro-transport-11.mp3","hint":"Bună ziua, …","vocab":["Bună ziua","ajuta"]},
  {"id":"ro-transport-01","en":"Unde este gara, vă rog?","fr":"Où est la gare, s'il vous plaît ?","audio":"ro-transport-01.mp3","hint":"Unde este …","vocab":["gara"]},
+ {"id":"ro-transport-12","en":"Este acolo, pe stânga.","fr":"C'est là-bas, à gauche.","audio":"ro-transport-12.mp3","hint":"Este acolo, …","vocab":["acolo","pe stânga"]},
  {"id":"ro-transport-02","en":"Un bilet pentru centru, vă rog.","fr":"Un billet pour le centre, s'il vous plaît.","audio":"ro-transport-02.mp3","hint":"Un bilet …","vocab":["bilet","centru"]},
+ {"id":"ro-transport-13","en":"Poftiți biletul.","fr":"Voici votre billet.","audio":"ro-transport-13.mp3","hint":"Poftiți …","vocab":["biletul"]},
  {"id":"ro-transport-03","en":"Cât costă biletul?","fr":"Combien coûte le billet ?","audio":"ro-transport-03.mp3","hint":"Cât …","vocab":["cât costă"]},
+ {"id":"ro-transport-14","en":"Cinci lei, vă rog.","fr":"Cinq lei, s'il vous plaît.","audio":"ro-transport-14.mp3","hint":"Cinci lei, …","vocab":["cinci","lei"]},
  {"id":"ro-transport-04","en":"De la ce peron pleacă trenul?","fr":"De quel quai part le train ?","audio":"ro-transport-04.mp3","hint":"De la …","vocab":["peron","trenul"]},
+ {"id":"ro-transport-15","en":"De la peronul doi.","fr":"Du quai numéro deux.","audio":"ro-transport-15.mp3","hint":"De la peronul …","vocab":["peronul","doi"]},
  {"id":"ro-transport-05","en":"Autobuzul ăsta merge la aeroport?","fr":"Est-ce que ce bus va à l'aéroport ?","audio":"ro-transport-05.mp3","hint":"Autobuzul ăsta …","vocab":["autobuzul","aeroport"]},
- {"id":"ro-transport-06","en":"Este ocupat locul acesta?","fr":"Cette place est-elle occupée ?","audio":"ro-transport-06.mp3","hint":"Este ocupat …","vocab":["ocupat","locul"]},
- {"id":"ro-transport-07","en":"Unde trebuie să cobor?","fr":"Où dois-je descendre ?","audio":"ro-transport-07.mp3","hint":"Unde trebuie …","vocab":["cobor"]},
- {"id":"ro-transport-08","en":"Mă anunțați când ajungem?","fr":"Pouvez-vous me prévenir quand on arrive ?","audio":"ro-transport-08.mp3","hint":"Mă anunțați …","vocab":["anunțați","ajungem"]},
- {"id":"ro-transport-09","en":"La această adresă, vă rog.","fr":"À cette adresse, s'il vous plaît.","audio":"ro-transport-09.mp3","hint":"La această …","vocab":["adresă"]},
- {"id":"ro-transport-10","en":"Cât durează drumul?","fr":"Combien de temps dure le trajet ?","audio":"ro-transport-10.mp3","hint":"Cât …","vocab":["durează","drumul"]}
+ {"id":"ro-transport-16","en":"Nu, luați autobuzul numărul zece.","fr":"Non, prenez le bus numéro dix.","audio":"ro-transport-16.mp3","hint":"Nu, luați …","vocab":["luați","numărul"]},
+ {"id":"ro-transport-07","en":"Unde trebuie să cobor?","fr":"Où dois-je descendre ?","audio":"ro-transport-07.mp3","hint":"Unde trebuie …","vocab":["cobor"]}
 ]}

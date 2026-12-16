@@ -5,7 +5,18 @@
  "icon": "🆘",
  "order": 5,
  "cefr": "A1",
+ "first": "other",
  "phrases": [
+  {
+   "id": "da-urgence-11",
+   "en": "Hvad sker der?",
+   "fr": "Qu'est-ce qui se passe ?",
+   "audio": "da-urgence-11.mp3",
+   "hint": "Hvad …",
+   "vocab": [
+    "sker"
+   ]
+  },
   {
    "id": "da-urgence-01",
    "en": "Jeg har brug for hjælp.",
@@ -17,13 +28,13 @@
    ]
   },
   {
-   "id": "da-urgence-02",
-   "en": "Ring efter en ambulance, tak.",
-   "fr": "Appelez une ambulance, s'il vous plaît.",
-   "audio": "da-urgence-02.mp3",
-   "hint": "Ring efter …",
+   "id": "da-urgence-12",
+   "en": "Hvad er der sket?",
+   "fr": "Qu'est-il arrivé ?",
+   "audio": "da-urgence-12.mp3",
+   "hint": "Hvad er …",
    "vocab": [
-    "ambulance"
+    "sket"
    ]
   },
   {
@@ -38,24 +49,13 @@
    ]
   },
   {
-   "id": "da-urgence-04",
-   "en": "Min tegnebog er blevet stjålet.",
-   "fr": "On m'a volé mon portefeuille.",
-   "audio": "da-urgence-04.mp3",
-   "hint": "Min tegnebog …",
+   "id": "da-urgence-13",
+   "en": "Du skal gå til ambassaden. Har du det godt?",
+   "fr": "Il faut aller à l'ambassade. Ça va ?",
+   "audio": "da-urgence-13.mp3",
+   "hint": "Du skal …",
    "vocab": [
-    "tegnebog",
-    "stjålet"
-   ]
-  },
-  {
-   "id": "da-urgence-05",
-   "en": "Hvor er det nærmeste apotek?",
-   "fr": "Où est la pharmacie la plus proche ?",
-   "audio": "da-urgence-05.mp3",
-   "hint": "Hvor er …",
-   "vocab": [
-    "apotek"
+    "ambassaden"
    ]
   },
   {
@@ -69,34 +69,55 @@
    ]
   },
   {
-   "id": "da-urgence-07",
-   "en": "Jeg er allergisk over for penicillin.",
-   "fr": "Je suis allergique à la pénicilline.",
-   "audio": "da-urgence-07.mp3",
-   "hint": "Jeg er …",
+   "id": "da-urgence-14",
+   "en": "Vil du have noget medicin?",
+   "fr": "Voulez-vous des médicaments ?",
+   "audio": "da-urgence-14.mp3",
+   "hint": "Vil du …",
    "vocab": [
-    "allergisk",
-    "penicillin"
+    "medicin"
    ]
   },
   {
-   "id": "da-urgence-08",
-   "en": "Hvor er politistationen?",
-   "fr": "Où est le commissariat ?",
-   "audio": "da-urgence-08.mp3",
-   "hint": "Hvor …",
+   "id": "da-urgence-05",
+   "en": "Hvor er det nærmeste apotek?",
+   "fr": "Où est la pharmacie la plus proche ?",
+   "audio": "da-urgence-05.mp3",
+   "hint": "Hvor er …",
    "vocab": [
-    "politistationen"
+    "apotek"
    ]
   },
   {
-   "id": "da-urgence-09",
-   "en": "Taler du fransk?",
-   "fr": "Parlez-vous français ?",
-   "audio": "da-urgence-09.mp3",
-   "hint": "Taler …",
+   "id": "da-urgence-15",
+   "en": "Ved siden af banken. Vil du se en læge?",
+   "fr": "À côté de la banque. Voulez-vous voir un médecin ?",
+   "audio": "da-urgence-15.mp3",
+   "hint": "Ved siden af …",
    "vocab": [
-    "fransk"
+    "Ved siden af",
+    "læge"
+   ]
+  },
+  {
+   "id": "da-urgence-02",
+   "en": "Ring efter en ambulance, tak.",
+   "fr": "Appelez une ambulance, s'il vous plaît.",
+   "audio": "da-urgence-02.mp3",
+   "hint": "Ring efter …",
+   "vocab": [
+    "ambulance"
+   ]
+  },
+  {
+   "id": "da-urgence-16",
+   "en": "Ambulancen kommer om fem minutter.",
+   "fr": "L'ambulance arrive dans cinq minutes.",
+   "audio": "da-urgence-16.mp3",
+   "hint": "Ambulancen kommer …",
+   "vocab": [
+    "Ambulancen",
+    "minutter"
    ]
   },
   {

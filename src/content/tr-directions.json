@@ -1,4 +1,4 @@
-{"id":"tr-directions","title":"Demander son chemin","lang":"tr","icon":"🧭","order":11,"cefr":"A2","phrases":[
+{"id":"tr-directions","title":"Demander son chemin","lang":"tr","icon":"🧭","order":11,"cefr":"A2","first":"me","phrases":[
 {"id":"tr-directions-01","en":"Affedersiniz, tren garı nerede acaba?","fr":"Excusez-moi, où est la gare, s'il vous plaît ?","audio":"tr-directions-01.mp3","hint":"Affedersiniz, tren garı…","vocab":["Affedersiniz","tren garı"]},
 {"id":"tr-directions-02","en":"Çok uzak değil. Bu caddeden dümdüz gidin.","fr":"Ce n'est pas loin. Allez tout droit dans cette rue.","audio":"tr-directions-02.mp3","hint":"Çok uzak değil…","vocab":["uzak","dümdüz"]},
 {"id":"tr-directions-03","en":"Ne kadar sürer? Ağır bir çantam var.","fr":"Ça prend combien de temps ? J'ai un sac lourd.","audio":"tr-directions-03.mp3","hint":"Ne kadar sürer?…","vocab":["sürer","Ağır"]},

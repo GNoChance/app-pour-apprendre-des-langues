@@ -5,7 +5,19 @@
  "icon": "🏨",
  "order": 3,
  "cefr": "A1",
+ "first": "other",
  "phrases": [
+  {
+   "id": "pl-hotel-11",
+   "en": "Dobry wieczór, witamy w hotelu!",
+   "fr": "Bonsoir, bienvenue à l'hôtel !",
+   "audio": "pl-hotel-11.mp3",
+   "hint": "Dobry wieczór,…",
+   "vocab": [
+    "witamy",
+    "hotelu"
+   ]
+  },
   {
    "id": "pl-hotel-01",
    "en": "Mam tu rezerwację.",
@@ -14,6 +26,17 @@
    "hint": "Mam…",
    "vocab": [
     "rezerwację"
+   ]
+  },
+  {
+   "id": "pl-hotel-12",
+   "en": "Na jakie nazwisko?",
+   "fr": "À quel nom ?",
+   "audio": "pl-hotel-12.mp3",
+   "hint": "Na jakie…",
+   "vocab": [
+    "jakie",
+    "nazwisko"
    ]
   },
   {
@@ -28,6 +51,16 @@
    ]
   },
   {
+   "id": "pl-hotel-13",
+   "en": "Proszę, oto klucz.",
+   "fr": "Voici votre clé.",
+   "audio": "pl-hotel-13.mp3",
+   "hint": "Proszę, oto…",
+   "vocab": [
+    "klucz"
+   ]
+  },
+  {
    "id": "pl-hotel-03",
    "en": "O której jest śniadanie?",
    "fr": "À quelle heure est le petit-déjeuner ?",
@@ -36,6 +69,17 @@
    "vocab": [
     "której",
     "śniadanie"
+   ]
+  },
+  {
+   "id": "pl-hotel-14",
+   "en": "Śniadanie jest od siódmej do dziesiątej.",
+   "fr": "Le petit-déjeuner est de 7 h à 10 h.",
+   "audio": "pl-hotel-14.mp3",
+   "hint": "Śniadanie jest…",
+   "vocab": [
+    "siódmej",
+    "dziesiątej"
    ]
   },
   {
@@ -49,14 +93,14 @@
    ]
   },
   {
-   "id": "pl-hotel-05",
-   "en": "Czy mogę wymeldować się później?",
-   "fr": "Puis-je libérer la chambre plus tard ?",
-   "audio": "pl-hotel-05.mp3",
-   "hint": "Czy mogę…",
+   "id": "pl-hotel-15",
+   "en": "Tak, hasło jest na karcie.",
+   "fr": "Oui, le mot de passe est sur la carte.",
+   "audio": "pl-hotel-15.mp3",
+   "hint": "Tak, hasło…",
    "vocab": [
-    "wymeldować",
-    "później"
+    "hasło",
+    "karcie"
    ]
   },
   {
@@ -71,14 +115,14 @@
    ]
   },
   {
-   "id": "pl-hotel-07",
-   "en": "Czy może Pan zamówić taksówkę?",
-   "fr": "Pourriez-vous commander un taxi ?",
-   "audio": "pl-hotel-07.mp3",
-   "hint": "Czy może…",
+   "id": "pl-hotel-16",
+   "en": "Przepraszam, zaraz kogoś przyślę.",
+   "fr": "Désolé, j'envoie quelqu'un tout de suite.",
+   "audio": "pl-hotel-16.mp3",
+   "hint": "Przepraszam, zaraz…",
    "vocab": [
-    "zamówić",
-    "taksówkę"
+    "Przepraszam",
+    "zaraz"
    ]
   },
   {
@@ -90,28 +134,6 @@
    "vocab": [
     "zostawić",
     "bagaż"
-   ]
-  },
-  {
-   "id": "pl-hotel-09",
-   "en": "Jakie jest hasło do Wi-Fi?",
-   "fr": "Quel est le mot de passe du Wi-Fi ?",
-   "audio": "pl-hotel-09.mp3",
-   "hint": "Jakie jest…",
-   "vocab": [
-    "hasło",
-    "Wi-Fi"
-   ]
-  },
-  {
-   "id": "pl-hotel-10",
-   "en": "Dziękujemy, pobyt był udany.",
-   "fr": "Merci, le séjour était agréable.",
-   "audio": "pl-hotel-10.mp3",
-   "hint": "Dziękujemy, pobyt…",
-   "vocab": [
-    "Dziękujemy",
-    "udany"
    ]
   }
  ]

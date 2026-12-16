@@ -5,7 +5,20 @@
  "icon": "🏨",
  "order": 3,
  "cefr": "A1",
+ "first": "other",
  "phrases": [
+  {
+   "id": "zh-hotel-11",
+   "en": "晚上好，欢迎光临！",
+   "fr": "Bonsoir, bienvenue !",
+   "audio": "zh-hotel-11.mp3",
+   "hint": "晚上好…",
+   "vocab": [
+    "晚上好",
+    "欢迎"
+   ],
+   "rom": "Wǎnshang hǎo, huānyíng guānglín!"
+  },
   {
    "id": "zh-hotel-01",
    "en": "我预订了房间。",
@@ -16,6 +29,17 @@
     "预订"
    ],
    "rom": "Wǒ yùdìng le fángjiān."
+  },
+  {
+   "id": "zh-hotel-12",
+   "en": "请问您叫什么名字？",
+   "fr": "Quel est votre nom ?",
+   "audio": "zh-hotel-12.mp3",
+   "hint": "请问您…",
+   "vocab": [
+    "名字"
+   ],
+   "rom": "Qǐngwèn nín jiào shénme míngzi?"
   },
   {
    "id": "zh-hotel-02",
@@ -29,6 +53,17 @@
    "rom": "Shì yòng Mǎdīng de míngzi dìng de."
   },
   {
+   "id": "zh-hotel-13",
+   "en": "这是您的房卡。",
+   "fr": "Voici votre clé.",
+   "audio": "zh-hotel-13.mp3",
+   "hint": "这是您的…",
+   "vocab": [
+    "房卡"
+   ],
+   "rom": "Zhè shì nín de fángkǎ."
+  },
+  {
    "id": "zh-hotel-03",
    "en": "早餐几点开始？",
    "fr": "À quelle heure commence le petit-déjeuner ?",
@@ -38,6 +73,18 @@
     "早餐"
    ],
    "rom": "Zǎocān jǐ diǎn kāishǐ?"
+  },
+  {
+   "id": "zh-hotel-14",
+   "en": "早餐从7点到10点。",
+   "fr": "Le petit-déjeuner est de 7 h à 10 h.",
+   "audio": "zh-hotel-14.mp3",
+   "hint": "早餐从…",
+   "vocab": [
+    "早餐",
+    "点"
+   ],
+   "rom": "Zǎocān cóng qī diǎn dào shí diǎn."
   },
   {
    "id": "zh-hotel-04",
@@ -51,15 +98,16 @@
    "rom": "Zhèlǐ yǒu wúxiàn wǎngluò ma?"
   },
   {
-   "id": "zh-hotel-05",
-   "en": "可以晚点退房吗？",
-   "fr": "Puis-je libérer la chambre plus tard ?",
-   "audio": "zh-hotel-05.mp3",
-   "hint": "可以晚…",
+   "id": "zh-hotel-15",
+   "en": "有，密码在房卡上。",
+   "fr": "Oui, le mot de passe est sur la carte.",
+   "audio": "zh-hotel-15.mp3",
+   "hint": "有，密码…",
    "vocab": [
-    "退房"
+    "密码",
+    "房卡"
    ],
-   "rom": "Kěyǐ wǎndiǎn tuìfáng ma?"
+   "rom": "Yǒu, mìmǎ zài fángkǎ shang."
   },
   {
    "id": "zh-hotel-06",
@@ -73,15 +121,16 @@
    "rom": "Fángjiān de kōngtiáo huài le."
   },
   {
-   "id": "zh-hotel-07",
-   "en": "能帮我叫辆出租车吗？",
-   "fr": "Pouvez-vous m'appeler un taxi ?",
-   "audio": "zh-hotel-07.mp3",
-   "hint": "能帮我叫…",
+   "id": "zh-hotel-16",
+   "en": "对不起，我马上派人过去。",
+   "fr": "Désolé, j'envoie quelqu'un tout de suite.",
+   "audio": "zh-hotel-16.mp3",
+   "hint": "对不起，我…",
    "vocab": [
-    "出租车"
+    "对不起",
+    "马上"
    ],
-   "rom": "Néng bāng wǒ jiào liàng chūzūchē ma?"
+   "rom": "Duìbuqǐ, wǒ mǎshàng pài rén guòqù."
   },
   {
    "id": "zh-hotel-08",
@@ -93,28 +142,6 @@
     "行李"
    ],
    "rom": "Xíngli kěyǐ fàng zài zhèlǐ ma?"
-  },
-  {
-   "id": "zh-hotel-09",
-   "en": "无线网的密码是什么？",
-   "fr": "Quel est le mot de passe du Wi-Fi ?",
-   "audio": "zh-hotel-09.mp3",
-   "hint": "无线网的…",
-   "vocab": [
-    "密码"
-   ],
-   "rom": "Wúxiànwǎng de mìmǎ shì shénme?"
-  },
-  {
-   "id": "zh-hotel-10",
-   "en": "谢谢，我们住得很愉快。",
-   "fr": "Merci, nous avons passé un excellent séjour.",
-   "audio": "zh-hotel-10.mp3",
-   "hint": "谢谢，我们…",
-   "vocab": [
-    "愉快"
-   ],
-   "rom": "Xièxie, wǒmen zhù de hěn yúkuài."
   }
  ]
 }

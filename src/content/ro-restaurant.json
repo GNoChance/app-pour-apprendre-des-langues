@@ -1,12 +1,14 @@
-{"id":"ro-restaurant","title":"Au restaurant","lang":"ro","icon":"🍽️","order":2,"cefr":"A1","phrases":[
+{"id":"ro-restaurant","title":"Au restaurant","lang":"ro","icon":"🍽️","order":2,"cefr":"A1","first":"other","phrases":[
+ {"id":"ro-restaurant-11","en":"Bună seara, cu ce vă pot ajuta?","fr":"Bonsoir, je peux vous aider ?","audio":"ro-restaurant-11.mp3","hint":"Bună seara, …","vocab":["Bună seara","ajuta"]},
  {"id":"ro-restaurant-01","en":"O masă pentru două persoane, vă rog.","fr":"Une table pour deux personnes, s'il vous plaît.","audio":"ro-restaurant-01.mp3","hint":"O masă pentru …","vocab":["masă","două persoane"]},
+ {"id":"ro-restaurant-12","en":"Sigur, veniți după mine.","fr":"Bien sûr, suivez-moi.","audio":"ro-restaurant-12.mp3","hint":"Sigur, …","vocab":["sigur","după mine"]},
  {"id":"ro-restaurant-02","en":"Pot să văd meniul, vă rog?","fr":"Puis-je voir le menu, s'il vous plaît ?","audio":"ro-restaurant-02.mp3","hint":"Pot să …","vocab":["meniul"]},
+ {"id":"ro-restaurant-13","en":"Poftiți meniul.","fr":"Voici le menu.","audio":"ro-restaurant-13.mp3","hint":"Poftiți …","vocab":["poftiți","meniul"]},
  {"id":"ro-restaurant-03","en":"Ce ne recomandați?","fr":"Que nous recommandez-vous ?","audio":"ro-restaurant-03.mp3","hint":"Ce …","vocab":["recomandați"]},
- {"id":"ro-restaurant-04","en":"Eu iau puiul la grătar.","fr":"Je prends le poulet grillé.","audio":"ro-restaurant-04.mp3","hint":"Eu iau …","vocab":["puiul la grătar"]},
+ {"id":"ro-restaurant-14","en":"Puiul este foarte bun.","fr":"Le poulet est très bon.","audio":"ro-restaurant-14.mp3","hint":"Puiul este …","vocab":["puiul","foarte bun"]},
  {"id":"ro-restaurant-05","en":"Conține nuci sau alune?","fr":"Est-ce que ça contient des noix ou des cacahuètes ?","audio":"ro-restaurant-05.mp3","hint":"Conține nuci …","vocab":["nuci","alune"]},
- {"id":"ro-restaurant-06","en":"Apă plată, vă rog.","fr":"De l'eau plate, s'il vous plaît.","audio":"ro-restaurant-06.mp3","hint":"Apă plată, …","vocab":["apă plată"]},
- {"id":"ro-restaurant-07","en":"Este foarte gustos!","fr":"C'est très bon !","audio":"ro-restaurant-07.mp3","hint":"Este …","vocab":["gustos"]},
+ {"id":"ro-restaurant-15","en":"Nu, nu conține nici nuci, nici alune.","fr":"Non, il n'y a ni noix ni cacahuètes.","audio":"ro-restaurant-15.mp3","hint":"Nu, nu …","vocab":["conține","nuci"]},
  {"id":"ro-restaurant-08","en":"Nota de plată, vă rog.","fr":"L'addition, s'il vous plaît.","audio":"ro-restaurant-08.mp3","hint":"Nota de …","vocab":["nota de plată"]},
- {"id":"ro-restaurant-09","en":"Pot plăti cu cardul?","fr":"Puis-je payer par carte ?","audio":"ro-restaurant-09.mp3","hint":"Pot plăti …","vocab":["plăti","cardul"]},
- {"id":"ro-restaurant-10","en":"Restul este pentru dumneavoastră.","fr":"Gardez la monnaie.","audio":"ro-restaurant-10.mp3","hint":"Restul este …","vocab":["restul"]}
+ {"id":"ro-restaurant-16","en":"Poftiți nota de plată.","fr":"Voici votre addition.","audio":"ro-restaurant-16.mp3","hint":"Poftiți …","vocab":["nota de plată"]},
+ {"id":"ro-restaurant-09","en":"Pot plăti cu cardul?","fr":"Puis-je payer par carte ?","audio":"ro-restaurant-09.mp3","hint":"Pot plăti …","vocab":["plăti","cardul"]}
 ]}

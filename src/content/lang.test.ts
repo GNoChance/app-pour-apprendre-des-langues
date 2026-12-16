@@ -21,6 +21,21 @@ describe('contenu multilingue', () => {
       for (let i = 1; i < m.length; i++) expect(m[i], `${l} niveau ${i}`).toBeGreaterThan(m[i - 1])
     }
   })
+  it('les 4 scènes A1 autrefois en monologue sont des dialogues : 6 phrases gardées, 6 répliques du personnage', () => {
+    const script: Record<string, string> = {
+      restaurant: '11 01 12 02 13 03 14 05 15 08 16 09', hotel: '11 01 12 02 13 03 14 04 15 06 16 08',
+      transport: '11 01 12 02 13 03 14 04 15 05 16 07', urgence: '11 01 12 03 13 06 14 05 15 02 16 10',
+    }
+    for (const l of LANGS) for (const [slug, order] of Object.entries(script)) {
+      const id = l === 'en' ? slug : `${l}-${slug}`
+      const lines = scenariosFor(l).find((s) => s.id === id)!.variants.A0
+      expect(lines.map((p) => p.id), id).toEqual(order.split(' ').map((n) => `${id}-${n}`))
+      expect(lines.map((p) => p.role), id).toEqual(lines.map((_, i) => (i % 2 ? 'me' : 'other')))
+    }
+  })
+  it('dans une scène, les sens des répliques du personnage sont tous différents (3 choix)', () => {
+    for (const s of listScenarios()) { const fr = s.variants.A0.filter((p) => p.role === 'other').map((p) => p.fr); expect(new Set(fr).size, s.id).toBe(fr.length); expect(fr.length, s.id).toBeGreaterThanOrEqual(3) }
+  })
   it('toutes les langues ont voix, code de synthèse, drapeau et nom ; codes uniques', () => {
     expect(LANGS.length).toBeGreaterThanOrEqual(18)
     for (const l of LANGS) { const i = LANG_INFO[l]; expect(i.voice.startsWith(i.tts), l).toBe(true); expect(i.flag && i.name && i.prompt, l).toBeTruthy() }

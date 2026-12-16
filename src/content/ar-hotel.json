@@ -1,12 +1,14 @@
-{"id":"ar-hotel","title":"À l'hôtel","lang":"ar","icon":"🏨","order":3,"cefr":"A1","phrases":[
+{"id":"ar-hotel","title":"À l'hôtel","lang":"ar","icon":"🏨","order":3,"cefr":"A1","first":"other","phrases":[
+{"id":"ar-hotel-11","en":"مساء الخير، أهلا وسهلا.","fr":"Bonsoir, bienvenue.","audio":"ar-hotel-11.mp3","hint":"مساء الخير …","vocab":["مساء الخير","أهلا وسهلا"],"rom":"masa' al-khayr, ahlan wa sahlan."},
 {"id":"ar-hotel-01","en":"لدي حجز في الفندق.","fr":"J'ai une réservation à l'hôtel.","audio":"ar-hotel-01.mp3","hint":"لدي حجز …","vocab":["حجز","الفندق"],"rom":"ladayya hajz fi al-funduq."},
+{"id":"ar-hotel-12","en":"ما اسمك من فضلك؟","fr":"Quel est votre nom, s'il vous plaît ?","audio":"ar-hotel-12.mp3","hint":"ما اسمك …","vocab":["اسمك"],"rom":"ma ismuk min fadlik?"},
 {"id":"ar-hotel-02","en":"الحجز باسم مارتن.","fr":"La réservation est au nom de Martin.","audio":"ar-hotel-02.mp3","hint":"الحجز …","vocab":["باسم"],"rom":"al-hajz bi-ism Martin."},
+{"id":"ar-hotel-13","en":"تفضل، هذا مفتاحك.","fr":"Voici votre clé.","audio":"ar-hotel-13.mp3","hint":"تفضل …","vocab":["مفتاحك"],"rom":"tafaddal, hadha miftahuk."},
 {"id":"ar-hotel-03","en":"متى يبدأ وقت الفطور؟","fr":"À quelle heure commence le petit-déjeuner ?","audio":"ar-hotel-03.mp3","hint":"متى يبدأ …","vocab":["الفطور"],"rom":"mata yabda' waqt al-futur?"},
+{"id":"ar-hotel-14","en":"الفطور من الساعة 7 إلى الساعة 10.","fr":"Le petit-déjeuner est de 7 h à 10 h.","audio":"ar-hotel-14.mp3","hint":"الفطور من …","vocab":["الفطور","الساعة"],"rom":"al-futur min as-sa'a 7 ila as-sa'a 10."},
 {"id":"ar-hotel-04","en":"هل يوجد واي فاي؟","fr":"Y a-t-il du Wi-Fi ?","audio":"ar-hotel-04.mp3","hint":"هل يوجد …","vocab":["واي فاي"],"rom":"hal yujad wai fai?"},
-{"id":"ar-hotel-05","en":"هل يمكنني المغادرة متأخرا؟","fr":"Puis-je partir plus tard ?","audio":"ar-hotel-05.mp3","hint":"هل يمكنني …","vocab":["المغادرة","متأخرا"],"rom":"hal yumkinuni al-mughadara muta'akhkhiran?"},
+{"id":"ar-hotel-15","en":"نعم، كلمة السر على البطاقة.","fr":"Oui, le mot de passe est sur la carte.","audio":"ar-hotel-15.mp3","hint":"نعم …","vocab":["كلمة السر","البطاقة"],"rom":"na'am, kalimat as-sirr ala al-bitaqa."},
 {"id":"ar-hotel-06","en":"المكيف لا يعمل.","fr":"La climatisation ne marche pas.","audio":"ar-hotel-06.mp3","hint":"المكيف …","vocab":["المكيف","يعمل"],"rom":"al-mukayyif la ya'mal."},
-{"id":"ar-hotel-07","en":"هل يمكنك طلب سيارة أجرة؟","fr":"Pouvez-vous appeler un taxi ?","audio":"ar-hotel-07.mp3","hint":"هل يمكنك …","vocab":["سيارة أجرة"],"rom":"hal yumkinuka talab sayyarat ujra?"},
-{"id":"ar-hotel-08","en":"هل أستطيع ترك حقائبي هنا؟","fr":"Puis-je laisser mes bagages ici ?","audio":"ar-hotel-08.mp3","hint":"هل أستطيع …","vocab":["ترك","حقائبي"],"rom":"hal astati' tark haqa'ibi huna?"},
-{"id":"ar-hotel-09","en":"ما هي كلمة سر الواي فاي؟","fr":"Quel est le mot de passe du Wi-Fi ?","audio":"ar-hotel-09.mp3","hint":"ما هي …","vocab":["كلمة سر"],"rom":"ma hiya kalimat sirr al-wai fai?"},
-{"id":"ar-hotel-10","en":"شكرا، كانت إقامة رائعة.","fr":"Merci, c'était un séjour formidable.","audio":"ar-hotel-10.mp3","hint":"شكرا، كانت …","vocab":["إقامة","رائعة"],"rom":"shukran, kanat iqama ra'i'a."}
+{"id":"ar-hotel-16","en":"آسف، سأرسل أحدا فورا.","fr":"Désolé, j'envoie quelqu'un tout de suite.","audio":"ar-hotel-16.mp3","hint":"آسف …","vocab":["سأرسل","فورا"],"rom":"asif, sa-ursil ahadan fawran."},
+{"id":"ar-hotel-08","en":"هل أستطيع ترك حقائبي هنا؟","fr":"Puis-je laisser mes bagages ici ?","audio":"ar-hotel-08.mp3","hint":"هل أستطيع …","vocab":["ترك","حقائبي"],"rom":"hal astati' tark haqa'ibi huna?"}
 ]}

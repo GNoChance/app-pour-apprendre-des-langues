@@ -5,7 +5,20 @@
  "icon": "🚆",
  "order": 4,
  "cefr": "A1",
+ "first": "other",
  "phrases": [
+  {
+   "id": "ja-transport-11",
+   "en": "こんにちは。何かお困りですか。",
+   "fr": "Bonjour, je peux vous aider ?",
+   "audio": "ja-transport-11.mp3",
+   "hint": "こんにちは。何か…",
+   "vocab": [
+    "こんにちは",
+    "お困り"
+   ],
+   "rom": "konnichiwa. nanika okomari desu ka."
+  },
   {
    "id": "ja-transport-01",
    "en": "駅はどこですか。",
@@ -17,6 +30,18 @@
     "どこ"
    ],
    "rom": "eki wa doko desu ka."
+  },
+  {
+   "id": "ja-transport-12",
+   "en": "あそこです。左側ですよ。",
+   "fr": "C'est là-bas, à gauche.",
+   "audio": "ja-transport-12.mp3",
+   "hint": "あそこです…",
+   "vocab": [
+    "あそこ",
+    "左側"
+   ],
+   "rom": "asoko desu. hidarigawa desu yo."
   },
   {
    "id": "ja-transport-02",
@@ -31,6 +56,17 @@
    "rom": "shinai made no kippu o onegai shimasu."
   },
   {
+   "id": "ja-transport-13",
+   "en": "はい、切符です。どうぞ。",
+   "fr": "Voici votre billet.",
+   "audio": "ja-transport-13.mp3",
+   "hint": "はい、切符…",
+   "vocab": [
+    "切符"
+   ],
+   "rom": "hai, kippu desu. dōzo."
+  },
+  {
    "id": "ja-transport-03",
    "en": "いくらですか。",
    "fr": "Combien ça coûte ?",
@@ -42,6 +78,17 @@
    "rom": "ikura desu ka."
   },
   {
+   "id": "ja-transport-14",
+   "en": "500円です。",
+   "fr": "500 yens, s'il vous plaît.",
+   "audio": "ja-transport-14.mp3",
+   "hint": "500円…",
+   "vocab": [
+    "円"
+   ],
+   "rom": "gohyaku-en desu."
+  },
+  {
    "id": "ja-transport-04",
    "en": "何番線から出ますか。",
    "fr": "De quel quai part-il ?",
@@ -51,6 +98,17 @@
     "何番線"
    ],
    "rom": "nan-bansen kara demasu ka."
+  },
+  {
+   "id": "ja-transport-15",
+   "en": "2番線です。",
+   "fr": "Quai numéro 2.",
+   "audio": "ja-transport-15.mp3",
+   "hint": "2番線…",
+   "vocab": [
+    "番線"
+   ],
+   "rom": "ni-bansen desu."
   },
   {
    "id": "ja-transport-05",
@@ -65,16 +123,16 @@
    "rom": "kono basu wa kūkō e ikimasu ka."
   },
   {
-   "id": "ja-transport-06",
-   "en": "この席は空いていますか。",
-   "fr": "Cette place est-elle libre ?",
-   "audio": "ja-transport-06.mp3",
-   "hint": "この席は空…",
+   "id": "ja-transport-16",
+   "en": "いいえ。10番のバスに乗ってください。",
+   "fr": "Non, prenez le bus numéro 10.",
+   "audio": "ja-transport-16.mp3",
+   "hint": "いいえ。10番…",
    "vocab": [
-    "席",
-    "空いて"
+    "バス",
+    "乗って"
    ],
-   "rom": "kono seki wa aite imasu ka."
+   "rom": "iie. jū-ban no basu ni notte kudasai."
   },
   {
    "id": "ja-transport-07",
@@ -86,40 +144,6 @@
     "降りれば"
    ],
    "rom": "doko de orireba ii desu ka."
-  },
-  {
-   "id": "ja-transport-08",
-   "en": "着いたら教えてください。",
-   "fr": "Dites-moi quand on arrive, s'il vous plaît.",
-   "audio": "ja-transport-08.mp3",
-   "hint": "着いたら教…",
-   "vocab": [
-    "着いたら",
-    "教えて"
-   ],
-   "rom": "tsuitara oshiete kudasai."
-  },
-  {
-   "id": "ja-transport-09",
-   "en": "この住所までお願いします。",
-   "fr": "À cette adresse, s'il vous plaît.",
-   "audio": "ja-transport-09.mp3",
-   "hint": "この住所まで…",
-   "vocab": [
-    "住所"
-   ],
-   "rom": "kono jūsho made onegai shimasu."
-  },
-  {
-   "id": "ja-transport-10",
-   "en": "どのくらいかかりますか。",
-   "fr": "Combien de temps ça prend ?",
-   "audio": "ja-transport-10.mp3",
-   "hint": "どのくらい…",
-   "vocab": [
-    "かかります"
-   ],
-   "rom": "dono kurai kakarimasu ka."
   }
  ]
 }

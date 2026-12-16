@@ -1,4 +1,4 @@
-{"id":"es-rental","title":"Louer un logement","lang":"es","icon":"🏠","order":21,"cefr":"B1","phrases":[
+{"id":"es-rental","title":"Louer un logement","lang":"es","icon":"🏠","order":21,"cefr":"B1","first":"me","phrases":[
 {"id":"es-rental-01","en":"Hola, llamo por el anuncio del piso de la calle Mayor.","fr":"Bonjour, j'appelle pour l'annonce de l'appartement de la calle Mayor.","audio":"es-rental-01.mp3","hint":"Hola, llamo por el …","vocab":["anuncio","piso"]},
 {"id":"es-rental-02","en":"Sí, todavía está libre. ¿Quiere venir a verlo esta tarde?","fr":"Oui, il est encore libre. Voulez-vous venir le voir cet après-midi ?","audio":"es-rental-02.mp3","hint":"Sí, todavía está libre. …","vocab":["libre","tarde"]},
 {"id":"es-rental-03","en":"Sí, claro, aunque primero me gustaría saber cuánto cuesta al mes.","fr":"Oui, bien sûr, mais je voudrais d'abord savoir combien il coûte par mois.","audio":"es-rental-03.mp3","hint":"Sí, claro, aunque primero …","vocab":["cuesta","mes"]},

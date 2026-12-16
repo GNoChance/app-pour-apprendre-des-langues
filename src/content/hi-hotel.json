@@ -1,12 +1,14 @@
-{"id":"hi-hotel","title":"À l'hôtel","lang":"hi","icon":"🏨","order":3,"cefr":"A1","phrases":[
+{"id":"hi-hotel","title":"À l'hôtel","lang":"hi","icon":"🏨","order":3,"cefr":"A1","first":"other","phrases":[
+{"id":"hi-hotel-11","en":"नमस्ते, आपका स्वागत है।","fr":"Bonsoir, bienvenue.","audio":"hi-hotel-11.mp3","hint":"नमस्ते …","vocab":["नमस्ते","स्वागत"],"rom":"Namaste, aapka swaagat hai."},
 {"id":"hi-hotel-01","en":"मैंने कमरा बुक किया है।","fr":"J'ai réservé une chambre.","audio":"hi-hotel-01.mp3","hint":"मैंने कमरा …","vocab":["कमरा","बुक"],"rom":"Maine kamra book kiya hai."},
+{"id":"hi-hotel-12","en":"आपका नाम क्या है?","fr":"Quel est votre nom ?","audio":"hi-hotel-12.mp3","hint":"आपका नाम …","vocab":["नाम"],"rom":"Aapka naam kya hai?"},
 {"id":"hi-hotel-02","en":"बुकिंग मार्टिन के नाम से है।","fr":"C'est au nom de Martin.","audio":"hi-hotel-02.mp3","hint":"बुकिंग मार्टिन …","vocab":["बुकिंग","नाम"],"rom":"Booking Martin ke naam se hai."},
+{"id":"hi-hotel-13","en":"यह रही आपकी चाबी।","fr":"Voici votre clé.","audio":"hi-hotel-13.mp3","hint":"यह रही …","vocab":["चाबी"],"rom":"Yah rahi aapki chaabi."},
 {"id":"hi-hotel-03","en":"नाश्ता कितने बजे मिलता है?","fr":"À quelle heure sert-on le petit-déjeuner ?","audio":"hi-hotel-03.mp3","hint":"नाश्ता कितने …","vocab":["नाश्ता","कितने बजे"],"rom":"Naashta kitne baje milta hai?"},
+{"id":"hi-hotel-14","en":"नाश्ता सुबह 7 से 10 बजे तक मिलता है।","fr":"Le petit-déjeuner est servi de 7 h à 10 h.","audio":"hi-hotel-14.mp3","hint":"नाश्ता सुबह …","vocab":["नाश्ता","सुबह"],"rom":"Naashta subah 7 se 10 baje tak milta hai."},
 {"id":"hi-hotel-04","en":"क्या यहाँ वाई-फ़ाई है?","fr":"Y a-t-il du Wi-Fi ici ?","audio":"hi-hotel-04.mp3","hint":"क्या यहाँ …","vocab":["वाई-फ़ाई"],"rom":"Kya yahaan Wi-Fi hai?"},
-{"id":"hi-hotel-05","en":"क्या मैं देर से चेक-आउट कर सकता हूँ?","fr":"Puis-je libérer la chambre plus tard ?","audio":"hi-hotel-05.mp3","hint":"क्या मैं देर …","vocab":["देर से","चेक-आउट"],"rom":"Kya main der se check-out kar sakta hoon?"},
+{"id":"hi-hotel-15","en":"जी हाँ, पासवर्ड कार्ड पर लिखा है।","fr":"Oui, le mot de passe est sur la carte.","audio":"hi-hotel-15.mp3","hint":"जी हाँ …","vocab":["पासवर्ड","कार्ड"],"rom":"Ji haan, password card par likha hai."},
 {"id":"hi-hotel-06","en":"कमरे का एसी काम नहीं कर रहा।","fr":"La climatisation de la chambre ne marche pas.","audio":"hi-hotel-06.mp3","hint":"कमरे का एसी …","vocab":["एसी","काम नहीं कर रहा"],"rom":"Kamre ka AC kaam nahin kar raha."},
-{"id":"hi-hotel-07","en":"क्या आप टैक्सी बुला देंगे?","fr":"Pourriez-vous m'appeler un taxi ?","audio":"hi-hotel-07.mp3","hint":"क्या आप …","vocab":["टैक्सी","बुला"],"rom":"Kya aap taxi bula denge?"},
-{"id":"hi-hotel-08","en":"क्या मैं सामान यहाँ छोड़ सकता हूँ?","fr":"Puis-je laisser mes bagages ici ?","audio":"hi-hotel-08.mp3","hint":"क्या मैं सामान …","vocab":["सामान","छोड़"],"rom":"Kya main saamaan yahaan chhod sakta hoon?"},
-{"id":"hi-hotel-09","en":"वाई-फ़ाई का पासवर्ड क्या है?","fr":"Quel est le mot de passe du Wi-Fi ?","audio":"hi-hotel-09.mp3","hint":"वाई-फ़ाई का …","vocab":["पासवर्ड"],"rom":"Wi-Fi ka password kya hai?"},
-{"id":"hi-hotel-10","en":"धन्यवाद, यहाँ रहना अच्छा रहा।","fr":"Merci, le séjour était agréable.","audio":"hi-hotel-10.mp3","hint":"धन्यवाद, यहाँ …","vocab":["धन्यवाद","रहना"],"rom":"Dhanyavaad, yahaan rehna achchha raha."}
+{"id":"hi-hotel-16","en":"माफ़ कीजिए, मैं अभी किसी को भेजता हूँ।","fr":"Désolé, j'envoie quelqu'un tout de suite.","audio":"hi-hotel-16.mp3","hint":"माफ़ कीजिए …","vocab":["माफ़ कीजिए","भेजता"],"rom":"Maaf kijiye, main abhi kisi ko bhejta hoon."},
+{"id":"hi-hotel-08","en":"क्या मैं सामान यहाँ छोड़ सकता हूँ?","fr":"Puis-je laisser mes bagages ici ?","audio":"hi-hotel-08.mp3","hint":"क्या मैं सामान …","vocab":["सामान","छोड़"],"rom":"Kya main saamaan yahaan chhod sakta hoon?"}
 ]}

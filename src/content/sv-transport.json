@@ -1,12 +1,14 @@
-{"id":"sv-transport","title":"Dans les transports","lang":"sv","icon":"🚆","order":4,"cefr":"A1","phrases":[
+{"id":"sv-transport","title":"Dans les transports","lang":"sv","icon":"🚆","order":4,"cefr":"A1","first":"other","phrases":[
+{"id":"sv-transport-11","en":"Hej, kan jag hjälpa dig?","fr":"Bonjour, je peux vous aider ?","audio":"sv-transport-11.mp3","hint":"Hej, kan …","vocab":["hjälpa"]},
 {"id":"sv-transport-01","en":"Var ligger tågstationen?","fr":"Où est la gare ?","audio":"sv-transport-01.mp3","hint":"Var ligger …","vocab":["tågstationen"]},
+{"id":"sv-transport-12","en":"Den ligger där borta, till vänster.","fr":"C'est là-bas, à gauche.","audio":"sv-transport-12.mp3","hint":"Den ligger …","vocab":["där borta","vänster"]},
 {"id":"sv-transport-02","en":"En biljett till centrum, tack.","fr":"Un billet pour le centre-ville, s'il vous plaît.","audio":"sv-transport-02.mp3","hint":"En biljett …","vocab":["biljett","centrum"]},
+{"id":"sv-transport-13","en":"Varsågod, här är din biljett.","fr":"Voici votre billet.","audio":"sv-transport-13.mp3","hint":"Varsågod, …","vocab":["biljett"]},
 {"id":"sv-transport-03","en":"Från vilket spår går tåget?","fr":"De quelle voie part le train ?","audio":"sv-transport-03.mp3","hint":"Från vilket …","vocab":["spår","tåget"]},
+{"id":"sv-transport-14","en":"Från spår två.","fr":"De la voie deux.","audio":"sv-transport-14.mp3","hint":"Från spår …","vocab":["spår","två"]},
 {"id":"sv-transport-04","en":"Går det här tåget till Göteborg?","fr":"Ce train va-t-il à Göteborg ?","audio":"sv-transport-04.mp3","hint":"Går det …","vocab":["tåget"]},
+{"id":"sv-transport-15","en":"Nej, ta tåget från spår fyra.","fr":"Non, prenez le train de la voie quatre.","audio":"sv-transport-15.mp3","hint":"Nej, ta …","vocab":["tåget","fyra"]},
 {"id":"sv-transport-05","en":"Hur mycket kostar biljetten?","fr":"Combien coûte le billet ?","audio":"sv-transport-05.mp3","hint":"Hur mycket …","vocab":["kostar"]},
-{"id":"sv-transport-06","en":"Är den här platsen ledig?","fr":"Cette place est-elle libre ?","audio":"sv-transport-06.mp3","hint":"Är den …","vocab":["platsen","ledig"]},
-{"id":"sv-transport-07","en":"Var ska jag kliva av?","fr":"Où dois-je descendre ?","audio":"sv-transport-07.mp3","hint":"Var ska …","vocab":["kliva av"]},
-{"id":"sv-transport-08","en":"Säg till när vi är framme.","fr":"Dites-moi quand nous arrivons.","audio":"sv-transport-08.mp3","hint":"Säg till …","vocab":["framme"]},
-{"id":"sv-transport-09","en":"Till den här adressen, tack.","fr":"À cette adresse, s'il vous plaît.","audio":"sv-transport-09.mp3","hint":"Till den …","vocab":["adressen"]},
-{"id":"sv-transport-10","en":"Hur lång tid tar det?","fr":"Combien de temps ça prend ?","audio":"sv-transport-10.mp3","hint":"Hur lång …","vocab":["tid"]}
+{"id":"sv-transport-16","en":"Den kostar fyrtio kronor.","fr":"Il coûte quarante couronnes.","audio":"sv-transport-16.mp3","hint":"Den kostar …","vocab":["fyrtio","kronor"]},
+{"id":"sv-transport-07","en":"Var ska jag kliva av?","fr":"Où dois-je descendre ?","audio":"sv-transport-07.mp3","hint":"Var ska …","vocab":["kliva av"]}
 ]}

@@ -92,15 +92,15 @@
   },
   {
    "id": "ja-negotiate-08",
-   "en": "六十日までなら延ばせますが、見返りが必要です。たとえば、契約期間中の価格据え置きなど。",
-   "fr": "Nous pourrions aller jusqu'à soixante jours, mais il me faudrait une contrepartie, par exemple un gel des prix pendant toute la durée.",
+   "en": "六十日までなら短縮できますが、見返りが必要です。たとえば、契約期間中の価格据え置きなど。",
+   "fr": "Nous pourrions ramener le délai à soixante jours, mais il me faudrait une contrepartie, par exemple un gel des prix pendant toute la durée.",
    "audio": "ja-negotiate-08.mp3",
-   "hint": "六十日までなら延ばせますが、見返りが…",
+   "hint": "六十日までなら短縮できますが、見返りが…",
    "vocab": [
     "見返り",
     "据え置き"
    ],
-   "rom": "rokujū-nichi made nara nobasemasu ga, mikaeri ga hitsuyō desu. tatoeba, keiyaku kikan-chū no kakaku sueoki nado."
+   "rom": "rokujū-nichi made nara tanshuku dekimasu ga, mikaeri ga hitsuyō desu. tatoeba, keiyaku kikan-chū no kakaku sueoki nado."
   },
   {
    "id": "ja-negotiate-09",

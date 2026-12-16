@@ -5,7 +5,18 @@
  "icon": "🏨",
  "order": 3,
  "cefr": "A1",
+ "first": "other",
  "phrases": [
+  {
+   "id": "da-hotel-11",
+   "en": "God aften og velkommen!",
+   "fr": "Bonsoir et bienvenue !",
+   "audio": "da-hotel-11.mp3",
+   "hint": "God aften …",
+   "vocab": [
+    "velkommen"
+   ]
+  },
   {
    "id": "da-hotel-01",
    "en": "Jeg har en reservation.",
@@ -14,6 +25,16 @@
    "hint": "Jeg har …",
    "vocab": [
     "reservation"
+   ]
+  },
+  {
+   "id": "da-hotel-12",
+   "en": "Hvad er navnet?",
+   "fr": "Quel est votre nom ?",
+   "audio": "da-hotel-12.mp3",
+   "hint": "Hvad er …",
+   "vocab": [
+    "navnet"
    ]
   },
   {
@@ -27,6 +48,16 @@
    ]
   },
   {
+   "id": "da-hotel-13",
+   "en": "Her er din nøgle.",
+   "fr": "Voici votre clé.",
+   "audio": "da-hotel-13.mp3",
+   "hint": "Her er …",
+   "vocab": [
+    "nøgle"
+   ]
+  },
+  {
    "id": "da-hotel-03",
    "en": "Hvornår er der morgenmad?",
    "fr": "À quelle heure est le petit-déjeuner ?",
@@ -34,6 +65,17 @@
    "hint": "Hvornår er …",
    "vocab": [
     "morgenmad"
+   ]
+  },
+  {
+   "id": "da-hotel-14",
+   "en": "Der er morgenmad fra syv til ti.",
+   "fr": "Le petit-déjeuner est de 7 h à 10 h.",
+   "audio": "da-hotel-14.mp3",
+   "hint": "Der er …",
+   "vocab": [
+    "syv",
+    "ti"
    ]
   },
   {
@@ -47,13 +89,14 @@
    ]
   },
   {
-   "id": "da-hotel-05",
-   "en": "Kan jeg få sen udtjekning?",
-   "fr": "Puis-je libérer la chambre plus tard ?",
-   "audio": "da-hotel-05.mp3",
-   "hint": "Kan jeg …",
+   "id": "da-hotel-15",
+   "en": "Ja, koden står på kortet.",
+   "fr": "Oui, le mot de passe est sur la carte.",
+   "audio": "da-hotel-15.mp3",
+   "hint": "Ja, koden …",
    "vocab": [
-    "udtjekning"
+    "koden",
+    "kortet"
    ]
   },
   {
@@ -68,13 +111,14 @@
    ]
   },
   {
-   "id": "da-hotel-07",
-   "en": "Kan du bestille en taxa?",
-   "fr": "Pouvez-vous m'appeler un taxi ?",
-   "audio": "da-hotel-07.mp3",
-   "hint": "Kan du …",
+   "id": "da-hotel-16",
+   "en": "Undskyld, jeg sender nogen med det samme.",
+   "fr": "Désolé, j'envoie quelqu'un tout de suite.",
+   "audio": "da-hotel-16.mp3",
+   "hint": "Undskyld, jeg …",
    "vocab": [
-    "taxa"
+    "Undskyld",
+    "med det samme"
    ]
   },
   {
@@ -85,27 +129,6 @@
    "hint": "Må jeg …",
    "vocab": [
     "bagage"
-   ]
-  },
-  {
-   "id": "da-hotel-09",
-   "en": "Hvad er koden til wifi?",
-   "fr": "Quel est le mot de passe du wifi ?",
-   "audio": "da-hotel-09.mp3",
-   "hint": "Hvad er …",
-   "vocab": [
-    "koden",
-    "wifi"
-   ]
-  },
-  {
-   "id": "da-hotel-10",
-   "en": "Tak, vi har haft et dejligt ophold.",
-   "fr": "Merci, nous avons passé un séjour très agréable.",
-   "audio": "da-hotel-10.mp3",
-   "hint": "Tak, vi har …",
-   "vocab": [
-    "ophold"
    ]
   }
  ]

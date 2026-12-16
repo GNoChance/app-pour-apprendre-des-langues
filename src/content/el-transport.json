@@ -1,12 +1,14 @@
-{"id":"el-transport","title":"Dans les transports","lang":"el","icon":"🚆","order":4,"cefr":"A1","phrases":[
+{"id":"el-transport","title":"Dans les transports","lang":"el","icon":"🚆","order":4,"cefr":"A1","first":"other","phrases":[
+ {"id":"el-transport-11","en":"Καλημέρα, μπορώ να σας βοηθήσω;","fr":"Bonjour, je peux vous aider ?","audio":"el-transport-11.mp3","hint":"Καλημέρα …","vocab":["Καλημέρα","βοηθήσω"],"rom":"Kaliméra, boró na sas voithíso?"},
  {"id":"el-transport-01","en":"Πού είναι ο σταθμός;","fr":"Où est la gare ?","audio":"el-transport-01.mp3","hint":"Πού είναι …","vocab":["Πού","σταθμός"],"rom":"Póu íne o stathmós?"},
+ {"id":"el-transport-12","en":"Είναι εκεί, αριστερά.","fr":"C'est là-bas, à gauche.","audio":"el-transport-12.mp3","hint":"Είναι εκεί …","vocab":["εκεί","αριστερά"],"rom":"Íne ekí, aristerá."},
  {"id":"el-transport-02","en":"Ένα εισιτήριο για το κέντρο, παρακαλώ.","fr":"Un billet pour le centre, s'il vous plaît.","audio":"el-transport-02.mp3","hint":"Ένα εισιτήριο …","vocab":["εισιτήριο","παρακαλώ"],"rom":"Éna isitírio yia to kéndro, parakaló."},
+ {"id":"el-transport-13","en":"Ορίστε το εισιτήριό σας.","fr":"Voici votre billet.","audio":"el-transport-13.mp3","hint":"Ορίστε …","vocab":["Ορίστε","εισιτήριό"],"rom":"Oríste to isitírió sas."},
  {"id":"el-transport-03","en":"Πόσο κάνει το εισιτήριο;","fr":"Combien coûte le billet ?","audio":"el-transport-03.mp3","hint":"Πόσο κάνει …","vocab":["κάνει","εισιτήριο"],"rom":"Póso káni to isitírio?"},
+ {"id":"el-transport-14","en":"Πέντε ευρώ, παρακαλώ.","fr":"Cinq euros, s'il vous plaît.","audio":"el-transport-14.mp3","hint":"Πέντε …","vocab":["Πέντε","ευρώ"],"rom":"Pénde evró, parakaló."},
  {"id":"el-transport-04","en":"Από ποια αποβάθρα φεύγει;","fr":"De quel quai part-il ?","audio":"el-transport-04.mp3","hint":"Από ποια …","vocab":["αποβάθρα","φεύγει"],"rom":"Apó pia apováthra févyi?"},
+ {"id":"el-transport-15","en":"Από την αποβάθρα δύο.","fr":"Du quai numéro deux.","audio":"el-transport-15.mp3","hint":"Από την …","vocab":["αποβάθρα","δύο"],"rom":"Apó tin apováthra dío."},
  {"id":"el-transport-05","en":"Πηγαίνει αυτό το λεωφορείο στο αεροδρόμιο;","fr":"Ce bus va-t-il à l'aéroport ?","audio":"el-transport-05.mp3","hint":"Πηγαίνει αυτό …","vocab":["λεωφορείο","αεροδρόμιο"],"rom":"Piyéni aftó to leoforío sto aerodrómio?"},
- {"id":"el-transport-06","en":"Είναι πιασμένη αυτή η θέση;","fr":"Cette place est-elle prise ?","audio":"el-transport-06.mp3","hint":"Είναι πιασμένη …","vocab":["πιασμένη","θέση"],"rom":"Íne piasméni aftí i thési?"},
- {"id":"el-transport-07","en":"Πού πρέπει να κατέβω;","fr":"Où dois-je descendre ?","audio":"el-transport-07.mp3","hint":"Πού πρέπει …","vocab":["πρέπει","κατέβω"],"rom":"Póu prépi na katévo?"},
- {"id":"el-transport-08","en":"Μπορείτε να μου πείτε πότε φτάνουμε;","fr":"Pouvez-vous me dire quand on arrive ?","audio":"el-transport-08.mp3","hint":"Μπορείτε να …","vocab":["Μπορείτε","φτάνουμε"],"rom":"Boríte na mou píte póte ftánoume?"},
- {"id":"el-transport-09","en":"Σε αυτή τη διεύθυνση, παρακαλώ.","fr":"À cette adresse, s'il vous plaît.","audio":"el-transport-09.mp3","hint":"Σε αυτή …","vocab":["διεύθυνση","παρακαλώ"],"rom":"Se aftí ti diéfthinsi, parakaló."},
- {"id":"el-transport-10","en":"Πόση ώρα κάνει;","fr":"Combien de temps ça prend ?","audio":"el-transport-10.mp3","hint":"Πόση …","vocab":["Πόση","ώρα"],"rom":"Pósi óra káni?"}
+ {"id":"el-transport-16","en":"Όχι, πάρτε το λεωφορείο νούμερο δέκα.","fr":"Non, prenez le bus numéro dix.","audio":"el-transport-16.mp3","hint":"Όχι …","vocab":["πάρτε","λεωφορείο"],"rom":"Óchi, párte to leoforío nóumero déka."},
+ {"id":"el-transport-07","en":"Πού πρέπει να κατέβω;","fr":"Où dois-je descendre ?","audio":"el-transport-07.mp3","hint":"Πού πρέπει …","vocab":["πρέπει","κατέβω"],"rom":"Póu prépi na katévo?"}
 ]}

@@ -1,11 +1,14 @@
-{"id": "pt-restaurant", "title": "Au restaurant", "lang": "pt", "icon": "🍽️", "order": 2, "cefr": "A1", "phrases": [{"id": "pt-restaurant-01", "en": "Uma mesa para dois, por favor.", "fr": "Une table pour deux, s'il vous plaît.", "audio": "pt-restaurant-01.mp3", "hint": "Uma mesa para …", "vocab": ["mesa"]},
+{"id": "pt-restaurant", "title": "Au restaurant", "lang": "pt", "icon": "🍽️", "order": 2, "cefr": "A1", "first": "other", "phrases": [
+{"id": "pt-restaurant-11", "en": "Boa noite, posso ajudar?", "fr": "Bonsoir, je peux vous aider ?", "audio": "pt-restaurant-11.mp3", "hint": "Boa noite, …", "vocab": ["noite", "ajudar"]},
+{"id": "pt-restaurant-01", "en": "Uma mesa para dois, por favor.", "fr": "Une table pour deux, s'il vous plaît.", "audio": "pt-restaurant-01.mp3", "hint": "Uma mesa para …", "vocab": ["mesa"]},
+{"id": "pt-restaurant-12", "en": "Claro, venha comigo.", "fr": "Bien sûr, suivez-moi.", "audio": "pt-restaurant-12.mp3", "hint": "Claro, …", "vocab": ["Claro", "comigo"]},
 {"id": "pt-restaurant-02", "en": "Pode trazer a ementa, por favor?", "fr": "Pouvez-vous apporter la carte, s'il vous plaît ?", "audio": "pt-restaurant-02.mp3", "hint": "Pode trazer a …", "vocab": ["ementa"]},
+{"id": "pt-restaurant-13", "en": "Aqui tem a ementa.", "fr": "Voici la carte.", "audio": "pt-restaurant-13.mp3", "hint": "Aqui tem …", "vocab": ["Aqui", "ementa"]},
 {"id": "pt-restaurant-03", "en": "O que é que recomenda?", "fr": "Que recommandez-vous ?", "audio": "pt-restaurant-03.mp3", "hint": "O que …", "vocab": ["recomenda"]},
-{"id": "pt-restaurant-04", "en": "Vou querer o frango.", "fr": "Je prendrai le poulet.", "audio": "pt-restaurant-04.mp3", "hint": "Vou querer …", "vocab": ["frango"]},
+{"id": "pt-restaurant-14", "en": "O frango é muito bom.", "fr": "Le poulet est très bon.", "audio": "pt-restaurant-14.mp3", "hint": "O frango …", "vocab": ["frango", "muito"]},
 {"id": "pt-restaurant-05", "en": "Isto leva nozes?", "fr": "Est-ce que ça contient des noix ?", "audio": "pt-restaurant-05.mp3", "hint": "Isto leva …", "vocab": ["nozes"]},
-{"id": "pt-restaurant-06", "en": "Água, por favor.", "fr": "De l'eau, s'il vous plaît.", "audio": "pt-restaurant-06.mp3", "hint": "Água, por …", "vocab": ["Água"]},
-{"id": "pt-restaurant-07", "en": "Isto está delicioso!", "fr": "C'est délicieux !", "audio": "pt-restaurant-07.mp3", "hint": "Isto está …", "vocab": ["delicioso"]},
+{"id": "pt-restaurant-15", "en": "Não, não leva nozes.", "fr": "Non, il n'y a pas de noix.", "audio": "pt-restaurant-15.mp3", "hint": "Não, não …", "vocab": ["leva", "nozes"]},
 {"id": "pt-restaurant-08", "en": "A conta, por favor.", "fr": "L'addition, s'il vous plaît.", "audio": "pt-restaurant-08.mp3", "hint": "A conta, …", "vocab": ["conta"]},
-{"id": "pt-restaurant-09", "en": "Posso pagar com cartão?", "fr": "Puis-je payer par carte ?", "audio": "pt-restaurant-09.mp3", "hint": "Posso pagar …", "vocab": ["pagar", "cartão"]},
-{"id": "pt-restaurant-10", "en": "Pode ficar com o troco.", "fr": "Gardez la monnaie.", "audio": "pt-restaurant-10.mp3", "hint": "Pode ficar …", "vocab": ["troco"]}
+{"id": "pt-restaurant-16", "en": "Aqui tem a sua conta.", "fr": "Voici votre addition.", "audio": "pt-restaurant-16.mp3", "hint": "Aqui tem …", "vocab": ["conta"]},
+{"id": "pt-restaurant-09", "en": "Posso pagar com cartão?", "fr": "Puis-je payer par carte ?", "audio": "pt-restaurant-09.mp3", "hint": "Posso pagar …", "vocab": ["pagar", "cartão"]}
 ]}

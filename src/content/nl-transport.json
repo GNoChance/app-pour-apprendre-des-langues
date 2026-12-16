@@ -1,12 +1,14 @@
-{"id":"nl-transport","title":"Dans les transports","lang":"nl","icon":"🚆","order":4,"cefr":"A1","phrases":[
+{"id":"nl-transport","title":"Dans les transports","lang":"nl","icon":"🚆","order":4,"cefr":"A1","first":"other","phrases":[
+ {"id":"nl-transport-11","en":"Goedemorgen, kan ik u helpen?","fr":"Bonjour, je peux vous aider ?","audio":"nl-transport-11.mp3","hint":"Goedemorgen, …","vocab":["Goedemorgen","helpen"]},
  {"id":"nl-transport-01","en":"Waar is het treinstation?","fr":"Où est la gare ?","audio":"nl-transport-01.mp3","hint":"Waar is …","vocab":["treinstation"]},
+ {"id":"nl-transport-12","en":"Het is daar, links.","fr":"C'est là-bas, à gauche.","audio":"nl-transport-12.mp3","hint":"Het is …","vocab":["daar","links"]},
  {"id":"nl-transport-02","en":"Eén kaartje naar het centrum, alstublieft.","fr":"Un billet pour le centre-ville, s'il vous plaît.","audio":"nl-transport-02.mp3","hint":"Eén kaartje …","vocab":["kaartje","centrum"]},
+ {"id":"nl-transport-13","en":"Hier is uw kaartje.","fr":"Voici votre billet.","audio":"nl-transport-13.mp3","hint":"Hier is …","vocab":["kaartje"]},
  {"id":"nl-transport-03","en":"Hoeveel kost het?","fr":"Combien ça coûte ?","audio":"nl-transport-03.mp3","hint":"Hoeveel …","vocab":["kost"]},
+ {"id":"nl-transport-14","en":"Vijf euro, alstublieft.","fr":"Cinq euros, s'il vous plaît.","audio":"nl-transport-14.mp3","hint":"Vijf …","vocab":["Vijf","euro"]},
  {"id":"nl-transport-04","en":"Van welk spoor vertrekt hij?","fr":"De quel quai part-il ?","audio":"nl-transport-04.mp3","hint":"Van welk …","vocab":["spoor","vertrekt"]},
+ {"id":"nl-transport-15","en":"Van spoor twee.","fr":"Du quai numéro deux.","audio":"nl-transport-15.mp3","hint":"Van spoor …","vocab":["spoor","twee"]},
  {"id":"nl-transport-05","en":"Gaat deze bus naar Schiphol?","fr":"Ce bus va-t-il à Schiphol ?","audio":"nl-transport-05.mp3","hint":"Gaat deze …","vocab":["bus"]},
- {"id":"nl-transport-06","en":"Is deze plek bezet?","fr":"Cette place est-elle prise ?","audio":"nl-transport-06.mp3","hint":"Is deze …","vocab":["bezet"]},
- {"id":"nl-transport-07","en":"Waar moet ik uitstappen?","fr":"Où dois-je descendre ?","audio":"nl-transport-07.mp3","hint":"Waar moet …","vocab":["uitstappen"]},
- {"id":"nl-transport-08","en":"Kunt u zeggen wanneer we er zijn?","fr":"Pouvez-vous me dire quand on arrive ?","audio":"nl-transport-08.mp3","hint":"Kunt u zeggen …","vocab":["zeggen","wanneer"]},
- {"id":"nl-transport-09","en":"Naar dit adres, alstublieft.","fr":"À cette adresse, s'il vous plaît.","audio":"nl-transport-09.mp3","hint":"Naar dit …","vocab":["adres"]},
- {"id":"nl-transport-10","en":"Hoe lang duurt het?","fr":"Combien de temps ça prend ?","audio":"nl-transport-10.mp3","hint":"Hoe lang …","vocab":["duurt"]}
+ {"id":"nl-transport-16","en":"Nee, neemt u bus nummer tien.","fr":"Non, prenez le bus numéro dix.","audio":"nl-transport-16.mp3","hint":"Nee, neemt u …","vocab":["neemt","nummer"]},
+ {"id":"nl-transport-07","en":"Waar moet ik uitstappen?","fr":"Où dois-je descendre ?","audio":"nl-transport-07.mp3","hint":"Waar moet …","vocab":["uitstappen"]}
 ]}
