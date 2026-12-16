@@ -89,7 +89,7 @@
   {:else if screen === 'home'}
     {#key `${lang}-${refresh}`}<Home {lang} {langs} {user} onProfile={go(user ? 'profile' : 'auth')} onLang={pickLang} onPlay={(r) => { unlockAudio(); run = r; screen = 'session' }} onChat={(r) => { unlockAudio(); run = r; screen = 'chat' }} onReview={go('review')} onSettings={go('settings')} />{/key}
   {:else if screen === 'session'}
-    {#key run.id}<Session {run} onDone={go('home')} />{/key}
+    {#key run.id}<Session {run} onDone={() => { screen = 'home'; if (user) void syncNow().then(onSync) }} />{/key}
   {:else if screen === 'review'}
     <Review onDone={go('home')} />
   {:else if screen === 'auth'}

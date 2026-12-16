@@ -41,6 +41,8 @@ const ai = requireAuth(async (req, env, { now }, user) => {
     .filter((t) => t && (t.role === 'user' || t.role === 'assistant') && typeof t.text === 'string')
     .slice(-12).map((t) => ({ role: t.role, content: t.text.slice(0, 300) }))
 
+  if (!env.ANTHROPIC_API_KEY) return fail(503, 'La conversation IA n’est pas encore activée.')
+
   // Quota du jour (Europe/Paris) compté AVANT l'appel amont : une réponse illisible a déjà coûté de l'argent.
   const quota = (await env.DB.prepare('SELECT ai_quota FROM users WHERE id = ?').bind(user.id).first<{ ai_quota: number }>())?.ai_quota ?? 0
   const spent = quota > 0 && (await env.DB.prepare(

@@ -6,17 +6,19 @@ Projet démarré le 2026-12-15 — à compléter par /demarrage
 PWA perso (iPhone) pour apprendre l'anglais, l'italien et l'espagnol en débutant, par situations de voyage, audio d'abord, comme un jeu (carte-orbite, XP, tampons de passeport, boss). Sans pub, sans vies ni série punitive. Le niveau (A0-A2) s'adapte à la compréhension. Design complet : `docs/superpowers/specs/2026-12-15-app-langues-design.md`.
 
 ## Stack
-Vite + Svelte 5 + TypeScript, vite-plugin-pwa, Dexie (IndexedDB), `ts-fsrs` (répétition espacée), MP3 pré-générés (iOS). Hébergement Cloudflare (Worker avec assets statiques) ; proxy IA en Cloudflare Worker à l'étape 2. Pas de compte, données sur l'appareil + export JSON.
+Vite + Svelte 5 + TypeScript, vite-plugin-pwa, Dexie (IndexedDB), `ts-fsrs` (répétition espacée), MP3 pré-générés (iOS). Hébergement : un Worker Cloudflare unique (`wrangler.jsonc`) = fichiers statiques + API `/api/*` + base D1 (comptes, synchro, amis, classement, quota IA). Compte facultatif : sans compte, tout reste local (Dexie) + export JSON. Détails : `docs/comptes-setup.md`, design `docs/superpowers/specs/2026-12-16-comptes-amis-design.md`.
 
 ## Commandes
 `npm install` · `npm run dev` · `npm run build` · `npm test` (Vitest) · `npm run check` (svelte-check) · `npm run audio` (génère les MP3 manquants, besoin de `pip install edge-tts`). Aperçu du build : `npx vite preview`. Déploiement : `npm run build && npx wrangler@4 deploy` (config `wrangler.jsonc`, fichiers statiques de `dist/`) → https://holo-voyage.brainrots-duels.workers.dev. Ne pas lancer `wrangler pages project create` : il réécrit `vite.config.ts` et `package.json`.
 
 ## Arborescence
-`src/screens/` (Home, Session, Chat, Review, Placement, Settings), `src/components/` (Panel, Orbit), `src/content/` (scénarios JSON : airport, restaurant, hotel, transport, urgence), `src/lib/` (srs, level, journey, audio, speech, ai, export…), `public/audio/` (MP3), `worker/` (proxy IA Cloudflare, testé en simulation), `scripts/` (audio, icônes), `docs/` (spec, plans, `iphone-checklist.md`, `ia-setup.md`).
+`src/screens/` (Home, Session, Chat, Review, Placement, Settings), `src/components/` (Panel, Orbit), `src/content/` (scénarios JSON : airport, restaurant, hotel, transport, urgence), `src/lib/` (srs, level, journey, audio, speech, ai, export, api, account, sync, social…), `public/audio/` (MP3), `worker/src/` (API : auth, sync, friends, ai, admin ; `migrations/` SQL D1 ; tests sur une D1 simulée `node:sqlite`), `scripts/` (audio, icônes), `docs/` (spec, plans, `iphone-checklist.md`, `comptes-setup.md`).
 
-État : étapes 1-3 codées (local, IA texte, voix). App déployée. Reste : Worker IA (clé API + jeton, `docs/ia-setup.md`), puis tests sur iPhone réel.
+État : étapes 1-3 codées + comptes/synchro/amis/classement/admin (branche `feat/comptes`). Reste : secrets Cloudflare (`docs/comptes-setup.md`), tests sur iPhone réel ; chantiers suivants : thèmes (3 maquettes x 6), niveaux CEFR A1→C2 + placement adaptatif + plus de langues.
 
 ## Conventions
+- API : erreurs `{error}` en français ; session = `Authorization: Bearer` (jeton 32 octets, seul son SHA-256 est stocké) ; la synchro ne perd jamais de données (dernier écrit gagne par élément, tampons en union, XP en journal d'événements).
+- Jamais de secret, jeton, mot de passe ni code d'invitation dans le dépôt, un export ou une issue (`.dev.vars` est ignoré par git).
 - Étapes : 1 cœur local hors-ligne, 2 conversation IA texte, 3 voix. Ne pas sauter d'étape.
 - Contenu séparé du code (JSON) : 5 scénarios x 3 langues (ids `it-…`, `es-…` hors anglais). Le champ `en` d'une phrase = texte dans la langue apprise (nom historique). Niveau, placement, historique : une clé par langue (`level:it`…) ; XP et tampons communs. Ajouter une langue : `LANG_INFO` (types.ts), 5 JSON, `npm run audio`.
 - DA HoloHQ : fond `#020509`, cyan `#4fd8ff`, ambre `#ffb547`, vert `#4ade80` ; Rajdhani + JetBrains Mono ; panneaux biseautés ; respecter `prefers-reduced-motion`.

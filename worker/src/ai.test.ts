@@ -37,6 +37,13 @@ describe('/api/ai', () => {
     const sys = (i: number) => JSON.parse(((f.mock.calls[i] as unknown as [string, RequestInit])[1]).body as string).system as string
     expect(sys(0)).toContain('italien'); expect(sys(1)).toContain('anglais')
   })
+  it('clé Anthropic non configurée → 503 sans consommer le quota ni appeler l’amont', async () => {
+    const f = llm(); stub(f); const env = makeEnv({ ANTHROPIC_API_KEY: '' }); const t = await signup(env, 'ana')
+    const r = await ask(env, t)
+    expect(r.status).toBe(503)
+    expect(f).not.toHaveBeenCalled()
+    expect((await env.DB.prepare('SELECT COUNT(*) AS n FROM ai_usage').first<{ n: number }>())!.n).toBe(0)
+  })
   it('message vide ou illisible → 400 sans consommer le quota', async () => {
     stub(llm()); const env = makeEnv(); const t = await signup(env, 'ana')
     expect((await ask(env, t, { ...msg, userText: '  ' })).status).toBe(400)
