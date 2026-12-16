@@ -2,7 +2,9 @@ import { CEFRS, type Cefr, type Level, type Phrase, type Scenario } from '../con
 import { shuffle, type Rng } from './rand'
 
 /** Test de placement adaptatif : un « escalier ». Bonne réponse → question un niveau plus haut ; mauvaise → un niveau plus bas. */
-export const PLACEMENT_MAX = 10
+export const PLACEMENT_MAX = 12
+/** Réussites nécessaires à un niveau pour le valider (4 choix + 3 réussites : au hasard, on dépasse A2 dans moins de 5 % des cas). */
+export const PLACEMENT_WINS = 3
 const START = CEFRS.indexOf('B1')
 
 export type PlacementState = { level: number; asked: number; right: number[]; seen: string[]; failsAtA1: number; done: boolean }
@@ -25,7 +27,7 @@ export function nextQuestion(state: PlacementState, bank: Bank, rng: Rng = Math.
   const fresh = pool.filter((p) => !state.seen.includes(p.id))
   const phrase = shuffle(fresh.length ? fresh : pool, rng)[0]
   // Mauvais choix pris au même niveau : plausibles, donc le test ne se gagne pas au flair.
-  const others = shuffle([...new Set(pool.map((p) => p.fr))].filter((fr) => fr !== phrase.fr), rng).slice(0, 2)
+  const others = shuffle([...new Set(pool.map((p) => p.fr))].filter((fr) => fr !== phrase.fr), rng).slice(0, 3)
   const options = shuffle([phrase.fr, ...others], rng)
   return { phrase, cefr, options, answerIndex: options.indexOf(phrase.fr) }
 }
@@ -43,9 +45,9 @@ export function recordAnswer(state: PlacementState, q: PlacementQuestion, ok: bo
   }
 }
 
-/** Le plus haut niveau réussi au moins deux fois ; A1 sinon. */
+/** Le plus haut niveau réussi au moins trois fois ; A1 sinon. */
 export function resultOf(state: PlacementState): Cefr {
-  for (let i = CEFRS.length - 1; i >= 0; i--) if (state.right[i] >= 2) return CEFRS[i]
+  for (let i = CEFRS.length - 1; i >= 0; i--) if (state.right[i] >= PLACEMENT_WINS) return CEFRS[i]
   return 'A1'
 }
 

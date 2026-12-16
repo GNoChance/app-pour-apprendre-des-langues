@@ -11,7 +11,22 @@
     <title>Holo Voyage</title>
   </head>
   <body>
-    <div id="app"><p style="font-family:sans-serif;color:#7fb3c7;padding:16px">Chargement… Si cet écran reste vide, ouvre l'app une première fois avec du réseau.</p></div>
+    <div id="app"><p id="boot" style="font-family:sans-serif;color:#7fb3c7;padding:16px">Chargement… Si cet écran reste vide, ouvre l'app une première fois avec du réseau.</p></div>
+    <script>
+      // Après une mise à jour, un ancien cache peut servir des fichiers qui n'existent plus : écran vide.
+      // Si l'appli ne démarre pas en 6 s, on vide le cache hors-ligne et on recharge, une seule fois par session.
+      (function () {
+        function repair() {
+          try { if (sessionStorage.getItem('boot-retry')) return; sessionStorage.setItem('boot-retry', '1') } catch (e) { return }
+          var jobs = []
+          if (navigator.serviceWorker) jobs.push(navigator.serviceWorker.getRegistrations().then(function (rs) { return Promise.all(rs.map(function (r) { return r.unregister() })) }))
+          if (window.caches) jobs.push(caches.keys().then(function (ks) { return Promise.all(ks.filter(function (k) { return k.indexOf('audio') < 0 }).map(function (k) { return caches.delete(k) })) }))
+          Promise.all(jobs).catch(function () {}).then(function () { location.reload() })
+        }
+        setTimeout(function () { if (document.getElementById('boot')) repair() }, 6000)
+        window.addEventListener('vite:preloadError', repair)
+      })()
+    </script>
     <script type="module" src="/src/main.ts"></script>
   </body>
 </html>

@@ -48,7 +48,7 @@ describe('placement adaptatif', () => {
     while (s.asked < PLACEMENT_MAX && !s.done) {
       const q = nextQuestion(s, bank, rng)
       asked.push(q.phrase.id); levels.push(q.cefr)
-      expect(q.options).toHaveLength(3); expect(q.options[q.answerIndex]).toBe(q.phrase.fr)
+      expect(q.options).toHaveLength(4); expect(q.options[q.answerIndex]).toBe(q.phrase.fr)
       const ok = ability !== null && CEFRS.indexOf(q.cefr) <= CEFRS.indexOf(ability)
       s = recordAnswer(s, q, ok)
     }
@@ -57,7 +57,7 @@ describe('placement adaptatif', () => {
   it.each(CEFRS)('un candidat de niveau %s est placé à %s', (lvl) => {
     for (const seed of [1, 2, 3]) expect(sit(lvl, seed).result).toBe(lvl)
   })
-  it('départ en B1 ; jamais deux fois la même phrase ; au plus 10 questions', () => {
+  it('départ en B1 ; jamais deux fois la même phrase ; au plus 12 questions', () => {
     const r = sit('B2'); expect(r.levels[0]).toBe('B1'); expect(new Set(r.asked).size).toBe(r.asked.length); expect(r.asked.length).toBeLessThanOrEqual(PLACEMENT_MAX)
   })
   it('tout « je n’ai pas compris » : A1, test arrêté tôt (pas de torture)', () => {
@@ -67,6 +67,19 @@ describe('placement adaptatif', () => {
     const s = startPlacement(); const q = nextQuestion(s, bank, Math.random)
     const sameLevel = new Set(bank.get(q.cefr)!.map((p) => p.fr))
     for (const o of q.options) expect(sameLevel.has(o)).toBe(true)
+  })
+  it('à l’aveugle (réponses au hasard, 4 choix), on dépasse rarement A2', () => {
+    let hi = 0, n = 400
+    for (let seed = 1; seed <= n; seed++) {
+      let s = startPlacement(); let r = seed * 7919; const rng = () => ((r = (r * 16807) % 2147483647) / 2147483647)
+      while (!s.done) { const q = nextQuestion(s, bank, rng); s = recordAnswer(s, q, rng() < 0.25) }
+      if (CEFRS.indexOf(resultOf(s)) >= 2) hi++
+    }
+    expect(hi / n).toBeLessThan(0.08)
+  })
+  it('un niveau demande trois réussites, pas deux', () => {
+    const s = startPlacement(); s.right = [0, 0, 2, 0, 0, 0]; expect(resultOf(s)).toBe('A1')
+    s.right = [0, 0, 3, 0, 0, 0]; expect(resultOf(s)).toBe('B1')
   })
   it('l’aide de départ suit le niveau : guidé en A, indices en B, libre en C', () => {
     expect([aidFor('A1'), aidFor('A2'), aidFor('B1'), aidFor('B2'), aidFor('C1'), aidFor('C2')]).toEqual(['A0', 'A0', 'A1', 'A1', 'A2', 'A2'])
