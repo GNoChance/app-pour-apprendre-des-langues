@@ -86,7 +86,17 @@ const register: Handler = async (req, env, { now }) => {
   if (!lc) throw new HttpError(400, 'Pseudo : 3 à 20 caractères (lettres sans accent, chiffres, _ ou -).')
   const pw = password(b.password)
   const invite = typeof b.invite === 'string' ? b.invite : ''
-  if (!env.INVITE_CODE || !timingSafeEqual(invite, env.INVITE_CODE)) throw new HttpError(403, "Code d'invitation incorrect.")
+  // Les essais de code d'invitation sont limités comme les connexions (sinon on le devine par dictionnaire).
+  const inviteKey = `invite|${req.headers.get('cf-connecting-ip') ?? 'local'}`
+  await env.DB.prepare('DELETE FROM login_attempts WHERE at < ?').bind(now - LOCK_WINDOW).run()
+  const tried = (await env.DB.prepare('SELECT at FROM login_attempts WHERE key = ? ORDER BY at').bind(inviteKey).all<{ at: number }>()).results
+  if (tried.length >= LOCK_MAX) throw new HttpError(429, 'Trop d’essais. Réessaie dans quelques minutes.', { retryAfter: Math.max(1, Math.ceil((tried[0].at + LOCK_WINDOW - now) / 1000)) })
+  // Comparaison de condensés : même durée quelle que soit la longueur du code saisi.
+  const good = !!env.INVITE_CODE && timingSafeEqual(await sha256Hex(invite), await sha256Hex(env.INVITE_CODE))
+  if (!good) {
+    await env.DB.prepare('INSERT INTO login_attempts (key, at) VALUES (?, ?)').bind(inviteKey, now).run()
+    throw new HttpError(403, "Code d'invitation incorrect.")
+  }
   const rec = await hashPassword(pw)
   const display = (b.pseudo as string).trim()
   try {
@@ -157,6 +167,7 @@ const changePassword = requireAuth(async (req, env, _c, user) => {
 
 const deleteMe = requireAuth(async (req, env, _c, user) => {
   const b = await body(req)
+  if (user.isAdmin) throw new HttpError(400, 'Le compte administrateur ne peut pas être supprimé (le rôle suit le pseudo).')
   if (!(await checkPassword(env, user.id, b.password))) throw new HttpError(403, 'Mot de passe incorrect.')
   await env.DB.prepare('DELETE FROM users WHERE id = ?').bind(user.id).run() // les clés étrangères en cascade font le reste
   return new Response(null, { status: 204 })

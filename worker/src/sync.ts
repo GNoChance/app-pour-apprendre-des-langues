@@ -1,5 +1,6 @@
-import { body, requireAuth } from './auth'
-import { HttpError, json } from './http'
+import { requireAuth } from './auth'
+import type { Db } from './db'
+import { HttpError, json, readJson } from './http'
 import type { Route } from './router'
 import { parisWeekStart } from './time'
 
@@ -7,6 +8,8 @@ const MAX_CARDS = 500
 const MAX_KV = 200
 const MAX_XP = 500
 const MAX_JSON = 20_000
+const MAX_BODY = 512_000 // 400 vraies cartes ≈ 100 Ko
+const IN_CHUNK = 90 // D1 : 100 paramètres liés au plus par requête
 const KV_KEY = /^(level|history|placed)(:[a-z]{2,8})?$|^(lang|rate|stamps|langs|theme)$/
 
 type CardIn = { id: string; data: unknown; updatedAt: number }
@@ -57,38 +60,60 @@ const union = (a: unknown, b: unknown): string[] => {
   return [...out]
 }
 
+type CardRow = { id: string; data: string; updated_at: number; server_at: number }
+type KvRow = { key: string; value: string; updated_at: number; server_at: number }
+
+/** Lit les lignes existantes par paquets (`IN (…)`) : peu de requêtes D1 quel que soit le lot (limite : 50 par appel en offre gratuite). */
+async function existing<T extends { server_at: number }>(db: Db, table: 'cards' | 'kv', col: 'id' | 'key', cols: string, userId: number, keys: string[]): Promise<Map<string, T>> {
+  const out = new Map<string, T>()
+  const uniq = [...new Set(keys)]
+  for (let i = 0; i < uniq.length; i += IN_CHUNK) {
+    const part = uniq.slice(i, i + IN_CHUNK)
+    const rows = (await db.prepare(`SELECT ${col} AS k, ${cols}, server_at FROM ${table} WHERE user_id = ? AND ${col} IN (${part.map(() => '?').join(',')})`)
+      .bind(userId, ...part).all<T & { k: string }>()).results
+    for (const r of rows) out.set(r.k, r)
+  }
+  return out
+}
+
 const sync = requireAuth(async (req, env, { now }, user) => {
-  const input = parse(await body(req), now)
+  const raw = await readJson(req, MAX_BODY)
+  if (typeof raw !== 'object' || raw === null || Array.isArray(raw)) throw bad()
+  const input = parse(raw as Record<string, unknown>, now)
   const db = env.DB
 
   // 1) ce que ce compte a reçu d'ailleurs depuis le curseur (lu AVANT d'écrire, donc sans nos propres envois)
   const pulledCards = (await db.prepare('SELECT id, data, updated_at, server_at FROM cards WHERE user_id = ? AND server_at > ? ORDER BY server_at')
-    .bind(user.id, input.cursor).all<{ id: string; data: string; updated_at: number; server_at: number }>()).results
+    .bind(user.id, input.cursor).all<CardRow>()).results
   const pulledKv = (await db.prepare('SELECT key, value, updated_at, server_at FROM kv WHERE user_id = ? AND server_at > ? ORDER BY server_at')
-    .bind(user.id, input.cursor).all<{ key: string; value: string; updated_at: number; server_at: number }>()).results
+    .bind(user.id, input.cursor).all<KvRow>()).results
+  const pulledMax = Math.max(0, ...pulledCards.map((r) => r.server_at), ...pulledKv.map((r) => r.server_at))
 
-  // 2) écriture : nouvelle « date serveur » strictement croissante pour ce compte
+  // 2) écriture : « date serveur » strictement croissante pour ce compte
   const maxRow = await db.prepare(
     'SELECT MAX(m) AS m FROM (SELECT MAX(server_at) AS m FROM cards WHERE user_id = ?1 UNION ALL SELECT MAX(server_at) FROM kv WHERE user_id = ?1)',
   ).bind(user.id).first<{ m: number | null }>()
   const at = Math.max(now, (maxRow?.m ?? 0) + 1)
+
+  const oldCards = await existing<CardRow>(db, 'cards', 'id', 'data, updated_at', user.id, input.cards.map((c) => c.id))
+  const oldKv = await existing<KvRow>(db, 'kv', 'key', 'value, updated_at', user.id, input.kv.map((k) => k.key))
   const stmts = []
-  const rejected: { type: 'card' | 'kv'; id: string }[] = []
-  let wrote = false
+  const winners: { cards: CardRow[]; kv: KvRow[] } = { cards: [], kv: [] }
 
   for (const c of input.cards) {
-    const old = await db.prepare('SELECT updated_at FROM cards WHERE user_id = ? AND id = ?').bind(user.id, c.id).first<{ updated_at: number }>()
+    const old = oldCards.get(c.id)
     if (old && c.updatedAt <= old.updated_at) {
-      rejected.push({ type: 'card', id: c.id })
+      winners.cards.push({ ...old, id: c.id, server_at: 0 }) // refusé : la ligne gagnante revient
       continue
     }
+    const data = JSON.stringify(c.data)
+    oldCards.set(c.id, { id: c.id, data, updated_at: c.updatedAt, server_at: at })
     stmts.push(db.prepare(
       'INSERT INTO cards (user_id, id, data, updated_at, server_at) VALUES (?, ?, ?, ?, ?) ON CONFLICT(user_id, id) DO UPDATE SET data = excluded.data, updated_at = excluded.updated_at, server_at = excluded.server_at',
-    ).bind(user.id, c.id, JSON.stringify(c.data), c.updatedAt, at))
-    wrote = true
+    ).bind(user.id, c.id, data, c.updatedAt, at))
   }
   for (const k of input.kv) {
-    const old = await db.prepare('SELECT value, updated_at FROM kv WHERE user_id = ? AND key = ?').bind(user.id, k.key).first<{ value: string; updated_at: number }>()
+    const old = oldKv.get(k.key)
     let value = k.value
     let updatedAt = k.updatedAt
     if (k.key === 'stamps') {
@@ -97,42 +122,35 @@ const sync = requireAuth(async (req, env, { now }, user) => {
       value = merged
       updatedAt = Math.max(k.updatedAt, old?.updated_at ?? 0)
     } else if (old && k.updatedAt <= old.updated_at) {
-      rejected.push({ type: 'kv', id: k.key })
+      winners.kv.push({ ...old, key: k.key, server_at: 0 })
       continue
     }
+    const v = JSON.stringify(value)
+    oldKv.set(k.key, { key: k.key, value: v, updated_at: updatedAt, server_at: at })
     stmts.push(db.prepare(
       'INSERT INTO kv (user_id, key, value, updated_at, server_at) VALUES (?, ?, ?, ?, ?) ON CONFLICT(user_id, key) DO UPDATE SET value = excluded.value, updated_at = excluded.updated_at, server_at = excluded.server_at',
-    ).bind(user.id, k.key, JSON.stringify(value), updatedAt, at))
-    wrote = true
+    ).bind(user.id, k.key, v, updatedAt, at))
   }
   for (const e of input.xp) {
     stmts.push(db.prepare('INSERT OR IGNORE INTO xp_events (user_id, id, at, amount, lang, weekly) VALUES (?, ?, ?, ?, ?, ?)')
       .bind(user.id, e.id, e.at, e.amount, e.lang, e.weekly ? 1 : 0))
   }
-  if (stmts.length) await db.batch(stmts)
+  for (let i = 0; i < stmts.length; i += 200) await db.batch(stmts.slice(i, i + 200))
 
   const totals = await db.prepare(
     'SELECT COALESCE(SUM(amount), 0) AS total, COALESCE(SUM(CASE WHEN weekly = 1 AND at >= ? THEN amount ELSE 0 END), 0) AS week FROM xp_events WHERE user_id = ?',
   ).bind(parisWeekStart(now), user.id).first<{ total: number; week: number }>()
 
   // Les envois refusés (plus anciens que le serveur) renvoient la ligne gagnante : l'appareil converge même si son horloge avance mal.
-  const seen = new Set([...pulledCards.map((r) => `card:${r.id}`), ...pulledKv.map((r) => `kv:${r.key}`)])
-  for (const r of rejected) {
-    if (seen.has(`${r.type}:${r.id}`)) continue
-    if (r.type === 'card') {
-      const row = await db.prepare('SELECT id, data, updated_at, server_at FROM cards WHERE user_id = ? AND id = ?').bind(user.id, r.id).first<(typeof pulledCards)[number]>()
-      if (row) pulledCards.push({ ...row, server_at: 0 })
-    } else {
-      const row = await db.prepare('SELECT key, value, updated_at, server_at FROM kv WHERE user_id = ? AND key = ?').bind(user.id, r.id).first<(typeof pulledKv)[number]>()
-      if (row) pulledKv.push({ ...row, server_at: 0 })
-    }
-  }
+  const seenCards = new Set(pulledCards.map((r) => r.id)), seenKv = new Set(pulledKv.map((r) => r.key))
+  const outCards = [...pulledCards, ...winners.cards.filter((r) => !seenCards.has(r.id))]
+  const outKv = [...pulledKv, ...winners.kv.filter((r) => !seenKv.has(r.key))]
 
-  const pulledMax = Math.max(0, ...pulledCards.map((r) => r.server_at), ...pulledKv.map((r) => r.server_at))
   return json(200, {
-    cursor: wrote ? at : Math.max(input.cursor, pulledMax),
-    cards: pulledCards.map((r) => ({ id: r.id, data: JSON.parse(r.data), updatedAt: r.updated_at })),
-    kv: pulledKv.map((r) => ({ key: r.key, value: JSON.parse(r.value), updatedAt: r.updated_at })),
+    // Jamais au-delà de ce qui a été LU : un autre appareil peut écrire pendant ce traitement (nos propres lignes reviennent une fois, sans effet).
+    cursor: Math.max(input.cursor, pulledMax),
+    cards: outCards.map((r) => ({ id: r.id, data: JSON.parse(r.data), updatedAt: r.updated_at })),
+    kv: outKv.map((r) => ({ key: r.key, value: JSON.parse(r.value), updatedAt: r.updated_at })),
     xpTotal: totals?.total ?? 0,
     xpWeek: totals?.week ?? 0,
   })

@@ -13,7 +13,32 @@ export async function isLoggedIn(): Promise<boolean> {
   return (await getAccount()) !== null
 }
 
+/** Pseudo (minuscules) du compte à qui appartient la progression de cet appareil, ou null (progression d'avant les comptes). */
+export async function getSyncOwner(): Promise<string | null> {
+  const v = (await db.meta.get('syncOwner'))?.value
+  return typeof v === 'string' ? v : null
+}
+
+/** Efface la progression locale (cartes, réglages, XP, état de synchro) : utilisée quand un AUTRE compte prend l'appareil. */
+async function resetLocalProgress(): Promise<void> {
+  await db.transaction('rw', [db.cards, db.extra, db.xpLog, db.syncSnap, db.meta], async () => {
+    await Promise.all([db.cards.clear(), db.extra.clear(), db.xpLog.clear(), db.syncSnap.clear(), db.meta.clear()])
+  })
+}
+
+/**
+ * Rattache l'appareil au compte qui se connecte. Première fois : il reprend la progression locale (d'avant les comptes).
+ * Même compte qu'avant : rien ne change. Autre compte : la progression de l'ancien (déjà sur son compte) est retirée de l'appareil.
+ */
+async function claimDevice(pseudo: string): Promise<void> {
+  const lc = pseudo.toLowerCase()
+  const owner = await getSyncOwner()
+  if (owner !== null && owner !== lc) await resetLocalProgress()
+  await db.meta.put({ key: 'syncOwner', value: lc })
+}
+
 async function store(r: { token: string; user: UserInfo }): Promise<UserInfo> {
+  await claimDevice(r.user.pseudo)
   await db.meta.put({ key: 'account', value: { token: r.token, pseudo: r.user.pseudo } })
   return r.user
 }
@@ -29,14 +54,14 @@ export async function login(pseudo: string, password: string, doFetch?: typeof f
 /** Se déconnecte : le jeton local est effacé même si le serveur est injoignable. Les données restent sur l'appareil. */
 export async function logout(doFetch?: typeof fetch): Promise<void> {
   try {
+    const { syncNow } = await import('./sync') // dernier envoi de ce qui reste (sans effet hors ligne)
+    await syncNow(doFetch)
     await api('/api/logout', { method: 'POST' }, doFetch)
   } catch {
     /* hors ligne ou session déjà expirée : sans importance */
   } finally {
+    // L'état de synchro (curseur, instantanés, XP connu) reste : se reconnecter au MÊME compte ne renvoie rien en double.
     await db.meta.delete('account')
-    await db.meta.delete('syncCursor')
-    await db.meta.delete('xpSynced')
-    await db.syncSnap.clear()
   }
 }
 
@@ -58,5 +83,6 @@ export async function deleteAccount(password: string, doFetch?: typeof fetch): P
   await db.meta.delete('account')
   await db.meta.delete('syncCursor')
   await db.meta.delete('xpSynced')
+  await db.meta.delete('syncOwner')
   await db.syncSnap.clear()
 }

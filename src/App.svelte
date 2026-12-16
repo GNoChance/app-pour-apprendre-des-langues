@@ -66,8 +66,10 @@
     user = u
     stopSync(); stopSync = startAutoSync(onSync)
     status = 'Synchronisation…'
-    onSync(await syncNow())
     screen = 'home'
+    await settle() // un autre compte a pu remplacer la progression locale
+    refresh++
+    onSync(await syncNow())
   }
   function loggedOut() {
     stopSync(); stopSync = () => {}

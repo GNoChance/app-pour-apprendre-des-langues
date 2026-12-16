@@ -46,6 +46,30 @@ describe('inscription', () => {
   })
 })
 
+describe('code d’invitation', () => {
+  it('5 mauvais codes depuis la même IP → 429, même le bon code est refusé ; une autre IP passe ; un bon code ne compte pas', async () => {
+    const env = makeEnv()
+    const go = (pseudo: string, invite: string, ip: string) => call(env, 'POST', '/api/register', { pseudo, password: 'password1', invite }, undefined, { ip })
+    expect((await go('ok-one', 'abc', '5.5.5.5')).status).toBe(201)
+    for (let i = 0; i < 5; i++) expect((await go(`bad-${i}`, `faux-${i}`, '5.5.5.5')).status).toBe(403)
+    expect((await go('late-one', 'abc', '5.5.5.5')).status).toBe(429)
+    expect((await go('other-ip', 'abc', '6.6.6.6')).status).toBe(201)
+  })
+  it('un code de longueur différente est refusé comme un autre (comparaison de condensés)', async () => {
+    const env = makeEnv()
+    expect((await call(env, 'POST', '/api/register', { pseudo: 'ana', password: 'password1', invite: 'a' }, undefined)).status).toBe(403)
+  })
+})
+
+describe('compte administrateur', () => {
+  it('ne peut pas supprimer son propre compte (le rôle suit le pseudo) ; un autre compte le peut', async () => {
+    const env = makeEnv(); const admin = await signup(env, 'kevin'); const ana = await signup(env, 'ana')
+    expect((await call(env, 'DELETE', '/api/me', { password: 'password1' }, admin)).status).toBe(400)
+    expect((await env.DB.prepare("SELECT COUNT(*) AS n FROM users WHERE pseudo_lc = 'kevin'").first<{ n: number }>())!.n).toBe(1)
+    expect((await call(env, 'DELETE', '/api/me', { password: 'password1' }, ana)).status).toBe(204)
+  })
+})
+
 describe('connexion', () => {
   it('bon mot de passe → jeton', async () => {
     const env = makeEnv(); await signup(env, 'ana')

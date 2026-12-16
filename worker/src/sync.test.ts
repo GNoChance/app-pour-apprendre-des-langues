@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest'
-import { call, makeEnv, signup } from './test-helpers'
+import { call, countingDb, makeEnv, signup } from './test-helpers'
 
 const NOW = Date.parse('2026-12-16T12:00:00Z') // mercredi ; la semaine Paris commence le 2026-12-13T23:00:00Z
 const empty = { cursor: 0, cards: [], kv: [], xp: [] }
@@ -99,10 +99,39 @@ describe('synchro', () => {
     expect(again.body.cards).toEqual([])
     expect(again.body.cursor).toBe(first.body.cursor)
   })
-  it('ses propres envois ne reviennent pas dans la réponse', async () => {
+  it('ses propres envois reviennent au plus une fois (écho sans effet), puis plus rien', async () => {
     const env = makeEnv(); const a = await signup(env, 'ana')
     const r = await sync(env, a, { cards: [{ id: 'c', data: {}, updatedAt: 1 }] })
     expect(r.body.cards).toEqual([])
+    const echo = await sync(env, a, { cursor: r.body.cursor })
+    expect(echo.body.cards).toHaveLength(1)
+    expect((await sync(env, a, { cursor: echo.body.cursor })).body.cards).toEqual([])
+  })
+  it('le curseur d’un appareil qui écrit n’avance jamais au-delà de ce qu’il a lu (pas de ligne ratée si un autre appareil écrit en même temps)', async () => {
+    const env = makeEnv(); const a = await signup(env, 'ana'); const b = await second(env)
+    const r = await sync(env, a, { cards: [{ id: 'c1', data: {}, updatedAt: 1 }] })
+    expect(r.body.cursor).toBe(0)
+    await sync(env, b, { cards: [{ id: 'c2', data: {}, updatedAt: 1 }] })
+    const next = await sync(env, a, { cursor: r.body.cursor })
+    expect(next.body.cards.map((c: any) => c.id).sort()).toEqual(['c1', 'c2'])
+  })
+  const realCard = (i: number) => ({ id: `airport-${String(i).padStart(4, '0')}`, updatedAt: 1 + i, data: { due: '2026-12-20T10:00:00.000Z', stability: 12.345678, difficulty: 5.4321, elapsed_days: 3, scheduled_days: 7, learning_steps: 0, reps: 4, lapses: 0, state: 2, last_review: '2026-12-13T10:00:00.000Z' } })
+  it('un lot réaliste de 450 vraies cartes (~110 Ko) est accepté', async () => {
+    const env = makeEnv(); const a = await signup(env, 'ana')
+    const cards = Array.from({ length: 450 }, (_, i) => realCard(i))
+    expect(JSON.stringify(cards).length).toBeGreaterThan(100_000)
+    expect((await sync(env, a, { cards })).status).toBe(200)
+    expect((await sync(env, await second(env), {})).body.cards).toHaveLength(450)
+  })
+  it('D1 : moins de 30 requêtes par synchro même avec 400 cartes + 150 réglages + 400 événements (limite 50 en offre gratuite), y compris quand tout est refusé', async () => {
+    const counter = countingDb(makeEnv().DB); const env = makeEnv({ DB: counter.db })
+    const a = await signup(env, 'ana')
+    const letters = 'abcdefghijklmnopqrstuvwxyz'
+    const kv = Array.from({ length: 150 }, (_, i) => ({ key: `level:${letters[i % 26]}${letters[Math.floor(i / 26)]}`, value: 'A1', updatedAt: 5 }))
+    const body = { cards: Array.from({ length: 400 }, (_, i) => realCard(i)), kv, xp: Array.from({ length: 400 }, (_, i) => ({ id: `e${i}`, at: NOW - 100, amount: 1, lang: 'en' })) }
+    counter.reset(); expect((await sync(env, a, body)).status).toBe(200); expect(counter.count()).toBeLessThan(30)
+    counter.reset(); const again = await sync(env, a, body); expect(again.status).toBe(200); expect(counter.count()).toBeLessThan(30)
+    expect(again.body.cards).toHaveLength(400) // tout refusé (mêmes dates) : les lignes gagnantes reviennent
   })
   it('un utilisateur ne voit jamais les données d’un autre', async () => {
     const env = makeEnv(); const a = await signup(env, 'ana'); const b = await signup(env, 'bob')

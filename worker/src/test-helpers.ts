@@ -1,5 +1,5 @@
 // Aides pour les tests du Worker (jamais importé par le code de production).
-import type { Env } from './db'
+import type { Db, Env, Stmt } from './db'
 import { route } from './router'
 import { createTestDb } from './test-db'
 
@@ -11,6 +11,25 @@ export const makeEnv = (over: Partial<Env> = {}): Env => ({
   ANTHROPIC_API_KEY: 'sk-test-secret',
   ...over,
 })
+
+/** Enveloppe une base pour compter les requêtes comme D1 : un `batch` compte pour une seule. */
+export function countingDb(inner: Db): { db: Db; count: () => number; reset: () => void } {
+  let n = 0, mute = 0
+  const wrap = (s: Stmt): Stmt => ({
+    bind: (...v) => wrap(s.bind(...v)),
+    run: () => { if (!mute) n++; return s.run() },
+    first: <T>() => { if (!mute) n++; return s.first<T>() },
+    all: <T>() => { if (!mute) n++; return s.all<T>() },
+  })
+  return {
+    db: {
+      prepare: (sql) => wrap(inner.prepare(sql)),
+      batch: async (stmts) => { n++; mute++; try { return await inner.batch(stmts) } finally { mute-- } },
+    },
+    count: () => n,
+    reset: () => { n = 0 },
+  }
+}
 
 export type Reply = { status: number; body: any; text: string }
 

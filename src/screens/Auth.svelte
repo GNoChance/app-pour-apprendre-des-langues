@@ -1,11 +1,14 @@
 <script lang="ts">
   import Panel from '../components/Panel.svelte'
-  import { login, register, type UserInfo } from '../lib/account'
+  import { onMount } from 'svelte'
+  import { getSyncOwner, login, register, type UserInfo } from '../lib/account'
   import { ApiError } from '../lib/api'
   import { guard } from '../lib/busy'
 
   let { onDone, onSkip }: { onDone: (u: UserInfo) => void; onSkip: () => void } = $props()
   let mode = $state<'login' | 'register'>('login')
+  let owner = $state<string | null>(null)
+  onMount(async () => { owner = await getSyncOwner() })
   let pseudo = $state(''), password = $state(''), invite = $state(''), error = $state('')
 
   const submit = guard(async () => {
@@ -34,6 +37,7 @@
     <button class="btn btn-primary" type="submit">{mode === 'login' ? 'Se connecter' : 'Créer mon compte'}</button>
   </form>
 </Panel>
+{#if owner}<p class="muted">Cet appareil affiche la progression du compte « {owner} ». Te connecter avec un autre compte la remplace par celle de ce compte ; elle reste intacte sur « {owner} ».</p>{/if}
 <p class="muted">Un compte garde ta progression sur tous tes appareils et te permet de défier tes amis. Tu peux aussi jouer sans compte.</p>
 <button class="btn btn-lg" onclick={onSkip}>Continuer sans compte</button>
 

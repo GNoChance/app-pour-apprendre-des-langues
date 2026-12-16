@@ -13,7 +13,7 @@ type KvOut = { key: string; value: unknown; updatedAt: number }
 type XpOut = { id: string; at: number; amount: number; lang: string; weekly: boolean }
 type Reply = { cursor: number; cards: CardOut[]; kv: KvOut[]; xpTotal: number; xpWeek: number }
 
-const CHUNK = { cards: 400, kv: 150, xp: 400 }
+const CHUNK = { cards: 150, kv: 150, xp: 400 } // ~37 Ko pour 150 vraies cartes
 
 /** Petit hachage de chaîne (cyrb53) : suffit à détecter qu'une valeur a changé. */
 function hash(s: string): string {
@@ -57,8 +57,10 @@ async function collect(now: number): Promise<Pending> {
     if (!SYNC_KEY.test(m.key)) continue
     const h = hash(JSON.stringify(m.value))
     if (changed(`k:${m.key}`, h)) {
-      out.kv.push({ key: m.key, value: m.value, updatedAt: now })
-      out.snaps.push({ key: `k:${m.key}`, hash: h, at: now })
+      // Jamais synchronisé : on ignore l'âge réel du réglage → daté 0, donc il ne peut pas écraser une valeur déjà connue du serveur.
+      const at = snaps.has(`k:${m.key}`) ? now : 0
+      out.kv.push({ key: m.key, value: m.value, updatedAt: at })
+      out.snaps.push({ key: `k:${m.key}`, hash: h, at })
     }
   }
   for (const row of await db.cards.toArray()) {
@@ -97,8 +99,8 @@ async function applyReply(res: Reply): Promise<void> {
         if (merged.length !== (Array.isArray(local) ? local.length : -1)) await db.meta.put({ key: 'stamps', value: merged })
         continue // le recalcul d'instantané se fera à la prochaine collecte : renvoie l'union
       }
-      const ts = (await db.syncSnap.get(`k:${r.key}`))?.at ?? 0
-      if (r.updatedAt > ts) {
+      const snap = await db.syncSnap.get(`k:${r.key}`)
+      if (!snap || r.updatedAt > snap.at) {
         await db.meta.put({ key: r.key, value: r.value })
         await db.syncSnap.put({ key: `k:${r.key}`, hash: hash(JSON.stringify(r.value)), at: r.updatedAt })
       }
