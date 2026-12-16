@@ -11,6 +11,7 @@
     "lint": "svelte-check --tsconfig ./tsconfig.json --threshold error",
     "test": "vitest run",
     "audio": "node scripts/gen-audio.mjs",
+    "relecture": "node scripts/export-relecture.mjs",
     "dev:api": "npx wrangler@4 dev --port 8787",
     "db:migrate:local": "npx wrangler@4 d1 migrations apply holo-voyage-db --local",
     "db:migrate:remote": "npx wrangler@4 d1 migrations apply holo-voyage-db --remote"
