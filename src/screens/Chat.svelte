@@ -2,7 +2,7 @@
   import { onMount } from 'svelte'
   import Panel from '../components/Panel.svelte'
   import { listScenarios } from '../content'
-  import { askAi, getAiConfig, type AiReply } from '../lib/ai'
+  import { askAi, type AiReply } from '../lib/ai'
   import { addExtraPhrase } from '../lib/extra'
   import { getLevel } from '../lib/progress'
   import { playPhrase } from '../lib/audio'
@@ -25,7 +25,7 @@
     if (!userText) return
     error = ''
     try {
-      const r = await askAi(await getAiConfig(), { scenario: scenario.title, lang: scenario.lang, level, history: turns, userText })
+      const r = await askAi({ scenario: scenario.title, lang: scenario.lang, level, history: turns, userText })
       turns = [...turns, { role: 'user', text: userText }, { role: 'assistant', text: r.reply }]
       last = r
       suggestions = r.suggestions

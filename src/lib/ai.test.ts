@@ -1,45 +1,68 @@
 import 'fake-indexeddb/auto'
 import { beforeEach, describe, expect, it, vi } from 'vitest'
 import { db } from './db'
-import { askAi, getAiConfig, setAiConfig } from './ai'
+import { askAi } from './ai'
 import { addExtraPhrase, findAnyPhrase } from './extra'
 import { exportProgress, importProgress } from './export'
 
 beforeEach(async () => { await db.meta.clear(); await db.cards.clear(); await db.extra.clear() })
-const cfg = { url: 'https://w.example/chat', token: 'tok-SECRET' }
 const input = { scenario: 'Aéroport', level: 'A0' as const, history: [], userText: 'Hello' }
 const ok = { reply: 'Hi!', corrections: [], missed: [], suggestions: ['Yes.'] }
+const logged = () => db.meta.put({ key: 'account', value: { token: 'tok-SECRET', pseudo: 'ana' } })
+const reply = (status: number, body: unknown) => vi.fn().mockResolvedValue(new Response(JSON.stringify(body), { status }))
 
-describe('askAi', () => {
-  it('envoie le jeton et renvoie la réponse', async () => {
-    const f = vi.fn().mockResolvedValue(new Response(JSON.stringify(ok), { status: 200 }))
-    expect((await askAi(cfg, input, f)).reply).toBe('Hi!')
-    expect((f.mock.calls[0][1] as RequestInit).headers).toMatchObject({ 'x-app-token': 'tok-SECRET' })
+describe('askAi (par le compte)', () => {
+  it('envoie la requête sur /api/ai avec le jeton de session et renvoie la réponse', async () => {
+    await logged()
+    const f = reply(200, ok)
+    expect((await askAi(input, f)).reply).toBe('Hi!')
+    expect(f.mock.calls[0][0]).toBe('/api/ai')
+    expect((f.mock.calls[0][1] as RequestInit).headers).toMatchObject({ authorization: 'Bearer tok-SECRET' })
   })
-  it('remonte le message du serveur (429)', async () => {
-    const f = vi.fn().mockResolvedValue(new Response(JSON.stringify({ error: 'plafond atteint' }), { status: 429 }))
-    await expect(askAi(cfg, input, f)).rejects.toThrow(/plafond atteint/)
+  it('429 → message de quota', async () => {
+    await logged()
+    await expect(askAi(input, reply(429, { error: 'Quota du jour atteint, reviens demain.' }))).rejects.toThrow(/Quota du jour/)
+  })
+  it('401 → demande de se connecter', async () => {
+    await logged()
+    await expect(askAi(input, reply(401, { error: 'Connexion requise.' }))).rejects.toThrow(/Connecte-toi/)
+  })
+  it('sans compte local → message de connexion sans appel réseau', async () => {
+    const f = vi.fn()
+    await expect(askAi(input, f)).rejects.toThrow(/Connecte-toi/)
+    expect(f).not.toHaveBeenCalled()
   })
   it('signale un réseau coupé', async () => {
-    await expect(askAi(cfg, input, vi.fn().mockRejectedValue(new TypeError('fail')))).rejects.toThrow(/connexion/)
+    await logged()
+    await expect(askAi(input, vi.fn().mockRejectedValue(new TypeError('fail')))).rejects.toThrow(/connexion/)
   })
   it('refuse une réponse mal formée', async () => {
-    const f = vi.fn().mockResolvedValue(new Response(JSON.stringify({ nope: 1 }), { status: 200 }))
-    await expect(askAi(cfg, input, f)).rejects.toThrow(/illisible/)
-  })
-  it('config non renseignée : message clair', async () => {
-    await expect(askAi({ url: '', token: '' }, input, vi.fn())).rejects.toThrow(/configur/)
+    await logged()
+    await expect(askAi(input, reply(200, { nope: 1 }))).rejects.toThrow(/illisible/)
   })
 })
 
-describe('config IA', () => {
-  it('se stocke et se relit', async () => {
-    await setAiConfig(cfg)
-    expect(await getAiConfig()).toEqual(cfg)
+describe('le compte n\'est jamais exporté', () => {
+  it('l\'export ne contient ni le jeton de session ni l\'état de synchro', async () => {
+    await logged()
+    await db.meta.bulkPut([{ key: 'syncCursor', value: 5 }, { key: 'xpSynced', value: 9 }, { key: 'xp', value: 3 }])
+    const dump = await exportProgress()
+    expect(dump).not.toContain('tok-SECRET')
+    expect(dump).not.toContain('syncCursor')
+    expect(dump).not.toContain('xpSynced')
   })
-  it('le jeton n\'apparaît jamais dans l\'export', async () => {
-    await setAiConfig(cfg)
-    expect(await exportProgress()).not.toContain('tok-SECRET')
+  it('importer une sauvegarde garde la session ouverte', async () => {
+    await logged()
+    await db.meta.put({ key: 'xp', value: 3 })
+    const dump = await exportProgress()
+    await importProgress(dump)
+    expect((await db.meta.get('account'))?.value).toMatchObject({ token: 'tok-SECRET' })
+  })
+  it('un ancien fichier contenant une clé ai est accepté, la clé est ignorée', async () => {
+    const old = JSON.stringify({ version: 1, exportedAt: '2026-01-01', cards: [], meta: [{ key: 'ai', value: { token: 'x' } }, { key: 'xp', value: 7 }] })
+    await importProgress(old)
+    expect(await db.meta.get('ai')).toBeUndefined()
+    expect((await db.meta.get('xp'))?.value).toBe(7)
   })
 })
 

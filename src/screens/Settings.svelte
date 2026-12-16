@@ -4,15 +4,12 @@
   import { getLevel, setLevel, getVoiceRate, setVoiceRate } from '../lib/progress'
   import { exportProgress, importProgress } from '../lib/export'
   import { saveBackup } from '../lib/backup'
-  import { getAiConfig, setAiConfig } from '../lib/ai'
   import { LANG_INFO, LEVELS, type Lang, type Level } from '../content/types'
 
   let { lang, onDone }: { lang: Lang; onDone: () => void } = $props()
   let level = $state<Level>('A0'), rate = $state(0.9), msg = $state('')
-  let aiUrl = $state(''), aiToken = $state('')
 
-  onMount(async () => { level = await getLevel(lang); rate = await getVoiceRate(); const c = await getAiConfig(); aiUrl = c.url; aiToken = c.token })
-  async function saveAi() { await setAiConfig({ url: aiUrl, token: aiToken }); msg = 'Réglages IA enregistrés (jamais inclus dans la sauvegarde).' }
+  onMount(async () => { level = await getLevel(lang); rate = await getVoiceRate() })
 
   async function doExport() {
     const r = await saveBackup(await exportProgress(), `holo-voyage-${new Date().toISOString().slice(0, 10)}.json`)
@@ -32,11 +29,6 @@
 </Panel>
 <Panel title="Vitesse de la voix : {rate.toFixed(1)}×">
   <input type="range" min="0.6" max="1.2" step="0.1" bind:value={rate} onchange={() => setVoiceRate(rate)} aria-label="Vitesse de la voix" />
-</Panel>
-<Panel title="Conversation IA">
-  <label class="field">Adresse du proxy<input bind:value={aiUrl} placeholder="https://…workers.dev/chat" autocomplete="off" /></label>
-  <label class="field">Jeton<input type="password" bind:value={aiToken} autocomplete="off" /></label>
-  <button class="btn" onclick={saveAi}>Enregistrer</button>
 </Panel>
 <Panel title="Sauvegarde">
   <div class="seg">
