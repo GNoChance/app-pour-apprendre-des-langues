@@ -173,12 +173,12 @@ export function syncNow(doFetch?: typeof fetch): Promise<SyncResult> {
 }
 
 /** Synchro au lancement, au retour du réseau et quand l'appli revient au premier plan (au plus une fois / 15 s). */
-export function startAutoSync(): () => void {
+export function startAutoSync(onResult?: (r: SyncResult) => void): () => void {
   let last = 0
   const run = () => {
     if (Date.now() - last < 15_000) return
     last = Date.now()
-    void syncNow()
+    void syncNow().then(onResult)
   }
   const onVisible = () => { if (document.visibilityState === 'visible') run() }
   run()

@@ -52,3 +52,16 @@ export async function isPlaced(lang: Lang = 'en'): Promise<boolean> {
 export async function setPlaced(lang: Lang = 'en'): Promise<void> {
   await db.meta.put({ key: langKey('placed', lang), value: true })
 }
+
+/** Langues proposées à l'accueil (réglage de profil, synchronisé). Toutes par défaut. */
+export async function getEnabledLangs(): Promise<Lang[]> {
+  const v = (await db.meta.get('langs'))?.value
+  const ok = Array.isArray(v) ? LANGS.filter((l) => v.includes(l)) : []
+  return ok.length ? ok : [...LANGS]
+}
+
+export async function setEnabledLangs(langs: Lang[]): Promise<void> {
+  const ok = LANGS.filter((l) => langs.includes(l))
+  if (!ok.length || ok.length !== new Set(langs).size) throw new Error('Choisis au moins une langue.')
+  await db.meta.put({ key: 'langs', value: ok })
+}

@@ -35,5 +35,28 @@ export async function logout(doFetch?: typeof fetch): Promise<void> {
   } finally {
     await db.meta.delete('account')
     await db.meta.delete('syncCursor')
+    await db.meta.delete('xpSynced')
+    await db.syncSnap.clear()
   }
+}
+
+export async function fetchMe(doFetch?: typeof fetch): Promise<UserInfo> {
+  return (await api<{ user: UserInfo }>('/api/me', {}, doFetch)).user
+}
+
+export async function updateProfile(patch: { avatar?: string; visible?: boolean }, doFetch?: typeof fetch): Promise<UserInfo> {
+  return (await api<{ user: UserInfo }>('/api/me', { method: 'PATCH', body: patch }, doFetch)).user
+}
+
+export async function changePassword(current: string, next: string, doFetch?: typeof fetch): Promise<void> {
+  await api('/api/password', { method: 'POST', body: { current, next } }, doFetch)
+}
+
+/** Supprime le compte sur le serveur ; la progression reste sur cet appareil. */
+export async function deleteAccount(password: string, doFetch?: typeof fetch): Promise<void> {
+  await api('/api/me', { method: 'DELETE', body: { password } }, doFetch)
+  await db.meta.delete('account')
+  await db.meta.delete('syncCursor')
+  await db.meta.delete('xpSynced')
+  await db.syncSnap.clear()
 }

@@ -40,8 +40,6 @@
 <button class="btn" onclick={onDone}>‹ Retour</button>
 
 <style>
-  .field { display: grid; gap: 4px; margin-bottom: 8px; font-size: 14px; color: var(--muted); }
-  .field input { min-height: 48px; background: #04111a; color: var(--text); border: 1px solid var(--line); padding: 0 12px; font: inherit; font-size: 16px; }
   .seg { display: grid; grid-auto-flow: column; gap: 8px; }
   .on { background: #4fd8ff55; color: var(--hi); }
   .amb { color: var(--c2); font-size: 13px; }
