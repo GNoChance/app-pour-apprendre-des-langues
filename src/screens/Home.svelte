@@ -34,7 +34,7 @@
 
 <button class="btn btn-lg who" onclick={onProfile}>{user ? `${avatarOf(user.avatar).emoji} ${user.pseudo}` : '👤 Se connecter'}</button>
 
-<div class="langs" role="group" aria-label="Langue apprise" style="grid-template-columns: repeat({langs.length}, 1fr)">{#each langs as l}<button class="btn" class:on={l === lang} onclick={() => onLang(l)} aria-pressed={l === lang}>{LANG_INFO[l].flag} {LANG_INFO[l].name}</button>{/each}</div>
+<div class="langs" role="group" aria-label="Langue apprise">{#each langs as l}<button class="btn" class:on={l === lang} onclick={() => onLang(l)} aria-pressed={l === lang}>{LANG_INFO[l].flag} {LANG_INFO[l].name}</button>{/each}</div>
 
 <Panel title="Pilote · niveau {Math.floor(xp / 1000) + 1}">
   <div class="hud mono"><span>XP {lvlXp} / 1000</span><span>{view} · {CEFR_LABEL[view]} · aide : {AID_LABEL[level]}</span></div>
@@ -58,8 +58,8 @@
   .cefrs { display: grid; grid-template-columns: repeat(6, 1fr); gap: 6px; }
   .cefrs .btn { min-height: 44px; padding: 6px 0; }
   .cefrs .on { background: var(--on); color: var(--hi); }
-  .langs { display: grid; gap: 6px; }
-  .langs .btn { padding: 8px 4px; font-size: 11px; }
+  .langs { display: flex; flex-wrap: wrap; gap: 6px; }
+  .langs .btn { flex: 1 1 auto; padding: 8px 6px; font-size: 11px; }
   .langs .on { background: var(--on); color: var(--hi); }
   .hud { display: flex; justify-content: space-between; font-size: 12px; color: var(--c2); }
   .bar { height: 8px; border: 1px solid var(--c); margin-top: 6px; }
