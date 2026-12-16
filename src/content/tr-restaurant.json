@@ -1,12 +1,14 @@
-{"id":"tr-restaurant","title":"Au restaurant","lang":"tr","icon":"🍽️","order":2,"cefr":"A1","phrases":[
+{"id":"tr-restaurant","title":"Au restaurant","lang":"tr","icon":"🍽️","order":2,"cefr":"A1","first":"other","phrases":[
+{"id":"tr-restaurant-11","en":"İyi akşamlar, yardımcı olabilir miyim?","fr":"Bonsoir, je peux vous aider ?","audio":"tr-restaurant-11.mp3","hint":"İyi akşamlar,…","vocab":["İyi akşamlar","yardımcı"]},
 {"id":"tr-restaurant-01","en":"İki kişilik masa lütfen.","fr":"Une table pour deux, s'il vous plaît.","audio":"tr-restaurant-01.mp3","hint":"İki kişilik…","vocab":["masa","kişilik"]},
+{"id":"tr-restaurant-12","en":"Tabii, beni takip edin.","fr":"Bien sûr, suivez-moi.","audio":"tr-restaurant-12.mp3","hint":"Tabii, beni…","vocab":["Tabii","takip edin"]},
 {"id":"tr-restaurant-02","en":"Menüyü görebilir miyim lütfen?","fr":"Puis-je voir la carte, s'il vous plaît ?","audio":"tr-restaurant-02.mp3","hint":"Menüyü görebilir…","vocab":["Menüyü","görebilir"]},
+{"id":"tr-restaurant-13","en":"Buyurun, menü.","fr":"Voici la carte.","audio":"tr-restaurant-13.mp3","hint":"Buyurun,…","vocab":["Buyurun","menü"]},
 {"id":"tr-restaurant-03","en":"Ne tavsiye edersiniz?","fr":"Que me conseillez-vous ?","audio":"tr-restaurant-03.mp3","hint":"Ne tavsiye…","vocab":["tavsiye","edersiniz"]},
-{"id":"tr-restaurant-04","en":"Ben tavuk alacağım.","fr":"Je prendrai le poulet.","audio":"tr-restaurant-04.mp3","hint":"Ben tavuk…","vocab":["tavuk","alacağım"]},
+{"id":"tr-restaurant-14","en":"Tavuk çok güzel.","fr":"Le poulet est très bon.","audio":"tr-restaurant-14.mp3","hint":"Tavuk çok…","vocab":["Tavuk","güzel"]},
 {"id":"tr-restaurant-05","en":"İçinde fındık var mı?","fr":"Y a-t-il des noisettes dedans ?","audio":"tr-restaurant-05.mp3","hint":"İçinde fındık…","vocab":["fındık","İçinde"]},
-{"id":"tr-restaurant-06","en":"Bir su lütfen.","fr":"De l'eau, s'il vous plaît.","audio":"tr-restaurant-06.mp3","hint":"Bir su…","vocab":["su","lütfen"]},
-{"id":"tr-restaurant-07","en":"Bu çok lezzetli!","fr":"C'est délicieux !","audio":"tr-restaurant-07.mp3","hint":"Bu çok…","vocab":["lezzetli"]},
+{"id":"tr-restaurant-15","en":"Hayır, fındık yok.","fr":"Non, il n'y a pas de noisettes.","audio":"tr-restaurant-15.mp3","hint":"Hayır, fındık…","vocab":["Hayır","yok"]},
 {"id":"tr-restaurant-08","en":"Hesabı alabilir miyim lütfen?","fr":"Puis-je avoir l'addition, s'il vous plaît ?","audio":"tr-restaurant-08.mp3","hint":"Hesabı alabilir…","vocab":["Hesabı","alabilir"]},
-{"id":"tr-restaurant-09","en":"Kartla ödeyebilir miyim?","fr":"Puis-je payer par carte ?","audio":"tr-restaurant-09.mp3","hint":"Kartla ödeyebilir…","vocab":["Kartla","ödeyebilir"]},
-{"id":"tr-restaurant-10","en":"Üstü kalsın, teşekkürler.","fr":"Gardez la monnaie, merci.","audio":"tr-restaurant-10.mp3","hint":"Üstü kalsın,…","vocab":["Üstü kalsın","teşekkürler"]}
+{"id":"tr-restaurant-16","en":"Buyurun, hesabınız.","fr":"Voici votre addition.","audio":"tr-restaurant-16.mp3","hint":"Buyurun,…","vocab":["hesabınız"]},
+{"id":"tr-restaurant-09","en":"Kartla ödeyebilir miyim?","fr":"Puis-je payer par carte ?","audio":"tr-restaurant-09.mp3","hint":"Kartla ödeyebilir…","vocab":["Kartla","ödeyebilir"]}
 ]}

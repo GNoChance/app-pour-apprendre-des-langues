@@ -1,11 +1,8 @@
 import { CEFRS, type Cefr, type Lang, type Scenario } from '../content/types'
 import { db } from './db'
-import { shuffle, type Rng } from './rand'
-import type { StepState } from './session'
 
 export const STAMP_THRESHOLD = 0.8
 export const BOSS_ID = 'boss'
-export const BOSS_STEPS = 10
 export const bossId = (lang: Lang = 'en') => (lang === 'en' ? BOSS_ID : `${BOSS_ID}-${lang}`)
 
 /** A1 garde les anciens ids (tampons existants) ; les autres : `boss-b1`, `boss-it-b1`… */
@@ -46,13 +43,4 @@ export function isUnlocked(scenarios: Scenario[], stamps: string[], id: string):
 
 export function bossUnlocked(scenarios: Scenario[], stamps: string[]): boolean {
   return scenarios.length > 0 && scenarios.every((s) => stamps.includes(s.id))
-}
-
-export function buildBoss(scenarios: Scenario[], rng: Rng = Math.random): StepState[] {
-  const all = scenarios.flatMap((s) => s.variants.A2)
-  return shuffle(all, rng).slice(0, BOSS_STEPS).map((phrase) => ({
-    phrase,
-    mode: 'free' as const,
-    used: { hint: false, unknown: false, repeated: false },
-  }))
 }

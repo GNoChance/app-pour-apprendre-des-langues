@@ -1,4 +1,4 @@
-{"id":"it-complaint","title":"Retard et réclamation","lang":"it","icon":"🧾","order":22,"cefr":"B1","phrases":[
+{"id":"it-complaint","title":"Retard et réclamation","lang":"it","icon":"🧾","order":22,"cefr":"B1","first":"me","phrases":[
 {"id":"it-complaint-01","en":"Buonasera, il mio treno è arrivato con due ore di ritardo.","fr":"Bonsoir, mon train est arrivé avec deux heures de retard.","audio":"it-complaint-01.mp3","hint":"Buonasera, il mio treno …","vocab":["treno","ritardo"]},
 {"id":"it-complaint-02","en":"Mi dispiace molto. Ha già parlato con il capotreno?","fr":"Je suis vraiment désolé. Avez-vous déjà parlé au chef de train ?","audio":"it-complaint-02.mp3","hint":"Mi dispiace molto. Ha …","vocab":["mi dispiace","capotreno"]},
 {"id":"it-complaint-03","en":"Sì, ma mi ha detto soltanto che c'era stato un guasto. Ho perso la coincidenza e sono rimasto in stazione fino a mezzanotte.","fr":"Oui, mais il m'a seulement dit qu'il y avait eu une panne. J'ai raté la correspondance et je suis resté en gare jusqu'à minuit.","audio":"it-complaint-03.mp3","hint":"Sì, ma mi ha detto …","vocab":["guasto","coincidenza"]},

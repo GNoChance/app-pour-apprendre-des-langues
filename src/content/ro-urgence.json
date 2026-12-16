@@ -1,12 +1,14 @@
-{"id":"ro-urgence","title":"En cas de problème","lang":"ro","icon":"🆘","order":5,"cefr":"A1","phrases":[
+{"id":"ro-urgence","title":"En cas de problème","lang":"ro","icon":"🆘","order":5,"cefr":"A1","first":"other","phrases":[
+ {"id":"ro-urgence-11","en":"Ce se întâmplă?","fr":"Qu'est-ce qui se passe ?","audio":"ro-urgence-11.mp3","hint":"Ce se …","vocab":["se întâmplă"]},
  {"id":"ro-urgence-01","en":"Am nevoie de ajutor!","fr":"J'ai besoin d'aide !","audio":"ro-urgence-01.mp3","hint":"Am nevoie …","vocab":["ajutor"]},
- {"id":"ro-urgence-02","en":"Chemați o ambulanță, vă rog!","fr":"Appelez une ambulance, s'il vous plaît !","audio":"ro-urgence-02.mp3","hint":"Chemați o …","vocab":["ambulanță"]},
+ {"id":"ro-urgence-12","en":"Ce s-a întâmplat?","fr":"Qu'est-il arrivé ?","audio":"ro-urgence-12.mp3","hint":"Ce s-a …","vocab":["s-a întâmplat"]},
  {"id":"ro-urgence-03","en":"Mi-am pierdut pașaportul.","fr":"J'ai perdu mon passeport.","audio":"ro-urgence-03.mp3","hint":"Mi-am …","vocab":["pierdut","pașaportul"]},
- {"id":"ro-urgence-04","en":"Mi s-a furat portofelul.","fr":"On m'a volé mon portefeuille.","audio":"ro-urgence-04.mp3","hint":"Mi s-a …","vocab":["furat","portofelul"]},
- {"id":"ro-urgence-05","en":"Unde este cea mai apropiată farmacie?","fr":"Où est la pharmacie la plus proche ?","audio":"ro-urgence-05.mp3","hint":"Unde este …","vocab":["farmacie"]},
+ {"id":"ro-urgence-13","en":"Trebuie să mergeți la ambasadă. Sunteți bine?","fr":"Il faut aller à l'ambassade. Ça va ?","audio":"ro-urgence-13.mp3","hint":"Trebuie să …","vocab":["ambasadă","sunteți bine"]},
  {"id":"ro-urgence-06","en":"Nu mă simt bine.","fr":"Je ne me sens pas bien.","audio":"ro-urgence-06.mp3","hint":"Nu mă …","vocab":["simt"]},
- {"id":"ro-urgence-07","en":"Sunt alergic la penicilină.","fr":"Je suis allergique à la pénicilline.","audio":"ro-urgence-07.mp3","hint":"Sunt alergic …","vocab":["alergic","penicilină"]},
- {"id":"ro-urgence-08","en":"Unde este secția de poliție?","fr":"Où est le commissariat de police ?","audio":"ro-urgence-08.mp3","hint":"Unde este …","vocab":["secția de poliție"]},
- {"id":"ro-urgence-09","en":"Vorbiți limba franceză?","fr":"Parlez-vous français ?","audio":"ro-urgence-09.mp3","hint":"Vorbiți …","vocab":["franceză"]},
+ {"id":"ro-urgence-14","en":"Vreți niște medicamente?","fr":"Voulez-vous des médicaments ?","audio":"ro-urgence-14.mp3","hint":"Vreți niște …","vocab":["vreți","medicamente"]},
+ {"id":"ro-urgence-05","en":"Unde este cea mai apropiată farmacie?","fr":"Où est la pharmacie la plus proche ?","audio":"ro-urgence-05.mp3","hint":"Unde este …","vocab":["farmacie"]},
+ {"id":"ro-urgence-15","en":"Lângă bancă. Vreți un medic?","fr":"À côté de la banque. Voulez-vous un médecin ?","audio":"ro-urgence-15.mp3","hint":"Lângă bancă …","vocab":["lângă","medic"]},
+ {"id":"ro-urgence-02","en":"Chemați o ambulanță, vă rog!","fr":"Appelez une ambulance, s'il vous plaît !","audio":"ro-urgence-02.mp3","hint":"Chemați o …","vocab":["ambulanță"]},
+ {"id":"ro-urgence-16","en":"Ambulanța vine în cinci minute.","fr":"L'ambulance arrive dans cinq minutes.","audio":"ro-urgence-16.mp3","hint":"Ambulanța vine …","vocab":["ambulanța","minute"]},
  {"id":"ro-urgence-10","en":"Puteți vorbi mai rar, vă rog?","fr":"Pouvez-vous parler plus lentement, s'il vous plaît ?","audio":"ro-urgence-10.mp3","hint":"Puteți vorbi …","vocab":["mai rar"]}
 ]}

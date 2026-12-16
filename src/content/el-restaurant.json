@@ -1,12 +1,14 @@
-{"id":"el-restaurant","title":"Au restaurant","lang":"el","icon":"🍽️","order":2,"cefr":"A1","phrases":[
+{"id":"el-restaurant","title":"Au restaurant","lang":"el","icon":"🍽️","order":2,"cefr":"A1","first":"other","phrases":[
+ {"id":"el-restaurant-11","en":"Καλησπέρα, μπορώ να σας βοηθήσω;","fr":"Bonsoir, je peux vous aider ?","audio":"el-restaurant-11.mp3","hint":"Καλησπέρα …","vocab":["Καλησπέρα","βοηθήσω"],"rom":"Kalispéra, boró na sas voithíso?"},
  {"id":"el-restaurant-01","en":"Ένα τραπέζι για δύο, παρακαλώ.","fr":"Une table pour deux, s'il vous plaît.","audio":"el-restaurant-01.mp3","hint":"Ένα τραπέζι …","vocab":["τραπέζι","παρακαλώ"],"rom":"Éna trapézi yia dío, parakaló."},
+ {"id":"el-restaurant-12","en":"Βεβαίως, ελάτε μαζί μου.","fr":"Bien sûr, suivez-moi.","audio":"el-restaurant-12.mp3","hint":"Βεβαίως …","vocab":["Βεβαίως","ελάτε"],"rom":"Vevéos, eláte mazí mou."},
  {"id":"el-restaurant-02","en":"Μπορώ να δω τον κατάλογο;","fr":"Puis-je voir la carte ?","audio":"el-restaurant-02.mp3","hint":"Μπορώ να …","vocab":["Μπορώ","κατάλογο"],"rom":"Boró na do ton katálogo?"},
+ {"id":"el-restaurant-13","en":"Ορίστε ο κατάλογος.","fr":"Voici la carte.","audio":"el-restaurant-13.mp3","hint":"Ορίστε …","vocab":["Ορίστε","κατάλογος"],"rom":"Oríste o katálogos."},
  {"id":"el-restaurant-03","en":"Τι μου προτείνετε;","fr":"Que me conseillez-vous ?","audio":"el-restaurant-03.mp3","hint":"Τι …","vocab":["προτείνετε"],"rom":"Ti mou protínete?"},
- {"id":"el-restaurant-04","en":"Θα πάρω το κοτόπουλο.","fr":"Je prendrai le poulet.","audio":"el-restaurant-04.mp3","hint":"Θα πάρω …","vocab":["πάρω","κοτόπουλο"],"rom":"Tha páro to kotópoulo."},
+ {"id":"el-restaurant-14","en":"Το κοτόπουλο είναι πολύ νόστιμο.","fr":"Le poulet est très bon.","audio":"el-restaurant-14.mp3","hint":"Το κοτόπουλο …","vocab":["κοτόπουλο","νόστιμο"],"rom":"To kotópoulo íne polí nóstimo."},
  {"id":"el-restaurant-05","en":"Έχει ξηρούς καρπούς;","fr":"Y a-t-il des fruits à coque ?","audio":"el-restaurant-05.mp3","hint":"Έχει …","vocab":["ξηρούς","καρπούς"],"rom":"Échi xiróus karpóus?"},
- {"id":"el-restaurant-06","en":"Λίγο νερό, παρακαλώ.","fr":"De l'eau, s'il vous plaît.","audio":"el-restaurant-06.mp3","hint":"Λίγο …","vocab":["Λίγο","νερό"],"rom":"Lígo neró, parakaló."},
- {"id":"el-restaurant-07","en":"Αυτό είναι πεντανόστιμο!","fr":"C'est délicieux !","audio":"el-restaurant-07.mp3","hint":"Αυτό …","vocab":["πεντανόστιμο"],"rom":"Aftó íne pendanóstimo!"},
+ {"id":"el-restaurant-15","en":"Όχι, δεν έχει ξηρούς καρπούς.","fr":"Non, il n'y a pas de fruits à coque.","audio":"el-restaurant-15.mp3","hint":"Όχι …","vocab":["Όχι","δεν"],"rom":"Óchi, den échi xiróus karpóus."},
  {"id":"el-restaurant-08","en":"Τον λογαριασμό, παρακαλώ.","fr":"L'addition, s'il vous plaît.","audio":"el-restaurant-08.mp3","hint":"Τον …","vocab":["λογαριασμό","παρακαλώ"],"rom":"Ton logariasmó, parakaló."},
- {"id":"el-restaurant-09","en":"Μπορώ να πληρώσω με κάρτα;","fr":"Puis-je payer par carte ?","audio":"el-restaurant-09.mp3","hint":"Μπορώ να …","vocab":["Μπορώ","πληρώσω"],"rom":"Boró na pliróso me kárta?"},
- {"id":"el-restaurant-10","en":"Κρατήστε τα ρέστα.","fr":"Gardez la monnaie.","audio":"el-restaurant-10.mp3","hint":"Κρατήστε …","vocab":["Κρατήστε","ρέστα"],"rom":"Kratíste ta résta."}
+ {"id":"el-restaurant-16","en":"Ορίστε ο λογαριασμός σας.","fr":"Voici votre addition.","audio":"el-restaurant-16.mp3","hint":"Ορίστε …","vocab":["λογαριασμός"],"rom":"Oríste o logariasmós sas."},
+ {"id":"el-restaurant-09","en":"Μπορώ να πληρώσω με κάρτα;","fr":"Puis-je payer par carte ?","audio":"el-restaurant-09.mp3","hint":"Μπορώ να …","vocab":["Μπορώ","πληρώσω"],"rom":"Boró na pliróso me kárta?"}
 ]}

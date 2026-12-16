@@ -5,7 +5,19 @@
  "icon": "🍽️",
  "order": 2,
  "cefr": "A1",
+ "first": "other",
  "phrases": [
+  {
+   "id": "da-restaurant-11",
+   "en": "God aften, kan jeg hjælpe?",
+   "fr": "Bonsoir, je peux vous aider ?",
+   "audio": "da-restaurant-11.mp3",
+   "hint": "God aften, …",
+   "vocab": [
+    "aften",
+    "hjælpe"
+   ]
+  },
   {
    "id": "da-restaurant-01",
    "en": "Et bord til to, tak.",
@@ -14,6 +26,17 @@
    "hint": "Et bord …",
    "vocab": [
     "bord"
+   ]
+  },
+  {
+   "id": "da-restaurant-12",
+   "en": "Selvfølgelig, følg med mig.",
+   "fr": "Bien sûr, suivez-moi.",
+   "audio": "da-restaurant-12.mp3",
+   "hint": "Selvfølgelig, …",
+   "vocab": [
+    "Selvfølgelig",
+    "følg med"
    ]
   },
   {
@@ -27,6 +50,16 @@
    ]
   },
   {
+   "id": "da-restaurant-13",
+   "en": "Værsgo, her er menuen.",
+   "fr": "Voici la carte.",
+   "audio": "da-restaurant-13.mp3",
+   "hint": "Værsgo, …",
+   "vocab": [
+    "Værsgo"
+   ]
+  },
+  {
    "id": "da-restaurant-03",
    "en": "Hvad kan du anbefale?",
    "fr": "Que me conseillez-vous ?",
@@ -37,13 +70,14 @@
    ]
   },
   {
-   "id": "da-restaurant-04",
-   "en": "Jeg tager kyllingen.",
-   "fr": "Je prends le poulet.",
-   "audio": "da-restaurant-04.mp3",
-   "hint": "Jeg …",
+   "id": "da-restaurant-14",
+   "en": "Kyllingen er rigtig god.",
+   "fr": "Le poulet est très bon.",
+   "audio": "da-restaurant-14.mp3",
+   "hint": "Kyllingen er …",
    "vocab": [
-    "kyllingen"
+    "Kyllingen",
+    "rigtig"
    ]
   },
   {
@@ -57,24 +91,13 @@
    ]
   },
   {
-   "id": "da-restaurant-06",
-   "en": "Et glas vand, tak.",
-   "fr": "Un verre d'eau, s'il vous plaît.",
-   "audio": "da-restaurant-06.mp3",
-   "hint": "Et glas …",
+   "id": "da-restaurant-15",
+   "en": "Nej, der er ingen nødder i.",
+   "fr": "Non, il n'y a pas de noix.",
+   "audio": "da-restaurant-15.mp3",
+   "hint": "Nej, der …",
    "vocab": [
-    "vand"
-   ]
-  },
-  {
-   "id": "da-restaurant-07",
-   "en": "Det smager dejligt!",
-   "fr": "C'est délicieux !",
-   "audio": "da-restaurant-07.mp3",
-   "hint": "Det …",
-   "vocab": [
-    "smager",
-    "dejligt"
+    "ingen"
    ]
   },
   {
@@ -88,6 +111,16 @@
    ]
   },
   {
+   "id": "da-restaurant-16",
+   "en": "Her er regningen.",
+   "fr": "Voici votre addition.",
+   "audio": "da-restaurant-16.mp3",
+   "hint": "Her er …",
+   "vocab": [
+    "regningen"
+   ]
+  },
+  {
    "id": "da-restaurant-09",
    "en": "Kan jeg betale med kort?",
    "fr": "Puis-je payer par carte ?",
@@ -96,16 +129,6 @@
    "vocab": [
     "betale",
     "kort"
-   ]
-  },
-  {
-   "id": "da-restaurant-10",
-   "en": "Behold resten, tak.",
-   "fr": "Gardez la monnaie.",
-   "audio": "da-restaurant-10.mp3",
-   "hint": "Behold …",
-   "vocab": [
-    "resten"
    ]
   }
  ]

@@ -5,6 +5,7 @@
  "icon": "🧭",
  "order": 11,
  "cefr": "A2",
+ "first": "me",
  "phrases": [
   {
    "id": "ja-directions-01",

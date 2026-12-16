@@ -5,7 +5,19 @@
  "icon": "🍽️",
  "order": 2,
  "cefr": "A1",
+ "first": "other",
  "phrases": [
+  {
+   "id": "pl-restaurant-11",
+   "en": "Dobry wieczór, w czym mogę pomóc?",
+   "fr": "Bonsoir, je peux vous aider ?",
+   "audio": "pl-restaurant-11.mp3",
+   "hint": "Dobry wieczór,…",
+   "vocab": [
+    "wieczór",
+    "pomóc"
+   ]
+  },
   {
    "id": "pl-restaurant-01",
    "en": "Stolik dla dwóch osób, proszę.",
@@ -15,6 +27,17 @@
    "vocab": [
     "Stolik",
     "proszę"
+   ]
+  },
+  {
+   "id": "pl-restaurant-12",
+   "en": "Oczywiście, proszę za mną.",
+   "fr": "Bien sûr, suivez-moi.",
+   "audio": "pl-restaurant-12.mp3",
+   "hint": "Oczywiście,…",
+   "vocab": [
+    "Oczywiście",
+    "za mną"
    ]
   },
   {
@@ -29,6 +52,16 @@
    ]
   },
   {
+   "id": "pl-restaurant-13",
+   "en": "Proszę, oto menu.",
+   "fr": "Voici la carte.",
+   "audio": "pl-restaurant-13.mp3",
+   "hint": "Proszę, oto…",
+   "vocab": [
+    "oto"
+   ]
+  },
+  {
    "id": "pl-restaurant-03",
    "en": "Co Pan poleca?",
    "fr": "Que me recommandez-vous ?",
@@ -39,14 +72,14 @@
    ]
   },
   {
-   "id": "pl-restaurant-04",
-   "en": "Poproszę to danie z kurczakiem.",
-   "fr": "Je prendrai ce plat au poulet.",
-   "audio": "pl-restaurant-04.mp3",
-   "hint": "Poproszę to…",
+   "id": "pl-restaurant-14",
+   "en": "Kurczak jest bardzo dobry.",
+   "fr": "Le poulet est très bon.",
+   "audio": "pl-restaurant-14.mp3",
+   "hint": "Kurczak jest…",
    "vocab": [
-    "Poproszę",
-    "kurczakiem"
+    "Kurczak",
+    "bardzo"
    ]
   },
   {
@@ -61,24 +94,14 @@
    ]
   },
   {
-   "id": "pl-restaurant-06",
-   "en": "Poproszę szklankę wody.",
-   "fr": "Un verre d'eau, s'il vous plaît.",
-   "audio": "pl-restaurant-06.mp3",
-   "hint": "Poproszę…",
+   "id": "pl-restaurant-15",
+   "en": "Nie, tu nie ma orzechów.",
+   "fr": "Non, il n'y a pas de noix.",
+   "audio": "pl-restaurant-15.mp3",
+   "hint": "Nie, tu…",
    "vocab": [
-    "Poproszę",
-    "szklankę"
-   ]
-  },
-  {
-   "id": "pl-restaurant-07",
-   "en": "To jest przepyszne!",
-   "fr": "C'est délicieux !",
-   "audio": "pl-restaurant-07.mp3",
-   "hint": "To…",
-   "vocab": [
-    "przepyszne"
+    "nie ma",
+    "orzechów"
    ]
   },
   {
@@ -93,6 +116,16 @@
    ]
   },
   {
+   "id": "pl-restaurant-16",
+   "en": "Oto rachunek.",
+   "fr": "Voici votre addition.",
+   "audio": "pl-restaurant-16.mp3",
+   "hint": "Oto…",
+   "vocab": [
+    "rachunek"
+   ]
+  },
+  {
    "id": "pl-restaurant-09",
    "en": "Czy mogę zapłacić kartą?",
    "fr": "Puis-je payer par carte ?",
@@ -101,17 +134,6 @@
    "vocab": [
     "zapłacić",
     "kartą"
-   ]
-  },
-  {
-   "id": "pl-restaurant-10",
-   "en": "Reszty nie trzeba.",
-   "fr": "Gardez la monnaie.",
-   "audio": "pl-restaurant-10.mp3",
-   "hint": "Reszty…",
-   "vocab": [
-    "Reszty",
-    "trzeba"
    ]
   }
  ]

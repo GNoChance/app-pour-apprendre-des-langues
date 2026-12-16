@@ -3,16 +3,19 @@ import { LANG_INFO, type Phrase } from '../content/types'
 export type PlayResult = 'mp3' | 'tts' | 'none'
 
 let unlocked = false
-let current: HTMLAudioElement | undefined
+/** Un seul lecteur : une fois lancé pendant un geste, iOS le laisse enchaîner les phrases tout seul. */
+let player: HTMLAudioElement | undefined
+let turn = 0
+const SILENCE = 'data:audio/wav;base64,UklGRiQAAABXQVZFZm10IBAAAAABAAEAQB8AAIA+AAACABAAZGF0YQAAAAA='
 
 /** À appeler au premier tap : iOS refuse l'audio avant un geste de l'utilisateur. */
 export function unlockAudio(): void {
   if (unlocked) return
   unlocked = true
   try {
-    const a = new Audio()
-    a.muted = true
-    void a.play()?.catch(() => {})
+    player ??= new Audio()
+    player.src = SILENCE
+    void player.play()?.catch(() => {})
   } catch {
     /* sans effet */
   }
@@ -26,14 +29,17 @@ export function unlockAudio(): void {
 
 export async function playPhrase(phrase: Phrase, opts: { rate?: number } = {}): Promise<PlayResult> {
   const rate = opts.rate ?? 1
+  const mine = ++turn
   if (phrase.audio) try {
-    current?.pause()
-    const a = new Audio(`/audio/${phrase.audio}`)
-    current = a
-    a.playbackRate = rate
-    await a.play()
+    player ??= new Audio()
+    player.pause()
+    player.src = `/audio/${phrase.audio}`
+    player.playbackRate = rate
+    await player.play()
     return 'mp3'
   } catch {
+    // Interrompue par la phrase suivante : surtout ne pas la redire avec la synthèse.
+    if (mine !== turn) return 'none'
     /* repli sur la synthèse */
   }
   try {
@@ -47,6 +53,13 @@ export async function playPhrase(phrase: Phrase, opts: { rate?: number } = {}): 
   } catch {
     return 'none'
   }
+}
+
+/** Coupe la voix (on quitte la scène). */
+export function stopAudio(): void {
+  turn++
+  player?.pause()
+  if (typeof speechSynthesis !== 'undefined') speechSynthesis.cancel?.()
 }
 
 /** Précharge les MP3 (via le service worker, qui gère les requêtes Range d'iOS) pour le hors-ligne. */

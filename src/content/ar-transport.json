@@ -1,12 +1,14 @@
-{"id":"ar-transport","title":"Dans les transports","lang":"ar","icon":"🚆","order":4,"cefr":"A1","phrases":[
+{"id":"ar-transport","title":"Dans les transports","lang":"ar","icon":"🚆","order":4,"cefr":"A1","first":"other","phrases":[
+{"id":"ar-transport-11","en":"صباح الخير، هل يمكنني مساعدتك؟","fr":"Bonjour, je peux vous aider ?","audio":"ar-transport-11.mp3","hint":"صباح الخير …","vocab":["صباح الخير","مساعدتك"],"rom":"sabah al-khayr, hal yumkinuni musa'adatuk?"},
 {"id":"ar-transport-01","en":"أين محطة القطار؟","fr":"Où est la gare ?","audio":"ar-transport-01.mp3","hint":"أين …","vocab":["محطة","القطار"],"rom":"ayna mahattat al-qitar?"},
+{"id":"ar-transport-12","en":"إنها هناك، على اليسار.","fr":"C'est là-bas, à gauche.","audio":"ar-transport-12.mp3","hint":"إنها هناك …","vocab":["هناك","اليسار"],"rom":"innaha hunak, ala al-yasar."},
 {"id":"ar-transport-02","en":"تذكرة إلى وسط المدينة من فضلك.","fr":"Un billet pour le centre-ville, s'il vous plaît.","audio":"ar-transport-02.mp3","hint":"تذكرة إلى …","vocab":["تذكرة","وسط المدينة"],"rom":"tadhkira ila wasat al-madina min fadlik."},
+{"id":"ar-transport-13","en":"تفضل، هذه تذكرتك.","fr":"Voici votre billet.","audio":"ar-transport-13.mp3","hint":"تفضل …","vocab":["تذكرتك"],"rom":"tafaddal, hadhihi tadhkiratuk."},
 {"id":"ar-transport-03","en":"كم سعر هذه التذكرة؟","fr":"Combien coûte ce billet ?","audio":"ar-transport-03.mp3","hint":"كم سعر …","vocab":["سعر"],"rom":"kam si'r hadhihi at-tadhkira?"},
+{"id":"ar-transport-14","en":"خمسة دنانير من فضلك.","fr":"Cinq dinars, s'il vous plaît.","audio":"ar-transport-14.mp3","hint":"خمسة …","vocab":["خمسة","دنانير"],"rom":"khamsat dananir min fadlik."},
 {"id":"ar-transport-04","en":"من أي رصيف يغادر القطار؟","fr":"De quel quai part le train ?","audio":"ar-transport-04.mp3","hint":"من أي …","vocab":["رصيف","يغادر"],"rom":"min ayy rasif yughadir al-qitar?"},
+{"id":"ar-transport-15","en":"من الرصيف رقم اثنين.","fr":"Du quai numéro deux.","audio":"ar-transport-15.mp3","hint":"من الرصيف …","vocab":["الرصيف","رقم"],"rom":"min ar-rasif raqm ithnayn."},
 {"id":"ar-transport-05","en":"هل تذهب هذه الحافلة إلى المطار؟","fr":"Ce bus va-t-il à l'aéroport ?","audio":"ar-transport-05.mp3","hint":"هل تذهب …","vocab":["الحافلة","المطار"],"rom":"hal tadhhab hadhihi al-hafila ila al-matar?"},
-{"id":"ar-transport-06","en":"هل هذا المقعد محجوز؟","fr":"Cette place est-elle prise ?","audio":"ar-transport-06.mp3","hint":"هل هذا …","vocab":["المقعد"],"rom":"hal hadha al-maq'ad mahjuz?"},
-{"id":"ar-transport-07","en":"أين يجب أن أنزل؟","fr":"Où dois-je descendre ?","audio":"ar-transport-07.mp3","hint":"أين يجب …","vocab":["أنزل"],"rom":"ayna yajib an anzil?"},
-{"id":"ar-transport-08","en":"هل تخبرني عندما نصل؟","fr":"Pouvez-vous me prévenir quand nous arrivons ?","audio":"ar-transport-08.mp3","hint":"هل تخبرني …","vocab":["تخبرني","نصل"],"rom":"hal tukhbiruni indama nasil?"},
-{"id":"ar-transport-09","en":"إلى هذا العنوان من فضلك.","fr":"À cette adresse, s'il vous plaît.","audio":"ar-transport-09.mp3","hint":"إلى هذا …","vocab":["العنوان"],"rom":"ila hadha al-unwan min fadlik."},
-{"id":"ar-transport-10","en":"كم تستغرق الرحلة؟","fr":"Combien de temps dure le trajet ?","audio":"ar-transport-10.mp3","hint":"كم …","vocab":["تستغرق"],"rom":"kam tastaghriq ar-rihla?"}
+{"id":"ar-transport-16","en":"لا، خذ الحافلة رقم عشرة.","fr":"Non, prenez le bus numéro dix.","audio":"ar-transport-16.mp3","hint":"لا، خذ …","vocab":["خذ","الحافلة"],"rom":"la, khudh al-hafila raqm ashara."},
+{"id":"ar-transport-07","en":"أين يجب أن أنزل؟","fr":"Où dois-je descendre ?","audio":"ar-transport-07.mp3","hint":"أين يجب …","vocab":["أنزل"],"rom":"ayna yajib an anzil?"}
 ]}

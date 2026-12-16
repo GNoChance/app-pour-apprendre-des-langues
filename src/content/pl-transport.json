@@ -5,7 +5,19 @@
  "icon": "🚆",
  "order": 4,
  "cefr": "A1",
+ "first": "other",
  "phrases": [
+  {
+   "id": "pl-transport-11",
+   "en": "Dzień dobry, w czym mogę pomóc?",
+   "fr": "Bonjour, je peux vous aider ?",
+   "audio": "pl-transport-11.mp3",
+   "hint": "Dzień dobry,…",
+   "vocab": [
+    "Dzień dobry",
+    "pomóc"
+   ]
+  },
   {
    "id": "pl-transport-01",
    "en": "Gdzie jest dworzec kolejowy?",
@@ -15,6 +27,17 @@
    "vocab": [
     "dworzec",
     "kolejowy"
+   ]
+  },
+  {
+   "id": "pl-transport-12",
+   "en": "Tam, po lewej stronie.",
+   "fr": "C'est là-bas, à gauche.",
+   "audio": "pl-transport-12.mp3",
+   "hint": "Tam, po…",
+   "vocab": [
+    "Tam",
+    "lewej"
    ]
   },
   {
@@ -29,6 +52,16 @@
    ]
   },
   {
+   "id": "pl-transport-13",
+   "en": "Proszę, oto bilet.",
+   "fr": "Voici votre billet.",
+   "audio": "pl-transport-13.mp3",
+   "hint": "Proszę, oto…",
+   "vocab": [
+    "bilet"
+   ]
+  },
+  {
    "id": "pl-transport-03",
    "en": "Ile to kosztuje?",
    "fr": "Combien ça coûte ?",
@@ -36,6 +69,17 @@
    "hint": "Ile…",
    "vocab": [
     "kosztuje"
+   ]
+  },
+  {
+   "id": "pl-transport-14",
+   "en": "Pięć złotych, proszę.",
+   "fr": "Cinq zlotys, s'il vous plaît.",
+   "audio": "pl-transport-14.mp3",
+   "hint": "Pięć…",
+   "vocab": [
+    "Pięć",
+    "złotych"
    ]
   },
   {
@@ -50,6 +94,17 @@
    ]
   },
   {
+   "id": "pl-transport-15",
+   "en": "Z peronu numer dwa.",
+   "fr": "Du quai numéro deux.",
+   "audio": "pl-transport-15.mp3",
+   "hint": "Z peronu…",
+   "vocab": [
+    "peronu",
+    "numer"
+   ]
+  },
+  {
    "id": "pl-transport-05",
    "en": "Czy ten autobus jedzie na lotnisko?",
    "fr": "Ce bus va-t-il à l'aéroport ?",
@@ -61,14 +116,14 @@
    ]
   },
   {
-   "id": "pl-transport-06",
-   "en": "Czy to miejsce jest wolne?",
-   "fr": "Cette place est-elle libre ?",
-   "audio": "pl-transport-06.mp3",
-   "hint": "Czy to…",
+   "id": "pl-transport-16",
+   "en": "Nie, proszę wziąć autobus numer dziesięć.",
+   "fr": "Non, prenez le bus numéro dix.",
+   "audio": "pl-transport-16.mp3",
+   "hint": "Nie, proszę…",
    "vocab": [
-    "miejsce",
-    "wolne"
+    "wziąć",
+    "dziesięć"
    ]
   },
   {
@@ -80,39 +135,6 @@
    "vocab": [
     "Gdzie",
     "wysiąść"
-   ]
-  },
-  {
-   "id": "pl-transport-08",
-   "en": "Proszę mi powiedzieć, kiedy dojedziemy.",
-   "fr": "Dites-moi quand nous arriverons, s'il vous plaît.",
-   "audio": "pl-transport-08.mp3",
-   "hint": "Proszę mi powiedzieć,…",
-   "vocab": [
-    "powiedzieć",
-    "dojedziemy"
-   ]
-  },
-  {
-   "id": "pl-transport-09",
-   "en": "Pod ten adres, proszę.",
-   "fr": "À cette adresse, s'il vous plaît.",
-   "audio": "pl-transport-09.mp3",
-   "hint": "Pod ten…",
-   "vocab": [
-    "adres",
-    "proszę"
-   ]
-  },
-  {
-   "id": "pl-transport-10",
-   "en": "Jak długo to trwa?",
-   "fr": "Combien de temps ça prend ?",
-   "audio": "pl-transport-10.mp3",
-   "hint": "Jak długo…",
-   "vocab": [
-    "długo",
-    "trwa"
    ]
   }
  ]

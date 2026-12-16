@@ -87,3 +87,37 @@ describe('synthèse dans la langue de la phrase', () => {
     expect(spoken.at(-1)!.lang).toBe('it-IT')
   })
 })
+
+describe('un seul lecteur (iOS n’autorise la lecture automatique que sur un élément débloqué)', () => {
+  beforeEach(() => vi.resetModules())
+  const counting = () => {
+    const made: FakeAudio[] = []
+    class Counted extends FakeAudio { constructor(src = '') { super(src); made.push(this) } }
+    vi.stubGlobal('Audio', Counted)
+    return made
+  }
+  it('le déblocage et toutes les lectures réutilisent le même élément ; stopAudio le met en pause', async () => {
+    const made = counting()
+    const a = await import('./audio')
+    a.unlockAudio()
+    await a.playPhrase(phrase)
+    await a.playPhrase({ ...phrase, audio: 'airport-06.mp3' })
+    expect(made).toHaveLength(1)
+    expect(made[0].src).toBe('/audio/airport-06.mp3')
+    made[0].paused = false; a.stopAudio(); expect(made[0].paused).toBe(true)
+  })
+  it('une lecture interrompue par la suivante ne déclenche pas la synthèse de l’ancienne phrase', async () => {
+    const made = counting()
+    const a = await import('./audio')
+    let abort!: () => void
+    FakeAudio.prototype.play = function () { return new Promise<void>((_, reject) => { abort = () => reject(new Error('AbortError')) }) }
+    const first = a.playPhrase(phrase)
+    const abortFirst = abort
+    FakeAudio.prototype.play = () => Promise.resolve()
+    await a.playPhrase({ ...phrase, audio: 'airport-06.mp3' })
+    abortFirst()
+    expect(await first).toBe('none')
+    expect(spoken).toHaveLength(0)
+    expect(made).toHaveLength(1)
+  })
+})

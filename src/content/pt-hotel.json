@@ -1,11 +1,14 @@
-{"id": "pt-hotel", "title": "À l'hôtel", "lang": "pt", "icon": "🏨", "order": 3, "cefr": "A1", "phrases": [{"id": "pt-hotel-01", "en": "Tenho uma reserva.", "fr": "J'ai une réservation.", "audio": "pt-hotel-01.mp3", "hint": "Tenho uma …", "vocab": ["reserva"]},
+{"id": "pt-hotel", "title": "À l'hôtel", "lang": "pt", "icon": "🏨", "order": 3, "cefr": "A1", "first": "other", "phrases": [
+{"id": "pt-hotel-11", "en": "Boa noite, seja bem-vindo!", "fr": "Bonsoir, bienvenue !", "audio": "pt-hotel-11.mp3", "hint": "Boa noite, …", "vocab": ["bem-vindo", "noite"]},
+{"id": "pt-hotel-01", "en": "Tenho uma reserva.", "fr": "J'ai une réservation.", "audio": "pt-hotel-01.mp3", "hint": "Tenho uma …", "vocab": ["reserva"]},
+{"id": "pt-hotel-12", "en": "Qual é o seu nome?", "fr": "Quel est votre nom ?", "audio": "pt-hotel-12.mp3", "hint": "Qual é …", "vocab": ["nome"]},
 {"id": "pt-hotel-02", "en": "Está em nome de Martin.", "fr": "C'est au nom de Martin.", "audio": "pt-hotel-02.mp3", "hint": "Está em …", "vocab": ["nome"]},
+{"id": "pt-hotel-13", "en": "Aqui tem a sua chave.", "fr": "Voici votre clé.", "audio": "pt-hotel-13.mp3", "hint": "Aqui tem …", "vocab": ["chave"]},
 {"id": "pt-hotel-03", "en": "A que horas é o pequeno-almoço?", "fr": "À quelle heure est le petit-déjeuner ?", "audio": "pt-hotel-03.mp3", "hint": "A que horas …", "vocab": ["pequeno-almoço"]},
+{"id": "pt-hotel-14", "en": "O pequeno-almoço é das 7 às 10.", "fr": "Le petit-déjeuner est de 7 h à 10 h.", "audio": "pt-hotel-14.mp3", "hint": "O pequeno-almoço …", "vocab": ["pequeno-almoço", "das"]},
 {"id": "pt-hotel-04", "en": "Há wi-fi no hotel?", "fr": "Y a-t-il du Wi-Fi à l'hôtel ?", "audio": "pt-hotel-04.mp3", "hint": "Há wi-fi …", "vocab": ["wi-fi"]},
-{"id": "pt-hotel-05", "en": "Posso sair mais tarde?", "fr": "Puis-je partir plus tard ?", "audio": "pt-hotel-05.mp3", "hint": "Posso sair …", "vocab": ["sair"]},
+{"id": "pt-hotel-15", "en": "Sim, a palavra-passe está no cartão.", "fr": "Oui, le mot de passe est sur la carte.", "audio": "pt-hotel-15.mp3", "hint": "Sim, a …", "vocab": ["palavra-passe", "cartão"]},
 {"id": "pt-hotel-06", "en": "O ar condicionado não funciona.", "fr": "La climatisation ne marche pas.", "audio": "pt-hotel-06.mp3", "hint": "O ar …", "vocab": ["ar condicionado", "funciona"]},
-{"id": "pt-hotel-07", "en": "Pode chamar-me um táxi?", "fr": "Pouvez-vous m'appeler un taxi ?", "audio": "pt-hotel-07.mp3", "hint": "Pode chamar-me …", "vocab": ["táxi"]},
-{"id": "pt-hotel-08", "en": "Posso deixar aqui as malas?", "fr": "Puis-je laisser mes valises ici ?", "audio": "pt-hotel-08.mp3", "hint": "Posso deixar …", "vocab": ["deixar", "malas"]},
-{"id": "pt-hotel-09", "en": "Qual é a palavra-passe do wi-fi?", "fr": "Quel est le mot de passe du Wi-Fi ?", "audio": "pt-hotel-09.mp3", "hint": "Qual é a …", "vocab": ["palavra-passe"]},
-{"id": "pt-hotel-10", "en": "Obrigado, gostámos muito da estadia.", "fr": "Merci, nous avons beaucoup aimé notre séjour.", "audio": "pt-hotel-10.mp3", "hint": "Obrigado, gostámos …", "vocab": ["gostámos", "estadia"]}
+{"id": "pt-hotel-16", "en": "Lamento, vou já mandar alguém.", "fr": "Désolé, j'envoie quelqu'un tout de suite.", "audio": "pt-hotel-16.mp3", "hint": "Lamento, …", "vocab": ["Lamento", "alguém"]},
+{"id": "pt-hotel-08", "en": "Posso deixar aqui as malas?", "fr": "Puis-je laisser mes valises ici ?", "audio": "pt-hotel-08.mp3", "hint": "Posso deixar …", "vocab": ["deixar", "malas"]}
 ]}

@@ -1,4 +1,4 @@
-{"id":"el-directions","title":"Demander son chemin","lang":"el","icon":"🧭","order":11,"cefr":"A2","phrases":[
+{"id":"el-directions","title":"Demander son chemin","lang":"el","icon":"🧭","order":11,"cefr":"A2","first":"me","phrases":[
  {"id":"el-directions-01","en":"Με συγχωρείτε, πού είναι ο σιδηροδρομικός σταθμός;","fr":"Excusez-moi, où est la gare ?","audio":"el-directions-01.mp3","hint":"Με συγχωρείτε, πού …","vocab":["συγχωρείτε","σιδηροδρομικός"],"rom":"Me sigchoríte, póu íne o sidirodromikós stathmós?"},
  {"id":"el-directions-02","en":"Δεν είναι μακριά. Πηγαίνετε ευθεία σε αυτόν τον δρόμο.","fr":"Ce n'est pas loin. Allez tout droit dans cette rue.","audio":"el-directions-02.mp3","hint":"Δεν είναι μακριά. Πηγαίνετε …","vocab":["μακριά","Πηγαίνετε"],"rom":"Den íne makriá. Piyénete efthía se aftón ton drómo."},
  {"id":"el-directions-03","en":"Πόση ώρα κάνει; Έχω μια βαριά βαλίτσα.","fr":"Combien de temps ça prend ? J'ai une valise lourde.","audio":"el-directions-03.mp3","hint":"Πόση ώρα κάνει …","vocab":["βαριά","βαλίτσα"],"rom":"Pósi óra káni? Écho mia variá valítsa."},

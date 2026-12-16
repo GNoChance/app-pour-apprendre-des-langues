@@ -5,7 +5,19 @@
  "icon": "🆘",
  "order": 5,
  "cefr": "A1",
+ "first": "other",
  "phrases": [
+  {
+   "id": "zh-urgence-11",
+   "en": "您怎么了？",
+   "fr": "Qu'est-ce qui se passe ?",
+   "audio": "zh-urgence-11.mp3",
+   "hint": "您怎么…",
+   "vocab": [
+    "怎么了"
+   ],
+   "rom": "Nín zěnme le?"
+  },
   {
    "id": "zh-urgence-01",
    "en": "我需要帮助。",
@@ -18,15 +30,15 @@
    "rom": "Wǒ xūyào bāngzhù."
   },
   {
-   "id": "zh-urgence-02",
-   "en": "请叫救护车。",
-   "fr": "Appelez une ambulance, s'il vous plaît.",
-   "audio": "zh-urgence-02.mp3",
-   "hint": "请叫…",
+   "id": "zh-urgence-12",
+   "en": "发生什么事了？",
+   "fr": "Qu'est-il arrivé ?",
+   "audio": "zh-urgence-12.mp3",
+   "hint": "发生…",
    "vocab": [
-    "救护车"
+    "发生"
    ],
-   "rom": "Qǐng jiào jiùhùchē."
+   "rom": "Fāshēng shénme shì le?"
   },
   {
    "id": "zh-urgence-03",
@@ -40,27 +52,16 @@
    "rom": "Wǒ de hùzhào diū le."
   },
   {
-   "id": "zh-urgence-04",
-   "en": "我的钱包被偷了。",
-   "fr": "On m'a volé mon portefeuille.",
-   "audio": "zh-urgence-04.mp3",
-   "hint": "我的钱…",
+   "id": "zh-urgence-13",
+   "en": "您得去大使馆。您还好吗？",
+   "fr": "Il faut aller à l'ambassade. Ça va ?",
+   "audio": "zh-urgence-13.mp3",
+   "hint": "您得去…",
    "vocab": [
-    "钱包",
-    "偷"
+    "大使馆",
+    "还好"
    ],
-   "rom": "Wǒ de qiánbāo bèi tōu le."
-  },
-  {
-   "id": "zh-urgence-05",
-   "en": "最近的药店在哪里？",
-   "fr": "Où est la pharmacie la plus proche ?",
-   "audio": "zh-urgence-05.mp3",
-   "hint": "最近的…",
-   "vocab": [
-    "药店"
-   ],
-   "rom": "Zuìjìn de yàodiàn zài nǎlǐ?"
+   "rom": "Nín děi qù dàshǐguǎn. Nín hái hǎo ma?"
   },
   {
    "id": "zh-urgence-06",
@@ -74,37 +75,61 @@
    "rom": "Wǒ juéde bù shūfu."
   },
   {
-   "id": "zh-urgence-07",
-   "en": "我对青霉素过敏。",
-   "fr": "Je suis allergique à la pénicilline.",
-   "audio": "zh-urgence-07.mp3",
-   "hint": "我对青…",
+   "id": "zh-urgence-14",
+   "en": "您需要药吗？",
+   "fr": "Voulez-vous des médicaments ?",
+   "audio": "zh-urgence-14.mp3",
+   "hint": "您需要…",
    "vocab": [
-    "过敏"
+    "药"
    ],
-   "rom": "Wǒ duì qīngméisù guòmǐn."
+   "rom": "Nín xūyào yào ma?"
   },
   {
-   "id": "zh-urgence-08",
-   "en": "派出所在哪里？",
-   "fr": "Où est le commissariat ?",
-   "audio": "zh-urgence-08.mp3",
-   "hint": "派出…",
+   "id": "zh-urgence-05",
+   "en": "最近的药店在哪里？",
+   "fr": "Où est la pharmacie la plus proche ?",
+   "audio": "zh-urgence-05.mp3",
+   "hint": "最近的…",
    "vocab": [
-    "派出所"
+    "药店"
    ],
-   "rom": "Pàichūsuǒ zài nǎlǐ?"
+   "rom": "Zuìjìn de yàodiàn zài nǎlǐ?"
   },
   {
-   "id": "zh-urgence-09",
-   "en": "您会说法语吗？",
-   "fr": "Parlez-vous français ?",
-   "audio": "zh-urgence-09.mp3",
-   "hint": "您会…",
+   "id": "zh-urgence-15",
+   "en": "在银行旁边。您要看医生吗？",
+   "fr": "À côté de la banque. Voulez-vous un médecin ?",
+   "audio": "zh-urgence-15.mp3",
+   "hint": "在银行…",
    "vocab": [
-    "法语"
+    "银行",
+    "医生"
    ],
-   "rom": "Nín huì shuō Fǎyǔ ma?"
+   "rom": "Zài yínháng pángbiān. Nín yào kàn yīshēng ma?"
+  },
+  {
+   "id": "zh-urgence-02",
+   "en": "请叫救护车。",
+   "fr": "Appelez une ambulance, s'il vous plaît.",
+   "audio": "zh-urgence-02.mp3",
+   "hint": "请叫…",
+   "vocab": [
+    "救护车"
+   ],
+   "rom": "Qǐng jiào jiùhùchē."
+  },
+  {
+   "id": "zh-urgence-16",
+   "en": "救护车5分钟后到。",
+   "fr": "L'ambulance arrive dans 5 minutes.",
+   "audio": "zh-urgence-16.mp3",
+   "hint": "救护车…",
+   "vocab": [
+    "救护车",
+    "分钟"
+   ],
+   "rom": "Jiùhùchē wǔ fēnzhōng hòu dào."
   },
   {
    "id": "zh-urgence-10",

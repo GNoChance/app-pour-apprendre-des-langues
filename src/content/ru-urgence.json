@@ -1,12 +1,14 @@
-{"id":"ru-urgence","title":"En cas de problème","lang":"ru","icon":"🆘","order":5,"cefr":"A1","phrases":[
+{"id":"ru-urgence","title":"En cas de problème","lang":"ru","icon":"🆘","order":5,"cefr":"A1","first":"other","phrases":[
+{"id":"ru-urgence-11","en":"Что такое? Что с вами?","fr":"Qu'est-ce qui se passe ? Qu'est-ce que vous avez ?","audio":"ru-urgence-11.mp3","hint":"Что такое? …","vocab":["Что такое","с вами"],"rom":"Chto takoe? Chto s vami?"},
 {"id":"ru-urgence-01","en":"Мне нужна помощь.","fr":"J'ai besoin d'aide.","audio":"ru-urgence-01.mp3","hint":"Мне …","vocab":["помощь"],"rom":"Mne nuzhna pomoshch'."},
-{"id":"ru-urgence-02","en":"Вызовите скорую, пожалуйста.","fr":"Appelez une ambulance, s'il vous plaît.","audio":"ru-urgence-02.mp3","hint":"Вызовите …","vocab":["скорую"],"rom":"Vyzovite skoruyu, pozhaluysta."},
+{"id":"ru-urgence-12","en":"Что случилось?","fr":"Qu'est-il arrivé ?","audio":"ru-urgence-12.mp3","hint":"Что …","vocab":["случилось"],"rom":"Chto sluchilos'?"},
 {"id":"ru-urgence-03","en":"Я потерял паспорт.","fr":"J'ai perdu mon passeport.","audio":"ru-urgence-03.mp3","hint":"Я …","vocab":["потерял","паспорт"],"rom":"Ya poteryal pasport."},
-{"id":"ru-urgence-04","en":"У меня украли кошелёк.","fr":"On m'a volé mon portefeuille.","audio":"ru-urgence-04.mp3","hint":"У меня …","vocab":["украли","кошелёк"],"rom":"U menya ukrali koshelyok."},
-{"id":"ru-urgence-05","en":"Где ближайшая аптека?","fr":"Où est la pharmacie la plus proche ?","audio":"ru-urgence-05.mp3","hint":"Где …","vocab":["ближайшая","аптека"],"rom":"Gde blizhayshaya apteka?"},
+{"id":"ru-urgence-13","en":"Вам нужно в посольство. Вы в порядке?","fr":"Il faut aller à l'ambassade. Ça va ?","audio":"ru-urgence-13.mp3","hint":"Вам нужно …","vocab":["посольство","в порядке"],"rom":"Vam nuzhno v posol'stvo. Vy v poryadke?"},
 {"id":"ru-urgence-06","en":"Мне очень плохо.","fr":"Je ne me sens pas bien du tout.","audio":"ru-urgence-06.mp3","hint":"Мне …","vocab":["плохо"],"rom":"Mne ochen' plokho."},
-{"id":"ru-urgence-07","en":"У меня аллергия на пенициллин.","fr":"Je suis allergique à la pénicilline.","audio":"ru-urgence-07.mp3","hint":"У меня …","vocab":["аллергия","пенициллин"],"rom":"U menya allergiya na penitsillin."},
-{"id":"ru-urgence-08","en":"Где находится полиция?","fr":"Où se trouve la police ?","audio":"ru-urgence-08.mp3","hint":"Где …","vocab":["полиция"],"rom":"Gde nakhoditsya politsiya?"},
-{"id":"ru-urgence-09","en":"Вы говорите по-французски?","fr":"Parlez-vous français ?","audio":"ru-urgence-09.mp3","hint":"Вы …","vocab":["говорите","по-французски"],"rom":"Vy govorite po-frantsuzski?"},
+{"id":"ru-urgence-14","en":"Вам нужны лекарства?","fr":"Voulez-vous des médicaments ?","audio":"ru-urgence-14.mp3","hint":"Вам нужны …","vocab":["лекарства"],"rom":"Vam nuzhny lekarstva?"},
+{"id":"ru-urgence-05","en":"Где ближайшая аптека?","fr":"Où est la pharmacie la plus proche ?","audio":"ru-urgence-05.mp3","hint":"Где …","vocab":["ближайшая","аптека"],"rom":"Gde blizhayshaya apteka?"},
+{"id":"ru-urgence-15","en":"Рядом с банком. Вам нужен врач?","fr":"À côté de la banque. Voulez-vous un médecin ?","audio":"ru-urgence-15.mp3","hint":"Рядом с …","vocab":["Рядом","врач"],"rom":"Ryadom s bankom. Vam nuzhen vrach?"},
+{"id":"ru-urgence-02","en":"Вызовите скорую, пожалуйста.","fr":"Appelez une ambulance, s'il vous plaît.","audio":"ru-urgence-02.mp3","hint":"Вызовите …","vocab":["скорую"],"rom":"Vyzovite skoruyu, pozhaluysta."},
+{"id":"ru-urgence-16","en":"Скорая приедет через пять минут.","fr":"L'ambulance arrive dans cinq minutes.","audio":"ru-urgence-16.mp3","hint":"Скорая приедет …","vocab":["Скорая","через"],"rom":"Skoraya priedet cherez pyat' minut."},
 {"id":"ru-urgence-10","en":"Говорите, пожалуйста, медленнее.","fr":"Parlez plus lentement, s'il vous plaît.","audio":"ru-urgence-10.mp3","hint":"Говорите, …","vocab":["медленнее"],"rom":"Govorite, pozhaluysta, medlennee."}
 ]}

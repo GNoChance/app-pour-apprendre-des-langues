@@ -5,6 +5,7 @@
  "icon": "🎤",
  "order": 41,
  "cefr": "C1",
+ "first": "me",
  "phrases": [
   {
    "id": "da-talk-01",
@@ -19,13 +20,13 @@
   },
   {
    "id": "da-talk-02",
-   "en": "Inden jeg går i dybden, vil jeg understrege, at tallene er foreløbige og bør tolkes med en vis forsigtighed.",
-   "fr": "Avant d'entrer dans le détail, précisons que ces chiffres sont préliminaires et à interpréter avec prudence.",
+   "en": "Inden du går i dybden, kan du så fortælle os, hvilket resultat du selv anser for det vigtigste, og hvorfor?",
+   "fr": "Avant d'entrer dans le détail, pourriez-vous nous dire quel résultat vous semble le plus important, et pourquoi ?",
    "audio": "da-talk-02.mp3",
-   "hint": "Inden jeg går i dybden, vil jeg understrege, …",
+   "hint": "Inden du går i dybden, …",
    "vocab": [
-    "foreløbige",
-    "forsigtighed"
+    "går i dybden",
+    "vigtigste"
    ]
   },
   {
@@ -41,10 +42,10 @@
   },
   {
    "id": "da-talk-04",
-   "en": "Korrelation er ikke det samme som kausalitet, så vi gennemførte et kontrolleret forsøg for at udelukke sæsonudsving.",
-   "fr": "Corrélation n'est pas causalité, nous avons donc mené une expérience contrôlée pour écarter les effets saisonniers.",
+   "en": "Men korrelation er jo ikke det samme som kausalitet. Gennemførte I et kontrolleret forsøg for at udelukke sæsonudsving?",
+   "fr": "Mais corrélation n'est pas causalité. Avez-vous mené une expérience contrôlée pour écarter les effets saisonniers ?",
    "audio": "da-talk-04.mp3",
-   "hint": "Korrelation er ikke det samme som kausalitet, …",
+   "hint": "Men korrelation er jo ikke det samme som kausalitet. …",
    "vocab": [
     "kausalitet",
     "sæsonudsving"
@@ -63,13 +64,13 @@
   },
   {
    "id": "da-talk-06",
-   "en": "Det, der overraskede os mest, var, at rabatterne, som vi troede var den vigtigste drivkraft, næsten ikke gjorde en forskel.",
-   "fr": "Ce qui nous a le plus surpris, c'est que les remises, que nous croyions déterminantes, n'ont presque rien changé.",
+   "en": "Øjeblik, siger du, at rabatterne, som vi alle troede var den vigtigste drivkraft, næsten ikke gjorde nogen forskel?",
+   "fr": "Attendez, vous voulez dire que les remises, que nous croyions tous déterminantes, n'ont presque rien changé ?",
    "audio": "da-talk-06.mp3",
-   "hint": "Det, der overraskede os mest, var, at rabatterne, …",
+   "hint": "Øjeblik, siger du, at …",
    "vocab": [
-    "overraskede",
-    "rabatterne"
+    "rabatterne",
+    "drivkraft"
    ]
   },
   {
@@ -85,13 +86,13 @@
   },
   {
    "id": "da-talk-08",
-   "en": "Jeg vil gerne være åben om en begrænsning: Vores stikprøve har en overvægt af bykunder, hvilket kan begrænse, hvor langt vi kan generalisere.",
-   "fr": "Je tiens à être transparent sur une limite : notre échantillon penche vers les clients urbains, ce qui restreint la portée de nos généralisations.",
+   "en": "Fair nok, men har jeres stikprøve ikke en overvægt af bykunder? Det kan vel begrænse, hvor langt I kan generalisere.",
+   "fr": "Soit, mais votre échantillon ne penche-t-il pas vers les clients urbains ? Cela peut restreindre la portée de vos généralisations.",
    "audio": "da-talk-08.mp3",
-   "hint": "Jeg vil gerne være åben om en begrænsning: Vores …",
+   "hint": "Fair nok, men har jeres …",
    "vocab": [
-    "begrænsning",
-    "stikprøve"
+    "stikprøve",
+    "generalisere"
    ]
   },
   {
@@ -107,13 +108,13 @@
   },
   {
    "id": "da-talk-10",
-   "en": "Som næste skridt anbefaler vi at udrulle det nye onboarding-forløb i alle regioner inden udgangen af første kvartal.",
-   "fr": "Comme prochaine étape, nous recommandons de déployer le nouveau parcours d'accueil dans toutes les régions avant la fin du premier trimestre.",
+   "en": "Hvad angår næste skridt, vil du så anbefale at udrulle det nye onboarding-forløb i alle regioner med det samme?",
+   "fr": "Pour la prochaine étape, recommanderiez-vous de déployer le nouveau parcours d'accueil dans toutes les régions dès maintenant ?",
    "audio": "da-talk-10.mp3",
-   "hint": "Som næste skridt anbefaler vi at udrulle …",
+   "hint": "Hvad angår næste skridt, …",
    "vocab": [
     "udrulle",
-    "kvartal"
+    "regioner"
    ]
   },
   {
@@ -129,12 +130,12 @@
   },
   {
    "id": "da-talk-12",
-   "en": "Tak for jeres opmærksomhed. Jeg tager meget gerne imod spørgsmål, også de ubehagelige, som ingen rigtig tør stille.",
-   "fr": "Merci de votre attention. Je réponds volontiers aux questions, même aux plus gênantes, que personne n'ose vraiment poser.",
+   "en": "Tak, det var meget spændende. Vi har et par minutter tilbage, så nu er ordet frit, også for de ubehagelige spørgsmål.",
+   "fr": "Merci, c'était passionnant. Il nous reste quelques minutes, alors place aux questions, même les plus gênantes.",
    "audio": "da-talk-12.mp3",
-   "hint": "Tak for jeres opmærksomhed. Jeg tager meget …",
+   "hint": "Tak, det var meget …",
    "vocab": [
-    "opmærksomhed",
+    "ordet frit",
     "ubehagelige"
    ]
   }

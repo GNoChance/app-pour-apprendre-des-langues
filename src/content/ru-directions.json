@@ -1,4 +1,4 @@
-{"id":"ru-directions","title":"Demander son chemin","lang":"ru","icon":"🧭","order":11,"cefr":"A2","phrases":[
+{"id":"ru-directions","title":"Demander son chemin","lang":"ru","icon":"🧭","order":11,"cefr":"A2","first":"me","phrases":[
 {"id":"ru-directions-01","en":"Извините, как пройти к вокзалу?","fr":"Excusez-moi, comment aller à la gare ?","audio":"ru-directions-01.mp3","hint":"Извините, как …","vocab":["пройти","вокзалу"],"rom":"Izvinite, kak proyti k vokzalu?"},
 {"id":"ru-directions-02","en":"Это недалеко. Идите прямо по этой улице.","fr":"Ce n'est pas loin. Allez tout droit dans cette rue.","audio":"ru-directions-02.mp3","hint":"Это недалеко. Идите …","vocab":["прямо","улице"],"rom":"Eto nedaleko. Idite pryamo po etoy ulitse."},
 {"id":"ru-directions-03","en":"Сколько идти? У меня тяжёлая сумка.","fr":"Combien de temps ça prend ? J'ai un sac lourd.","audio":"ru-directions-03.mp3","hint":"Сколько идти? …","vocab":["тяжёлая","сумка"],"rom":"Skol'ko idti? U menya tyazhyolaya sumka."},

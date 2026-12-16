@@ -1,12 +1,14 @@
-{"id":"ru-hotel","title":"À l'hôtel","lang":"ru","icon":"🏨","order":3,"cefr":"A1","phrases":[
+{"id":"ru-hotel","title":"À l'hôtel","lang":"ru","icon":"🏨","order":3,"cefr":"A1","first":"other","phrases":[
+{"id":"ru-hotel-11","en":"Добрый вечер! Добро пожаловать.","fr":"Bonsoir, bienvenue.","audio":"ru-hotel-11.mp3","hint":"Добрый вечер! …","vocab":["Добро пожаловать"],"rom":"Dobryy vecher! Dobro pozhalovat'."},
 {"id":"ru-hotel-01","en":"У меня забронирован номер.","fr":"J'ai une réservation.","audio":"ru-hotel-01.mp3","hint":"У меня …","vocab":["забронирован","номер"],"rom":"U menya zabronirovan nomer."},
+{"id":"ru-hotel-12","en":"Как ваша фамилия?","fr":"Quel est votre nom ?","audio":"ru-hotel-12.mp3","hint":"Как ваша …","vocab":["фамилия"],"rom":"Kak vasha familiya?"},
 {"id":"ru-hotel-02","en":"Бронь на фамилию Мартин.","fr":"C'est au nom de Martin.","audio":"ru-hotel-02.mp3","hint":"Бронь на …","vocab":["Бронь","фамилию"],"rom":"Bron' na familiyu Martin."},
+{"id":"ru-hotel-13","en":"Вот ваш ключ.","fr":"Voici votre clé.","audio":"ru-hotel-13.mp3","hint":"Вот ваш …","vocab":["ключ"],"rom":"Vot vash klyuch."},
 {"id":"ru-hotel-03","en":"Во сколько завтрак?","fr":"À quelle heure est le petit-déjeuner ?","audio":"ru-hotel-03.mp3","hint":"Во …","vocab":["завтрак"],"rom":"Vo skol'ko zavtrak?"},
+{"id":"ru-hotel-14","en":"Завтрак с семи до десяти.","fr":"Le petit-déjeuner est de 7 h à 10 h.","audio":"ru-hotel-14.mp3","hint":"Завтрак с …","vocab":["семи","десяти"],"rom":"Zavtrak s semi do desyati."},
 {"id":"ru-hotel-04","en":"Здесь есть вайфай?","fr":"Y a-t-il du wifi ici ?","audio":"ru-hotel-04.mp3","hint":"Здесь …","vocab":["вайфай"],"rom":"Zdes' est' vayfay?"},
-{"id":"ru-hotel-05","en":"Можно поздний выезд?","fr":"Puis-je avoir un départ tardif ?","audio":"ru-hotel-05.mp3","hint":"Можно …","vocab":["поздний","выезд"],"rom":"Mozhno pozdniy vyezd?"},
+{"id":"ru-hotel-15","en":"Да, пароль на карточке.","fr":"Oui, le mot de passe est sur la carte.","audio":"ru-hotel-15.mp3","hint":"Да, пароль …","vocab":["пароль","карточке"],"rom":"Da, parol' na kartochke."},
 {"id":"ru-hotel-06","en":"Кондиционер не работает.","fr":"La climatisation ne marche pas.","audio":"ru-hotel-06.mp3","hint":"Кондиционер …","vocab":["Кондиционер","работает"],"rom":"Konditsioner ne rabotaet."},
-{"id":"ru-hotel-07","en":"Вызовите мне такси, пожалуйста.","fr":"Pourriez-vous m'appeler un taxi, s'il vous plaît ?","audio":"ru-hotel-07.mp3","hint":"Вызовите мне …","vocab":["Вызовите","такси"],"rom":"Vyzovite mne taksi, pozhaluysta."},
-{"id":"ru-hotel-08","en":"Можно оставить здесь чемодан?","fr":"Puis-je laisser ma valise ici ?","audio":"ru-hotel-08.mp3","hint":"Можно оставить …","vocab":["оставить","чемодан"],"rom":"Mozhno ostavit' zdes' chemodan?"},
-{"id":"ru-hotel-09","en":"Какой пароль от вайфая?","fr":"Quel est le mot de passe du wifi ?","audio":"ru-hotel-09.mp3","hint":"Какой пароль …","vocab":["пароль","вайфая"],"rom":"Kakoy parol' ot vayfaya?"},
-{"id":"ru-hotel-10","en":"Спасибо, нам очень понравилось.","fr":"Merci, nous avons beaucoup aimé notre séjour.","audio":"ru-hotel-10.mp3","hint":"Спасибо, нам …","vocab":["понравилось"],"rom":"Spasibo, nam ochen' ponravilos'."}
+{"id":"ru-hotel-16","en":"Извините, сейчас пришлю кого-нибудь.","fr":"Désolé, j'envoie quelqu'un tout de suite.","audio":"ru-hotel-16.mp3","hint":"Извините, …","vocab":["Извините","пришлю"],"rom":"Izvinite, seychas prishlyu kogo-nibud'."},
+{"id":"ru-hotel-08","en":"Можно оставить здесь чемодан?","fr":"Puis-je laisser ma valise ici ?","audio":"ru-hotel-08.mp3","hint":"Можно оставить …","vocab":["оставить","чемодан"],"rom":"Mozhno ostavit' zdes' chemodan?"}
 ]}

@@ -1,4 +1,4 @@
-{"id":"it-aboutme","title":"Parler de soi","lang":"it","icon":"🙋","order":12,"cefr":"A2","phrases":[
+{"id":"it-aboutme","title":"Parler de soi","lang":"it","icon":"🙋","order":12,"cefr":"A2","first":"me","phrases":[
 {"id":"it-aboutme-01","en":"Piacere, mi chiamo Marco. E tu, come ti chiami?","fr":"Enchanté, je m'appelle Marco. Et toi, comment tu t'appelles ?","audio":"it-aboutme-01.mp3","hint":"Piacere, mi chiamo …","vocab":["piacere","mi chiamo"]},
 {"id":"it-aboutme-02","en":"Io sono Giulia, sono di Torino. E tu?","fr":"Moi c'est Giulia, je suis de Turin. Et toi ?","audio":"it-aboutme-02.mp3","hint":"Io sono Giulia, …","vocab":["sono di","Torino"]},
 {"id":"it-aboutme-03","en":"Io sono francese, vengo da Lione, nel sud-est.","fr":"Moi je suis français, je viens de Lyon, dans le sud-est.","audio":"it-aboutme-03.mp3","hint":"Io sono francese, …","vocab":["francese","vengo da"]},

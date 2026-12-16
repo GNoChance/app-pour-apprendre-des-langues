@@ -1,4 +1,4 @@
-{"id":"ar-directions","title":"Demander son chemin","lang":"ar","icon":"🧭","order":11,"cefr":"A2","phrases":[
+{"id":"ar-directions","title":"Demander son chemin","lang":"ar","icon":"🧭","order":11,"cefr":"A2","first":"me","phrases":[
 {"id":"ar-directions-01","en":"لو سمحت، كيف أصل إلى محطة القطار من هنا؟","fr":"Excusez-moi, comment aller à la gare d'ici ?","audio":"ar-directions-01.mp3","hint":"لو سمحت، كيف …","vocab":["أصل","محطة"],"rom":"law samaht, kayfa asil ila mahattat al-qitar min huna?"},
 {"id":"ar-directions-02","en":"ليست بعيدة. امش مستقيما في هذا الشارع.","fr":"Ce n'est pas loin. Marchez tout droit dans cette rue.","audio":"ar-directions-02.mp3","hint":"ليست بعيدة. امش …","vocab":["مستقيما","الشارع"],"rom":"laysat ba'ida. imshi mustaqiman fi hadha ash-shari'."},
 {"id":"ar-directions-03","en":"كم من الوقت يستغرق ذلك؟ معي حقيبة ثقيلة.","fr":"Combien de temps ça prend ? J'ai une valise lourde.","audio":"ar-directions-03.mp3","hint":"كم من الوقت …","vocab":["يستغرق","ثقيلة"],"rom":"kam min al-waqt yastaghriq dhalika? ma'i haqiba thaqila."},

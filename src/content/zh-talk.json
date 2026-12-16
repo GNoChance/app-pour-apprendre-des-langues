@@ -5,6 +5,7 @@
  "icon": "🎤",
  "order": 41,
  "cefr": "C1",
+ "first": "me",
  "phrases": [
   {
    "id": "zh-talk-01",
@@ -20,15 +21,15 @@
   },
   {
    "id": "zh-talk-02",
-   "en": "在深入之前我要先说明，这些数据只是初步的，解读时需要保持几分谨慎。",
-   "fr": "Avant de commencer, précisons que ces chiffres sont préliminaires et doivent être interprétés avec prudence.",
+   "en": "我们洗耳恭听。不如开门见山：最关键的数字是什么？",
+   "fr": "Nous sommes tout ouïe. Allons droit au but : quel est le chiffre clé ?",
    "audio": "zh-talk-02.mp3",
-   "hint": "在深入之前我要先说明，这些…",
+   "hint": "我们洗耳恭听。不如…",
    "vocab": [
-    "初步",
-    "解读"
+    "洗耳恭听",
+    "开门见山"
    ],
-   "rom": "Zài shēnrù zhīqián wǒ yào xiān shuōmíng, zhèxiē shùjù zhǐshì chūbù de, jiědú shí xūyào bǎochí jǐ fēn jǐnshèn."
+   "rom": "Wǒmen xǐ'ěr gōngtīng. Bùrú kāimén jiànshān: zuì guānjiàn de shùzì shì shénme?"
   },
   {
    "id": "zh-talk-03",
@@ -44,15 +45,15 @@
   },
   {
    "id": "zh-talk-04",
-   "en": "不过相关不等于因果，所以我们做了对照实验来排除季节性因素的影响。",
-   "fr": "Mais corrélation n'est pas causalité : nous avons mené une expérience contrôlée pour écarter les effets saisonniers.",
+   "en": "相关不等于因果吧？你们是怎么排除季节性因素的？",
+   "fr": "Corrélation n'est pas causalité, non ? Comment avez-vous écarté les effets saisonniers ?",
    "audio": "zh-talk-04.mp3",
-   "hint": "不过相关不等于因果，所以我…",
+   "hint": "相关不等于因果吧？你们…",
    "vocab": [
     "因果",
-    "对照实验"
+    "排除"
    ],
-   "rom": "Búguò xiāngguān bù děngyú yīnguǒ, suǒyǐ wǒmen zuò le duìzhào shíyàn lái páichú jìjiéxìng yīnsù de yǐngxiǎng."
+   "rom": "Xiāngguān bù děngyú yīnguǒ ba? Nǐmen shì zěnme páichú jìjiéxìng yīnsù de?"
   },
   {
    "id": "zh-talk-05",
@@ -68,15 +69,15 @@
   },
   {
    "id": "zh-talk-06",
-   "en": "最让我们意外的是，原本以为是主要驱动力的折扣优惠，几乎没起什么作用。",
-   "fr": "Le plus surprenant : les remises, que nous pensions être le moteur principal, n'ont presque rien changé.",
+   "en": "也就是说，我们原本以为是主要驱动力的折扣优惠，其实几乎没起作用？",
+   "fr": "Autrement dit, les remises, que nous pensions être le moteur principal, n'ont presque rien changé ?",
    "audio": "zh-talk-06.mp3",
-   "hint": "最让我们意外的是，原本以为…",
+   "hint": "也就是说，我们原本以为…",
    "vocab": [
     "折扣",
     "驱动力"
    ],
-   "rom": "Zuì ràng wǒmen yìwài de shì, yuánběn yǐwéi shì zhǔyào qūdònglì de zhékòu yōuhuì, jīhū méi qǐ shénme zuòyòng."
+   "rom": "Yě jiùshì shuō, wǒmen yuánběn yǐwéi shì zhǔyào qūdònglì de zhékòu yōuhuì, qíshí jīhū méi qǐ zuòyòng?"
   },
   {
    "id": "zh-talk-07",
@@ -92,15 +93,15 @@
   },
   {
    "id": "zh-talk-08",
-   "en": "我要坦率地说明一个局限：我们的样本偏向城市客户，这可能限制结论推广的范围。",
-   "fr": "Une limite, en toute transparence : notre échantillon penche vers les clients urbains, ce qui restreint la portée des conclusions.",
+   "en": "恕我直言，你们的样本有代表性吗？看起来大多是城市客户。",
+   "fr": "Sauf votre respect, votre échantillon est-il représentatif ? Il semble surtout composé de clients urbains.",
    "audio": "zh-talk-08.mp3",
-   "hint": "我要坦率地说明一个局限：我们的…",
+   "hint": "恕我直言，你们的样本…",
    "vocab": [
-    "局限",
-    "样本"
+    "样本",
+    "代表性"
    ],
-   "rom": "Wǒ yào tǎnshuài de shuōmíng yí ge júxiàn: wǒmen de yàngběn piānxiàng chéngshì kèhù, zhè kěnéng xiànzhì jiélùn tuīguǎng de fànwéi."
+   "rom": "Shù wǒ zhíyán, nǐmen de yàngběn yǒu dàibiǎoxìng ma? Kàn qǐlái dàduō shì chéngshì kèhù."
   },
   {
    "id": "zh-talk-09",
@@ -116,15 +117,15 @@
   },
   {
    "id": "zh-talk-10",
-   "en": "至于下一步，我们建议在第一季度末之前，把新的引导流程推广到所有地区。",
-   "fr": "Pour la suite, nous recommandons de déployer le nouveau parcours d'accueil dans toutes les régions d'ici la fin du premier trimestre.",
+   "en": "内容很丰富。不过如果我们只能记住一件事，您觉得应该是什么？",
+   "fr": "C'est très riche. Mais si nous ne devions retenir qu'une chose, laquelle serait-ce ?",
    "audio": "zh-talk-10.mp3",
-   "hint": "至于下一步，我们建议在第一…",
+   "hint": "内容很丰富。不过…",
    "vocab": [
-    "推广",
-    "季度"
+    "丰富",
+    "记住"
    ],
-   "rom": "Zhìyú xià yí bù, wǒmen jiànyì zài dì yī jìdù mò zhīqián, bǎ xīn de yǐndǎo liúchéng tuīguǎng dào suǒyǒu dìqū."
+   "rom": "Nèiróng hěn fēngfù. Búguò rúguǒ wǒmen zhǐ néng jìzhù yí jiàn shì, nín juéde yīnggāi shì shénme?"
   },
   {
    "id": "zh-talk-11",
@@ -139,15 +140,15 @@
   },
   {
    "id": "zh-talk-12",
-   "en": "感谢大家耐心聆听。现在欢迎大家提问，哪怕是那些让人有些尴尬的问题，我也乐意回答。",
-   "fr": "Merci de votre attention. Je réponds volontiers à vos questions, y compris les plus gênantes.",
+   "en": "谢谢您的精彩报告，很有说服力。我们会认真考虑把新流程推广到所有地区。",
+   "fr": "Merci pour cette excellente présentation, très convaincante. Nous allons sérieusement envisager de déployer le nouveau parcours dans toutes les régions.",
    "audio": "zh-talk-12.mp3",
-   "hint": "感谢大家耐心聆听。现在欢迎大家…",
+   "hint": "谢谢您的精彩报告…",
    "vocab": [
-    "聆听",
-    "尴尬"
+    "说服力",
+    "推广"
    ],
-   "rom": "Gǎnxiè dàjiā nàixīn língtīng. Xiànzài huānyíng dàjiā tíwèn, nǎpà shì nàxiē ràng rén yǒuxiē gāngà de wèntí, wǒ yě lèyì huídá."
+   "rom": "Xièxie nín de jīngcǎi bàogào, hěn yǒu shuōfúlì. Wǒmen huì rènzhēn kǎolǜ bǎ xīn liúchéng tuīguǎng dào suǒyǒu dìqū."
   }
  ]
 }

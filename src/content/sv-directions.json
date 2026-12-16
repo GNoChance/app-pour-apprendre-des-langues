@@ -1,4 +1,4 @@
-{"id":"sv-directions","title":"Demander son chemin","lang":"sv","icon":"🧭","order":11,"cefr":"A2","phrases":[
+{"id":"sv-directions","title":"Demander son chemin","lang":"sv","icon":"🧭","order":11,"cefr":"A2","first":"me","phrases":[
 {"id":"sv-directions-01","en":"Ursäkta, var ligger centralstationen?","fr":"Excusez-moi, où est la gare centrale ?","audio":"sv-directions-01.mp3","hint":"Ursäkta, …","vocab":["Ursäkta","centralstationen"]},
 {"id":"sv-directions-02","en":"Det är inte långt. Gå rakt fram längs gatan.","fr":"Ce n'est pas loin. Allez tout droit le long de la rue.","audio":"sv-directions-02.mp3","hint":"Det är inte långt. …","vocab":["rakt fram","gatan"]},
 {"id":"sv-directions-03","en":"Hur långt är det? Jag har en tung väska.","fr":"C'est à quelle distance ? J'ai un sac lourd.","audio":"sv-directions-03.mp3","hint":"Hur långt är det? …","vocab":["tung","väska"]},

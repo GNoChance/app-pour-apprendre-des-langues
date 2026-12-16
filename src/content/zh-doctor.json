@@ -87,21 +87,33 @@
   },
   {
    "id": "zh-doctor-08",
-   "en": "问题不严重，不过您看起来很疲惫。压力是不是很大？",
-   "fr": "Ce n'est pas grave, mais vous semblez épuisé. Vous êtes très stressé ?",
+   "en": "好的。其实我最近工作压力很大。",
+   "fr": "D'accord. En fait, en ce moment, je suis très stressé au travail.",
    "audio": "zh-doctor-08.mp3",
-   "hint": "问题不严重，不过您…",
+   "hint": "好的。其实我最近…",
    "vocab": [
-    "疲惫",
+    "最近",
     "压力"
    ],
-   "rom": "Wèntí bú yánzhòng, búguò nín kàn qǐlái hěn píbèi. Yālì shì bu shì hěn dà?"
+   "rom": "Hǎo de. Qíshí wǒ zuìjìn gōngzuò yālì hěn dà."
   },
   {
    "id": "zh-doctor-09",
+   "en": "问题不严重，不过您看起来很疲惫。经常加班吗？",
+   "fr": "Ce n'est pas grave, mais vous semblez épuisé. Vous faites souvent des heures sup ?",
+   "audio": "zh-doctor-09.mp3",
+   "hint": "问题不严重，不过您…",
+   "vocab": [
+    "疲惫",
+    "加班"
+   ],
+   "rom": "Wèntí bú yánzhòng, búguò nín kàn qǐlái hěn píbèi. Jīngcháng jiābān ma?"
+  },
+  {
+   "id": "zh-doctor-10",
    "en": "是的，我们人手不够，我最近一直在加班。",
    "fr": "Oui, on manque de personnel et je fais des heures sup en ce moment.",
-   "audio": "zh-doctor-09.mp3",
+   "audio": "zh-doctor-10.mp3",
    "hint": "是的，我们人手…",
    "vocab": [
     "加班"
@@ -109,38 +121,27 @@
    "rom": "Shì de, wǒmen rénshǒu búgòu, wǒ zuìjìn yìzhí zài jiābān."
   },
   {
-   "id": "zh-doctor-10",
-   "en": "我给您开点效果更好的药，但您一定要多休息。",
-   "fr": "Je vais vous prescrire quelque chose de plus fort, mais il faut vraiment vous reposer.",
-   "audio": "zh-doctor-10.mp3",
+   "id": "zh-doctor-11",
+   "en": "我给您开点效果更好的药，一天两次，饭后吃。您一定要多休息。",
+   "fr": "Je vais vous prescrire quelque chose de plus fort, deux fois par jour après les repas. Il faut vraiment vous reposer.",
+   "audio": "zh-doctor-11.mp3",
    "hint": "我给您开点效果更…",
    "vocab": [
+    "饭后",
     "休息"
    ],
-   "rom": "Wǒ gěi nín kāi diǎn xiàoguǒ gèng hǎo de yào, dàn nín yídìng yào duō xiūxi."
-  },
-  {
-   "id": "zh-doctor-11",
-   "en": "这些药一天吃几次？有没有什么副作用？",
-   "fr": "Combien de fois par jour, et y a-t-il des effets secondaires ?",
-   "audio": "zh-doctor-11.mp3",
-   "hint": "这些药一天吃…",
-   "vocab": [
-    "副作用"
-   ],
-   "rom": "Zhèxiē yào yì tiān chī jǐ cì? Yǒu méiyǒu shénme fùzuòyòng?"
+   "rom": "Wǒ gěi nín kāi diǎn xiàoguǒ gèng hǎo de yào, yì tiān liǎng cì, fàn hòu chī. Nín yídìng yào duō xiūxi."
   },
   {
    "id": "zh-doctor-12",
-   "en": "一天两次，饭后吃。到星期五还不见好，就给我打电话。",
-   "fr": "Deux fois par jour après les repas. Si ça ne va pas mieux vendredi, appelez-moi.",
+   "en": "好的。有没有什么副作用？到星期五还不见好，我再来。",
+   "fr": "D'accord. Y a-t-il des effets secondaires ? Si ça ne va pas mieux vendredi, je reviendrai.",
    "audio": "zh-doctor-12.mp3",
-   "hint": "一天两次，饭后吃。到…",
+   "hint": "好的。有没有什么…",
    "vocab": [
-    "饭后",
-    "电话"
+    "副作用"
    ],
-   "rom": "Yì tiān liǎng cì, fàn hòu chī. Dào xīngqīwǔ hái bú jiàn hǎo, jiù gěi wǒ dǎ diànhuà."
+   "rom": "Hǎo de. Yǒu méiyǒu shénme fùzuòyòng? Dào xīngqīwǔ hái bú jiàn hǎo, wǒ zài lái."
   }
  ]
 }

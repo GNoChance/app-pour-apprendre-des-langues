@@ -1,12 +1,14 @@
-{"id":"ru-restaurant","title":"Au restaurant","lang":"ru","icon":"🍽️","order":2,"cefr":"A1","phrases":[
+{"id":"ru-restaurant","title":"Au restaurant","lang":"ru","icon":"🍽️","order":2,"cefr":"A1","first":"other","phrases":[
+{"id":"ru-restaurant-11","en":"Добрый вечер! Чем могу помочь?","fr":"Bonsoir, je peux vous aider ?","audio":"ru-restaurant-11.mp3","hint":"Добрый вечер! …","vocab":["Добрый вечер","помочь"],"rom":"Dobryy vecher! Chem mogu pomoch'?"},
 {"id":"ru-restaurant-01","en":"Столик на двоих, пожалуйста.","fr":"Une table pour deux, s'il vous plaît.","audio":"ru-restaurant-01.mp3","hint":"Столик на …","vocab":["Столик","двоих"],"rom":"Stolik na dvoikh, pozhaluysta."},
+{"id":"ru-restaurant-12","en":"Конечно, идите за мной.","fr":"Bien sûr, suivez-moi.","audio":"ru-restaurant-12.mp3","hint":"Конечно, …","vocab":["Конечно","за мной"],"rom":"Konechno, idite za mnoy."},
 {"id":"ru-restaurant-02","en":"Можно посмотреть меню?","fr":"Puis-je voir la carte ?","audio":"ru-restaurant-02.mp3","hint":"Можно …","vocab":["меню"],"rom":"Mozhno posmotret' menyu?"},
+{"id":"ru-restaurant-13","en":"Вот меню.","fr":"Voici la carte.","audio":"ru-restaurant-13.mp3","hint":"Вот …","vocab":["Вот","меню"],"rom":"Vot menyu."},
 {"id":"ru-restaurant-03","en":"Что вы посоветуете?","fr":"Qu'est-ce que vous me conseillez ?","audio":"ru-restaurant-03.mp3","hint":"Что вы …","vocab":["посоветуете"],"rom":"Chto vy posovetuete?"},
-{"id":"ru-restaurant-04","en":"Я возьму курицу.","fr":"Je prendrai le poulet.","audio":"ru-restaurant-04.mp3","hint":"Я …","vocab":["возьму","курицу"],"rom":"Ya voz'mu kuritsu."},
+{"id":"ru-restaurant-14","en":"Курица очень вкусная.","fr":"Le poulet est très bon.","audio":"ru-restaurant-14.mp3","hint":"Курица …","vocab":["Курица","вкусная"],"rom":"Kuritsa ochen' vkusnaya."},
 {"id":"ru-restaurant-05","en":"В этом блюде есть орехи?","fr":"Il y a des noix dans ce plat ?","audio":"ru-restaurant-05.mp3","hint":"В этом …","vocab":["блюде","орехи"],"rom":"V etom blyude est' orekhi?"},
-{"id":"ru-restaurant-06","en":"Воды, пожалуйста.","fr":"De l'eau, s'il vous plaît.","audio":"ru-restaurant-06.mp3","hint":"Воды, …","vocab":["Воды"],"rom":"Vody, pozhaluysta."},
-{"id":"ru-restaurant-07","en":"Это очень вкусно!","fr":"C'est délicieux !","audio":"ru-restaurant-07.mp3","hint":"Это …","vocab":["вкусно"],"rom":"Eto ochen' vkusno!"},
+{"id":"ru-restaurant-15","en":"Нет, орехов нет.","fr":"Non, il n'y a pas de noix.","audio":"ru-restaurant-15.mp3","hint":"Нет, …","vocab":["орехов","нет"],"rom":"Net, orekhov net."},
 {"id":"ru-restaurant-08","en":"Можно счёт, пожалуйста?","fr":"L'addition, s'il vous plaît ?","audio":"ru-restaurant-08.mp3","hint":"Можно …","vocab":["счёт"],"rom":"Mozhno schyot, pozhaluysta?"},
-{"id":"ru-restaurant-09","en":"Можно оплатить картой?","fr":"Puis-je payer par carte ?","audio":"ru-restaurant-09.mp3","hint":"Можно …","vocab":["оплатить","картой"],"rom":"Mozhno oplatit' kartoy?"},
-{"id":"ru-restaurant-10","en":"Сдачи не надо, спасибо.","fr":"Gardez la monnaie, merci.","audio":"ru-restaurant-10.mp3","hint":"Сдачи не …","vocab":["Сдачи"],"rom":"Sdachi ne nado, spasibo."}
+{"id":"ru-restaurant-16","en":"Вот ваш счёт.","fr":"Voici votre addition.","audio":"ru-restaurant-16.mp3","hint":"Вот ваш …","vocab":["счёт"],"rom":"Vot vash schyot."},
+{"id":"ru-restaurant-09","en":"Можно оплатить картой?","fr":"Puis-je payer par carte ?","audio":"ru-restaurant-09.mp3","hint":"Можно …","vocab":["оплатить","картой"],"rom":"Mozhno oplatit' kartoy?"}
 ]}

@@ -5,7 +5,20 @@
  "icon": "🚆",
  "order": 4,
  "cefr": "A1",
+ "first": "other",
  "phrases": [
+  {
+   "id": "zh-transport-11",
+   "en": "您好，有什么可以帮您？",
+   "fr": "Bonjour, je peux vous aider ?",
+   "audio": "zh-transport-11.mp3",
+   "hint": "您好，有…",
+   "vocab": [
+    "您好",
+    "帮"
+   ],
+   "rom": "Nín hǎo, yǒu shénme kěyǐ bāng nín?"
+  },
   {
    "id": "zh-transport-01",
    "en": "火车站在哪里？",
@@ -16,6 +29,18 @@
     "火车站"
    ],
    "rom": "Huǒchēzhàn zài nǎlǐ?"
+  },
+  {
+   "id": "zh-transport-12",
+   "en": "在那边，左边。",
+   "fr": "C'est là-bas, à gauche.",
+   "audio": "zh-transport-12.mp3",
+   "hint": "在那边…",
+   "vocab": [
+    "那边",
+    "左边"
+   ],
+   "rom": "Zài nàbiān, zuǒbiān."
   },
   {
    "id": "zh-transport-02",
@@ -30,6 +55,17 @@
    "rom": "Qǐng gěi wǒ yì zhāng qù shìzhōngxīn de piào."
   },
   {
+   "id": "zh-transport-13",
+   "en": "这是您的票。",
+   "fr": "Voici votre billet.",
+   "audio": "zh-transport-13.mp3",
+   "hint": "这是您的…",
+   "vocab": [
+    "票"
+   ],
+   "rom": "Zhè shì nín de piào."
+  },
+  {
    "id": "zh-transport-03",
    "en": "这个多少钱？",
    "fr": "Combien ça coûte ?",
@@ -41,6 +77,18 @@
    "rom": "Zhège duōshao qián?"
   },
   {
+   "id": "zh-transport-14",
+   "en": "请付5元。",
+   "fr": "5 yuans, s'il vous plaît.",
+   "audio": "zh-transport-14.mp3",
+   "hint": "请付…",
+   "vocab": [
+    "付",
+    "元"
+   ],
+   "rom": "Qǐng fù wǔ yuán."
+  },
+  {
    "id": "zh-transport-04",
    "en": "火车从哪个站台开？",
    "fr": "De quel quai part le train ?",
@@ -50,6 +98,17 @@
     "站台"
    ],
    "rom": "Huǒchē cóng nǎge zhàntái kāi?"
+  },
+  {
+   "id": "zh-transport-15",
+   "en": "2号站台。",
+   "fr": "Quai numéro 2.",
+   "audio": "zh-transport-15.mp3",
+   "hint": "2号…",
+   "vocab": [
+    "站台"
+   ],
+   "rom": "Èr hào zhàntái."
   },
   {
    "id": "zh-transport-05",
@@ -64,15 +123,16 @@
    "rom": "Zhè lù gōnggòng qìchē qù jīchǎng ma?"
   },
   {
-   "id": "zh-transport-06",
-   "en": "这个座位有人吗？",
-   "fr": "Cette place est-elle prise ?",
-   "audio": "zh-transport-06.mp3",
-   "hint": "这个座…",
+   "id": "zh-transport-16",
+   "en": "不去，请坐10路车。",
+   "fr": "Non, prenez le bus numéro 10.",
+   "audio": "zh-transport-16.mp3",
+   "hint": "不去，请…",
    "vocab": [
-    "座位"
+    "坐",
+    "路"
    ],
-   "rom": "Zhège zuòwèi yǒu rén ma?"
+   "rom": "Bú qù, qǐng zuò shí lù chē."
   },
   {
    "id": "zh-transport-07",
@@ -84,39 +144,6 @@
     "下车"
    ],
    "rom": "Wǒ yīnggāi zài nǎlǐ xiàchē?"
-  },
-  {
-   "id": "zh-transport-08",
-   "en": "到站的时候请告诉我。",
-   "fr": "Dites-moi quand nous arrivons, s'il vous plaît.",
-   "audio": "zh-transport-08.mp3",
-   "hint": "到站的时…",
-   "vocab": [
-    "到站"
-   ],
-   "rom": "Dào zhàn de shíhou qǐng gàosu wǒ."
-  },
-  {
-   "id": "zh-transport-09",
-   "en": "请送我到这个地址。",
-   "fr": "À cette adresse, s'il vous plaît.",
-   "audio": "zh-transport-09.mp3",
-   "hint": "请送我…",
-   "vocab": [
-    "地址"
-   ],
-   "rom": "Qǐng sòng wǒ dào zhège dìzhǐ."
-  },
-  {
-   "id": "zh-transport-10",
-   "en": "要多长时间？",
-   "fr": "Combien de temps ça prend ?",
-   "audio": "zh-transport-10.mp3",
-   "hint": "要多…",
-   "vocab": [
-    "时间"
-   ],
-   "rom": "Yào duō cháng shíjiān?"
   }
  ]
 }

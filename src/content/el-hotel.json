@@ -1,12 +1,14 @@
-{"id":"el-hotel","title":"À l'hôtel","lang":"el","icon":"🏨","order":3,"cefr":"A1","phrases":[
+{"id":"el-hotel","title":"À l'hôtel","lang":"el","icon":"🏨","order":3,"cefr":"A1","first":"other","phrases":[
+ {"id":"el-hotel-11","en":"Καλησπέρα, καλώς ήρθατε.","fr":"Bonsoir, bienvenue.","audio":"el-hotel-11.mp3","hint":"Καλησπέρα …","vocab":["Καλησπέρα","ήρθατε"],"rom":"Kalispéra, kalós írthate."},
  {"id":"el-hotel-01","en":"Έχω κάνει κράτηση.","fr":"J'ai une réservation.","audio":"el-hotel-01.mp3","hint":"Έχω …","vocab":["κάνει","κράτηση"],"rom":"Écho káni krátisi."},
+ {"id":"el-hotel-12","en":"Ποιο είναι το όνομά σας;","fr":"Quel est votre nom ?","audio":"el-hotel-12.mp3","hint":"Ποιο είναι …","vocab":["Ποιο","όνομά"],"rom":"Pio íne to ónomá sas?"},
  {"id":"el-hotel-02","en":"Είναι στο όνομα Μαρτέν.","fr":"C'est au nom de Martin.","audio":"el-hotel-02.mp3","hint":"Είναι στο …","vocab":["όνομα"],"rom":"Íne sto ónoma Martén."},
+ {"id":"el-hotel-13","en":"Ορίστε το κλειδί σας.","fr":"Voici votre clé.","audio":"el-hotel-13.mp3","hint":"Ορίστε …","vocab":["Ορίστε","κλειδί"],"rom":"Oríste to klidí sas."},
  {"id":"el-hotel-03","en":"Τι ώρα είναι το πρωινό;","fr":"À quelle heure est le petit-déjeuner ?","audio":"el-hotel-03.mp3","hint":"Τι ώρα …","vocab":["ώρα","πρωινό"],"rom":"Ti óra íne to proinó?"},
+ {"id":"el-hotel-14","en":"Το πρωινό είναι από τις 7 έως τις 10.","fr":"Le petit-déjeuner est de 7 h à 10 h.","audio":"el-hotel-14.mp3","hint":"Το πρωινό …","vocab":["πρωινό","έως"],"rom":"To proinó íne apó tis 7 éos tis 10."},
  {"id":"el-hotel-04","en":"Υπάρχει Wi-Fi εδώ;","fr":"Y a-t-il du Wi-Fi ici ?","audio":"el-hotel-04.mp3","hint":"Υπάρχει …","vocab":["Υπάρχει","Wi-Fi"],"rom":"Ipárchi Wi-Fi edó?"},
- {"id":"el-hotel-05","en":"Μπορώ να φύγω αργότερα;","fr":"Puis-je partir plus tard ?","audio":"el-hotel-05.mp3","hint":"Μπορώ να …","vocab":["Μπορώ","αργότερα"],"rom":"Boró na fígo argótera?"},
+ {"id":"el-hotel-15","en":"Ναι, ο κωδικός είναι στην κάρτα.","fr":"Oui, le mot de passe est sur la carte.","audio":"el-hotel-15.mp3","hint":"Ναι …","vocab":["κωδικός","κάρτα"],"rom":"Ne, o kodikós íne stin kárta."},
  {"id":"el-hotel-06","en":"Το κλιματιστικό δεν δουλεύει.","fr":"La climatisation ne marche pas.","audio":"el-hotel-06.mp3","hint":"Το κλιματιστικό …","vocab":["κλιματιστικό","δουλεύει"],"rom":"To klimatistikó den doulévi."},
- {"id":"el-hotel-07","en":"Θα μπορούσατε να καλέσετε ένα ταξί;","fr":"Pourriez-vous appeler un taxi ?","audio":"el-hotel-07.mp3","hint":"Θα μπορούσατε …","vocab":["μπορούσατε","καλέσετε"],"rom":"Tha boróusate na kalésete éna taxí?"},
- {"id":"el-hotel-08","en":"Μπορώ να αφήσω εδώ τις βαλίτσες μου;","fr":"Puis-je laisser mes valises ici ?","audio":"el-hotel-08.mp3","hint":"Μπορώ να αφήσω …","vocab":["Μπορώ","βαλίτσες"],"rom":"Boró na afíso edó tis valítses mou?"},
- {"id":"el-hotel-09","en":"Ποιος είναι ο κωδικός του Wi-Fi;","fr":"Quel est le mot de passe du Wi-Fi ?","audio":"el-hotel-09.mp3","hint":"Ποιος είναι …","vocab":["Ποιος","κωδικός"],"rom":"Pios íne o kodikós tou Wi-Fi?"},
- {"id":"el-hotel-10","en":"Ευχαριστούμε, περάσαμε υπέροχα.","fr":"Merci, nous avons passé un séjour merveilleux.","audio":"el-hotel-10.mp3","hint":"Ευχαριστούμε …","vocab":["Ευχαριστούμε","περάσαμε"],"rom":"Efcharistóume, perásame ipérocha."}
+ {"id":"el-hotel-16","en":"Συγγνώμη, στέλνω κάποιον αμέσως.","fr":"Désolé, j'envoie quelqu'un tout de suite.","audio":"el-hotel-16.mp3","hint":"Συγγνώμη …","vocab":["στέλνω","αμέσως"],"rom":"Signómi, stélno kápion amésos."},
+ {"id":"el-hotel-08","en":"Μπορώ να αφήσω εδώ τις βαλίτσες μου;","fr":"Puis-je laisser mes valises ici ?","audio":"el-hotel-08.mp3","hint":"Μπορώ να αφήσω …","vocab":["Μπορώ","βαλίτσες"],"rom":"Boró na afíso edó tis valítses mou?"}
 ]}

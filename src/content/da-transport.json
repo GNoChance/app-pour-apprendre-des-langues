@@ -5,7 +5,18 @@
  "icon": "🚆",
  "order": 4,
  "cefr": "A1",
+ "first": "other",
  "phrases": [
+  {
+   "id": "da-transport-11",
+   "en": "Hej, kan jeg hjælpe dig?",
+   "fr": "Bonjour, je peux vous aider ?",
+   "audio": "da-transport-11.mp3",
+   "hint": "Hej, kan …",
+   "vocab": [
+    "hjælpe"
+   ]
+  },
   {
    "id": "da-transport-01",
    "en": "Hvor er banegården?",
@@ -14,6 +25,17 @@
    "hint": "Hvor …",
    "vocab": [
     "banegården"
+   ]
+  },
+  {
+   "id": "da-transport-12",
+   "en": "Den ligger derovre, til venstre.",
+   "fr": "C'est là-bas, à gauche.",
+   "audio": "da-transport-12.mp3",
+   "hint": "Den ligger …",
+   "vocab": [
+    "derovre",
+    "venstre"
    ]
   },
   {
@@ -28,6 +50,16 @@
    ]
   },
   {
+   "id": "da-transport-13",
+   "en": "Værsgo, her er din billet.",
+   "fr": "Voici votre billet.",
+   "audio": "da-transport-13.mp3",
+   "hint": "Værsgo, …",
+   "vocab": [
+    "billet"
+   ]
+  },
+  {
    "id": "da-transport-03",
    "en": "Hvad koster det?",
    "fr": "Combien ça coûte ?",
@@ -35,6 +67,17 @@
    "hint": "Hvad …",
    "vocab": [
     "koster"
+   ]
+  },
+  {
+   "id": "da-transport-14",
+   "en": "Tyve kroner, tak.",
+   "fr": "Vingt couronnes, s'il vous plaît.",
+   "audio": "da-transport-14.mp3",
+   "hint": "Tyve …",
+   "vocab": [
+    "Tyve",
+    "kroner"
    ]
   },
   {
@@ -49,6 +92,17 @@
    ]
   },
   {
+   "id": "da-transport-15",
+   "en": "Fra spor nummer to.",
+   "fr": "Du quai numéro deux.",
+   "audio": "da-transport-15.mp3",
+   "hint": "Fra spor …",
+   "vocab": [
+    "nummer",
+    "to"
+   ]
+  },
+  {
    "id": "da-transport-05",
    "en": "Kører denne bus til lufthavnen?",
    "fr": "Ce bus va-t-il à l'aéroport ?",
@@ -60,13 +114,14 @@
    ]
   },
   {
-   "id": "da-transport-06",
-   "en": "Er denne plads optaget?",
-   "fr": "Cette place est-elle prise ?",
-   "audio": "da-transport-06.mp3",
-   "hint": "Er denne …",
+   "id": "da-transport-16",
+   "en": "Nej, tag bus nummer ti.",
+   "fr": "Non, prenez le bus numéro dix.",
+   "audio": "da-transport-16.mp3",
+   "hint": "Nej, tag …",
    "vocab": [
-    "plads"
+    "tag",
+    "ti"
    ]
   },
   {
@@ -77,36 +132,6 @@
    "hint": "Hvor skal …",
    "vocab": [
     "stå af"
-   ]
-  },
-  {
-   "id": "da-transport-08",
-   "en": "Kan du sige til, når vi ankommer?",
-   "fr": "Pouvez-vous me prévenir quand nous arrivons ?",
-   "audio": "da-transport-08.mp3",
-   "hint": "Kan du sige …",
-   "vocab": [
-    "ankommer"
-   ]
-  },
-  {
-   "id": "da-transport-09",
-   "en": "Til denne adresse, tak.",
-   "fr": "À cette adresse, s'il vous plaît.",
-   "audio": "da-transport-09.mp3",
-   "hint": "Til denne …",
-   "vocab": [
-    "adresse"
-   ]
-  },
-  {
-   "id": "da-transport-10",
-   "en": "Hvor lang tid tager det?",
-   "fr": "Combien de temps ça prend ?",
-   "audio": "da-transport-10.mp3",
-   "hint": "Hvor lang …",
-   "vocab": [
-    "tid"
    ]
   }
  ]

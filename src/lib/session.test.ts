@@ -1,10 +1,8 @@
 import 'fake-indexeddb/auto'
 import { beforeEach, describe, expect, it } from 'vitest'
-import { comboAfter, scoreStep, startSession } from './session'
+import { comboAfter, scoreStep } from './session'
 import { getLevel, setLevel } from './progress'
 import { db } from './db'
-import { validateScenario } from '../content/validate'
-import airport from '../content/airport.json'
 
 const none = { hint: false, unknown: false, repeated: false }
 
@@ -18,16 +16,6 @@ describe('scoreStep', () => {
 describe('comboAfter', () => {
   it('monte sur good et easy', () => { expect(comboAfter(2, 'good')).toBe(3); expect(comboAfter(0, 'easy')).toBe(1) })
   it('retombe à 0 sur hard ou again', () => { expect(comboAfter(5, 'hard')).toBe(0); expect(comboAfter(5, 'again')).toBe(0) })
-})
-
-describe('startSession', () => {
-  const sc = validateScenario(JSON.parse(JSON.stringify(airport)))
-  it('A0 donne la phrase (mode give), A1 des indices, A2 libre', () => {
-    expect(startSession(sc, 'A0').every((s) => s.mode === 'give')).toBe(true)
-    expect(startSession(sc, 'A1').every((s) => s.mode === 'hint')).toBe(true)
-    expect(startSession(sc, 'A2').every((s) => s.mode === 'free')).toBe(true)
-  })
-  it('une session = 10 étapes', () => expect(startSession(sc, 'A0')).toHaveLength(10))
 })
 
 describe('niveau', () => {

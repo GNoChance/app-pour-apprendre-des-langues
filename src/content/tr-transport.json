@@ -1,12 +1,14 @@
-{"id":"tr-transport","title":"Dans les transports","lang":"tr","icon":"🚆","order":4,"cefr":"A1","phrases":[
+{"id":"tr-transport","title":"Dans les transports","lang":"tr","icon":"🚆","order":4,"cefr":"A1","first":"other","phrases":[
+{"id":"tr-transport-11","en":"Merhaba, yardımcı olabilir miyim?","fr":"Bonjour, je peux vous aider ?","audio":"tr-transport-11.mp3","hint":"Merhaba,…","vocab":["Merhaba","yardımcı"]},
 {"id":"tr-transport-01","en":"Tren garı nerede?","fr":"Où est la gare ?","audio":"tr-transport-01.mp3","hint":"Tren garı…","vocab":["Tren garı","nerede"]},
+{"id":"tr-transport-12","en":"Orada, solda.","fr":"C'est là-bas, à gauche.","audio":"tr-transport-12.mp3","hint":"Orada,…","vocab":["Orada","solda"]},
 {"id":"tr-transport-02","en":"Şehir merkezine bir bilet lütfen.","fr":"Un billet pour le centre-ville, s'il vous plaît.","audio":"tr-transport-02.mp3","hint":"Şehir merkezine…","vocab":["Şehir merkezine","bilet"]},
+{"id":"tr-transport-13","en":"Buyurun, biletiniz.","fr":"Voici votre billet.","audio":"tr-transport-13.mp3","hint":"Buyurun,…","vocab":["biletiniz"]},
 {"id":"tr-transport-03","en":"Bu bilet ne kadar?","fr":"Combien coûte ce billet ?","audio":"tr-transport-03.mp3","hint":"Bu bilet…","vocab":["bilet","ne kadar"]},
+{"id":"tr-transport-14","en":"Elli lira, lütfen.","fr":"Cinquante livres turques, s'il vous plaît.","audio":"tr-transport-14.mp3","hint":"Elli lira,…","vocab":["Elli","lira"]},
 {"id":"tr-transport-04","en":"Tren hangi perondan kalkıyor?","fr":"De quel quai part le train ?","audio":"tr-transport-04.mp3","hint":"Tren hangi…","vocab":["perondan","kalkıyor"]},
+{"id":"tr-transport-15","en":"İki numaralı perondan.","fr":"Du quai numéro deux.","audio":"tr-transport-15.mp3","hint":"İki numaralı…","vocab":["İki","perondan"]},
 {"id":"tr-transport-05","en":"Bu otobüs havalimanına gidiyor mu?","fr":"Ce bus va-t-il à l'aéroport ?","audio":"tr-transport-05.mp3","hint":"Bu otobüs…","vocab":["otobüs","havalimanına"]},
-{"id":"tr-transport-06","en":"Bu koltuk boş mu?","fr":"Cette place est-elle libre ?","audio":"tr-transport-06.mp3","hint":"Bu koltuk…","vocab":["koltuk","boş"]},
-{"id":"tr-transport-07","en":"Nerede inmem gerekiyor?","fr":"Où dois-je descendre ?","audio":"tr-transport-07.mp3","hint":"Nerede inmem…","vocab":["inmem","gerekiyor"]},
-{"id":"tr-transport-08","en":"Vardığımızda söyler misiniz lütfen?","fr":"Pouvez-vous me prévenir quand on arrive, s'il vous plaît ?","audio":"tr-transport-08.mp3","hint":"Vardığımızda söyler…","vocab":["Vardığımızda","söyler"]},
-{"id":"tr-transport-09","en":"Bu adrese gidelim lütfen.","fr":"À cette adresse, s'il vous plaît.","audio":"tr-transport-09.mp3","hint":"Bu adrese…","vocab":["adrese","gidelim"]},
-{"id":"tr-transport-10","en":"Yolculuk ne kadar sürer?","fr":"Combien de temps dure le trajet ?","audio":"tr-transport-10.mp3","hint":"Yolculuk ne…","vocab":["Yolculuk","sürer"]}
+{"id":"tr-transport-16","en":"Hayır, on numaralı otobüse binin.","fr":"Non, prenez le bus numéro dix.","audio":"tr-transport-16.mp3","hint":"Hayır, on…","vocab":["otobüse","binin"]},
+{"id":"tr-transport-07","en":"Nerede inmem gerekiyor?","fr":"Où dois-je descendre ?","audio":"tr-transport-07.mp3","hint":"Nerede inmem…","vocab":["inmem","gerekiyor"]}
 ]}

@@ -5,7 +5,20 @@
  "icon": "🏨",
  "order": 3,
  "cefr": "A1",
+ "first": "other",
  "phrases": [
+  {
+   "id": "ja-hotel-11",
+   "en": "こんばんは。いらっしゃいませ。",
+   "fr": "Bonsoir, bienvenue.",
+   "audio": "ja-hotel-11.mp3",
+   "hint": "こんばんは…",
+   "vocab": [
+    "こんばんは",
+    "いらっしゃいませ"
+   ],
+   "rom": "konbanwa. irasshaimase."
+  },
   {
    "id": "ja-hotel-01",
    "en": "予約しています。",
@@ -18,6 +31,17 @@
    "rom": "yoyaku shite imasu."
   },
   {
+   "id": "ja-hotel-12",
+   "en": "お名前をお願いします。",
+   "fr": "Votre nom, s'il vous plaît ?",
+   "audio": "ja-hotel-12.mp3",
+   "hint": "お名前を…",
+   "vocab": [
+    "お名前"
+   ],
+   "rom": "onamae o onegai shimasu."
+  },
+  {
    "id": "ja-hotel-02",
    "en": "名前はマルタンです。",
    "fr": "C'est au nom de Martin.",
@@ -27,6 +51,18 @@
     "名前"
    ],
    "rom": "namae wa Marutan desu."
+  },
+  {
+   "id": "ja-hotel-13",
+   "en": "こちらがお部屋の鍵です。",
+   "fr": "Voici votre clé.",
+   "audio": "ja-hotel-13.mp3",
+   "hint": "こちらがお部屋…",
+   "vocab": [
+    "部屋",
+    "鍵"
+   ],
+   "rom": "kochira ga oheya no kagi desu."
   },
   {
    "id": "ja-hotel-03",
@@ -41,6 +77,18 @@
    "rom": "chōshoku wa nanji desu ka."
   },
   {
+   "id": "ja-hotel-14",
+   "en": "朝食は7時から10時までです。",
+   "fr": "Le petit-déjeuner est de 7 h à 10 h.",
+   "audio": "ja-hotel-14.mp3",
+   "hint": "朝食は7時…",
+   "vocab": [
+    "朝食",
+    "から"
+   ],
+   "rom": "chōshoku wa shichiji kara jūji made desu."
+  },
+  {
    "id": "ja-hotel-04",
    "en": "ワイファイはありますか。",
    "fr": "Y a-t-il du Wi-Fi ?",
@@ -52,16 +100,16 @@
    "rom": "waifai wa arimasu ka."
   },
   {
-   "id": "ja-hotel-05",
-   "en": "チェックアウトを遅くできますか。",
-   "fr": "Puis-je libérer la chambre plus tard ?",
-   "audio": "ja-hotel-05.mp3",
-   "hint": "チェックアウト…",
+   "id": "ja-hotel-15",
+   "en": "はい。パスワードはカードに書いてあります。",
+   "fr": "Oui, le mot de passe est sur la carte.",
+   "audio": "ja-hotel-15.mp3",
+   "hint": "はい。パスワード…",
    "vocab": [
-    "チェックアウト",
-    "遅く"
+    "パスワード",
+    "カード"
    ],
-   "rom": "chekkuauto o osoku dekimasu ka."
+   "rom": "hai. pasuwādo wa kādo ni kaite arimasu."
   },
   {
    "id": "ja-hotel-06",
@@ -76,16 +124,16 @@
    "rom": "eakon ga ugokimasen."
   },
   {
-   "id": "ja-hotel-07",
-   "en": "タクシーを呼んでください。",
-   "fr": "Pourriez-vous m'appeler un taxi ?",
-   "audio": "ja-hotel-07.mp3",
-   "hint": "タクシーを呼…",
+   "id": "ja-hotel-16",
+   "en": "申し訳ありません。すぐにスタッフが行きます。",
+   "fr": "Désolé, quelqu'un arrive tout de suite.",
+   "audio": "ja-hotel-16.mp3",
+   "hint": "申し訳…",
    "vocab": [
-    "タクシー",
-    "呼んで"
+    "申し訳ありません",
+    "すぐに"
    ],
-   "rom": "takushī o yonde kudasai."
+   "rom": "mōshiwake arimasen. sugu ni sutaffu ga ikimasu."
   },
   {
    "id": "ja-hotel-08",
@@ -98,28 +146,6 @@
     "預けて"
    ],
    "rom": "nimotsu o azukete mo ii desu ka."
-  },
-  {
-   "id": "ja-hotel-09",
-   "en": "ワイファイのパスワードは何ですか。",
-   "fr": "Quel est le mot de passe du Wi-Fi ?",
-   "audio": "ja-hotel-09.mp3",
-   "hint": "ワイファイの…",
-   "vocab": [
-    "パスワード"
-   ],
-   "rom": "waifai no pasuwādo wa nan desu ka."
-  },
-  {
-   "id": "ja-hotel-10",
-   "en": "ありがとうございました。とても快適でした。",
-   "fr": "Merci, le séjour a été très agréable.",
-   "audio": "ja-hotel-10.mp3",
-   "hint": "ありがとう…",
-   "vocab": [
-    "快適"
-   ],
-   "rom": "arigatō gozaimashita. totemo kaiteki deshita."
   }
  ]
 }

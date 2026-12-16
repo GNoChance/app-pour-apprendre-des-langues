@@ -85,20 +85,31 @@
   },
   {
    "id": "da-doctor-08",
-   "en": "Det er ikke alvorligt, men du er tydeligvis udmattet. Er du meget stresset?",
-   "fr": "Ce n'est pas grave, mais vous êtes clairement épuisé. Êtes-vous très stressé ?",
+   "en": "Er det noget alvorligt? Jeg er næsten aldrig syg.",
+   "fr": "Est-ce que c'est grave ? Je ne suis presque jamais malade.",
    "audio": "da-doctor-08.mp3",
-   "hint": "Det er ikke alvorligt, men …",
+   "hint": "Er det noget …",
    "vocab": [
     "alvorligt",
-    "udmattet"
+    "syg"
    ]
   },
   {
    "id": "da-doctor-09",
-   "en": "Ja, jeg har arbejdet lange dage, fordi vi mangler personale.",
-   "fr": "Oui, je travaille de longues journées parce que nous manquons de personnel.",
+   "en": "Det er ikke alvorligt, men du er tydeligvis udmattet. Er du meget stresset?",
+   "fr": "Ce n'est pas grave, mais vous êtes clairement épuisé. Êtes-vous très stressé ?",
    "audio": "da-doctor-09.mp3",
+   "hint": "Det er ikke alvorligt, men …",
+   "vocab": [
+    "udmattet",
+    "stresset"
+   ]
+  },
+  {
+   "id": "da-doctor-10",
+   "en": "Ja, jeg har arbejdet lange dage, fordi vi mangler personale.",
+   "fr": "Oui, j'ai fait de longues journées parce que nous manquons de personnel.",
+   "audio": "da-doctor-10.mp3",
    "hint": "Ja, jeg har arbejdet …",
    "vocab": [
     "lange dage",
@@ -106,10 +117,10 @@
    ]
   },
   {
-   "id": "da-doctor-10",
-   "en": "Jeg giver dig noget stærkere, men du skal virkelig hvile dig.",
-   "fr": "Je vous donne quelque chose de plus fort, mais il faut vraiment vous reposer.",
-   "audio": "da-doctor-10.mp3",
+   "id": "da-doctor-11",
+   "en": "Jeg giver dig noget stærkere, to gange om dagen med mad. Men du skal virkelig hvile dig.",
+   "fr": "Je vous donne quelque chose de plus fort, deux fois par jour pendant les repas. Mais il faut vraiment vous reposer.",
+   "audio": "da-doctor-11.mp3",
    "hint": "Jeg giver dig noget …",
    "vocab": [
     "stærkere",
@@ -117,25 +128,14 @@
    ]
   },
   {
-   "id": "da-doctor-11",
-   "en": "Hvor ofte skal jeg tage tabletterne, og er der bivirkninger?",
-   "fr": "À quelle fréquence prendre les comprimés, et y a-t-il des effets secondaires ?",
-   "audio": "da-doctor-11.mp3",
-   "hint": "Hvor ofte skal jeg …",
-   "vocab": [
-    "tabletterne",
-    "bivirkninger"
-   ]
-  },
-  {
    "id": "da-doctor-12",
-   "en": "To gange om dagen med mad. Er det ikke bedre til fredag, så ring.",
-   "fr": "Deux fois par jour pendant les repas. Si ça ne va pas mieux vendredi, appelez.",
+   "en": "Tak. Jeg ringer, hvis det ikke er bedre til fredag.",
+   "fr": "Merci. J'appelle si ça ne va pas mieux d'ici vendredi.",
    "audio": "da-doctor-12.mp3",
-   "hint": "To gange om dagen med mad. …",
+   "hint": "Tak. Jeg ringer, …",
    "vocab": [
-    "gange om dagen",
-    "ring"
+    "ringer",
+    "bedre"
    ]
   }
  ]

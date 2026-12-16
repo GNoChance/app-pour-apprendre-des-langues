@@ -5,7 +5,18 @@
  "icon": "🆘",
  "order": 5,
  "cefr": "A1",
+ "first": "other",
  "phrases": [
+  {
+   "id": "pl-urgence-11",
+   "en": "Co się dzieje?",
+   "fr": "Qu'est-ce qui se passe ?",
+   "audio": "pl-urgence-11.mp3",
+   "hint": "Co się…",
+   "vocab": [
+    "dzieje"
+   ]
+  },
   {
    "id": "pl-urgence-01",
    "en": "Potrzebuję natychmiast pomocy.",
@@ -18,14 +29,13 @@
    ]
   },
   {
-   "id": "pl-urgence-02",
-   "en": "Proszę wezwać karetkę.",
-   "fr": "Appelez une ambulance, s'il vous plaît.",
-   "audio": "pl-urgence-02.mp3",
-   "hint": "Proszę…",
+   "id": "pl-urgence-12",
+   "en": "Co się stało?",
+   "fr": "Qu'est-il arrivé ?",
+   "audio": "pl-urgence-12.mp3",
+   "hint": "Co się…",
    "vocab": [
-    "wezwać",
-    "karetkę"
+    "stało"
    ]
   },
   {
@@ -40,14 +50,34 @@
    ]
   },
   {
-   "id": "pl-urgence-04",
-   "en": "Ukradziono mi portfel.",
-   "fr": "On m'a volé mon portefeuille.",
-   "audio": "pl-urgence-04.mp3",
-   "hint": "Ukradziono…",
+   "id": "pl-urgence-13",
+   "en": "Trzeba iść do ambasady. Wszystko w porządku?",
+   "fr": "Il faut aller à l'ambassade. Ça va ?",
+   "audio": "pl-urgence-13.mp3",
+   "hint": "Trzeba iść…",
    "vocab": [
-    "Ukradziono",
-    "portfel"
+    "Trzeba",
+    "ambasady"
+   ]
+  },
+  {
+   "id": "pl-urgence-06",
+   "en": "Źle się czuję.",
+   "fr": "Je ne me sens pas bien.",
+   "audio": "pl-urgence-06.mp3",
+   "hint": "Źle…",
+   "vocab": [
+    "czuję"
+   ]
+  },
+  {
+   "id": "pl-urgence-14",
+   "en": "Potrzebuje Pan leków?",
+   "fr": "Avez-vous besoin de médicaments ?",
+   "audio": "pl-urgence-14.mp3",
+   "hint": "Potrzebuje Pan…",
+   "vocab": [
+    "leków"
    ]
   },
   {
@@ -62,46 +92,36 @@
    ]
   },
   {
-   "id": "pl-urgence-06",
-   "en": "Źle się czuję.",
-   "fr": "Je ne me sens pas bien.",
-   "audio": "pl-urgence-06.mp3",
-   "hint": "Źle…",
+   "id": "pl-urgence-15",
+   "en": "Obok banku. Wezwać lekarza?",
+   "fr": "À côté de la banque. J'appelle un médecin ?",
+   "audio": "pl-urgence-15.mp3",
+   "hint": "Obok banku…",
    "vocab": [
-    "czuję"
+    "Obok",
+    "lekarza"
    ]
   },
   {
-   "id": "pl-urgence-07",
-   "en": "Mam uczulenie na penicylinę.",
-   "fr": "Je suis allergique à la pénicilline.",
-   "audio": "pl-urgence-07.mp3",
-   "hint": "Mam uczulenie…",
+   "id": "pl-urgence-02",
+   "en": "Proszę wezwać karetkę.",
+   "fr": "Appelez une ambulance, s'il vous plaît.",
+   "audio": "pl-urgence-02.mp3",
+   "hint": "Proszę…",
    "vocab": [
-    "uczulenie",
-    "penicylinę"
+    "wezwać",
+    "karetkę"
    ]
   },
   {
-   "id": "pl-urgence-08",
-   "en": "Gdzie jest komisariat policji?",
-   "fr": "Où est le commissariat ?",
-   "audio": "pl-urgence-08.mp3",
-   "hint": "Gdzie jest…",
+   "id": "pl-urgence-16",
+   "en": "Karetka będzie za pięć minut.",
+   "fr": "L'ambulance arrive dans cinq minutes.",
+   "audio": "pl-urgence-16.mp3",
+   "hint": "Karetka będzie…",
    "vocab": [
-    "komisariat",
-    "policji"
-   ]
-  },
-  {
-   "id": "pl-urgence-09",
-   "en": "Czy mówi Pan po francusku?",
-   "fr": "Parlez-vous français ?",
-   "audio": "pl-urgence-09.mp3",
-   "hint": "Czy mówi…",
-   "vocab": [
-    "mówi",
-    "francusku"
+    "Karetka",
+    "minut"
    ]
   },
   {

@@ -1,4 +1,4 @@
-{"id":"hi-directions","title":"Demander son chemin","lang":"hi","icon":"🧭","order":11,"cefr":"A2","phrases":[
+{"id":"hi-directions","title":"Demander son chemin","lang":"hi","icon":"🧭","order":11,"cefr":"A2","first":"me","phrases":[
 {"id":"hi-directions-01","en":"माफ़ कीजिए, रेलवे स्टेशन कहाँ है?","fr":"Excusez-moi, où est la gare ?","audio":"hi-directions-01.mp3","hint":"माफ़ कीजिए, …","vocab":["माफ़ कीजिए","रेलवे स्टेशन"],"rom":"Maaf kijiye, railway station kahan hai?"},
 {"id":"hi-directions-02","en":"ज़्यादा दूर नहीं है। इस सड़क पर सीधे जाइए।","fr":"Ce n'est pas loin. Allez tout droit dans cette rue.","audio":"hi-directions-02.mp3","hint":"ज़्यादा दूर नहीं …","vocab":["सीधे","सड़क"],"rom":"Zyaada door nahin hai. Is sadak par seedhe jaiye."},
 {"id":"hi-directions-03","en":"कितना समय लगेगा? मेरे पास भारी बैग है।","fr":"Il faut combien de temps ? J'ai un sac lourd.","audio":"hi-directions-03.mp3","hint":"कितना समय लगेगा? …","vocab":["समय","भारी बैग"],"rom":"Kitna samay lagega? Mere paas bhaari bag hai."},

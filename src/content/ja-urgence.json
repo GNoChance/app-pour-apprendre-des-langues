@@ -5,7 +5,19 @@
  "icon": "🆘",
  "order": 5,
  "cefr": "A1",
+ "first": "other",
  "phrases": [
+  {
+   "id": "ja-urgence-11",
+   "en": "どうしましたか。",
+   "fr": "Qu'est-ce qui se passe ?",
+   "audio": "ja-urgence-11.mp3",
+   "hint": "どうし…",
+   "vocab": [
+    "どうしました"
+   ],
+   "rom": "dō shimashita ka."
+  },
   {
    "id": "ja-urgence-01",
    "en": "助けてください。",
@@ -18,16 +30,15 @@
    "rom": "tasukete kudasai."
   },
   {
-   "id": "ja-urgence-02",
-   "en": "救急車を呼んでください。",
-   "fr": "Appelez une ambulance, s'il vous plaît.",
-   "audio": "ja-urgence-02.mp3",
-   "hint": "救急車を呼…",
+   "id": "ja-urgence-12",
+   "en": "何がありましたか。",
+   "fr": "Qu'est-il arrivé ?",
+   "audio": "ja-urgence-12.mp3",
+   "hint": "何があり…",
    "vocab": [
-    "救急車",
-    "呼んで"
+    "何"
    ],
-   "rom": "kyūkyūsha o yonde kudasai."
+   "rom": "nani ga arimashita ka."
   },
   {
    "id": "ja-urgence-03",
@@ -42,28 +53,16 @@
    "rom": "pasupōto o nakushimashita."
   },
   {
-   "id": "ja-urgence-04",
-   "en": "財布を盗まれました。",
-   "fr": "On m'a volé mon portefeuille.",
-   "audio": "ja-urgence-04.mp3",
-   "hint": "財布を盗…",
+   "id": "ja-urgence-13",
+   "en": "大使館に行ってください。大丈夫ですか。",
+   "fr": "Il faut aller à l'ambassade. Ça va ?",
+   "audio": "ja-urgence-13.mp3",
+   "hint": "大使館に…",
    "vocab": [
-    "財布",
-    "盗まれました"
+    "大使館",
+    "大丈夫"
    ],
-   "rom": "saifu o nusumaremashita."
-  },
-  {
-   "id": "ja-urgence-05",
-   "en": "一番近い薬局はどこですか。",
-   "fr": "Où est la pharmacie la plus proche ?",
-   "audio": "ja-urgence-05.mp3",
-   "hint": "一番近い薬局…",
-   "vocab": [
-    "近い",
-    "薬局"
-   ],
-   "rom": "ichiban chikai yakkyoku wa doko desu ka."
+   "rom": "taishikan ni itte kudasai. daijōbu desu ka."
   },
   {
    "id": "ja-urgence-06",
@@ -78,39 +77,63 @@
    "rom": "kibun ga warui desu."
   },
   {
-   "id": "ja-urgence-07",
-   "en": "ペニシリンのアレルギーです。",
-   "fr": "Je suis allergique à la pénicilline.",
-   "audio": "ja-urgence-07.mp3",
-   "hint": "ペニシリンの…",
+   "id": "ja-urgence-14",
+   "en": "薬はいりますか。",
+   "fr": "Voulez-vous des médicaments ?",
+   "audio": "ja-urgence-14.mp3",
+   "hint": "薬は…",
    "vocab": [
-    "ペニシリン",
-    "アレルギー"
+    "薬"
    ],
-   "rom": "penishirin no arerugī desu."
+   "rom": "kusuri wa irimasu ka."
   },
   {
-   "id": "ja-urgence-08",
-   "en": "交番はどこですか。",
-   "fr": "Où est le commissariat ?",
-   "audio": "ja-urgence-08.mp3",
-   "hint": "交番はど…",
+   "id": "ja-urgence-05",
+   "en": "一番近い薬局はどこですか。",
+   "fr": "Où est la pharmacie la plus proche ?",
+   "audio": "ja-urgence-05.mp3",
+   "hint": "一番近い薬局…",
    "vocab": [
-    "交番"
+    "近い",
+    "薬局"
    ],
-   "rom": "kōban wa doko desu ka."
+   "rom": "ichiban chikai yakkyoku wa doko desu ka."
   },
   {
-   "id": "ja-urgence-09",
-   "en": "フランス語は話せますか。",
-   "fr": "Parlez-vous français ?",
-   "audio": "ja-urgence-09.mp3",
-   "hint": "フランス語…",
+   "id": "ja-urgence-15",
+   "en": "銀行の隣です。お医者さんを呼びますか。",
+   "fr": "À côté de la banque. Voulez-vous un médecin ?",
+   "audio": "ja-urgence-15.mp3",
+   "hint": "銀行の隣…",
    "vocab": [
-    "フランス語",
-    "話せます"
+    "銀行",
+    "お医者さん"
    ],
-   "rom": "furansugo wa hanasemasu ka."
+   "rom": "ginkō no tonari desu. oishasan o yobimasu ka."
+  },
+  {
+   "id": "ja-urgence-02",
+   "en": "救急車を呼んでください。",
+   "fr": "Appelez une ambulance, s'il vous plaît.",
+   "audio": "ja-urgence-02.mp3",
+   "hint": "救急車を呼…",
+   "vocab": [
+    "救急車",
+    "呼んで"
+   ],
+   "rom": "kyūkyūsha o yonde kudasai."
+  },
+  {
+   "id": "ja-urgence-16",
+   "en": "救急車は5分で来ます。",
+   "fr": "L'ambulance arrive dans 5 minutes.",
+   "audio": "ja-urgence-16.mp3",
+   "hint": "救急車は5分…",
+   "vocab": [
+    "救急車",
+    "来ます"
+   ],
+   "rom": "kyūkyūsha wa go-fun de kimasu."
   },
   {
    "id": "ja-urgence-10",

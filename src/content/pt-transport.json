@@ -1,11 +1,14 @@
-{"id": "pt-transport", "title": "Dans les transports", "lang": "pt", "icon": "🚆", "order": 4, "cefr": "A1", "phrases": [{"id": "pt-transport-01", "en": "Onde fica a estação de comboios?", "fr": "Où est la gare ?", "audio": "pt-transport-01.mp3", "hint": "Onde fica a …", "vocab": ["estação", "comboios"]},
+{"id": "pt-transport", "title": "Dans les transports", "lang": "pt", "icon": "🚆", "order": 4, "cefr": "A1", "first": "other", "phrases": [
+{"id": "pt-transport-11", "en": "Bom dia, posso ajudar?", "fr": "Bonjour, je peux vous aider ?", "audio": "pt-transport-11.mp3", "hint": "Bom dia, …", "vocab": ["dia", "ajudar"]},
+{"id": "pt-transport-01", "en": "Onde fica a estação de comboios?", "fr": "Où est la gare ?", "audio": "pt-transport-01.mp3", "hint": "Onde fica a …", "vocab": ["estação", "comboios"]},
+{"id": "pt-transport-12", "en": "É ali, à esquerda.", "fr": "C'est là-bas, à gauche.", "audio": "pt-transport-12.mp3", "hint": "É ali, …", "vocab": ["ali", "esquerda"]},
 {"id": "pt-transport-02", "en": "Um bilhete para o centro, por favor.", "fr": "Un billet pour le centre, s'il vous plaît.", "audio": "pt-transport-02.mp3", "hint": "Um bilhete para …", "vocab": ["bilhete", "centro"]},
+{"id": "pt-transport-13", "en": "Aqui tem o seu bilhete.", "fr": "Voici votre billet.", "audio": "pt-transport-13.mp3", "hint": "Aqui tem …", "vocab": ["bilhete"]},
 {"id": "pt-transport-03", "en": "Quanto custa o bilhete?", "fr": "Combien coûte le billet ?", "audio": "pt-transport-03.mp3", "hint": "Quanto custa …", "vocab": ["custa"]},
+{"id": "pt-transport-14", "en": "São cinco euros, por favor.", "fr": "Ça fait cinq euros, s'il vous plaît.", "audio": "pt-transport-14.mp3", "hint": "São cinco …", "vocab": ["cinco", "euros"]},
 {"id": "pt-transport-04", "en": "De que linha parte o comboio?", "fr": "De quel quai part le train ?", "audio": "pt-transport-04.mp3", "hint": "De que linha …", "vocab": ["linha", "comboio"]},
+{"id": "pt-transport-15", "en": "Da linha número dois.", "fr": "Du quai numéro deux.", "audio": "pt-transport-15.mp3", "hint": "Da linha …", "vocab": ["linha", "dois"]},
 {"id": "pt-transport-05", "en": "Este autocarro vai ao aeroporto?", "fr": "Ce bus va-t-il à l'aéroport ?", "audio": "pt-transport-05.mp3", "hint": "Este autocarro …", "vocab": ["autocarro", "aeroporto"]},
-{"id": "pt-transport-06", "en": "Este lugar está ocupado?", "fr": "Cette place est-elle occupée ?", "audio": "pt-transport-06.mp3", "hint": "Este lugar …", "vocab": ["lugar", "ocupado"]},
-{"id": "pt-transport-07", "en": "Onde devo sair?", "fr": "Où dois-je descendre ?", "audio": "pt-transport-07.mp3", "hint": "Onde devo …", "vocab": ["sair"]},
-{"id": "pt-transport-08", "en": "Pode avisar quando chegarmos?", "fr": "Pouvez-vous me prévenir quand nous arriverons ?", "audio": "pt-transport-08.mp3", "hint": "Pode avisar …", "vocab": ["avisar", "chegarmos"]},
-{"id": "pt-transport-09", "en": "Para esta morada, por favor.", "fr": "À cette adresse, s'il vous plaît.", "audio": "pt-transport-09.mp3", "hint": "Para esta …", "vocab": ["morada"]},
-{"id": "pt-transport-10", "en": "Quanto tempo demora?", "fr": "Combien de temps ça prend ?", "audio": "pt-transport-10.mp3", "hint": "Quanto tempo …", "vocab": ["demora"]}
+{"id": "pt-transport-16", "en": "Não, apanhe o autocarro número dez.", "fr": "Non, prenez le bus numéro dix.", "audio": "pt-transport-16.mp3", "hint": "Não, apanhe …", "vocab": ["apanhe", "número"]},
+{"id": "pt-transport-07", "en": "Onde devo sair?", "fr": "Où dois-je descendre ?", "audio": "pt-transport-07.mp3", "hint": "Onde devo …", "vocab": ["sair"]}
 ]}

@@ -1,4 +1,4 @@
-{"id":"ro-directions","title":"Demander son chemin","lang":"ro","icon":"🧭","order":11,"cefr":"A2","phrases":[
+{"id":"ro-directions","title":"Demander son chemin","lang":"ro","icon":"🧭","order":11,"cefr":"A2","first":"me","phrases":[
  {"id":"ro-directions-01","en":"Scuzați-mă, unde este gara, vă rog?","fr":"Excusez-moi, où est la gare, s'il vous plaît ?","audio":"ro-directions-01.mp3","hint":"Scuzați-mă, unde …","vocab":["scuzați-mă","gara"]},
  {"id":"ro-directions-02","en":"Nu este departe. Mergeți drept pe această stradă.","fr":"Ce n'est pas loin. Allez tout droit dans cette rue.","audio":"ro-directions-02.mp3","hint":"Nu este departe. …","vocab":["departe","drept"]},
  {"id":"ro-directions-03","en":"Cât durează? Am o geantă foarte grea.","fr":"Combien de temps ça prend ? J'ai un sac très lourd.","audio":"ro-directions-03.mp3","hint":"Cât durează? Am …","vocab":["durează","geantă"]},

@@ -5,7 +5,20 @@
  "icon": "🍽️",
  "order": 2,
  "cefr": "A1",
+ "first": "other",
  "phrases": [
+  {
+   "id": "ja-restaurant-11",
+   "en": "いらっしゃいませ。何名様ですか。",
+   "fr": "Bienvenue ! Vous êtes combien ?",
+   "audio": "ja-restaurant-11.mp3",
+   "hint": "いらっしゃい…",
+   "vocab": [
+    "いらっしゃいませ",
+    "何名様"
+   ],
+   "rom": "irasshaimase. nanmei-sama desu ka."
+  },
   {
    "id": "ja-restaurant-01",
    "en": "二人です。席はありますか。",
@@ -17,6 +30,18 @@
     "席"
    ],
    "rom": "futari desu. seki wa arimasu ka."
+  },
+  {
+   "id": "ja-restaurant-12",
+   "en": "はい、こちらへどうぞ。",
+   "fr": "Bien sûr, suivez-moi.",
+   "audio": "ja-restaurant-12.mp3",
+   "hint": "はい、こちら…",
+   "vocab": [
+    "こちら",
+    "どうぞ"
+   ],
+   "rom": "hai, kochira e dōzo."
   },
   {
    "id": "ja-restaurant-02",
@@ -31,6 +56,17 @@
    "rom": "menyū o misete kudasai."
   },
   {
+   "id": "ja-restaurant-13",
+   "en": "こちらがメニューです。",
+   "fr": "Voici la carte.",
+   "audio": "ja-restaurant-13.mp3",
+   "hint": "こちらが…",
+   "vocab": [
+    "メニュー"
+   ],
+   "rom": "kochira ga menyū desu."
+  },
+  {
    "id": "ja-restaurant-03",
    "en": "おすすめは何ですか。",
    "fr": "Que me recommandez-vous ?",
@@ -42,15 +78,16 @@
    "rom": "osusume wa nan desu ka."
   },
   {
-   "id": "ja-restaurant-04",
-   "en": "チキンをお願いします。",
-   "fr": "Je prendrai le poulet.",
-   "audio": "ja-restaurant-04.mp3",
-   "hint": "チキンをお…",
+   "id": "ja-restaurant-14",
+   "en": "チキンがとてもおいしいですよ。",
+   "fr": "Le poulet est très bon.",
+   "audio": "ja-restaurant-14.mp3",
+   "hint": "チキンが…",
    "vocab": [
-    "チキン"
+    "チキン",
+    "おいしい"
    ],
-   "rom": "chikin o onegai shimasu."
+   "rom": "chikin ga totemo oishii desu yo."
   },
   {
    "id": "ja-restaurant-05",
@@ -65,26 +102,16 @@
    "rom": "nattsu wa haitte imasu ka."
   },
   {
-   "id": "ja-restaurant-06",
-   "en": "お水をください。",
-   "fr": "De l'eau, s'il vous plaît.",
-   "audio": "ja-restaurant-06.mp3",
-   "hint": "お水をく…",
+   "id": "ja-restaurant-15",
+   "en": "いいえ、ナッツは入っていません。",
+   "fr": "Non, il n'y a pas de noix.",
+   "audio": "ja-restaurant-15.mp3",
+   "hint": "いいえ、ナッツ…",
    "vocab": [
-    "お水"
+    "いいえ",
+    "入っていません"
    ],
-   "rom": "omizu o kudasai."
-  },
-  {
-   "id": "ja-restaurant-07",
-   "en": "とてもおいしいです。",
-   "fr": "C'est très bon !",
-   "audio": "ja-restaurant-07.mp3",
-   "hint": "とてもお…",
-   "vocab": [
-    "おいしい"
-   ],
-   "rom": "totemo oishii desu."
+   "rom": "iie, nattsu wa haitte imasen."
   },
   {
    "id": "ja-restaurant-08",
@@ -98,6 +125,17 @@
    "rom": "okaikei o onegai shimasu."
   },
   {
+   "id": "ja-restaurant-16",
+   "en": "はい、こちらがお会計です。",
+   "fr": "Voici votre addition.",
+   "audio": "ja-restaurant-16.mp3",
+   "hint": "はい、こちらが…",
+   "vocab": [
+    "お会計"
+   ],
+   "rom": "hai, kochira ga okaikei desu."
+  },
+  {
    "id": "ja-restaurant-09",
    "en": "カードで払えますか。",
    "fr": "Puis-je payer par carte ?",
@@ -108,17 +146,6 @@
     "払えます"
    ],
    "rom": "kādo de haraemasu ka."
-  },
-  {
-   "id": "ja-restaurant-10",
-   "en": "ごちそうさまでした。",
-   "fr": "Merci pour ce bon repas.",
-   "audio": "ja-restaurant-10.mp3",
-   "hint": "ごちそう…",
-   "vocab": [
-    "ごちそうさま"
-   ],
-   "rom": "gochisōsama deshita."
   }
  ]
 }

@@ -92,15 +92,15 @@
   },
   {
    "id": "zh-negotiate-08",
-   "en": "账期可以延长到六十天，但我需要得到回报，比如整个合同期内价格冻结。",
-   "fr": "Nous pouvons aller à soixante jours, mais il me faudrait une contrepartie, comme un gel des prix sur toute la durée.",
+   "en": "账期可以缩短到六十天，但我需要得到回报，比如整个合同期内价格冻结。",
+   "fr": "Nous pouvons ramener le délai de paiement à soixante jours, mais il me faudrait une contrepartie, comme un gel des prix sur toute la durée.",
    "audio": "zh-negotiate-08.mp3",
-   "hint": "账期可以延长到六十天，但我…",
+   "hint": "账期可以缩短到六十天，但我…",
    "vocab": [
     "账期",
     "冻结"
    ],
-   "rom": "Zhàngqī kěyǐ yáncháng dào liùshí tiān, dàn wǒ xūyào dédào huíbào, bǐrú zhěnggè hétongqī nèi jiàgé dòngjié."
+   "rom": "Zhàngqī kěyǐ suōduǎn dào liùshí tiān, dàn wǒ xūyào dédào huíbào, bǐrú zhěnggè hétongqī nèi jiàgé dòngjié."
   },
   {
    "id": "zh-negotiate-09",

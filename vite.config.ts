@@ -31,7 +31,9 @@ export default defineConfig({
           {
             urlPattern: /\/audio\/.*\.mp3$/,
             handler: 'CacheFirst',
-            options: { cacheName: 'audio', expiration: { maxEntries: 1000 }, rangeRequests: true },
+            // v2 : certaines phrases ont changé de texte sous le même nom de fichier. Seul un vrai MP3 est mis en cache
+            // (un fichier absent renvoie la page de l'appli avec un 200).
+            options: { cacheName: 'audio-v2', expiration: { maxEntries: 1000 }, cacheableResponse: { headers: { 'content-type': 'audio/mpeg' } }, rangeRequests: true },
           },
         ],
       },

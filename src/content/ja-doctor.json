@@ -92,21 +92,33 @@
   },
   {
    "id": "ja-doctor-08",
-   "en": "心配ないですが、かなりお疲れのようですね。ストレスですか。",
-   "fr": "Rien de grave, mais vous semblez épuisé. Êtes-vous stressé ?",
+   "en": "お願いします。実は最近、仕事のストレスがひどいんです。",
+   "fr": "D'accord. En fait, en ce moment, je suis très stressé au travail.",
    "audio": "ja-doctor-08.mp3",
-   "hint": "心配ないですが、かなりお…",
+   "hint": "お願いします。実は…",
    "vocab": [
-    "心配",
+    "最近",
     "ストレス"
    ],
-   "rom": "shinpai nai desu ga, kanari otsukare no yō desu ne. sutoresu desu ka."
+   "rom": "onegai shimasu. jitsu wa saikin, shigoto no sutoresu ga hidoi n desu."
   },
   {
    "id": "ja-doctor-09",
+   "en": "心配ないですが、かなりお疲れのようですね。残業が多いんですか。",
+   "fr": "Rien de grave, mais vous semblez épuisé. Vous faites beaucoup d'heures supplémentaires ?",
+   "audio": "ja-doctor-09.mp3",
+   "hint": "心配ないですが、かなりお…",
+   "vocab": [
+    "心配",
+    "残業"
+   ],
+   "rom": "shinpai nai desu ga, kanari otsukare no yō desu ne. zangyō ga ōi n desu ka."
+  },
+  {
+   "id": "ja-doctor-10",
    "en": "はい、人手が足りなくて、残業が続いているんです。",
    "fr": "Oui, nous manquons de personnel et je fais des heures supplémentaires sans arrêt.",
-   "audio": "ja-doctor-09.mp3",
+   "audio": "ja-doctor-10.mp3",
    "hint": "はい、人手が足りなく…",
    "vocab": [
     "人手",
@@ -115,40 +127,28 @@
    "rom": "hai, hitode ga tarinakute, zangyō ga tsuzuite iru n desu."
   },
   {
-   "id": "ja-doctor-10",
-   "en": "もう少し強い薬を出しますが、しっかり休んでください。",
-   "fr": "Je vais prescrire quelque chose de plus fort, mais il faut vraiment vous reposer.",
-   "audio": "ja-doctor-10.mp3",
+   "id": "ja-doctor-11",
+   "en": "もう少し強い薬を出します。一日二回、食後に飲んで、しっかり休んでください。",
+   "fr": "Je vais prescrire quelque chose de plus fort. Deux fois par jour après les repas, et il faut vraiment vous reposer.",
+   "audio": "ja-doctor-11.mp3",
    "hint": "もう少し強い薬を出しま…",
    "vocab": [
     "強い薬",
-    "休んで"
+    "食後"
    ],
-   "rom": "mō sukoshi tsuyoi kusuri o dashimasu ga, shikkari yasunde kudasai."
-  },
-  {
-   "id": "ja-doctor-11",
-   "en": "一日何回飲めばいいですか。副作用はありますか。",
-   "fr": "Combien de fois par jour dois-je en prendre ? Y a-t-il des effets secondaires ?",
-   "audio": "ja-doctor-11.mp3",
-   "hint": "一日何回飲めばいいで…",
-   "vocab": [
-    "何回",
-    "副作用"
-   ],
-   "rom": "ichinichi nankai nomeba ii desu ka. fukusayō wa arimasu ka."
+   "rom": "mō sukoshi tsuyoi kusuri o dashimasu. ichinichi nikai, shokugo ni nonde, shikkari yasunde kudasai."
   },
   {
    "id": "ja-doctor-12",
-   "en": "一日二回、食後に飲んでください。金曜までに治らなければ、また来てください。",
-   "fr": "Deux fois par jour après les repas. Si ça ne va pas mieux d'ici vendredi, revenez me voir.",
+   "en": "わかりました。副作用はありますか。金曜までに治らなければ、また来ます。",
+   "fr": "D'accord. Y a-t-il des effets secondaires ? Si ça ne va pas mieux d'ici vendredi, je reviendrai.",
    "audio": "ja-doctor-12.mp3",
-   "hint": "一日二回、食後に…",
+   "hint": "わかりました。副作用…",
    "vocab": [
-    "食後",
+    "副作用",
     "治らなければ"
    ],
-   "rom": "ichinichi nikai, shokugo ni nonde kudasai. kin'yō made ni naoranakereba, mata kite kudasai."
+   "rom": "wakarimashita. fukusayō wa arimasu ka. kin'yō made ni naoranakereba, mata kimasu."
   }
  ]
 }
