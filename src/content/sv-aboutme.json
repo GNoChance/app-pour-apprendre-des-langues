@@ -1,0 +1,14 @@
+{"id":"sv-aboutme","title":"Parler de soi","lang":"sv","icon":"🙋","order":12,"cefr":"A2","phrases":[
+{"id":"sv-aboutme-01","en":"Hej, jag heter Sara. Trevligt att träffas!","fr":"Salut, je m'appelle Sara. Enchantée !","audio":"sv-aboutme-01.mp3","hint":"Hej, jag heter …","vocab":["heter","Trevligt"]},
+{"id":"sv-aboutme-02","en":"Detsamma! Jag heter Paul och kommer från Frankrike.","fr":"Pareillement ! Je m'appelle Paul et je viens de France.","audio":"sv-aboutme-02.mp3","hint":"Detsamma! Jag heter …","vocab":["Detsamma","kommer från"]},
+{"id":"sv-aboutme-03","en":"Vad kul! I vilken stad bor du?","fr":"Chouette ! Dans quelle ville habites-tu ?","audio":"sv-aboutme-03.mp3","hint":"Vad kul! I …","vocab":["stad","bor"]},
+{"id":"sv-aboutme-04","en":"Jag bor i Lyon med fru och barn.","fr":"J'habite à Lyon avec ma femme et mes enfants.","audio":"sv-aboutme-04.mp3","hint":"Jag bor i …","vocab":["bor","barn"]},
+{"id":"sv-aboutme-05","en":"Låter fint. Vad jobbar du med?","fr":"Ça a l'air bien. Tu fais quoi comme travail ?","audio":"sv-aboutme-05.mp3","hint":"Låter fint. …","vocab":["jobbar"]},
+{"id":"sv-aboutme-06","en":"Jag är sjuksköterska på ett stort sjukhus.","fr":"Je suis infirmier dans un grand hôpital.","audio":"sv-aboutme-06.mp3","hint":"Jag är sjuksköterska …","vocab":["sjuksköterska","sjukhus"]},
+{"id":"sv-aboutme-07","en":"Oj, det är ett tungt jobb. Gillar du det?","fr":"Oh, c'est un travail dur. Ça te plaît ?","audio":"sv-aboutme-07.mp3","hint":"Oj, det är ett …","vocab":["tungt","Gillar"]},
+{"id":"sv-aboutme-08","en":"Ja, jag älskar det, men jag är ofta trött.","fr":"Oui, j'adore ça, mais je suis souvent fatigué.","audio":"sv-aboutme-08.mp3","hint":"Ja, jag älskar …","vocab":["älskar","trött"]},
+{"id":"sv-aboutme-09","en":"Vad gör du på fritiden?","fr":"Que fais-tu pendant ton temps libre ?","audio":"sv-aboutme-09.mp3","hint":"Vad gör …","vocab":["fritiden"]},
+{"id":"sv-aboutme-10","en":"Jag spelar fotboll på lördagar och lagar mat.","fr":"Je joue au foot le samedi et je fais la cuisine.","audio":"sv-aboutme-10.mp3","hint":"Jag spelar fotboll …","vocab":["fotboll","lagar mat"]},
+{"id":"sv-aboutme-11","en":"Du pratar bra svenska! Varför lär du dig det?","fr":"Tu parles bien suédois ! Pourquoi l'apprends-tu ?","audio":"sv-aboutme-11.mp3","hint":"Du pratar bra …","vocab":["svenska","lär du dig"]},
+{"id":"sv-aboutme-12","en":"Tack! Jag vill resa nästa år. Vi hörs!","fr":"Merci ! Je veux voyager l'année prochaine. On se reparle !","audio":"sv-aboutme-12.mp3","hint":"Tack! Jag vill …","vocab":["resa","nästa år"]}
+]}

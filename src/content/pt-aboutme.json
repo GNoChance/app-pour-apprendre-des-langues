@@ -1,0 +1,13 @@
+{"id": "pt-aboutme", "title": "Parler de soi", "lang": "pt", "icon": "🙋", "order": 12, "cefr": "A2", "phrases": [{"id": "pt-aboutme-01", "en": "Olá, sou a Sara. Muito prazer!", "fr": "Salut, je suis Sara. Enchantée !", "audio": "pt-aboutme-01.mp3", "hint": "Olá, sou a …", "vocab": ["prazer"]},
+{"id": "pt-aboutme-02", "en": "Igualmente. Sou o Paulo, de França.", "fr": "Moi de même. Je suis Paulo, de France.", "audio": "pt-aboutme-02.mp3", "hint": "Igualmente. Sou o …", "vocab": ["Igualmente", "França"]},
+{"id": "pt-aboutme-03", "en": "Que giro! Em que cidade vives?", "fr": "Sympa ! Dans quelle ville vis-tu ?", "audio": "pt-aboutme-03.mp3", "hint": "Que giro! Em …", "vocab": ["giro", "cidade"]},
+{"id": "pt-aboutme-04", "en": "Vivo em Lyon com a minha mulher e os meus filhos.", "fr": "Je vis à Lyon avec ma femme et mes enfants.", "audio": "pt-aboutme-04.mp3", "hint": "Vivo em Lyon com …", "vocab": ["Vivo", "mulher", "filhos"]},
+{"id": "pt-aboutme-05", "en": "Que bom. E o que fazes na vida?", "fr": "Super. Et que fais-tu dans la vie ?", "audio": "pt-aboutme-05.mp3", "hint": "Que bom. E o …", "vocab": ["fazes na vida"]},
+{"id": "pt-aboutme-06", "en": "Sou enfermeiro. Trabalho num hospital grande.", "fr": "Je suis infirmier. Je travaille dans un grand hôpital.", "audio": "pt-aboutme-06.mp3", "hint": "Sou enfermeiro. Trabalho …", "vocab": ["enfermeiro", "hospital"]},
+{"id": "pt-aboutme-07", "en": "Que trabalho duro! Gostas do que fazes?", "fr": "Quel travail dur ! Tu aimes ce que tu fais ?", "audio": "pt-aboutme-07.mp3", "hint": "Que trabalho duro! …", "vocab": ["duro", "Gostas"]},
+{"id": "pt-aboutme-08", "en": "Sim, adoro ajudar, mas ando sempre cansado.", "fr": "Oui, j'adore aider, mais je suis toujours fatigué.", "audio": "pt-aboutme-08.mp3", "hint": "Sim, adoro ajudar, …", "vocab": ["adoro", "cansado"]},
+{"id": "pt-aboutme-09", "en": "E o que fazes nos tempos livres?", "fr": "Et que fais-tu pendant ton temps libre ?", "audio": "pt-aboutme-09.mp3", "hint": "E o que …", "vocab": ["tempos livres"]},
+{"id": "pt-aboutme-10", "en": "Jogo futebol ao sábado e gosto de cozinhar.", "fr": "Je joue au foot le samedi et j'aime cuisiner.", "audio": "pt-aboutme-10.mp3", "hint": "Jogo futebol ao sábado …", "vocab": ["futebol", "cozinhar"]},
+{"id": "pt-aboutme-11", "en": "Falas muito bem português. Porque o estudas?", "fr": "Tu parles très bien portugais. Pourquoi l'étudies-tu ?", "audio": "pt-aboutme-11.mp3", "hint": "Falas muito bem …", "vocab": ["português", "estudas"]},
+{"id": "pt-aboutme-12", "en": "Obrigado! Quero viajar no próximo ano. Vamos falando!", "fr": "Merci ! Je veux voyager l'an prochain. Restons en contact !", "audio": "pt-aboutme-12.mp3", "hint": "Obrigado! Quero viajar no …", "vocab": ["viajar", "próximo"]}
+]}

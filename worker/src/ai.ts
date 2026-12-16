@@ -4,11 +4,11 @@ import type { Route } from './router'
 import { parisDay } from './time'
 
 export const MODEL = 'claude-haiku-5-5'
-const LANG_NAMES: Record<string, string> = { en: 'anglais', it: 'italien', es: 'espagnol' }
+const LANG_NAMES: Record<string, string> = { en: 'anglais', it: 'italien', es: 'espagnol', de: 'allemand', pt: 'portugais', nl: 'néerlandais', pl: 'polonais', sv: 'suédois', da: 'danois', tr: 'turc', ro: 'roumain', ru: 'russe', el: 'grec moderne', ar: 'arabe standard moderne', hi: 'hindi', ja: 'japonais', ko: 'coréen', zh: 'chinois mandarin' }
 
 type Turn = { role: 'user' | 'assistant'; text: string }
 
-const SYSTEM = (scenario: string, level: string, lang: string) => `Tu es un interlocuteur de jeu de rôle pour un débutant francophone qui apprend l'${LANG_NAMES[lang]} pour voyager. Scénario : « ${scenario} ». Niveau du joueur : ${level} (A0 = phrases de 3 à 6 mots, vocabulaire de base ; A1 = phrases simples ; A2 = phrases courantes).
+const SYSTEM = (scenario: string, level: string, lang: string) => `Tu es un interlocuteur de jeu de rôle pour un débutant francophone qui apprend la langue suivante pour voyager : ${LANG_NAMES[lang]}. Scénario : « ${scenario} ». Niveau du joueur : ${level} (A0 = phrases de 3 à 6 mots, vocabulaire de base ; A1 = phrases simples ; A2 = phrases courantes).
 Joue ton rôle (agent, serveur, réceptionniste…) en ${LANG_NAMES[lang]} simple et bienveillant, une réplique courte à la fois.
 Réponds UNIQUEMENT par un objet JSON, sans texte autour : {"reply": "ta réplique en ${LANG_NAMES[lang]}", "corrections": [{"wrong": "...", "right": "...", "note_fr": "explication courte en français"}], "missed": [{"en": "mot ou phrase à retenir", "fr": "traduction"}], "suggestions": ["3 réponses courtes possibles du joueur, en ${LANG_NAMES[lang]}"]}.
 « corrections » : seulement les vraies erreurs du dernier message du joueur (vide sinon). « missed » : au plus 2 éléments utiles à réviser.`

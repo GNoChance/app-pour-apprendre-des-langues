@@ -1,0 +1,13 @@
+{"id": "pt-market", "title": "Au marché", "lang": "pt", "icon": "🛒", "order": 10, "cefr": "A2", "phrases": [{"id": "pt-market-01", "en": "Bom dia! Em que posso ajudar?", "fr": "Bonjour ! En quoi puis-je vous aider ?", "audio": "pt-market-01.mp3", "hint": "Bom dia! Em …", "vocab": ["ajudar"]},
+{"id": "pt-market-02", "en": "Queria um quilo de maçãs, por favor.", "fr": "Je voudrais un kilo de pommes, s'il vous plaît.", "audio": "pt-market-02.mp3", "hint": "Queria um quilo …", "vocab": ["quilo", "maçãs"]},
+{"id": "pt-market-03", "en": "Com certeza. Quer as vermelhas?", "fr": "Bien sûr. Vous voulez les rouges ?", "audio": "pt-market-03.mp3", "hint": "Com certeza. …", "vocab": ["vermelhas"]},
+{"id": "pt-market-04", "en": "Não, as verdes. São doces?", "fr": "Non, les vertes. Elles sont sucrées ?", "audio": "pt-market-04.mp3", "hint": "Não, as …", "vocab": ["verdes", "doces"]},
+{"id": "pt-market-05", "en": "São um pouco ácidas, mas fresquíssimas.", "fr": "Elles sont un peu acides, mais très fraîches.", "audio": "pt-market-05.mp3", "hint": "São um pouco …", "vocab": ["ácidas", "fresquíssimas"]},
+{"id": "pt-market-06", "en": "Está bem, levo-as. Quanto é?", "fr": "D'accord, je les prends. Combien ça fait ?", "audio": "pt-market-06.mp3", "hint": "Está bem, …", "vocab": ["levo", "Quanto"]},
+{"id": "pt-market-07", "en": "São três euros e cinquenta.", "fr": "Ça fait trois euros cinquante.", "audio": "pt-market-07.mp3", "hint": "São três …", "vocab": ["euros"]},
+{"id": "pt-market-08", "en": "Tem morangos hoje? Queria levar para casa.", "fr": "Vous avez des fraises aujourd'hui ? Je voudrais en rapporter à la maison.", "audio": "pt-market-08.mp3", "hint": "Tem morangos hoje? …", "vocab": ["morangos"]},
+{"id": "pt-market-09", "en": "Chegaram esta manhã. Prove um!", "fr": "Elles sont arrivées ce matin. Goûtez-en une !", "audio": "pt-market-09.mp3", "hint": "Chegaram esta …", "vocab": ["Chegaram", "Prove"]},
+{"id": "pt-market-10", "en": "Hum, são deliciosos! Levo duas caixas.", "fr": "Mmm, elles sont délicieuses ! Je prends deux barquettes.", "audio": "pt-market-10.mp3", "hint": "Hum, são deliciosos! …", "vocab": ["deliciosos", "caixas"]},
+{"id": "pt-market-11", "en": "Aqui tem. Mais alguma coisa?", "fr": "Voilà. Autre chose ?", "audio": "pt-market-11.mp3", "hint": "Aqui tem. …", "vocab": ["Aqui tem"]},
+{"id": "pt-market-12", "en": "Não, é tudo. Posso pagar com cartão?", "fr": "Non, c'est tout. Puis-je payer par carte ?", "audio": "pt-market-12.mp3", "hint": "Não, é tudo. …", "vocab": ["tudo", "cartão"]}
+]}

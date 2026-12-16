@@ -1,0 +1,146 @@
+{
+ "id": "zh-market",
+ "title": "Au marché",
+ "lang": "zh",
+ "icon": "🛒",
+ "order": 10,
+ "cefr": "A2",
+ "phrases": [
+  {
+   "id": "zh-market-01",
+   "en": "早上好！您想买点什么？",
+   "fr": "Bonjour ! Qu'est-ce que je vous sers ?",
+   "audio": "zh-market-01.mp3",
+   "hint": "早上好！您…",
+   "vocab": [
+    "买"
+   ],
+   "rom": "Zǎoshang hǎo! Nín xiǎng mǎi diǎn shénme?"
+  },
+  {
+   "id": "zh-market-02",
+   "en": "我想要一公斤苹果。",
+   "fr": "Je voudrais un kilo de pommes, s'il vous plaît.",
+   "audio": "zh-market-02.mp3",
+   "hint": "我想要…",
+   "vocab": [
+    "苹果"
+   ],
+   "rom": "Wǒ xiǎng yào yì gōngjīn píngguǒ."
+  },
+  {
+   "id": "zh-market-03",
+   "en": "好的。您要红色的吗？",
+   "fr": "Bien sûr. Vous voulez les rouges ?",
+   "audio": "zh-market-03.mp3",
+   "hint": "好的。您…",
+   "vocab": [
+    "红色"
+   ],
+   "rom": "Hǎo de. Nín yào hóngsè de ma?"
+  },
+  {
+   "id": "zh-market-04",
+   "en": "不要，我要青的。甜不甜？",
+   "fr": "Non, les vertes. Elles sont sucrées ?",
+   "audio": "zh-market-04.mp3",
+   "hint": "不要，我要…",
+   "vocab": [
+    "青",
+    "甜"
+   ],
+   "rom": "Búyào, wǒ yào qīng de. Tián bu tián?"
+  },
+  {
+   "id": "zh-market-05",
+   "en": "有一点酸，不过很新鲜。",
+   "fr": "Un peu acides, mais très fraîches.",
+   "audio": "zh-market-05.mp3",
+   "hint": "有一点酸…",
+   "vocab": [
+    "酸",
+    "新鲜"
+   ],
+   "rom": "Yǒu yìdiǎn suān, búguò hěn xīnxiān."
+  },
+  {
+   "id": "zh-market-06",
+   "en": "好，我要了。一共多少钱？",
+   "fr": "D'accord, je les prends. Ça fait combien ?",
+   "audio": "zh-market-06.mp3",
+   "hint": "好，我要了…",
+   "vocab": [
+    "一共"
+   ],
+   "rom": "Hǎo, wǒ yào le. Yígòng duōshao qián?"
+  },
+  {
+   "id": "zh-market-07",
+   "en": "一共是三块五毛钱。",
+   "fr": "Ça fait trois yuans cinquante.",
+   "audio": "zh-market-07.mp3",
+   "hint": "一共是…",
+   "vocab": [
+    "块",
+    "毛"
+   ],
+   "rom": "Yígòng shì sān kuài wǔ máo qián."
+  },
+  {
+   "id": "zh-market-08",
+   "en": "你们今天有草莓吗？",
+   "fr": "Vous avez des fraises aujourd'hui ?",
+   "audio": "zh-market-08.mp3",
+   "hint": "你们今…",
+   "vocab": [
+    "草莓"
+   ],
+   "rom": "Nǐmen jīntiān yǒu cǎoméi ma?"
+  },
+  {
+   "id": "zh-market-09",
+   "en": "有，今天早上刚到的。尝一个吧！",
+   "fr": "Oui, elles viennent d'arriver ce matin. Goûtez-en une !",
+   "audio": "zh-market-09.mp3",
+   "hint": "有，今天早上…",
+   "vocab": [
+    "尝",
+    "刚到"
+   ],
+   "rom": "Yǒu, jīntiān zǎoshang gāng dào de. Cháng yí ge ba!"
+  },
+  {
+   "id": "zh-market-10",
+   "en": "嗯，真好吃！我要两盒。",
+   "fr": "Mmm, elles sont délicieuses ! J'en prends deux barquettes.",
+   "audio": "zh-market-10.mp3",
+   "hint": "嗯，真好…",
+   "vocab": [
+    "两盒"
+   ],
+   "rom": "Èn, zhēn hǎochī! Wǒ yào liǎng hé."
+  },
+  {
+   "id": "zh-market-11",
+   "en": "给您。您还要别的吗？",
+   "fr": "Voilà. Et avec ça ?",
+   "audio": "zh-market-11.mp3",
+   "hint": "给您。您…",
+   "vocab": [
+    "别的"
+   ],
+   "rom": "Gěi nín. Nín hái yào bié de ma?"
+  },
+  {
+   "id": "zh-market-12",
+   "en": "不要了，就这些。可以刷卡吗？",
+   "fr": "Non, ce sera tout. Je peux payer par carte ?",
+   "audio": "zh-market-12.mp3",
+   "hint": "不要了，就…",
+   "vocab": [
+    "刷卡"
+   ],
+   "rom": "Búyào le, jiù zhèxiē. Kěyǐ shuā kǎ ma?"
+  }
+ ]
+}

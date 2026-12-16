@@ -1,0 +1,154 @@
+{
+ "id": "zh-book",
+ "title": "Parler d'un livre ou d'un film",
+ "lang": "zh",
+ "icon": "📚",
+ "order": 51,
+ "cefr": "C2",
+ "phrases": [
+  {
+   "id": "zh-book-01",
+   "en": "那本被人夸上天的小说，我总算找时间读完了，不瞒你说，读完之后我心里五味杂陈，挺矛盾的。",
+   "fr": "J'ai enfin lu ce roman que tout le monde encense, et je dois dire que je suis plutôt partagé.",
+   "audio": "zh-book-01.mp3",
+   "hint": "那本被人夸上天的小说，我总算找时…",
+   "vocab": [
+    "夸上天",
+    "五味杂陈"
+   ],
+   "rom": "Nà běn bèi rén kuā shàng tiān de xiǎoshuō, wǒ zǒngsuàn zhǎo shíjiān dú wán le, bù mán nǐ shuō, dú wán zhīhòu wǒ xīnlǐ wǔ wèi zá chén, tǐng máodùn de."
+  },
+  {
+   "id": "zh-book-02",
+   "en": "怎么个矛盾法？我本来还以为，一部横扫了所有重要奖项的作品，应该是让人挑不出什么毛病来的才对。",
+   "fr": "Partagé comment ? Je pensais qu'un livre qui a raflé tous les grands prix serait difficile à critiquer.",
+   "audio": "zh-book-02.mp3",
+   "hint": "怎么个矛盾法？我本来还以为，一部横扫了…",
+   "vocab": [
+    "横扫",
+    "挑不出"
+   ],
+   "rom": "Zěnme ge máodùn fǎ? Wǒ běnlái hái yǐwéi, yí bù héngsǎo le suǒyǒu zhòngyào jiǎngxiàng de zuòpǐn, yīnggāi shì ràng rén tiāo bu chū shénme máobìng lái de cái duì."
+  },
+  {
+   "id": "zh-book-03",
+   "en": "奖项往往奖励的是野心而不是成就；文字固然华美绚烂，情节却像一条找不到大海的河，漫无目的地蜿蜒。",
+   "fr": "Les prix récompensent souvent l'ambition plutôt que la réussite ; la prose est éblouissante, mais l'intrigue serpente comme un fleuve sans mer.",
+   "audio": "zh-book-03.mp3",
+   "hint": "奖项往往奖励的是野心而不是成就；文字…",
+   "vocab": [
+    "野心",
+    "蜿蜒"
+   ],
+   "rom": "Jiǎngxiàng wǎngwǎng jiǎnglì de shì yěxīn ér búshì chéngjiù; wénzì gùrán huáměi xuànlàn, qíngjié què xiàng yì tiáo zhǎo bu dào dàhǎi de hé, mànwú mùdì de wānyán."
+  },
+  {
+   "id": "zh-book-04",
+   "en": "你说得太苛刻了。我觉得结局让人心碎，那种含蓄安静的方式，让我好几天都没缓过劲来。",
+   "fr": "C'est sévère. J'ai trouvé la fin bouleversante, d'une façon discrète qui m'a marqué des jours.",
+   "audio": "zh-book-04.mp3",
+   "hint": "你说得太苛刻了。我觉得结局让人…",
+   "vocab": [
+    "苛刻",
+    "结局"
+   ],
+   "rom": "Nǐ shuō de tài kēkè le. Wǒ juéde jiéjú ràng rén xīnsuì, nà zhǒng hánxù ānjìng de fāngshì, ràng wǒ hǎo jǐ tiān dōu méi huǎn guò jìn lái."
+  },
+  {
+   "id": "zh-book-05",
+   "en": "结局的确无可挑剔，这我不否认；可真正考验读者耐心的，偏偏是为这个结局做铺垫的那六百来页。",
+   "fr": "La fin est magistrale, je ne le nie pas ; ce sont les six cents pages qui y mènent qui éprouvent la patience.",
+   "audio": "zh-book-05.mp3",
+   "hint": "结局的确无可挑剔，这我不否认；可真正…",
+   "vocab": [
+    "无可挑剔",
+    "铺垫"
+   ],
+   "rom": "Jiéjú díquè wú kě tiāotì, zhè wǒ bù fǒurèn; kě zhēnzhèng kǎoyàn dúzhě nàixīn de, piānpiān shì wèi zhège jiéjú zuò pūdiàn de nà liùbǎi lái yè."
+  },
+  {
+   "id": "zh-book-06",
+   "en": "可这不正是作者的用意吗？那份冗长是刻意的，正因为如此，最后的真相才显得格外有分量。",
+   "fr": "N'est-ce pas justement le but ? Cette longueur est délibérée, et la révélation finale n'en frappe que plus fort.",
+   "audio": "zh-book-06.mp3",
+   "hint": "可这不正是作者的用意吗？那份冗长…",
+   "vocab": [
+    "用意",
+    "冗长"
+   ],
+   "rom": "Kě zhè bú zhèng shì zuòzhě de yòngyì ma? Nà fèn rǒngcháng shì kèyì de, zhèng yīnwèi rúcǐ, zuìhòu de zhēnxiàng cái xiǎnde géwài yǒu fènliàng."
+  },
+  {
+   "id": "zh-book-07",
+   "en": "这种解读很慷慨，也说得通，不过我怀疑你是把本来只是偶然的东西，当成作者精心设计的结果了。",
+   "fr": "Lecture généreuse et plausible, mais je crois que tu prêtes à l'auteur un dessein là où il n'y a eu que hasard.",
+   "audio": "zh-book-07.mp3",
+   "hint": "这种解读很慷慨，也说得通，不过我怀疑…",
+   "vocab": [
+    "解读",
+    "偶然"
+   ],
+   "rom": "Zhè zhǒng jiědú hěn kāngkǎi, yě shuō de tōng, búguò wǒ huáiyí nǐ shì bǎ běnlái zhǐshì ǒurán de dōngxi, dàngchéng zuòzhě jīngxīn shèjì de jiéguǒ le."
+  },
+  {
+   "id": "zh-book-08",
+   "en": "也许吧，可伟大的小说妙就妙在这里：不同的读者读出不同的意思，而且往往并非作者的本意。",
+   "fr": "Peut-être, mais c'est la beauté de la grande fiction : elle signifie des choses différentes selon les lecteurs, rarement ce qu'avait voulu l'auteur.",
+   "audio": "zh-book-08.mp3",
+   "hint": "也许吧，可伟大的小说妙就妙在这里…",
+   "vocab": [
+    "本意",
+    "妙"
+   ],
+   "rom": "Yěxǔ ba, kě wěidà de xiǎoshuō miào jiù miào zài zhèlǐ: bùtóng de dúzhě dú chū bùtóng de yìsi, érqiě wǎngwǎng bìngfēi zuòzhě de běnyì."
+  },
+  {
+   "id": "zh-book-09",
+   "en": "说起这个，你看过改编的电影了吗？影评几乎一边倒地差评，说实话，这反倒勾起了我浓厚的好奇心。",
+   "fr": "À propos, as-tu vu l'adaptation au cinéma ? Les critiques étaient assassines, ce qui, franchement, a plutôt piqué ma curiosité.",
+   "audio": "zh-book-09.mp3",
+   "hint": "说起这个，你看过改编的电影了吗？影评…",
+   "vocab": [
+    "改编",
+    "好奇心"
+   ],
+   "rom": "Shuō qǐ zhège, nǐ kànguo gǎibiān de diànyǐng le ma? Yǐngpíng jīhū yìbiāndǎo de chàpíng, shuō shíhuà, zhè fǎndào gōu qǐ le wǒ nónghòu de hàoqíxīn."
+  },
+  {
+   "id": "zh-book-10",
+   "en": "看了，我劝你还是省省力气吧，他们把原著里所有最值得一读的东西都剥得干干净净，只剩下一个空壳。",
+   "fr": "Oui, et je te conseille de t'épargner la peine : ils l'ont dépouillé de tout ce qui faisait la valeur du livre.",
+   "audio": "zh-book-10.mp3",
+   "hint": "看了，我劝你还是省省力气吧，他们把原著…",
+   "vocab": [
+    "原著",
+    "空壳"
+   ],
+   "rom": "Kàn le, wǒ quàn nǐ háishi shěngsheng lìqi ba, tāmen bǎ yuánzhù lǐ suǒyǒu zuì zhídé yì dú de dōngxi dōu bō de gāngān jìngjìng, zhǐ shèngxià yí ge kōngké."
+  },
+  {
+   "id": "zh-book-11",
+   "en": "但摄影总该能挽回几分颜面吧？我听人说，光是电影开场的那一段长镜头，就已经完全值回票价了。",
+   "fr": "La photographie le rachète bien un peu, non ? On m'a dit que la séquence d'ouverture vaut à elle seule le prix du billet.",
+   "audio": "zh-book-11.mp3",
+   "hint": "但摄影总该能挽回几分颜面吧？我听人…",
+   "vocab": [
+    "长镜头",
+    "值回票价"
+   ],
+   "rom": "Dàn shèyǐng zǒng gāi néng wǎnhuí jǐ fēn yánmiàn ba? Wǒ tīng rén shuō, guāng shì diànyǐng kāichǎng de nà yí duàn chángjìngtóu, jiù yǐjīng wánquán zhí huí piàojià le."
+  },
+  {
+   "id": "zh-book-12",
+   "en": "不得不承认，它美得无可争议，但有美而无内涵，就像一份华丽的菜单，却迟迟等不到那顿饭上桌。",
+   "fr": "Elle est indéniablement magnifique, mais la beauté sans substance, c'est un menu somptueux pour un repas qui n'arrive jamais.",
+   "audio": "zh-book-12.mp3",
+   "hint": "不得不承认，它美得无可争议，但有美而…",
+   "vocab": [
+    "内涵",
+    "华丽"
+   ],
+   "rom": "Bùdébù chéngrèn, tā měi de wú kě zhēngyì, dàn yǒu měi ér wú nèihán, jiù xiàng yí fèn huálì de càidān, què chíchí děng bu dào nà dùn fàn shàng zhuō."
+  }
+ ]
+}

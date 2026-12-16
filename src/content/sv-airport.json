@@ -1,0 +1,12 @@
+{"id":"sv-airport","title":"À l'aéroport","lang":"sv","icon":"✈️","order":1,"cefr":"A1","phrases":[
+{"id":"sv-airport-01","en":"God morgon! Pass, tack.","fr":"Bonjour ! Passeport, s'il vous plaît.","audio":"sv-airport-01.mp3","hint":"God morgon! …","vocab":["pass"]},
+{"id":"sv-airport-02","en":"Här är mitt pass.","fr":"Voici mon passeport.","audio":"sv-airport-02.mp3","hint":"Här är …","vocab":["mitt pass"]},
+{"id":"sv-airport-03","en":"Vart ska du resa?","fr":"Où allez-vous ?","audio":"sv-airport-03.mp3","hint":"Vart ska …","vocab":["resa"]},
+{"id":"sv-airport-04","en":"Jag ska flyga till London.","fr":"Je vais à Londres en avion.","audio":"sv-airport-04.mp3","hint":"Jag ska …","vocab":["flyga"]},
+{"id":"sv-airport-05","en":"Fönster eller gång?","fr":"Hublot ou couloir ?","audio":"sv-airport-05.mp3","hint":"Fönster eller …","vocab":["fönster","gång"]},
+{"id":"sv-airport-06","en":"Jag vill gärna ha fönsterplats.","fr":"Je voudrais une place côté fenêtre.","audio":"sv-airport-06.mp3","hint":"Jag vill …","vocab":["fönsterplats"]},
+{"id":"sv-airport-07","en":"Har du något bagage att checka in?","fr":"Avez-vous des bagages à enregistrer ?","audio":"sv-airport-07.mp3","hint":"Har du något …","vocab":["bagage","checka in"]},
+{"id":"sv-airport-08","en":"Bara en resväska.","fr":"Juste une valise.","audio":"sv-airport-08.mp3","hint":"Bara en …","vocab":["resväska"]},
+{"id":"sv-airport-09","en":"Här är ditt boardingkort.","fr":"Voici votre carte d'embarquement.","audio":"sv-airport-09.mp3","hint":"Här är …","vocab":["boardingkort"]},
+{"id":"sv-airport-10","en":"Vilken gate är det?","fr":"Quelle est la porte ?","audio":"sv-airport-10.mp3","hint":"Vilken gate …","vocab":["gate"]}
+]}

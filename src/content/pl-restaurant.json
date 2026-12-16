@@ -1,0 +1,118 @@
+{
+ "id": "pl-restaurant",
+ "title": "Au restaurant",
+ "lang": "pl",
+ "icon": "🍽️",
+ "order": 2,
+ "cefr": "A1",
+ "phrases": [
+  {
+   "id": "pl-restaurant-01",
+   "en": "Stolik dla dwóch osób, proszę.",
+   "fr": "Une table pour deux, s'il vous plaît.",
+   "audio": "pl-restaurant-01.mp3",
+   "hint": "Stolik dla…",
+   "vocab": [
+    "Stolik",
+    "proszę"
+   ]
+  },
+  {
+   "id": "pl-restaurant-02",
+   "en": "Czy mogę prosić o menu?",
+   "fr": "Puis-je avoir la carte ?",
+   "audio": "pl-restaurant-02.mp3",
+   "hint": "Czy mogę…",
+   "vocab": [
+    "prosić",
+    "menu"
+   ]
+  },
+  {
+   "id": "pl-restaurant-03",
+   "en": "Co Pan poleca?",
+   "fr": "Que me recommandez-vous ?",
+   "audio": "pl-restaurant-03.mp3",
+   "hint": "Co…",
+   "vocab": [
+    "poleca"
+   ]
+  },
+  {
+   "id": "pl-restaurant-04",
+   "en": "Poproszę to danie z kurczakiem.",
+   "fr": "Je prendrai ce plat au poulet.",
+   "audio": "pl-restaurant-04.mp3",
+   "hint": "Poproszę to…",
+   "vocab": [
+    "Poproszę",
+    "kurczakiem"
+   ]
+  },
+  {
+   "id": "pl-restaurant-05",
+   "en": "Czy to zawiera orzechy?",
+   "fr": "Est-ce que ça contient des noix ?",
+   "audio": "pl-restaurant-05.mp3",
+   "hint": "Czy to…",
+   "vocab": [
+    "zawiera",
+    "orzechy"
+   ]
+  },
+  {
+   "id": "pl-restaurant-06",
+   "en": "Poproszę szklankę wody.",
+   "fr": "Un verre d'eau, s'il vous plaît.",
+   "audio": "pl-restaurant-06.mp3",
+   "hint": "Poproszę…",
+   "vocab": [
+    "Poproszę",
+    "szklankę"
+   ]
+  },
+  {
+   "id": "pl-restaurant-07",
+   "en": "To jest przepyszne!",
+   "fr": "C'est délicieux !",
+   "audio": "pl-restaurant-07.mp3",
+   "hint": "To…",
+   "vocab": [
+    "przepyszne"
+   ]
+  },
+  {
+   "id": "pl-restaurant-08",
+   "en": "Poproszę rachunek.",
+   "fr": "L'addition, s'il vous plaît.",
+   "audio": "pl-restaurant-08.mp3",
+   "hint": "Poproszę…",
+   "vocab": [
+    "Poproszę",
+    "rachunek"
+   ]
+  },
+  {
+   "id": "pl-restaurant-09",
+   "en": "Czy mogę zapłacić kartą?",
+   "fr": "Puis-je payer par carte ?",
+   "audio": "pl-restaurant-09.mp3",
+   "hint": "Czy mogę…",
+   "vocab": [
+    "zapłacić",
+    "kartą"
+   ]
+  },
+  {
+   "id": "pl-restaurant-10",
+   "en": "Reszty nie trzeba.",
+   "fr": "Gardez la monnaie.",
+   "audio": "pl-restaurant-10.mp3",
+   "hint": "Reszty…",
+   "vocab": [
+    "Reszty",
+    "trzeba"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,142 @@
+{
+ "id": "pl-rental",
+ "title": "Louer un logement",
+ "lang": "pl",
+ "icon": "🏠",
+ "order": 21,
+ "cefr": "B1",
+ "phrases": [
+  {
+   "id": "pl-rental-01",
+   "en": "Dziękuję, że Pani przyszła. Mieszkanie jest na trzecim piętrze, bez windy.",
+   "fr": "Merci d'être venue. L'appartement est au troisième étage, sans ascenseur.",
+   "audio": "pl-rental-01.mp3",
+   "hint": "Dziękuję, że Pani przyszła.…",
+   "vocab": [
+    "Dziękuję",
+    "Mieszkanie"
+   ]
+  },
+  {
+   "id": "pl-rental-02",
+   "en": "To nie problem, byle było jasne. Czy mogę najpierw zobaczyć kuchnię?",
+   "fr": "Pas de souci, tant qu'il est lumineux. Puis-je voir la cuisine d'abord ?",
+   "audio": "pl-rental-02.mp3",
+   "hint": "To nie problem, byle…",
+   "vocab": [
+    "najpierw",
+    "zobaczyć"
+   ]
+  },
+  {
+   "id": "pl-rental-03",
+   "en": "Oczywiście. Remont był w zeszłym roku, więc wszystko jest prawie nowe.",
+   "fr": "Bien sûr. Il a été rénové l'an dernier, donc tout est quasiment neuf.",
+   "audio": "pl-rental-03.mp3",
+   "hint": "Oczywiście. Remont był w…",
+   "vocab": [
+    "Oczywiście",
+    "wszystko"
+   ]
+  },
+  {
+   "id": "pl-rental-04",
+   "en": "Wygląda świetnie. Ile wynosi czynsz i czy opłaty są wliczone?",
+   "fr": "Ça a l'air super. Combien est le loyer, et les charges sont-elles comprises ?",
+   "audio": "pl-rental-04.mp3",
+   "hint": "Wygląda świetnie. Ile wynosi…",
+   "vocab": [
+    "świetnie",
+    "wliczone"
+   ]
+  },
+  {
+   "id": "pl-rental-05",
+   "en": "Czynsz to tysiąc dwieście złotych, ale prąd i internet płaci najemca.",
+   "fr": "Le loyer est de mille deux cents zlotys, mais le locataire paie l'électricité et internet.",
+   "audio": "pl-rental-05.mp3",
+   "hint": "Czynsz to tysiąc dwieście…",
+   "vocab": [
+    "Czynsz",
+    "najemca"
+   ]
+  },
+  {
+   "id": "pl-rental-06",
+   "en": "To trochę więcej, niż się spodziewałam. Czy cena podlega negocjacji?",
+   "fr": "C'est un peu plus que prévu. Le prix est-il négociable ?",
+   "audio": "pl-rental-06.mp3",
+   "hint": "To trochę więcej, niż…",
+   "vocab": [
+    "spodziewałam",
+    "negocjacji"
+   ]
+  },
+  {
+   "id": "pl-rental-07",
+   "en": "Mogę nieco obniżyć, jeśli podpisze Pani umowę na dwa lata.",
+   "fr": "Je peux baisser un peu si vous signez un bail de deux ans.",
+   "audio": "pl-rental-07.mp3",
+   "hint": "Mogę nieco obniżyć, jeśli…",
+   "vocab": [
+    "obniżyć",
+    "podpisze"
+   ]
+  },
+  {
+   "id": "pl-rental-08",
+   "en": "Wolę zachować elastyczność, bo w przyszłym roku firma może wysłać mnie za granicę.",
+   "fr": "Je préfère rester flexible, car l'an prochain mon entreprise pourrait m'envoyer à l'étranger.",
+   "audio": "pl-rental-08.mp3",
+   "hint": "Wolę zachować elastyczność, bo w…",
+   "vocab": [
+    "elastyczność",
+    "przyszłym"
+   ]
+  },
+  {
+   "id": "pl-rental-09",
+   "en": "W takim razie umowa na rok jest możliwa, ale kaucja wyniesie dwa czynsze.",
+   "fr": "Alors un bail d'un an est possible, mais la caution sera de deux mois de loyer.",
+   "audio": "pl-rental-09.mp3",
+   "hint": "W takim razie umowa na…",
+   "vocab": [
+    "wyniesie",
+    "czynsze"
+   ]
+  },
+  {
+   "id": "pl-rental-10",
+   "en": "Czy kaucja jest zwracana przy wyprowadzce, o ile nic nie zostanie zniszczone?",
+   "fr": "La caution est-elle rendue au départ, si rien n'est abîmé ?",
+   "audio": "pl-rental-10.mp3",
+   "hint": "Czy kaucja jest zwracana przy…",
+   "vocab": [
+    "wyprowadzce",
+    "zniszczone"
+   ]
+  },
+  {
+   "id": "pl-rental-11",
+   "en": "Tak, w ciągu trzydziestu dni. Aha, zwierzęta niestety nie są dozwolone.",
+   "fr": "Oui, sous trente jours. Ah, et les animaux ne sont malheureusement pas autorisés.",
+   "audio": "pl-rental-11.mp3",
+   "hint": "Tak, w ciągu trzydziestu…",
+   "vocab": [
+    "trzydziestu",
+    "dozwolone"
+   ]
+  },
+  {
+   "id": "pl-rental-12",
+   "en": "To żaden kłopot. Zastanowię się i zadzwonię do Pana jutro rano.",
+   "fr": "Aucun problème. J'y réfléchis et je vous appelle demain matin.",
+   "audio": "pl-rental-12.mp3",
+   "hint": "To żaden kłopot. Zastanowię…",
+   "vocab": [
+    "Zastanowię",
+    "zadzwonię"
+   ]
+  }
+ ]
+}

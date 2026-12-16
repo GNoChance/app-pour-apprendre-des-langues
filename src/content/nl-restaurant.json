@@ -1,0 +1,12 @@
+{"id":"nl-restaurant","title":"Au restaurant","lang":"nl","icon":"🍽️","order":2,"cefr":"A1","phrases":[
+ {"id":"nl-restaurant-01","en":"Een tafel voor twee, alstublieft.","fr":"Une table pour deux, s'il vous plaît.","audio":"nl-restaurant-01.mp3","hint":"Een tafel …","vocab":["tafel"]},
+ {"id":"nl-restaurant-02","en":"Mag ik de menukaart, alstublieft?","fr":"Puis-je voir la carte, s'il vous plaît ?","audio":"nl-restaurant-02.mp3","hint":"Mag ik …","vocab":["menukaart"]},
+ {"id":"nl-restaurant-03","en":"Wat raadt u aan?","fr":"Que me recommandez-vous ?","audio":"nl-restaurant-03.mp3","hint":"Wat raadt …","vocab":["raadt"]},
+ {"id":"nl-restaurant-04","en":"Ik neem de kip.","fr":"Je prendrai le poulet.","audio":"nl-restaurant-04.mp3","hint":"Ik neem …","vocab":["kip"]},
+ {"id":"nl-restaurant-05","en":"Zitten er noten in?","fr":"Est-ce que ça contient des noix ?","audio":"nl-restaurant-05.mp3","hint":"Zitten er …","vocab":["noten"]},
+ {"id":"nl-restaurant-06","en":"Een glas water, alstublieft.","fr":"Un verre d'eau, s'il vous plaît.","audio":"nl-restaurant-06.mp3","hint":"Een glas …","vocab":["glas","water"]},
+ {"id":"nl-restaurant-07","en":"Dit is heerlijk!","fr":"C'est délicieux !","audio":"nl-restaurant-07.mp3","hint":"Dit …","vocab":["heerlijk"]},
+ {"id":"nl-restaurant-08","en":"Mag ik de rekening, alstublieft?","fr":"Puis-je avoir l'addition, s'il vous plaît ?","audio":"nl-restaurant-08.mp3","hint":"Mag ik …","vocab":["rekening"]},
+ {"id":"nl-restaurant-09","en":"Kan ik met de pin betalen?","fr":"Puis-je payer par carte ?","audio":"nl-restaurant-09.mp3","hint":"Kan ik …","vocab":["pin","betalen"]},
+ {"id":"nl-restaurant-10","en":"Houd het wisselgeld maar.","fr":"Gardez la monnaie.","audio":"nl-restaurant-10.mp3","hint":"Houd het …","vocab":["wisselgeld"]}
+]}

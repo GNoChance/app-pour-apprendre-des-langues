@@ -1,0 +1,142 @@
+{
+ "id": "pl-negotiate",
+ "title": "Négocier",
+ "lang": "pl",
+ "icon": "🤝",
+ "order": 40,
+ "cefr": "C1",
+ "phrases": [
+  {
+   "id": "pl-negotiate-01",
+   "en": "Dziękuję Państwu za poświęcony czas. Wierzę, że uda nam się dziś po południu znaleźć wspólny grunt w sprawie umowy dostaw.",
+   "fr": "Merci d'avoir pris le temps. Je crois que nous trouverons un terrain d'entente cet après-midi sur le contrat de fourniture.",
+   "audio": "pl-negotiate-01.mp3",
+   "hint": "Dziękuję Państwu za poświęcony czas. Wierzę, że uda…",
+   "vocab": [
+    "Dziękuję",
+    "poświęcony"
+   ]
+  },
+  {
+   "id": "pl-negotiate-02",
+   "en": "Jesteśmy na to otwarci, ale muszę być szczery: Państwa ostatnia oferta znacznie przekracza budżet, który zakładaliśmy.",
+   "fr": "Nous y sommes ouverts, mais je dois être franc : votre dernière offre dépasse largement le budget prévu.",
+   "audio": "pl-negotiate-02.mp3",
+   "hint": "Jesteśmy na to otwarci, ale muszę…",
+   "vocab": [
+    "przekracza",
+    "zakładaliśmy"
+   ]
+  },
+  {
+   "id": "pl-negotiate-03",
+   "en": "Doceniam Pana szczerość. Nasze ceny odzwierciedlają jednak jakość i niezawodność, które konsekwentnie zapewniamy od lat.",
+   "fr": "J'apprécie votre franchise. Nos prix reflètent pourtant la qualité et la fiabilité que nous assurons constamment depuis des années.",
+   "audio": "pl-negotiate-03.mp3",
+   "hint": "Doceniam Pana szczerość. Nasze ceny odzwierciedlają…",
+   "vocab": [
+    "odzwierciedlają",
+    "konsekwentnie"
+   ]
+  },
+  {
+   "id": "pl-negotiate-04",
+   "en": "Nikt tego nie kwestionuje. Mimo to zabiegają o nas dwaj inni dostawcy, gotowi zejść z ceną o piętnaście procent.",
+   "fr": "Personne ne le conteste. Pourtant, deux autres fournisseurs nous courtisent, prêts à baisser leur prix de quinze pour cent.",
+   "audio": "pl-negotiate-04.mp3",
+   "hint": "Nikt tego nie kwestionuje. Mimo to zabiegają o…",
+   "vocab": [
+    "kwestionuje",
+    "piętnaście"
+   ]
+  },
+  {
+   "id": "pl-negotiate-05",
+   "en": "Taniej nie zawsze znaczy lepiej, o czym mogli się Państwo przekonać na własnej skórze przy poprzednim dostawcy.",
+   "fr": "Moins cher ne veut pas toujours dire mieux, comme vous l'avez appris à vos dépens avec votre précédent fournisseur.",
+   "audio": "pl-negotiate-05.mp3",
+   "hint": "Taniej nie zawsze znaczy lepiej, o czym…",
+   "vocab": [
+    "przekonać",
+    "poprzednim"
+   ]
+  },
+  {
+   "id": "pl-negotiate-06",
+   "en": "Celna uwaga. A gdybyśmy zobowiązali się na trzy lata, czy dałoby to Państwu pole do obniżenia ceny jednostkowej?",
+   "fr": "Touché. Et si nous nous engagions sur trois ans, auriez-vous une marge pour baisser le prix unitaire ?",
+   "audio": "pl-negotiate-06.mp3",
+   "hint": "Celna uwaga. A gdybyśmy zobowiązali się na trzy…",
+   "vocab": [
+    "zobowiązali",
+    "jednostkowej"
+   ]
+  },
+  {
+   "id": "pl-negotiate-07",
+   "en": "Dłuższe zobowiązanie na pewno skłoniłoby nas do ustępstw, pod warunkiem że omówimy też terminy płatności, które są dla nas dość uciążliwe.",
+   "fr": "Un engagement plus long nous inciterait certainement à faire des concessions, à condition de revoir aussi les délais de paiement, assez pénalisants pour nous.",
+   "audio": "pl-negotiate-07.mp3",
+   "hint": "Dłuższe zobowiązanie na pewno skłoniłoby nas…",
+   "vocab": [
+    "zobowiązanie",
+    "ustępstw"
+   ]
+  },
+  {
+   "id": "pl-negotiate-08",
+   "en": "Moglibyśmy skrócić termin do sześćdziesięciu dni, ale oczekiwałbym czegoś w zamian, choćby zamrożenia cen na cały okres umowy.",
+   "fr": "Nous pourrions ramener le délai à soixante jours, mais j'attendrais une contrepartie, par exemple un gel des prix pour toute la durée du contrat.",
+   "audio": "pl-negotiate-08.mp3",
+   "hint": "Moglibyśmy skrócić termin do sześćdziesięciu dni, ale…",
+   "vocab": [
+    "sześćdziesięciu",
+    "oczekiwałbym"
+   ]
+  },
+  {
+   "id": "pl-negotiate-09",
+   "en": "Pełne zamrożenie cen to przesada, lecz górny limit rocznych podwyżek, powiązany z inflacją, mógłby wchodzić w grę.",
+   "fr": "Un gel total est excessif, mais un plafond d'augmentation annuelle indexé sur l'inflation pourrait être envisageable.",
+   "audio": "pl-negotiate-09.mp3",
+   "hint": "Pełne zamrożenie cen to przesada, lecz górny…",
+   "vocab": [
+    "zamrożenie",
+    "powiązany"
+   ]
+  },
+  {
+   "id": "pl-negotiate-10",
+   "en": "To krok w dobrym kierunku. Czerwoną linią jest dla mnie jednak każda kara umowna, która uruchamiałaby się automatycznie, bez żadnych zastrzeżeń.",
+   "fr": "C'est un pas dans la bonne direction. Ma ligne rouge, en revanche, c'est toute pénalité contractuelle qui se déclencherait automatiquement, sans réserve.",
+   "audio": "pl-negotiate-10.mp3",
+   "hint": "To krok w dobrym kierunku. Czerwoną linią…",
+   "vocab": [
+    "uruchamiałaby",
+    "automatycznie"
+   ]
+  },
+  {
+   "id": "pl-negotiate-11",
+   "en": "Rozumiem. Odłóżmy to na razie na bok i wróćmy do tematu, gdy ustalimy najważniejsze liczby.",
+   "fr": "Compris. Mettons cela de côté et revenons-y quand les chiffres principaux seront fixés.",
+   "audio": "pl-negotiate-11.mp3",
+   "hint": "Rozumiem. Odłóżmy to na razie na…",
+   "vocab": [
+    "ustalimy",
+    "najważniejsze"
+   ]
+  },
+  {
+   "id": "pl-negotiate-12",
+   "en": "Przedstawię to zarządowi, ale jestem ostrożnym optymistą i myślę, że do piątku będziemy mogli przypieczętować porozumienie.",
+   "fr": "Je le présenterai à la direction, mais je suis prudemment optimiste : nous pourrons sceller l'accord d'ici vendredi.",
+   "audio": "pl-negotiate-12.mp3",
+   "hint": "Przedstawię to zarządowi, ale jestem ostrożnym…",
+   "vocab": [
+    "przypieczętować",
+    "porozumienie"
+   ]
+  }
+ ]
+}

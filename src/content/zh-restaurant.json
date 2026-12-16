@@ -1,0 +1,120 @@
+{
+ "id": "zh-restaurant",
+ "title": "Au restaurant",
+ "lang": "zh",
+ "icon": "🍽️",
+ "order": 2,
+ "cefr": "A1",
+ "phrases": [
+  {
+   "id": "zh-restaurant-01",
+   "en": "请给我们一张两人桌。",
+   "fr": "Une table pour deux, s'il vous plaît.",
+   "audio": "zh-restaurant-01.mp3",
+   "hint": "请给我们…",
+   "vocab": [
+    "两人桌"
+   ],
+   "rom": "Qǐng gěi wǒmen yì zhāng liǎng rén zhuō."
+  },
+  {
+   "id": "zh-restaurant-02",
+   "en": "可以看一下菜单吗？",
+   "fr": "Puis-je voir la carte, s'il vous plaît ?",
+   "audio": "zh-restaurant-02.mp3",
+   "hint": "可以看…",
+   "vocab": [
+    "菜单"
+   ],
+   "rom": "Kěyǐ kàn yíxià càidān ma?"
+  },
+  {
+   "id": "zh-restaurant-03",
+   "en": "您有什么推荐的吗？",
+   "fr": "Qu'est-ce que vous me recommandez ?",
+   "audio": "zh-restaurant-03.mp3",
+   "hint": "您有什…",
+   "vocab": [
+    "推荐"
+   ],
+   "rom": "Nín yǒu shénme tuījiàn de ma?"
+  },
+  {
+   "id": "zh-restaurant-04",
+   "en": "我想要鸡肉。",
+   "fr": "Je voudrais le poulet.",
+   "audio": "zh-restaurant-04.mp3",
+   "hint": "我想…",
+   "vocab": [
+    "鸡肉"
+   ],
+   "rom": "Wǒ xiǎng yào jīròu."
+  },
+  {
+   "id": "zh-restaurant-05",
+   "en": "这个里面有坚果吗？",
+   "fr": "Y a-t-il des noix là-dedans ?",
+   "audio": "zh-restaurant-05.mp3",
+   "hint": "这个里…",
+   "vocab": [
+    "坚果"
+   ],
+   "rom": "Zhège lǐmiàn yǒu jiānguǒ ma?"
+  },
+  {
+   "id": "zh-restaurant-06",
+   "en": "请给我一杯水。",
+   "fr": "Un verre d'eau, s'il vous plaît.",
+   "audio": "zh-restaurant-06.mp3",
+   "hint": "请给…",
+   "vocab": [
+    "水"
+   ],
+   "rom": "Qǐng gěi wǒ yì bēi shuǐ."
+  },
+  {
+   "id": "zh-restaurant-07",
+   "en": "这个真好吃！",
+   "fr": "C'est délicieux !",
+   "audio": "zh-restaurant-07.mp3",
+   "hint": "这个…",
+   "vocab": [
+    "好吃"
+   ],
+   "rom": "Zhège zhēn hǎochī!"
+  },
+  {
+   "id": "zh-restaurant-08",
+   "en": "服务员，买单。",
+   "fr": "L'addition, s'il vous plaît.",
+   "audio": "zh-restaurant-08.mp3",
+   "hint": "服务员…",
+   "vocab": [
+    "买单"
+   ],
+   "rom": "Fúwùyuán, mǎidān."
+  },
+  {
+   "id": "zh-restaurant-09",
+   "en": "可以刷卡吗？",
+   "fr": "Puis-je payer par carte ?",
+   "audio": "zh-restaurant-09.mp3",
+   "hint": "可以…",
+   "vocab": [
+    "刷卡"
+   ],
+   "rom": "Kěyǐ shuā kǎ ma?"
+  },
+  {
+   "id": "zh-restaurant-10",
+   "en": "不用找钱了。",
+   "fr": "Gardez la monnaie.",
+   "audio": "zh-restaurant-10.mp3",
+   "hint": "不用…",
+   "vocab": [
+    "找钱"
+   ],
+   "rom": "Búyòng zhǎo qián le."
+  }
+ ]
+}

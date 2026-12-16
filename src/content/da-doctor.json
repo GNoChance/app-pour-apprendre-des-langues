@@ -1,0 +1,142 @@
+{
+ "id": "da-doctor",
+ "title": "Chez le médecin",
+ "lang": "da",
+ "icon": "🩺",
+ "order": 20,
+ "cefr": "B1",
+ "phrases": [
+  {
+   "id": "da-doctor-01",
+   "en": "Kom indenfor og sæt dig. Hvad kan jeg gøre for dig?",
+   "fr": "Entrez et asseyez-vous. Que puis-je faire pour vous ?",
+   "audio": "da-doctor-01.mp3",
+   "hint": "Kom indenfor og sæt …",
+   "vocab": [
+    "indenfor",
+    "sæt dig"
+   ]
+  },
+  {
+   "id": "da-doctor-02",
+   "en": "Jeg har haft frygtelig hovedpine i tre dage, og jeg kan ikke sove.",
+   "fr": "J'ai un terrible mal de tête depuis trois jours et je n'arrive pas à dormir.",
+   "audio": "da-doctor-02.mp3",
+   "hint": "Jeg har haft frygtelig hovedpine …",
+   "vocab": [
+    "hovedpine",
+    "sove"
+   ]
+  },
+  {
+   "id": "da-doctor-03",
+   "en": "Har du taget noget for det, eller har du bare ventet?",
+   "fr": "Avez-vous pris quelque chose, ou avez-vous simplement attendu ?",
+   "audio": "da-doctor-03.mp3",
+   "hint": "Har du taget noget for …",
+   "vocab": [
+    "taget",
+    "ventet"
+   ]
+  },
+  {
+   "id": "da-doctor-04",
+   "en": "Jeg har taget smertestillende, men det hjalp ikke meget, så nu er jeg her.",
+   "fr": "J'ai pris des antidouleurs, mais ça n'a pas beaucoup aidé, alors me voilà.",
+   "audio": "da-doctor-04.mp3",
+   "hint": "Jeg har taget smertestillende, men …",
+   "vocab": [
+    "smertestillende",
+    "hjalp"
+   ]
+  },
+  {
+   "id": "da-doctor-05",
+   "en": "Har du feber, eller har du ondt i nakken?",
+   "fr": "Avez-vous de la fièvre ou mal à la nuque ?",
+   "audio": "da-doctor-05.mp3",
+   "hint": "Har du feber, eller …",
+   "vocab": [
+    "feber",
+    "nakken"
+   ]
+  },
+  {
+   "id": "da-doctor-06",
+   "en": "Jeg havde lidt feber i går, og min nakke er ret stiv.",
+   "fr": "J'avais un peu de fièvre hier et ma nuque est assez raide.",
+   "audio": "da-doctor-06.mp3",
+   "hint": "Jeg havde lidt feber …",
+   "vocab": [
+    "nakke",
+    "stiv"
+   ]
+  },
+  {
+   "id": "da-doctor-07",
+   "en": "Lad mig måle din temperatur og lytte på dine lunger.",
+   "fr": "Laissez-moi prendre votre température et écouter vos poumons.",
+   "audio": "da-doctor-07.mp3",
+   "hint": "Lad mig måle din …",
+   "vocab": [
+    "temperatur",
+    "lunger"
+   ]
+  },
+  {
+   "id": "da-doctor-08",
+   "en": "Det er ikke alvorligt, men du er tydeligvis udmattet. Er du meget stresset?",
+   "fr": "Ce n'est pas grave, mais vous êtes clairement épuisé. Êtes-vous très stressé ?",
+   "audio": "da-doctor-08.mp3",
+   "hint": "Det er ikke alvorligt, men …",
+   "vocab": [
+    "alvorligt",
+    "udmattet"
+   ]
+  },
+  {
+   "id": "da-doctor-09",
+   "en": "Ja, jeg har arbejdet lange dage, fordi vi mangler personale.",
+   "fr": "Oui, je travaille de longues journées parce que nous manquons de personnel.",
+   "audio": "da-doctor-09.mp3",
+   "hint": "Ja, jeg har arbejdet …",
+   "vocab": [
+    "lange dage",
+    "personale"
+   ]
+  },
+  {
+   "id": "da-doctor-10",
+   "en": "Jeg giver dig noget stærkere, men du skal virkelig hvile dig.",
+   "fr": "Je vous donne quelque chose de plus fort, mais il faut vraiment vous reposer.",
+   "audio": "da-doctor-10.mp3",
+   "hint": "Jeg giver dig noget …",
+   "vocab": [
+    "stærkere",
+    "hvile"
+   ]
+  },
+  {
+   "id": "da-doctor-11",
+   "en": "Hvor ofte skal jeg tage tabletterne, og er der bivirkninger?",
+   "fr": "À quelle fréquence prendre les comprimés, et y a-t-il des effets secondaires ?",
+   "audio": "da-doctor-11.mp3",
+   "hint": "Hvor ofte skal jeg …",
+   "vocab": [
+    "tabletterne",
+    "bivirkninger"
+   ]
+  },
+  {
+   "id": "da-doctor-12",
+   "en": "To gange om dagen med mad. Er det ikke bedre til fredag, så ring.",
+   "fr": "Deux fois par jour pendant les repas. Si ça ne va pas mieux vendredi, appelez.",
+   "audio": "da-doctor-12.mp3",
+   "hint": "To gange om dagen med mad. …",
+   "vocab": [
+    "gange om dagen",
+    "ring"
+   ]
+  }
+ ]
+}

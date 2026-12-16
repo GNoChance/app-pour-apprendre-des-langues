@@ -1,0 +1,153 @@
+{
+ "id": "ja-complaint",
+ "title": "Retard et réclamation",
+ "lang": "ja",
+ "icon": "🧾",
+ "order": 22,
+ "cefr": "B1",
+ "phrases": [
+  {
+   "id": "ja-complaint-01",
+   "en": "カスタマーサービスです。ご用件をお伺いします。",
+   "fr": "Service client, bonsoir. En quoi puis-je vous aider ?",
+   "audio": "ja-complaint-01.mp3",
+   "hint": "カスタマーサービスで…",
+   "vocab": [
+    "カスタマーサービス",
+    "ご用件"
+   ],
+   "rom": "kasutamā sābisu desu. goyōken o oukagai shimasu."
+  },
+  {
+   "id": "ja-complaint-02",
+   "en": "便が五時間も遅れたのに、説明が一切なかったんです。",
+   "fr": "Mon vol a eu cinq heures de retard, et personne ne nous a rien expliqué.",
+   "audio": "ja-complaint-02.mp3",
+   "hint": "便が五時間も…",
+   "vocab": [
+    "五時間",
+    "説明"
+   ],
+   "rom": "bin ga go-jikan mo okureta noni, setsumei ga issai nakatta n desu."
+  },
+  {
+   "id": "ja-complaint-03",
+   "en": "機体に技術的な問題がありまして、申し訳ございません。",
+   "fr": "Il y a eu un problème technique avec l'appareil, nous sommes vraiment désolés.",
+   "audio": "ja-complaint-03.mp3",
+   "hint": "機体に技術的な問題があ…",
+   "vocab": [
+    "機体",
+    "申し訳ございません"
+   ],
+   "rom": "kitai ni gijutsuteki na mondai ga arimashite, mōshiwake gozaimasen."
+  },
+  {
+   "id": "ja-complaint-04",
+   "en": "事情はわかりますが、大事な会議に出られませんでした。",
+   "fr": "Je comprends, mais j'ai raté une réunion importante à cause de ce retard.",
+   "audio": "ja-complaint-04.mp3",
+   "hint": "事情はわかりますが、大…",
+   "vocab": [
+    "事情",
+    "会議"
+   ],
+   "rom": "jijō wa wakarimasu ga, daiji na kaigi ni deraremasen deshita."
+  },
+  {
+   "id": "ja-complaint-05",
+   "en": "次回のご搭乗にお使いいただけるクーポンをお出しできます。",
+   "fr": "Nous pouvons vous offrir un bon d'achat valable pour votre prochain vol.",
+   "audio": "ja-complaint-05.mp3",
+   "hint": "次回のご搭乗に…",
+   "vocab": [
+    "次回",
+    "クーポン"
+   ],
+   "rom": "jikai no gotōjō ni otsukai itadakeru kūpon o odashi dekimasu."
+  },
+  {
+   "id": "ja-complaint-06",
+   "en": "クーポンでは足りません。航空券の代金を返金してください。",
+   "fr": "Un bon ne suffit pas. Je voudrais être remboursé de mon billet.",
+   "audio": "ja-complaint-06.mp3",
+   "hint": "クーポンでは足りません。…",
+   "vocab": [
+    "航空券",
+    "返金"
+   ],
+   "rom": "kūpon dewa tarimasen. kōkūken no daikin o henkin shite kudasai."
+  },
+  {
+   "id": "ja-complaint-07",
+   "en": "あいにく不可抗力ですので、私の権限では承認できません。",
+   "fr": "Malheureusement, c'est un cas de force majeure et je ne peux pas l'approuver moi-même.",
+   "audio": "ja-complaint-07.mp3",
+   "hint": "あいにく不可抗力ですの…",
+   "vocab": [
+    "不可抗力",
+    "権限"
+   ],
+   "rom": "ainiku fukakōryoku desu node, watashi no kengen de wa shōnin dekimasen."
+  },
+  {
+   "id": "ja-complaint-08",
+   "en": "それでは、責任者の方とお話しできますか。",
+   "fr": "Alors j'aimerais parler à votre responsable, si c'est possible.",
+   "audio": "ja-complaint-08.mp3",
+   "hint": "それでは、責任者…",
+   "vocab": [
+    "責任者"
+   ],
+   "rom": "sore dewa, sekininsha no kata to ohanashi dekimasu ka."
+  },
+  {
+   "id": "ja-complaint-09",
+   "en": "今夜は不在ですが、折り返しご連絡するよう申し伝えます。",
+   "fr": "Elle n'est pas là ce soir, mais je la ferai vous rappeler.",
+   "audio": "ja-complaint-09.mp3",
+   "hint": "今夜は不在ですが、…",
+   "vocab": [
+    "不在",
+    "折り返し"
+   ],
+   "rom": "kon'ya wa fuzai desu ga, orikaeshi gorenraku suru yō mōshitsutaemasu."
+  },
+  {
+   "id": "ja-complaint-10",
+   "en": "それなら正式に苦情を申し立てます。どこに送ればいいですか。",
+   "fr": "Dans ce cas, je dépose une réclamation officielle. Où dois-je l'envoyer ?",
+   "audio": "ja-complaint-10.mp3",
+   "hint": "それなら正式に苦情を…",
+   "vocab": [
+    "正式",
+    "苦情"
+   ],
+   "rom": "sore nara seishiki ni kujō o mōshitatemasu. doko ni okureba ii desu ka."
+  },
+  {
+   "id": "ja-complaint-11",
+   "en": "このフォームにご記入ください。二週間以内にご返信いたします。",
+   "fr": "Remplissez ce formulaire, nous répondrons sous deux semaines.",
+   "audio": "ja-complaint-11.mp3",
+   "hint": "このフォームにご記入く…",
+   "vocab": [
+    "フォーム",
+    "二週間以内"
+   ],
+   "rom": "kono fōmu ni gokinyū kudasai. nishūkan inai ni gohenshin itashimasu."
+  },
+  {
+   "id": "ja-complaint-12",
+   "en": "よく利用するので、二度とこういうことがないようにしてほしいです。",
+   "fr": "Je voyage souvent avec vous, alors j'espère que ça ne se reproduira pas.",
+   "audio": "ja-complaint-12.mp3",
+   "hint": "よく利用するので、二…",
+   "vocab": [
+    "利用",
+    "二度と"
+   ],
+   "rom": "yoku riyō suru node, nido to kō iu koto ga nai yō ni shite hoshii desu."
+  }
+ ]
+}

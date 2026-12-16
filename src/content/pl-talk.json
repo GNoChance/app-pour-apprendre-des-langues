@@ -1,0 +1,142 @@
+{
+ "id": "pl-talk",
+ "title": "Exposé professionnel",
+ "lang": "pl",
+ "icon": "🎤",
+ "order": 41,
+ "cefr": "C1",
+ "phrases": [
+  {
+   "id": "pl-talk-01",
+   "en": "Dzień dobry Państwu. Chciałbym dziś omówić najważniejsze wnioski z naszego rocznego badania dotyczącego utrzymania klientów.",
+   "fr": "Bonjour à tous. Je voudrais présenter aujourd'hui les principales conclusions de notre étude annuelle sur la fidélisation des clients.",
+   "audio": "pl-talk-01.mp3",
+   "hint": "Dzień dobry Państwu. Chciałbym dziś omówić…",
+   "vocab": [
+    "wnioski",
+    "utrzymania"
+   ]
+  },
+  {
+   "id": "pl-talk-02",
+   "en": "Zanim zacznę, zaznaczam, że te liczby są wstępne i należy je interpretować z pewną dozą ostrożności.",
+   "fr": "Avant de commencer, précisons que ces chiffres sont préliminaires et à interpréter avec prudence.",
+   "audio": "pl-talk-02.mp3",
+   "hint": "Zanim zacznę, zaznaczam, że te liczby…",
+   "vocab": [
+    "interpretować",
+    "ostrożności"
+   ]
+  },
+  {
+   "id": "pl-talk-03",
+   "en": "Najważniejszy wynik robi wrażenie: rezygnacje spadły o prawie jedną trzecią po gruntownej zmianie procesu wdrażania nowych klientów.",
+   "fr": "Le chiffre clé est frappant : les départs ont baissé de près d'un tiers après la refonte de l'accueil des nouveaux clients.",
+   "audio": "pl-talk-03.mp3",
+   "hint": "Najważniejszy wynik robi wrażenie: rezygnacje spadły…",
+   "vocab": [
+    "Najważniejszy",
+    "rezygnacje"
+   ]
+  },
+  {
+   "id": "pl-talk-04",
+   "en": "Korelacja nie oznacza jednak przyczynowości, dlatego przeprowadziliśmy kontrolowany eksperyment, który miał wykluczyć wpływ czynników sezonowych na wyniki.",
+   "fr": "Corrélation n'est pas causalité : nous avons donc mené une expérience contrôlée pour exclure les effets saisonniers.",
+   "audio": "pl-talk-04.mp3",
+   "hint": "Korelacja nie oznacza jednak przyczynowości, dlatego przeprowadziliśmy…",
+   "vocab": [
+    "przyczynowości",
+    "przeprowadziliśmy"
+   ]
+  },
+  {
+   "id": "pl-talk-05",
+   "en": "Jak Państwo widzą na tym slajdzie, różnica między obiema grupami systematycznie rośnie od trzeciego miesiąca badania.",
+   "fr": "Comme vous le voyez sur cette diapositive, l'écart entre les deux groupes se creuse régulièrement à partir du troisième mois.",
+   "audio": "pl-talk-05.mp3",
+   "hint": "Jak Państwo widzą na tym slajdzie,…",
+   "vocab": [
+    "systematycznie",
+    "trzeciego"
+   ]
+  },
+  {
+   "id": "pl-talk-06",
+   "en": "Najbardziej zaskoczyło nas to, że oferty rabatowe, które uważaliśmy za główny czynnik, prawie nic nie zmieniły.",
+   "fr": "Ce qui nous a le plus surpris, c'est que les remises, que nous pensions déterminantes, n'ont presque rien changé.",
+   "audio": "pl-talk-06.mp3",
+   "hint": "Najbardziej zaskoczyło nas to, że oferty…",
+   "vocab": [
+    "zaskoczyło",
+    "rabatowe"
+   ]
+  },
+  {
+   "id": "pl-talk-07",
+   "en": "To podważa dawne i wciąż powszechne przekonanie w naszej branży, mianowicie że lojalność można po prostu kupić.",
+   "fr": "Cela remet en cause une vieille idée de notre secteur, à savoir que la fidélité s'achète.",
+   "audio": "pl-talk-07.mp3",
+   "hint": "To podważa dawne i wciąż powszechne przekonanie…",
+   "vocab": [
+    "przekonanie",
+    "mianowicie"
+   ]
+  },
+  {
+   "id": "pl-talk-08",
+   "en": "Muszę uczciwie wspomnieć o ograniczeniu: nasza próba jest zdominowana przez klientów z miast, co utrudnia uogólnianie wniosków.",
+   "fr": "Je dois signaler honnêtement une limite : notre échantillon est dominé par des clients urbains, ce qui complique la généralisation.",
+   "audio": "pl-talk-08.mp3",
+   "hint": "Muszę uczciwie wspomnieć o ograniczeniu: nasza próba…",
+   "vocab": [
+    "ograniczeniu",
+    "uogólnianie"
+   ]
+  },
+  {
+   "id": "pl-talk-09",
+   "en": "Mimo to mechanizm wydaje się solidny i ściśle pokrywa się z tym, czego można oczekiwać na podstawie literatury naukowej.",
+   "fr": "Cela dit, le mécanisme paraît robuste et correspond de près à ce que la littérature scientifique laisserait prévoir.",
+   "audio": "pl-talk-09.mp3",
+   "hint": "Mimo to mechanizm wydaje się solidny i ściśle…",
+   "vocab": [
+    "mechanizm",
+    "literatury"
+   ]
+  },
+  {
+   "id": "pl-talk-10",
+   "en": "Jeśli chodzi o kolejne kroki, zalecamy wdrożenie nowego procesu we wszystkich regionach do końca pierwszego kwartału.",
+   "fr": "Quant aux prochaines étapes, nous recommandons de déployer le nouveau processus dans toutes les régions d'ici la fin du premier trimestre.",
+   "audio": "pl-talk-10.mp3",
+   "hint": "Jeśli chodzi o kolejne kroki, zalecamy…",
+   "vocab": [
+    "zalecamy",
+    "kwartału"
+   ]
+  },
+  {
+   "id": "pl-talk-11",
+   "en": "Na zakończenie: wniosek jest prosty. Zainwestujmy w pierwsze dziewięćdziesiąt dni, a reszta w większości sama się ułoży.",
+   "fr": "Pour conclure, le message est simple : investissons les quatre-vingt-dix premiers jours, et le reste suivra le plus souvent.",
+   "audio": "pl-talk-11.mp3",
+   "hint": "Na zakończenie: wniosek jest prosty. Zainwestujmy w…",
+   "vocab": [
+    "Zainwestujmy",
+    "dziewięćdziesiąt"
+   ]
+  },
+  {
+   "id": "pl-talk-12",
+   "en": "Dziękuję za uwagę. Chętnie odpowiem na wszelkie pytania, także te niewygodne, których wszyscy wolą unikać.",
+   "fr": "Merci de votre attention. Je répondrai volontiers à toutes les questions, même les plus gênantes, que chacun préfère éviter.",
+   "audio": "pl-talk-12.mp3",
+   "hint": "Dziękuję za uwagę. Chętnie odpowiem na…",
+   "vocab": [
+    "Dziękuję",
+    "niewygodne"
+   ]
+  }
+ ]
+}

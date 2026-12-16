@@ -1,0 +1,14 @@
+{"id":"tr-aboutme","title":"Parler de soi","lang":"tr","icon":"🙋","order":12,"cefr":"A2","phrases":[
+{"id":"tr-aboutme-01","en":"Merhaba, ben Sarah. Tanıştığımıza memnun oldum!","fr":"Salut, moi c'est Sarah. Enchantée !","audio":"tr-aboutme-01.mp3","hint":"Merhaba, ben Sarah.…","vocab":["Tanıştığımıza","memnun"]},
+{"id":"tr-aboutme-02","en":"Ben de memnun oldum. Ben Paul, Fransa'dan geliyorum.","fr":"Enchanté aussi. Moi, c'est Paul, je viens de France.","audio":"tr-aboutme-02.mp3","hint":"Ben de memnun…","vocab":["Fransa'dan","geliyorum"]},
+{"id":"tr-aboutme-03","en":"Ay, harika! Hangi şehirde yaşıyorsun?","fr":"Oh, génial ! Dans quelle ville habites-tu ?","audio":"tr-aboutme-03.mp3","hint":"Ay, harika! Hangi…","vocab":["şehirde","yaşıyorsun"]},
+{"id":"tr-aboutme-04","en":"Lyon'da yaşıyorum, eşim ve iki çocuğumla birlikte.","fr":"J'habite à Lyon, avec ma femme et mes deux enfants.","audio":"tr-aboutme-04.mp3","hint":"Lyon'da yaşıyorum, eşim…","vocab":["eşim","çocuğumla"]},
+{"id":"tr-aboutme-05","en":"Ne güzel. Peki, ne iş yapıyorsun?","fr":"Comme c'est chouette. Et toi, que fais-tu dans la vie ?","audio":"tr-aboutme-05.mp3","hint":"Ne güzel. Peki,…","vocab":["iş","yapıyorsun"]},
+{"id":"tr-aboutme-06","en":"Hemşireyim. Büyük bir hastanede çalışıyorum.","fr":"Je suis infirmier. Je travaille dans un grand hôpital.","audio":"tr-aboutme-06.mp3","hint":"Hemşireyim. Büyük bir…","vocab":["Hemşireyim","hastanede"]},
+{"id":"tr-aboutme-07","en":"Vay, zor bir meslek. Seviyor musun?","fr":"Wow, c'est un métier difficile. Tu l'aimes ?","audio":"tr-aboutme-07.mp3","hint":"Vay, zor bir…","vocab":["zor","meslek"]},
+{"id":"tr-aboutme-08","en":"Evet, insanlara yardım etmeyi seviyorum ama çok yoruluyorum.","fr":"Oui, j'adore aider les gens, mais ça me fatigue beaucoup.","audio":"tr-aboutme-08.mp3","hint":"Evet, insanlara yardım…","vocab":["yardım","yoruluyorum"]},
+{"id":"tr-aboutme-09","en":"Boş zamanlarında neler yapmaktan hoşlanırsın?","fr":"Qu'est-ce que tu aimes faire pendant ton temps libre ?","audio":"tr-aboutme-09.mp3","hint":"Boş zamanlarında neler…","vocab":["Boş zamanlarında","hoşlanırsın"]},
+{"id":"tr-aboutme-10","en":"Cumartesileri futbol oynarım ve yemek yapmayı severim.","fr":"Je joue au foot le samedi et j'aime cuisiner.","audio":"tr-aboutme-10.mp3","hint":"Cumartesileri futbol oynarım…","vocab":["futbol","yemek yapmayı"]},
+{"id":"tr-aboutme-11","en":"Türkçen çok iyi. Neden öğreniyorsun?","fr":"Ton turc est très bon. Pourquoi l'apprends-tu ?","audio":"tr-aboutme-11.mp3","hint":"Türkçen çok iyi.…","vocab":["Türkçen","öğreniyorsun"]},
+{"id":"tr-aboutme-12","en":"Sağ ol! Seneye seyahat etmek istiyorum. İletişimde kalalım!","fr":"Merci ! Je veux voyager l'an prochain. Restons en contact !","audio":"tr-aboutme-12.mp3","hint":"Sağ ol! Seneye…","vocab":["seyahat","İletişimde"]}
+]}

@@ -1,0 +1,146 @@
+{
+ "id": "zh-doctor",
+ "title": "Chez le médecin",
+ "lang": "zh",
+ "icon": "🩺",
+ "order": 20,
+ "cefr": "B1",
+ "phrases": [
+  {
+   "id": "zh-doctor-01",
+   "en": "请进，请坐。您具体哪里不舒服，说说看？",
+   "fr": "Entrez, asseyez-vous. Qu'est-ce qui ne va pas ?",
+   "audio": "zh-doctor-01.mp3",
+   "hint": "请进，请坐。您具…",
+   "vocab": [
+    "不舒服"
+   ],
+   "rom": "Qǐng jìn, qǐng zuò. Nín jùtǐ nǎlǐ bù shūfu, shuōshuo kàn?"
+  },
+  {
+   "id": "zh-doctor-02",
+   "en": "我头疼得厉害，已经三天了，晚上也睡不着。",
+   "fr": "J'ai un terrible mal de tête depuis trois jours et je n'arrive pas à dormir.",
+   "audio": "zh-doctor-02.mp3",
+   "hint": "我头疼得厉害，已…",
+   "vocab": [
+    "头疼",
+    "睡不着"
+   ],
+   "rom": "Wǒ tóu téng de lìhai, yǐjīng sān tiān le, wǎnshang yě shuì bu zháo."
+  },
+  {
+   "id": "zh-doctor-03",
+   "en": "吃过什么药吗？还是一直在等它自己好？",
+   "fr": "Avez-vous pris quelque chose, ou vous avez juste attendu ?",
+   "audio": "zh-doctor-03.mp3",
+   "hint": "吃过什么药吗…",
+   "vocab": [
+    "药"
+   ],
+   "rom": "Chīguo shénme yào ma? Háishi yìzhí zài děng tā zìjǐ hǎo?"
+  },
+  {
+   "id": "zh-doctor-04",
+   "en": "吃了止痛药，可是没什么用，所以我才来看医生。",
+   "fr": "J'ai pris des antidouleurs, mais ça n'a pas beaucoup aidé, alors je suis venu.",
+   "audio": "zh-doctor-04.mp3",
+   "hint": "吃了止痛药，可是没…",
+   "vocab": [
+    "止痛药"
+   ],
+   "rom": "Chī le zhǐtòngyào, kěshì méi shénme yòng, suǒyǐ wǒ cái lái kàn yīshēng."
+  },
+  {
+   "id": "zh-doctor-05",
+   "en": "您有没有发烧？脖子有没有哪里疼？",
+   "fr": "Avez-vous de la fièvre ou mal à la nuque ?",
+   "audio": "zh-doctor-05.mp3",
+   "hint": "您有没有发烧…",
+   "vocab": [
+    "发烧",
+    "脖子"
+   ],
+   "rom": "Nín yǒu méiyǒu fāshāo? Bózi yǒu méiyǒu nǎlǐ téng?"
+  },
+  {
+   "id": "zh-doctor-06",
+   "en": "昨天晚上有点发烧，而且脖子特别僵硬。",
+   "fr": "Hier soir j'avais un peu de fièvre, et ma nuque est très raide.",
+   "audio": "zh-doctor-06.mp3",
+   "hint": "昨天晚上有点…",
+   "vocab": [
+    "僵硬"
+   ],
+   "rom": "Zuótiān wǎnshang yǒudiǎn fāshāo, érqiě bózi tèbié jiāngyìng."
+  },
+  {
+   "id": "zh-doctor-07",
+   "en": "我来量一下体温，再听听您的胸部。",
+   "fr": "Je vais prendre votre température et vous ausculter.",
+   "audio": "zh-doctor-07.mp3",
+   "hint": "我来量一下体…",
+   "vocab": [
+    "体温"
+   ],
+   "rom": "Wǒ lái liáng yíxià tǐwēn, zài tīngting nín de xiōngbù."
+  },
+  {
+   "id": "zh-doctor-08",
+   "en": "问题不严重，不过您看起来很疲惫。压力是不是很大？",
+   "fr": "Ce n'est pas grave, mais vous semblez épuisé. Vous êtes très stressé ?",
+   "audio": "zh-doctor-08.mp3",
+   "hint": "问题不严重，不过您…",
+   "vocab": [
+    "疲惫",
+    "压力"
+   ],
+   "rom": "Wèntí bú yánzhòng, búguò nín kàn qǐlái hěn píbèi. Yālì shì bu shì hěn dà?"
+  },
+  {
+   "id": "zh-doctor-09",
+   "en": "是的，我们人手不够，我最近一直在加班。",
+   "fr": "Oui, on manque de personnel et je fais des heures sup en ce moment.",
+   "audio": "zh-doctor-09.mp3",
+   "hint": "是的，我们人手…",
+   "vocab": [
+    "加班"
+   ],
+   "rom": "Shì de, wǒmen rénshǒu búgòu, wǒ zuìjìn yìzhí zài jiābān."
+  },
+  {
+   "id": "zh-doctor-10",
+   "en": "我给您开点效果更好的药，但您一定要多休息。",
+   "fr": "Je vais vous prescrire quelque chose de plus fort, mais il faut vraiment vous reposer.",
+   "audio": "zh-doctor-10.mp3",
+   "hint": "我给您开点效果更…",
+   "vocab": [
+    "休息"
+   ],
+   "rom": "Wǒ gěi nín kāi diǎn xiàoguǒ gèng hǎo de yào, dàn nín yídìng yào duō xiūxi."
+  },
+  {
+   "id": "zh-doctor-11",
+   "en": "这些药一天吃几次？有没有什么副作用？",
+   "fr": "Combien de fois par jour, et y a-t-il des effets secondaires ?",
+   "audio": "zh-doctor-11.mp3",
+   "hint": "这些药一天吃…",
+   "vocab": [
+    "副作用"
+   ],
+   "rom": "Zhèxiē yào yì tiān chī jǐ cì? Yǒu méiyǒu shénme fùzuòyòng?"
+  },
+  {
+   "id": "zh-doctor-12",
+   "en": "一天两次，饭后吃。到星期五还不见好，就给我打电话。",
+   "fr": "Deux fois par jour après les repas. Si ça ne va pas mieux vendredi, appelez-moi.",
+   "audio": "zh-doctor-12.mp3",
+   "hint": "一天两次，饭后吃。到…",
+   "vocab": [
+    "饭后",
+    "电话"
+   ],
+   "rom": "Yì tiān liǎng cì, fàn hòu chī. Dào xīngqīwǔ hái bú jiàn hǎo, jiù gěi wǒ dǎ diànhuà."
+  }
+ ]
+}

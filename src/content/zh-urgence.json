@@ -1,0 +1,121 @@
+{
+ "id": "zh-urgence",
+ "title": "En cas de problème",
+ "lang": "zh",
+ "icon": "🆘",
+ "order": 5,
+ "cefr": "A1",
+ "phrases": [
+  {
+   "id": "zh-urgence-01",
+   "en": "我需要帮助。",
+   "fr": "J'ai besoin d'aide.",
+   "audio": "zh-urgence-01.mp3",
+   "hint": "我需…",
+   "vocab": [
+    "帮助"
+   ],
+   "rom": "Wǒ xūyào bāngzhù."
+  },
+  {
+   "id": "zh-urgence-02",
+   "en": "请叫救护车。",
+   "fr": "Appelez une ambulance, s'il vous plaît.",
+   "audio": "zh-urgence-02.mp3",
+   "hint": "请叫…",
+   "vocab": [
+    "救护车"
+   ],
+   "rom": "Qǐng jiào jiùhùchē."
+  },
+  {
+   "id": "zh-urgence-03",
+   "en": "我的护照丢了。",
+   "fr": "J'ai perdu mon passeport.",
+   "audio": "zh-urgence-03.mp3",
+   "hint": "我的…",
+   "vocab": [
+    "丢"
+   ],
+   "rom": "Wǒ de hùzhào diū le."
+  },
+  {
+   "id": "zh-urgence-04",
+   "en": "我的钱包被偷了。",
+   "fr": "On m'a volé mon portefeuille.",
+   "audio": "zh-urgence-04.mp3",
+   "hint": "我的钱…",
+   "vocab": [
+    "钱包",
+    "偷"
+   ],
+   "rom": "Wǒ de qiánbāo bèi tōu le."
+  },
+  {
+   "id": "zh-urgence-05",
+   "en": "最近的药店在哪里？",
+   "fr": "Où est la pharmacie la plus proche ?",
+   "audio": "zh-urgence-05.mp3",
+   "hint": "最近的…",
+   "vocab": [
+    "药店"
+   ],
+   "rom": "Zuìjìn de yàodiàn zài nǎlǐ?"
+  },
+  {
+   "id": "zh-urgence-06",
+   "en": "我觉得不舒服。",
+   "fr": "Je ne me sens pas bien.",
+   "audio": "zh-urgence-06.mp3",
+   "hint": "我觉…",
+   "vocab": [
+    "不舒服"
+   ],
+   "rom": "Wǒ juéde bù shūfu."
+  },
+  {
+   "id": "zh-urgence-07",
+   "en": "我对青霉素过敏。",
+   "fr": "Je suis allergique à la pénicilline.",
+   "audio": "zh-urgence-07.mp3",
+   "hint": "我对青…",
+   "vocab": [
+    "过敏"
+   ],
+   "rom": "Wǒ duì qīngméisù guòmǐn."
+  },
+  {
+   "id": "zh-urgence-08",
+   "en": "派出所在哪里？",
+   "fr": "Où est le commissariat ?",
+   "audio": "zh-urgence-08.mp3",
+   "hint": "派出…",
+   "vocab": [
+    "派出所"
+   ],
+   "rom": "Pàichūsuǒ zài nǎlǐ?"
+  },
+  {
+   "id": "zh-urgence-09",
+   "en": "您会说法语吗？",
+   "fr": "Parlez-vous français ?",
+   "audio": "zh-urgence-09.mp3",
+   "hint": "您会…",
+   "vocab": [
+    "法语"
+   ],
+   "rom": "Nín huì shuō Fǎyǔ ma?"
+  },
+  {
+   "id": "zh-urgence-10",
+   "en": "请说慢一点。",
+   "fr": "Parlez plus lentement, s'il vous plaît.",
+   "audio": "zh-urgence-10.mp3",
+   "hint": "请说…",
+   "vocab": [
+    "慢"
+   ],
+   "rom": "Qǐng shuō màn yìdiǎn."
+  }
+ ]
+}

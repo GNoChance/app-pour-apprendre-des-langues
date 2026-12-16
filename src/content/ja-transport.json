@@ -1,0 +1,125 @@
+{
+ "id": "ja-transport",
+ "title": "Dans les transports",
+ "lang": "ja",
+ "icon": "🚆",
+ "order": 4,
+ "cefr": "A1",
+ "phrases": [
+  {
+   "id": "ja-transport-01",
+   "en": "駅はどこですか。",
+   "fr": "Où est la gare ?",
+   "audio": "ja-transport-01.mp3",
+   "hint": "駅はどこ…",
+   "vocab": [
+    "駅",
+    "どこ"
+   ],
+   "rom": "eki wa doko desu ka."
+  },
+  {
+   "id": "ja-transport-02",
+   "en": "市内までの切符をお願いします。",
+   "fr": "Un billet pour le centre-ville, s'il vous plaît.",
+   "audio": "ja-transport-02.mp3",
+   "hint": "市内までの切…",
+   "vocab": [
+    "市内",
+    "切符"
+   ],
+   "rom": "shinai made no kippu o onegai shimasu."
+  },
+  {
+   "id": "ja-transport-03",
+   "en": "いくらですか。",
+   "fr": "Combien ça coûte ?",
+   "audio": "ja-transport-03.mp3",
+   "hint": "いくら…",
+   "vocab": [
+    "いくら"
+   ],
+   "rom": "ikura desu ka."
+  },
+  {
+   "id": "ja-transport-04",
+   "en": "何番線から出ますか。",
+   "fr": "De quel quai part-il ?",
+   "audio": "ja-transport-04.mp3",
+   "hint": "何番線か…",
+   "vocab": [
+    "何番線"
+   ],
+   "rom": "nan-bansen kara demasu ka."
+  },
+  {
+   "id": "ja-transport-05",
+   "en": "このバスは空港へ行きますか。",
+   "fr": "Ce bus va-t-il à l'aéroport ?",
+   "audio": "ja-transport-05.mp3",
+   "hint": "このバスは空…",
+   "vocab": [
+    "バス",
+    "空港"
+   ],
+   "rom": "kono basu wa kūkō e ikimasu ka."
+  },
+  {
+   "id": "ja-transport-06",
+   "en": "この席は空いていますか。",
+   "fr": "Cette place est-elle libre ?",
+   "audio": "ja-transport-06.mp3",
+   "hint": "この席は空…",
+   "vocab": [
+    "席",
+    "空いて"
+   ],
+   "rom": "kono seki wa aite imasu ka."
+  },
+  {
+   "id": "ja-transport-07",
+   "en": "どこで降りればいいですか。",
+   "fr": "Où dois-je descendre ?",
+   "audio": "ja-transport-07.mp3",
+   "hint": "どこで降りれ…",
+   "vocab": [
+    "降りれば"
+   ],
+   "rom": "doko de orireba ii desu ka."
+  },
+  {
+   "id": "ja-transport-08",
+   "en": "着いたら教えてください。",
+   "fr": "Dites-moi quand on arrive, s'il vous plaît.",
+   "audio": "ja-transport-08.mp3",
+   "hint": "着いたら教…",
+   "vocab": [
+    "着いたら",
+    "教えて"
+   ],
+   "rom": "tsuitara oshiete kudasai."
+  },
+  {
+   "id": "ja-transport-09",
+   "en": "この住所までお願いします。",
+   "fr": "À cette adresse, s'il vous plaît.",
+   "audio": "ja-transport-09.mp3",
+   "hint": "この住所まで…",
+   "vocab": [
+    "住所"
+   ],
+   "rom": "kono jūsho made onegai shimasu."
+  },
+  {
+   "id": "ja-transport-10",
+   "en": "どのくらいかかりますか。",
+   "fr": "Combien de temps ça prend ?",
+   "audio": "ja-transport-10.mp3",
+   "hint": "どのくらい…",
+   "vocab": [
+    "かかります"
+   ],
+   "rom": "dono kurai kakarimasu ka."
+  }
+ ]
+}

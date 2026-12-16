@@ -1,0 +1,142 @@
+{
+ "id": "pl-debate",
+ "title": "Débat d'actualité",
+ "lang": "pl",
+ "icon": "🗣️",
+ "order": 32,
+ "cefr": "B2",
+ "phrases": [
+  {
+   "id": "pl-debate-01",
+   "en": "Dzisiejsze pytanie brzmi: czy miasta powinny całkowicie zakazać prywatnych samochodów w swoich centrach?",
+   "fr": "La question du jour : les villes devraient-elles interdire complètement les voitures privées dans leur centre ?",
+   "audio": "pl-debate-01.mp3",
+   "hint": "Dzisiejsze pytanie brzmi: czy miasta…",
+   "vocab": [
+    "całkowicie",
+    "prywatnych"
+   ]
+  },
+  {
+   "id": "pl-debate-02",
+   "en": "Zdecydowanie tak. Zanieczyszczenie powietrza zabija co roku tysiące ludzi, więc nie możemy dłużej czekać.",
+   "fr": "Absolument. La pollution de l'air tue des milliers de personnes chaque année, on ne peut plus attendre.",
+   "audio": "pl-debate-02.mp3",
+   "hint": "Zdecydowanie tak. Zanieczyszczenie powietrza zabija co…",
+   "vocab": [
+    "Zdecydowanie",
+    "Zanieczyszczenie"
+   ]
+  },
+  {
+   "id": "pl-debate-03",
+   "en": "To zbytnie uproszczenie. Zakaz uderzyłby najmocniej w tych, których nie stać na mieszkanie w centrum.",
+   "fr": "C'est trop simpliste. Une interdiction toucherait surtout ceux qui n'ont pas les moyens d'habiter en centre-ville.",
+   "audio": "pl-debate-03.mp3",
+   "hint": "To zbytnie uproszczenie. Zakaz uderzyłby najmocniej…",
+   "vocab": [
+    "uproszczenie",
+    "mieszkanie"
+   ]
+  },
+  {
+   "id": "pl-debate-04",
+   "en": "Nie, jeśli zainwestujemy w transport publiczny, co byłoby tańsze niż budowanie kolejnych dróg.",
+   "fr": "Pas si l'on investit dans les transports publics, ce qui coûterait moins que de construire d'autres routes.",
+   "audio": "pl-debate-04.mp3",
+   "hint": "Nie, jeśli zainwestujemy w transport…",
+   "vocab": [
+    "zainwestujemy",
+    "budowanie"
+   ]
+  },
+  {
+   "id": "pl-debate-05",
+   "en": "Teoretycznie tak, ale w praktyce autobusy w mojej dzielnicy się spóźniają i są zatłoczone.",
+   "fr": "En théorie, oui, mais en pratique les bus de mon quartier sont en retard et bondés.",
+   "audio": "pl-debate-05.mp3",
+   "hint": "Teoretycznie tak, ale w praktyce…",
+   "vocab": [
+    "Teoretycznie",
+    "zatłoczone"
+   ]
+  },
+  {
+   "id": "pl-debate-06",
+   "en": "I właśnie dlatego pieniądze powinny trafić tam, a nie do dopłat dla właścicieli samochodów.",
+   "fr": "Et c'est justement pourquoi l'argent devrait aller là, et non aux aides pour les automobilistes.",
+   "audio": "pl-debate-06.mp3",
+   "hint": "I właśnie dlatego pieniądze powinny trafić…",
+   "vocab": [
+    "właścicieli",
+    "samochodów"
+   ]
+  },
+  {
+   "id": "pl-debate-07",
+   "en": "Nie zapominajmy o małych lokalnych sklepach, które zależą od klientów przyjeżdżających samochodem.",
+   "fr": "N'oublions pas les petits commerces locaux, qui dépendent de clients venant en voiture.",
+   "audio": "pl-debate-07.mp3",
+   "hint": "Nie zapominajmy o małych lokalnych…",
+   "vocab": [
+    "zapominajmy",
+    "przyjeżdżających"
+   ]
+  },
+  {
+   "id": "pl-debate-08",
+   "en": "Badania pokazują jednak, że w sumie piesi wydają w sklepach więcej pieniędzy niż kierowcy.",
+   "fr": "Pourtant, les études montrent qu'au total les piétons dépensent plus dans les magasins que les automobilistes.",
+   "audio": "pl-debate-08.mp3",
+   "hint": "Badania pokazują jednak, że w sumie…",
+   "vocab": [
+    "pieniędzy",
+    "kierowcy"
+   ]
+  },
+  {
+   "id": "pl-debate-09",
+   "en": "Chciałbym zobaczyć te dane, bo przeczą wszystkiemu, co słyszałem od właścicieli sklepów.",
+   "fr": "J'aimerais voir ces chiffres, car ils contredisent tout ce que j'ai entendu des commerçants.",
+   "audio": "pl-debate-09.mp3",
+   "hint": "Chciałbym zobaczyć te dane, bo…",
+   "vocab": [
+    "wszystkiemu",
+    "właścicieli"
+   ]
+  },
+  {
+   "id": "pl-debate-10",
+   "en": "Dobrze, może rozwiązanie leży gdzieś pośrodku, na przykład w opłacie za wjazd do centrum.",
+   "fr": "Soit, la solution est peut-être entre les deux, par exemple une taxe d'entrée en centre-ville.",
+   "audio": "pl-debate-10.mp3",
+   "hint": "Dobrze, może rozwiązanie leży gdzieś pośrodku,…",
+   "vocab": [
+    "rozwiązanie",
+    "przykład"
+   ]
+  },
+  {
+   "id": "pl-debate-11",
+   "en": "Taka opłata przynajmniej zniechęciłaby do zbędnych przejazdów, a przy tym nie wykluczałaby nikogo całkowicie.",
+   "fr": "Une telle taxe découragerait au moins les trajets inutiles sans exclure personne totalement.",
+   "audio": "pl-debate-11.mp3",
+   "hint": "Taka opłata przynajmniej zniechęciłaby do zbędnych…",
+   "vocab": [
+    "zniechęciłaby",
+    "wykluczałaby"
+   ]
+  },
+  {
+   "id": "pl-debate-12",
+   "en": "Mogę się na to zgodzić, pod warunkiem że wpływy pójdą na lepsze autobusy i ścieżki rowerowe.",
+   "fr": "Je peux l'accepter, à condition que les recettes servent à améliorer les bus et les pistes cyclables.",
+   "audio": "pl-debate-12.mp3",
+   "hint": "Mogę się na to zgodzić, pod…",
+   "vocab": [
+    "warunkiem",
+    "rowerowe"
+   ]
+  }
+ ]
+}

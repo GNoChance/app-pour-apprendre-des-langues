@@ -1,0 +1,146 @@
+{
+ "id": "zh-directions",
+ "title": "Demander son chemin",
+ "lang": "zh",
+ "icon": "🧭",
+ "order": 11,
+ "cefr": "A2",
+ "phrases": [
+  {
+   "id": "zh-directions-01",
+   "en": "请问，火车站在哪里？",
+   "fr": "Excusez-moi, où est la gare ?",
+   "audio": "zh-directions-01.mp3",
+   "hint": "请问，火…",
+   "vocab": [
+    "火车站"
+   ],
+   "rom": "Qǐngwèn, huǒchēzhàn zài nǎlǐ?"
+  },
+  {
+   "id": "zh-directions-02",
+   "en": "不远。沿着这条街一直走。",
+   "fr": "Ce n'est pas loin. Allez tout droit dans cette rue.",
+   "audio": "zh-directions-02.mp3",
+   "hint": "不远。沿着…",
+   "vocab": [
+    "一直走"
+   ],
+   "rom": "Bù yuǎn. Yánzhe zhè tiáo jiē yìzhí zǒu."
+  },
+  {
+   "id": "zh-directions-03",
+   "en": "要多久？我的包很重。",
+   "fr": "Ça prend combien de temps ? Mon sac est lourd.",
+   "audio": "zh-directions-03.mp3",
+   "hint": "要多久…",
+   "vocab": [
+    "多久",
+    "重"
+   ],
+   "rom": "Yào duōjiǔ? Wǒ de bāo hěn zhòng."
+  },
+  {
+   "id": "zh-directions-04",
+   "en": "走路十分钟，到红绿灯往左拐。",
+   "fr": "Dix minutes à pied, puis tournez à gauche au feu.",
+   "audio": "zh-directions-04.mp3",
+   "hint": "走路十分钟…",
+   "vocab": [
+    "红绿灯",
+    "左拐"
+   ],
+   "rom": "Zǒulù shí fēnzhōng, dào hónglǜdēng wǎng zuǒ guǎi."
+  },
+  {
+   "id": "zh-directions-05",
+   "en": "红绿灯往左拐，然后呢？",
+   "fr": "À gauche au feu, et ensuite ?",
+   "audio": "zh-directions-05.mp3",
+   "hint": "红绿灯往…",
+   "vocab": [
+    "然后"
+   ],
+   "rom": "Hónglǜdēng wǎng zuǒ guǎi, ránhòu ne?"
+  },
+  {
+   "id": "zh-directions-06",
+   "en": "拐角有家大银行，车站就在后面。",
+   "fr": "Il y a une grande banque au coin, la gare est juste derrière.",
+   "audio": "zh-directions-06.mp3",
+   "hint": "拐角有家大…",
+   "vocab": [
+    "银行",
+    "后面"
+   ],
+   "rom": "Guǎijiǎo yǒu jiā dà yínháng, chēzhàn jiù zài hòumiàn."
+  },
+  {
+   "id": "zh-directions-07",
+   "en": "太好了，谢谢。有去机场的公交车吗？",
+   "fr": "Super, merci. Y a-t-il un bus pour l'aéroport ?",
+   "audio": "zh-directions-07.mp3",
+   "hint": "太好了，谢谢。有…",
+   "vocab": [
+    "机场",
+    "公交车"
+   ],
+   "rom": "Tài hǎo le, xièxie. Yǒu qù jīchǎng de gōngjiāochē ma?"
+  },
+  {
+   "id": "zh-directions-08",
+   "en": "有，十二路。车站在马路对面。",
+   "fr": "Oui, le numéro douze. L'arrêt est en face.",
+   "audio": "zh-directions-08.mp3",
+   "hint": "有，十二路…",
+   "vocab": [
+    "对面"
+   ],
+   "rom": "Yǒu, shí'èr lù. Chēzhàn zài mǎlù duìmiàn."
+  },
+  {
+   "id": "zh-directions-09",
+   "en": "不好意思，您能慢一点再说一遍吗？",
+   "fr": "Pardon, pouvez-vous répéter plus lentement ?",
+   "audio": "zh-directions-09.mp3",
+   "hint": "不好意思，您能…",
+   "vocab": [
+    "再说一遍"
+   ],
+   "rom": "Bù hǎoyìsi, nín néng màn yìdiǎn zài shuō yí biàn ma?"
+  },
+  {
+   "id": "zh-directions-10",
+   "en": "好的。过马路，车站在药店旁边。",
+   "fr": "Bien sûr. Traversez, l'arrêt est à côté de la pharmacie.",
+   "audio": "zh-directions-10.mp3",
+   "hint": "好的。过马路…",
+   "vocab": [
+    "旁边"
+   ],
+   "rom": "Hǎo de. Guò mǎlù, chēzhàn zài yàodiàn pángbiān."
+  },
+  {
+   "id": "zh-directions-11",
+   "en": "我明白了。非常感谢您的帮助！",
+   "fr": "J'ai compris. Merci beaucoup pour votre aide !",
+   "audio": "zh-directions-11.mp3",
+   "hint": "我明白了。非…",
+   "vocab": [
+    "明白"
+   ],
+   "rom": "Wǒ míngbai le. Fēicháng gǎnxiè nín de bāngzhù!"
+  },
+  {
+   "id": "zh-directions-12",
+   "en": "不客气。祝您旅途愉快！",
+   "fr": "Je vous en prie. Bon voyage !",
+   "audio": "zh-directions-12.mp3",
+   "hint": "不客气。祝…",
+   "vocab": [
+    "旅途"
+   ],
+   "rom": "Bú kèqi. Zhù nín lǚtú yúkuài!"
+  }
+ ]
+}

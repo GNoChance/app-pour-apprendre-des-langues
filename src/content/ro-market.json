@@ -1,0 +1,14 @@
+{"id":"ro-market","title":"Au marché","lang":"ro","icon":"🛒","order":10,"cefr":"A2","phrases":[
+ {"id":"ro-market-01","en":"Bună ziua! Ce doriți astăzi?","fr":"Bonjour ! Que désirez-vous aujourd'hui ?","audio":"ro-market-01.mp3","hint":"Bună ziua! …","vocab":["doriți"]},
+ {"id":"ro-market-02","en":"Aș vrea un kilogram de mere, vă rog.","fr":"Je voudrais un kilo de pommes, s'il vous plaît.","audio":"ro-market-02.mp3","hint":"Aș vrea un …","vocab":["kilogram","mere"]},
+ {"id":"ro-market-03","en":"Desigur. Le doriți roșii sau verzi?","fr":"Bien sûr. Vous les voulez rouges ou vertes ?","audio":"ro-market-03.mp3","hint":"Desigur. Le …","vocab":["roșii","verzi"]},
+ {"id":"ro-market-04","en":"Verzi, vă rog. Sunt dulci?","fr":"Vertes, s'il vous plaît. Elles sont sucrées ?","audio":"ro-market-04.mp3","hint":"Verzi, vă …","vocab":["verzi","dulci"]},
+ {"id":"ro-market-05","en":"Sunt puțin acrișoare, dar foarte proaspete.","fr":"Elles sont un peu acidulées, mais très fraîches.","audio":"ro-market-05.mp3","hint":"Sunt puțin …","vocab":["acrișoare","proaspete"]},
+ {"id":"ro-market-06","en":"Bine, le iau. Cât costă în total?","fr":"D'accord, je les prends. Combien ça fait en tout ?","audio":"ro-market-06.mp3","hint":"Bine, le iau. …","vocab":["le iau","în total"]},
+ {"id":"ro-market-07","en":"Fac cincisprezece lei și cincizeci de bani.","fr":"Ça fait quinze lei cinquante.","audio":"ro-market-07.mp3","hint":"Fac cincisprezece lei …","vocab":["lei","bani"]},
+ {"id":"ro-market-08","en":"Aveți și căpșuni proaspete astăzi?","fr":"Avez-vous aussi des fraises fraîches aujourd'hui ?","audio":"ro-market-08.mp3","hint":"Aveți și …","vocab":["căpșuni"]},
+ {"id":"ro-market-09","en":"Da, au venit azi-dimineață. Gustați una!","fr":"Oui, elles sont arrivées ce matin. Goûtez-en une !","audio":"ro-market-09.mp3","hint":"Da, au …","vocab":["azi-dimineață","gustați"]},
+ {"id":"ro-market-10","en":"Mmm, sunt delicioase! Iau două caserole.","fr":"Mmm, elles sont délicieuses ! J'en prends deux barquettes.","audio":"ro-market-10.mp3","hint":"Mmm, sunt …","vocab":["delicioase","caserole"]},
+ {"id":"ro-market-11","en":"Poftiți, vă dau și o pungă. Mai doriți ceva?","fr":"Voilà, je vous donne aussi un sac. Autre chose ?","audio":"ro-market-11.mp3","hint":"Poftiți, vă dau și …","vocab":["pungă","mai doriți ceva"]},
+ {"id":"ro-market-12","en":"Nu, asta e tot. Pot plăti cu cardul?","fr":"Non, c'est tout. Puis-je payer par carte ?","audio":"ro-market-12.mp3","hint":"Nu, asta e …","vocab":["asta e tot","cardul"]}
+]}

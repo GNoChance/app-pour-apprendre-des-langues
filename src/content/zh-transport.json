@@ -1,0 +1,122 @@
+{
+ "id": "zh-transport",
+ "title": "Dans les transports",
+ "lang": "zh",
+ "icon": "🚆",
+ "order": 4,
+ "cefr": "A1",
+ "phrases": [
+  {
+   "id": "zh-transport-01",
+   "en": "火车站在哪里？",
+   "fr": "Où est la gare ?",
+   "audio": "zh-transport-01.mp3",
+   "hint": "火车…",
+   "vocab": [
+    "火车站"
+   ],
+   "rom": "Huǒchēzhàn zài nǎlǐ?"
+  },
+  {
+   "id": "zh-transport-02",
+   "en": "请给我一张去市中心的票。",
+   "fr": "Un billet pour le centre-ville, s'il vous plaît.",
+   "audio": "zh-transport-02.mp3",
+   "hint": "请给我一…",
+   "vocab": [
+    "票",
+    "市中心"
+   ],
+   "rom": "Qǐng gěi wǒ yì zhāng qù shìzhōngxīn de piào."
+  },
+  {
+   "id": "zh-transport-03",
+   "en": "这个多少钱？",
+   "fr": "Combien ça coûte ?",
+   "audio": "zh-transport-03.mp3",
+   "hint": "这个…",
+   "vocab": [
+    "多少钱"
+   ],
+   "rom": "Zhège duōshao qián?"
+  },
+  {
+   "id": "zh-transport-04",
+   "en": "火车从哪个站台开？",
+   "fr": "De quel quai part le train ?",
+   "audio": "zh-transport-04.mp3",
+   "hint": "火车从…",
+   "vocab": [
+    "站台"
+   ],
+   "rom": "Huǒchē cóng nǎge zhàntái kāi?"
+  },
+  {
+   "id": "zh-transport-05",
+   "en": "这路公共汽车去机场吗？",
+   "fr": "Ce bus va-t-il à l'aéroport ?",
+   "audio": "zh-transport-05.mp3",
+   "hint": "这路公共…",
+   "vocab": [
+    "公共汽车",
+    "机场"
+   ],
+   "rom": "Zhè lù gōnggòng qìchē qù jīchǎng ma?"
+  },
+  {
+   "id": "zh-transport-06",
+   "en": "这个座位有人吗？",
+   "fr": "Cette place est-elle prise ?",
+   "audio": "zh-transport-06.mp3",
+   "hint": "这个座…",
+   "vocab": [
+    "座位"
+   ],
+   "rom": "Zhège zuòwèi yǒu rén ma?"
+  },
+  {
+   "id": "zh-transport-07",
+   "en": "我应该在哪里下车？",
+   "fr": "Où dois-je descendre ?",
+   "audio": "zh-transport-07.mp3",
+   "hint": "我应该…",
+   "vocab": [
+    "下车"
+   ],
+   "rom": "Wǒ yīnggāi zài nǎlǐ xiàchē?"
+  },
+  {
+   "id": "zh-transport-08",
+   "en": "到站的时候请告诉我。",
+   "fr": "Dites-moi quand nous arrivons, s'il vous plaît.",
+   "audio": "zh-transport-08.mp3",
+   "hint": "到站的时…",
+   "vocab": [
+    "到站"
+   ],
+   "rom": "Dào zhàn de shíhou qǐng gàosu wǒ."
+  },
+  {
+   "id": "zh-transport-09",
+   "en": "请送我到这个地址。",
+   "fr": "À cette adresse, s'il vous plaît.",
+   "audio": "zh-transport-09.mp3",
+   "hint": "请送我…",
+   "vocab": [
+    "地址"
+   ],
+   "rom": "Qǐng sòng wǒ dào zhège dìzhǐ."
+  },
+  {
+   "id": "zh-transport-10",
+   "en": "要多长时间？",
+   "fr": "Combien de temps ça prend ?",
+   "audio": "zh-transport-10.mp3",
+   "hint": "要多…",
+   "vocab": [
+    "时间"
+   ],
+   "rom": "Yào duō cháng shíjiān?"
+  }
+ ]
+}

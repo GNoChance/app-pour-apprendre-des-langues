@@ -1,0 +1,147 @@
+{
+ "id": "zh-aboutme",
+ "title": "Parler de soi",
+ "lang": "zh",
+ "icon": "🙋",
+ "order": 12,
+ "cefr": "A2",
+ "phrases": [
+  {
+   "id": "zh-aboutme-01",
+   "en": "你好，我叫莎拉，很高兴认识你！",
+   "fr": "Salut, moi c'est Sarah. Enchantée !",
+   "audio": "zh-aboutme-01.mp3",
+   "hint": "你好，我叫莎…",
+   "vocab": [
+    "认识"
+   ],
+   "rom": "Nǐ hǎo, wǒ jiào Shālā, hěn gāoxìng rènshi nǐ!"
+  },
+  {
+   "id": "zh-aboutme-02",
+   "en": "我也是。我叫保罗，从法国来。",
+   "fr": "Moi aussi. Je suis Paul, je viens de France.",
+   "audio": "zh-aboutme-02.mp3",
+   "hint": "我也是…",
+   "vocab": [
+    "法国"
+   ],
+   "rom": "Wǒ yě shì. Wǒ jiào Bǎoluó, cóng Fǎguó lái."
+  },
+  {
+   "id": "zh-aboutme-03",
+   "en": "哇，真好！你住在哪个城市？",
+   "fr": "Oh, super ! Tu habites dans quelle ville ?",
+   "audio": "zh-aboutme-03.mp3",
+   "hint": "哇，真好！你…",
+   "vocab": [
+    "城市"
+   ],
+   "rom": "Wā, zhēn hǎo! Nǐ zhù zài nǎge chéngshì?"
+  },
+  {
+   "id": "zh-aboutme-04",
+   "en": "我和妻子还有两个孩子住在里昂。",
+   "fr": "J'habite à Lyon, avec ma femme et mes deux enfants.",
+   "audio": "zh-aboutme-04.mp3",
+   "hint": "我和妻子…",
+   "vocab": [
+    "妻子",
+    "孩子"
+   ],
+   "rom": "Wǒ hé qīzi hái yǒu liǎng ge háizi zhù zài Lǐ'áng."
+  },
+  {
+   "id": "zh-aboutme-05",
+   "en": "听起来真不错。你做什么工作？",
+   "fr": "Ça a l'air très bien. Tu fais quoi dans la vie ?",
+   "audio": "zh-aboutme-05.mp3",
+   "hint": "听起来真不…",
+   "vocab": [
+    "工作"
+   ],
+   "rom": "Tīng qǐlái zhēn búcuò. Nǐ zuò shénme gōngzuò?"
+  },
+  {
+   "id": "zh-aboutme-06",
+   "en": "我是护士，在一家大医院工作。",
+   "fr": "Je suis infirmier, je travaille dans un grand hôpital.",
+   "audio": "zh-aboutme-06.mp3",
+   "hint": "我是护士，在…",
+   "vocab": [
+    "护士",
+    "医院"
+   ],
+   "rom": "Wǒ shì hùshi, zài yì jiā dà yīyuàn gōngzuò."
+  },
+  {
+   "id": "zh-aboutme-07",
+   "en": "这份工作很辛苦吧。你喜欢吗？",
+   "fr": "C'est un métier dur, non ? Tu l'aimes ?",
+   "audio": "zh-aboutme-07.mp3",
+   "hint": "这份工作…",
+   "vocab": [
+    "辛苦"
+   ],
+   "rom": "Zhè fèn gōngzuò hěn xīnkǔ ba. Nǐ xǐhuan ma?"
+  },
+  {
+   "id": "zh-aboutme-08",
+   "en": "喜欢，我爱帮助别人，不过常常很累。",
+   "fr": "Oui, j'adore aider les gens, mais je suis souvent fatigué.",
+   "audio": "zh-aboutme-08.mp3",
+   "hint": "喜欢，我爱帮助…",
+   "vocab": [
+    "帮助",
+    "累"
+   ],
+   "rom": "Xǐhuan, wǒ ài bāngzhù biérén, búguò chángcháng hěn lèi."
+  },
+  {
+   "id": "zh-aboutme-09",
+   "en": "你空闲的时候做什么？",
+   "fr": "Que fais-tu pendant ton temps libre ?",
+   "audio": "zh-aboutme-09.mp3",
+   "hint": "你空闲的…",
+   "vocab": [
+    "空闲"
+   ],
+   "rom": "Nǐ kòngxián de shíhou zuò shénme?"
+  },
+  {
+   "id": "zh-aboutme-10",
+   "en": "周六我踢足球，还喜欢做饭。",
+   "fr": "Le samedi je joue au foot, et j'aime cuisiner.",
+   "audio": "zh-aboutme-10.mp3",
+   "hint": "周六我踢…",
+   "vocab": [
+    "足球",
+    "做饭"
+   ],
+   "rom": "Zhōuliù wǒ tī zúqiú, hái xǐhuan zuòfàn."
+  },
+  {
+   "id": "zh-aboutme-11",
+   "en": "你的汉语说得很好。你为什么学汉语？",
+   "fr": "Ton chinois est très bon. Pourquoi l'apprends-tu ?",
+   "audio": "zh-aboutme-11.mp3",
+   "hint": "你的汉语说得…",
+   "vocab": [
+    "汉语"
+   ],
+   "rom": "Nǐ de Hànyǔ shuō de hěn hǎo. Nǐ wèishénme xué Hànyǔ?"
+  },
+  {
+   "id": "zh-aboutme-12",
+   "en": "谢谢！我明年想去中国旅行。保持联系吧！",
+   "fr": "Merci ! Je veux voyager en Chine l'an prochain. Restons en contact !",
+   "audio": "zh-aboutme-12.mp3",
+   "hint": "谢谢！我明年想…",
+   "vocab": [
+    "旅行",
+    "联系"
+   ],
+   "rom": "Xièxie! Wǒ míngnián xiǎng qù Zhōngguó lǚxíng. Bǎochí liánxì ba!"
+  }
+ ]
+}

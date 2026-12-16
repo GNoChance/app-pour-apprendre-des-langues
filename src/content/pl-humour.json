@@ -1,0 +1,142 @@
+{
+ "id": "pl-humour",
+ "title": "Humour et sous-entendus",
+ "lang": "pl",
+ "icon": "🎭",
+ "order": 42,
+ "cefr": "C1",
+ "phrases": [
+  {
+   "id": "pl-humour-01",
+   "en": "Och, skończyłeś już ten raport? Szczerze mówiąc, w życiu nie spodziewałem się go przed Bożym Narodzeniem.",
+   "fr": "Oh, tu as déjà fini le rapport ? Franchement, je ne l'attendais pas avant Noël.",
+   "audio": "pl-humour-01.mp3",
+   "hint": "Och, skończyłeś już ten raport? Szczerze…",
+   "vocab": [
+    "spodziewałem",
+    "Narodzeniem"
+   ]
+  },
+  {
+   "id": "pl-humour-02",
+   "en": "Pomyślałem, że zrobię ci niespodziankę. To zdarza się rzadko, więc korzystaj, póki trwa, i się nie przyzwyczajaj.",
+   "fr": "J'ai pensé te faire la surprise. C'est rare, alors profites-en tant que ça dure, et ne t'y habitue pas.",
+   "audio": "pl-humour-02.mp3",
+   "hint": "Pomyślałem, że zrobię ci niespodziankę. To zdarza…",
+   "vocab": [
+    "niespodziankę",
+    "przyzwyczajaj"
+   ]
+  },
+  {
+   "id": "pl-humour-03",
+   "en": "Aż mnie zatkało. Napisałeś go sam, czy może stażysta wreszcie zasłużył na swoją skromną pensję?",
+   "fr": "J'en reste sans voix. Tu l'as écrit seul, ou le stagiaire a enfin mérité son maigre salaire ?",
+   "audio": "pl-humour-03.mp3",
+   "hint": "Aż mnie zatkało. Napisałeś go…",
+   "vocab": [
+    "zatkało",
+    "Napisałeś"
+   ]
+  },
+  {
+   "id": "pl-humour-04",
+   "en": "Auć. Dla porządku powiem, że stażysta zrobił tylko formatowanie, a wszystkie genialne fragmenty są wyłącznie moje.",
+   "fr": "Aïe. Pour être précis : le stagiaire n'a fait que la mise en page, les passages brillants sont tous de moi.",
+   "audio": "pl-humour-04.mp3",
+   "hint": "Auć. Dla porządku powiem, że stażysta…",
+   "vocab": [
+    "formatowanie",
+    "wyłącznie"
+   ]
+  },
+  {
+   "id": "pl-humour-05",
+   "en": "Aha, to wiele tłumaczy, bo druga strona brzmi tak, jakby napisał ją ktoś zupełnie inny i znacznie mniej zdolny.",
+   "fr": "Ah, voilà qui explique pourquoi la page deux semble écrite par quelqu'un d'autre, et de bien moins doué.",
+   "audio": "pl-humour-05.mp3",
+   "hint": "Aha, to wiele tłumaczy, bo druga strona brzmi…",
+   "vocab": [
+    "tłumaczy",
+    "zupełnie"
+   ]
+  },
+  {
+   "id": "pl-humour-06",
+   "en": "Uznam to za komplement, skoro doskonale wiem, że subtelność nigdy nie była twoją mocną stroną.",
+   "fr": "Je le prends comme un compliment, puisque je sais que la subtilité n'a jamais été ton fort.",
+   "audio": "pl-humour-06.mp3",
+   "hint": "Uznam to za komplement, skoro doskonale…",
+   "vocab": [
+    "komplement",
+    "subtelność"
+   ]
+  },
+  {
+   "id": "pl-humour-07",
+   "en": "Ja i subtelność? Kiedyś powiedziałem klientowi, że jego pomysł jest ciekawy, i do dziś jest przekonany, że mówiłem serio.",
+   "fr": "Moi, subtil ? Un jour j'ai dit à un client que son idée était intéressante, et il est encore persuadé que j'étais sincère.",
+   "audio": "pl-humour-07.mp3",
+   "hint": "Ja i subtelność? Kiedyś powiedziałem klientowi, że jego…",
+   "vocab": [
+    "klientowi",
+    "przekonany"
+   ]
+  },
+  {
+   "id": "pl-humour-08",
+   "en": "Ach, ta nasza kultura. U nas „to ciekawe” oznacza zwykle uprzejme „proszę, już przestań mówić”.",
+   "fr": "Ah, notre culture. Chez nous, « c'est intéressant » veut surtout dire poliment « s'il te plaît, arrête de parler ».",
+   "audio": "pl-humour-08.mp3",
+   "hint": "Ach, ta nasza kultura. U nas…",
+   "vocab": [
+    "uprzejme",
+    "przestań"
+   ]
+  },
+  {
+   "id": "pl-humour-09",
+   "en": "Zabawne, bo zawsze sądziłem, że tylko Anglicy rozumieją ironię, a reszta Europy bierze wszystko dosłownie.",
+   "fr": "Amusant, j'ai toujours cru que seuls les Anglais comprenaient l'ironie et que le reste de l'Europe prenait tout au pied de la lettre.",
+   "audio": "pl-humour-09.mp3",
+   "hint": "Zabawne, bo zawsze sądziłem, że tylko…",
+   "vocab": [
+    "rozumieją",
+    "dosłownie"
+   ]
+  },
+  {
+   "id": "pl-humour-10",
+   "en": "Och, my wszystko doskonale rozumiemy, tylko przez większość dni po prostu szkoda nam na to wysiłku.",
+   "fr": "Oh, nous comprenons très bien, c'est juste que la plupart des jours, ça ne vaut pas l'effort.",
+   "audio": "pl-humour-10.mp3",
+   "hint": "Och, my wszystko doskonale rozumiemy, tylko…",
+   "vocab": [
+    "rozumiemy",
+    "większość"
+   ]
+  },
+  {
+   "id": "pl-humour-11",
+   "en": "Skoro mowa o wysiłku, nie mogłem nie zauważyć, że od marca co piątek „pracujesz zdalnie”.",
+   "fr": "À propos d'efforts, je n'ai pas pu m'empêcher de remarquer que tu « télétravailles » tous les vendredis depuis mars.",
+   "audio": "pl-humour-11.mp3",
+   "hint": "Skoro mowa o wysiłku, nie mogłem…",
+   "vocab": [
+    "zauważyć",
+    "pracujesz"
+   ]
+  },
+  {
+   "id": "pl-humour-12",
+   "en": "Cóż, pole golfowe ma doskonałe Wi-Fi, a szkoda by było, gdyby dobry zasięg się marnował.",
+   "fr": "Eh bien, le golf a un excellent Wi-Fi, et ce serait dommage de gâcher une bonne connexion.",
+   "audio": "pl-humour-12.mp3",
+   "hint": "Cóż, pole golfowe ma doskonałe Wi-Fi,…",
+   "vocab": [
+    "doskonałe",
+    "marnował"
+   ]
+  }
+ ]
+}

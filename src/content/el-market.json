@@ -1,0 +1,14 @@
+{"id":"el-market","title":"Au marché","lang":"el","icon":"🛒","order":10,"cefr":"A2","phrases":[
+ {"id":"el-market-01","en":"Καλημέρα σας! Τι θα θέλατε σήμερα;","fr":"Bonjour ! Qu'est-ce que je vous sers aujourd'hui ?","audio":"el-market-01.mp3","hint":"Καλημέρα σας …","vocab":["Καλημέρα","θέλατε"],"rom":"Kaliméra sas! Ti tha thélate símera?"},
+ {"id":"el-market-02","en":"Θα ήθελα ένα κιλό μήλα, παρακαλώ.","fr":"Je voudrais un kilo de pommes, s'il vous plaît.","audio":"el-market-02.mp3","hint":"Θα ήθελα …","vocab":["κιλό","μήλα"],"rom":"Tha íthela éna kiló míla, parakaló."},
+ {"id":"el-market-03","en":"Βεβαίως. Θέλετε τα κόκκινα μήλα;","fr":"Bien sûr. Vous voulez les pommes rouges ?","audio":"el-market-03.mp3","hint":"Βεβαίως. Θέλετε …","vocab":["Βεβαίως","κόκκινα"],"rom":"Vevéos. Thélete ta kókkina míla?"},
+ {"id":"el-market-04","en":"Όχι, τα πράσινα. Είναι γλυκά;","fr":"Non, les vertes. Elles sont sucrées ?","audio":"el-market-04.mp3","hint":"Όχι, τα …","vocab":["πράσινα","γλυκά"],"rom":"Óchi, ta prásina. Íne gliká?"},
+ {"id":"el-market-05","en":"Είναι λίγο ξινά, αλλά πολύ φρέσκα.","fr":"Elles sont un peu acides, mais très fraîches.","audio":"el-market-05.mp3","hint":"Είναι λίγο …","vocab":["ξινά","φρέσκα"],"rom":"Íne lígo xiná, allá polí fréska."},
+ {"id":"el-market-06","en":"Εντάξει, θα τα πάρω. Πόσο κάνουν;","fr":"D'accord, je les prends. Combien ça fait ?","audio":"el-market-06.mp3","hint":"Εντάξει, θα …","vocab":["Εντάξει","κάνουν"],"rom":"Endáxi, tha ta páro. Póso kánoun?"},
+ {"id":"el-market-07","en":"Κάνουν τρία ευρώ και πενήντα λεπτά.","fr":"Ça fait trois euros cinquante.","audio":"el-market-07.mp3","hint":"Κάνουν τρία …","vocab":["Κάνουν","πενήντα"],"rom":"Kánoun tría evró ke penínda leptá."},
+ {"id":"el-market-08","en":"Έχετε και φράουλες;","fr":"Avez-vous aussi des fraises ?","audio":"el-market-08.mp3","hint":"Έχετε και …","vocab":["φράουλες"],"rom":"Échete ke fráoules?"},
+ {"id":"el-market-09","en":"Ναι, ήρθαν σήμερα το πρωί. Δοκιμάστε μία!","fr":"Oui, elles sont arrivées ce matin. Goûtez-en une !","audio":"el-market-09.mp3","hint":"Ναι, ήρθαν σήμερα …","vocab":["σήμερα","Δοκιμάστε"],"rom":"Ne, írthan símera to proí. Dokimáste mía!"},
+ {"id":"el-market-10","en":"Μμμ, είναι υπέροχες! Θα πάρω δύο κουτιά.","fr":"Mmm, elles sont délicieuses ! Je prends deux barquettes.","audio":"el-market-10.mp3","hint":"Μμμ, είναι υπέροχες …","vocab":["υπέροχες","κουτιά"],"rom":"Mmm, íne ipéroches! Tha páro dío koutiá."},
+ {"id":"el-market-11","en":"Ορίστε, παρακαλώ. Θέλετε τίποτε άλλο;","fr":"Voilà pour vous. Vous désirez autre chose ?","audio":"el-market-11.mp3","hint":"Ορίστε, παρακαλώ …","vocab":["Ορίστε","τίποτε"],"rom":"Oríste, parakaló. Thélete típote állo?"},
+ {"id":"el-market-12","en":"Όχι, αυτά είναι όλα. Δέχεστε κάρτα;","fr":"Non, ce sera tout. Vous acceptez la carte ?","audio":"el-market-12.mp3","hint":"Όχι, αυτά …","vocab":["όλα","Δέχεστε"],"rom":"Óchi, aftá íne óla. Décheste kárta?"}
+]}

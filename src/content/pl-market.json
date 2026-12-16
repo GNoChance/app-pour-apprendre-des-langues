@@ -1,0 +1,142 @@
+{
+ "id": "pl-market",
+ "title": "Au marché",
+ "lang": "pl",
+ "icon": "🛒",
+ "order": 10,
+ "cefr": "A2",
+ "phrases": [
+  {
+   "id": "pl-market-01",
+   "en": "Dzień dobry! Czym mogę służyć?",
+   "fr": "Bonjour ! Que puis-je pour vous ?",
+   "audio": "pl-market-01.mp3",
+   "hint": "Dzień dobry!…",
+   "vocab": [
+    "Dzień",
+    "służyć"
+   ]
+  },
+  {
+   "id": "pl-market-02",
+   "en": "Poproszę kilogram jabłek do ciasta.",
+   "fr": "Un kilo de pommes pour un gâteau, s'il vous plaît.",
+   "audio": "pl-market-02.mp3",
+   "hint": "Poproszę kilogram…",
+   "vocab": [
+    "Poproszę",
+    "kilogram"
+   ]
+  },
+  {
+   "id": "pl-market-03",
+   "en": "Oczywiście. Mam wziąć te czerwone?",
+   "fr": "Bien sûr. Je prends les rouges ?",
+   "audio": "pl-market-03.mp3",
+   "hint": "Oczywiście. Mam…",
+   "vocab": [
+    "Oczywiście",
+    "czerwone"
+   ]
+  },
+  {
+   "id": "pl-market-04",
+   "en": "Nie, poproszę zielone. Są słodkie?",
+   "fr": "Non, les vertes, s'il vous plaît. Sont-elles sucrées ?",
+   "audio": "pl-market-04.mp3",
+   "hint": "Nie, poproszę…",
+   "vocab": [
+    "poproszę",
+    "słodkie"
+   ]
+  },
+  {
+   "id": "pl-market-05",
+   "en": "Są trochę kwaśne, ale bardzo świeże.",
+   "fr": "Elles sont un peu acides, mais très fraîches.",
+   "audio": "pl-market-05.mp3",
+   "hint": "Są trochę…",
+   "vocab": [
+    "kwaśne",
+    "świeże"
+   ]
+  },
+  {
+   "id": "pl-market-06",
+   "en": "Dobrze, wezmę je. Ile płacę?",
+   "fr": "D'accord, je les prends. Combien je vous dois ?",
+   "audio": "pl-market-06.mp3",
+   "hint": "Dobrze, wezmę…",
+   "vocab": [
+    "Dobrze",
+    "płacę"
+   ]
+  },
+  {
+   "id": "pl-market-07",
+   "en": "To będzie trzydzieści pięć złotych.",
+   "fr": "Ça fera trente-cinq zlotys.",
+   "audio": "pl-market-07.mp3",
+   "hint": "To będzie…",
+   "vocab": [
+    "trzydzieści",
+    "złotych"
+   ]
+  },
+  {
+   "id": "pl-market-08",
+   "en": "Czy ma Pan dzisiaj truskawki?",
+   "fr": "Avez-vous des fraises aujourd'hui ?",
+   "audio": "pl-market-08.mp3",
+   "hint": "Czy ma…",
+   "vocab": [
+    "dzisiaj",
+    "truskawki"
+   ]
+  },
+  {
+   "id": "pl-market-09",
+   "en": "Tak, przyjechały dziś rano. Proszę spróbować!",
+   "fr": "Oui, elles sont arrivées ce matin. Goûtez !",
+   "audio": "pl-market-09.mp3",
+   "hint": "Tak, przyjechały…",
+   "vocab": [
+    "przyjechały",
+    "spróbować"
+   ]
+  },
+  {
+   "id": "pl-market-10",
+   "en": "Mmm, pyszne! Wezmę dwa koszyczki.",
+   "fr": "Mmm, délicieuses ! Je prends deux barquettes.",
+   "audio": "pl-market-10.mp3",
+   "hint": "Mmm, pyszne!…",
+   "vocab": [
+    "pyszne",
+    "koszyczki"
+   ]
+  },
+  {
+   "id": "pl-market-11",
+   "en": "Proszę bardzo. Coś jeszcze dla Pani?",
+   "fr": "Voilà. Autre chose pour vous ?",
+   "audio": "pl-market-11.mp3",
+   "hint": "Proszę bardzo.…",
+   "vocab": [
+    "bardzo",
+    "jeszcze"
+   ]
+  },
+  {
+   "id": "pl-market-12",
+   "en": "Nie, to wszystko. Mogę zapłacić kartą?",
+   "fr": "Non, ce sera tout. Je peux payer par carte ?",
+   "audio": "pl-market-12.mp3",
+   "hint": "Nie, to…",
+   "vocab": [
+    "wszystko",
+    "zapłacić"
+   ]
+  }
+ ]
+}

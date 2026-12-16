@@ -1,0 +1,142 @@
+{
+ "id": "da-rental",
+ "title": "Louer un logement",
+ "lang": "da",
+ "icon": "🏠",
+ "order": 21,
+ "cefr": "B1",
+ "phrases": [
+  {
+   "id": "da-rental-01",
+   "en": "Tak fordi du kom. Lejligheden ligger på tredje sal uden elevator.",
+   "fr": "Merci d'être venu. L'appartement est au troisième étage, sans ascenseur.",
+   "audio": "da-rental-01.mp3",
+   "hint": "Tak fordi du kom. …",
+   "vocab": [
+    "Lejligheden",
+    "elevator"
+   ]
+  },
+  {
+   "id": "da-rental-02",
+   "en": "Det går fint, bare der er lyst. Må jeg se køkkenet først?",
+   "fr": "Ça va, tant qu'il est lumineux. Puis-je voir la cuisine d'abord ?",
+   "audio": "da-rental-02.mp3",
+   "hint": "Det går fint, bare der …",
+   "vocab": [
+    "lyst",
+    "køkkenet"
+   ]
+  },
+  {
+   "id": "da-rental-03",
+   "en": "Selvfølgelig. Det blev renoveret sidste år, så alt er næsten nyt.",
+   "fr": "Bien sûr. Elle a été rénovée l'an dernier, donc tout est presque neuf.",
+   "audio": "da-rental-03.mp3",
+   "hint": "Selvfølgelig. Det blev renoveret …",
+   "vocab": [
+    "renoveret",
+    "nyt"
+   ]
+  },
+  {
+   "id": "da-rental-04",
+   "en": "Det ser flot ud. Hvad er huslejen, og er forbrug inkluderet?",
+   "fr": "Ça a l'air superbe. Quel est le loyer, et les charges sont-elles incluses ?",
+   "audio": "da-rental-04.mp3",
+   "hint": "Det ser flot ud. …",
+   "vocab": [
+    "huslejen",
+    "inkluderet"
+   ]
+  },
+  {
+   "id": "da-rental-05",
+   "en": "Den er tolv tusind om måneden, men du betaler selv el og internet.",
+   "fr": "C'est douze mille par mois, mais vous payez vous-même l'électricité et internet.",
+   "audio": "da-rental-05.mp3",
+   "hint": "Den er tolv tusind om …",
+   "vocab": [
+    "måneden",
+    "el"
+   ]
+  },
+  {
+   "id": "da-rental-06",
+   "en": "Det er lidt mere, end jeg havde regnet med. Kan prisen forhandles?",
+   "fr": "C'est un peu plus que prévu. Le prix est-il négociable ?",
+   "audio": "da-rental-06.mp3",
+   "hint": "Det er lidt mere, end …",
+   "vocab": [
+    "regnet",
+    "forhandles"
+   ]
+  },
+  {
+   "id": "da-rental-07",
+   "en": "Jeg kan godt gå lidt ned, hvis du skriver under på en toårig lejekontrakt.",
+   "fr": "Je peux baisser un peu si vous signez un bail de deux ans.",
+   "audio": "da-rental-07.mp3",
+   "hint": "Jeg kan godt gå lidt ned, …",
+   "vocab": [
+    "skriver under",
+    "lejekontrakt"
+   ]
+  },
+  {
+   "id": "da-rental-08",
+   "en": "Jeg vil helst være fleksibel, fordi jeg måske skal udstationeres næste år.",
+   "fr": "Je préfère rester flexible, car je serai peut-être muté à l'étranger l'an prochain.",
+   "audio": "da-rental-08.mp3",
+   "hint": "Jeg vil helst være fleksibel, …",
+   "vocab": [
+    "fleksibel",
+    "udstationeres"
+   ]
+  },
+  {
+   "id": "da-rental-09",
+   "en": "Så kan vi lave en etårig kontrakt, men depositummet bliver to måneders husleje.",
+   "fr": "Alors un bail d'un an est possible, mais la caution sera de deux mois de loyer.",
+   "audio": "da-rental-09.mp3",
+   "hint": "Så kan vi lave en …",
+   "vocab": [
+    "etårig",
+    "depositummet"
+   ]
+  },
+  {
+   "id": "da-rental-10",
+   "en": "Får jeg depositummet tilbage, når jeg flytter ud, hvis intet er ødelagt?",
+   "fr": "Récupérerai-je la caution en partant, si rien n'est abîmé ?",
+   "audio": "da-rental-10.mp3",
+   "hint": "Får jeg depositummet tilbage, når …",
+   "vocab": [
+    "tilbage",
+    "ødelagt"
+   ]
+  },
+  {
+   "id": "da-rental-11",
+   "en": "Ja, inden for tredive dage. Og husdyr er desværre ikke tilladt.",
+   "fr": "Oui, sous trente jours. Et les animaux ne sont malheureusement pas autorisés.",
+   "audio": "da-rental-11.mp3",
+   "hint": "Ja, inden for tredive …",
+   "vocab": [
+    "tredive",
+    "husdyr"
+   ]
+  },
+  {
+   "id": "da-rental-12",
+   "en": "Det er ikke noget problem. Jeg tænker over det og ringer i morgen.",
+   "fr": "Pas de problème. J'y réfléchis et je vous appelle demain.",
+   "audio": "da-rental-12.mp3",
+   "hint": "Det er ikke noget problem. …",
+   "vocab": [
+    "tænker over",
+    "ringer"
+   ]
+  }
+ ]
+}

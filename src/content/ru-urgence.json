@@ -1,0 +1,12 @@
+{"id":"ru-urgence","title":"En cas de problème","lang":"ru","icon":"🆘","order":5,"cefr":"A1","phrases":[
+{"id":"ru-urgence-01","en":"Мне нужна помощь.","fr":"J'ai besoin d'aide.","audio":"ru-urgence-01.mp3","hint":"Мне …","vocab":["помощь"],"rom":"Mne nuzhna pomoshch'."},
+{"id":"ru-urgence-02","en":"Вызовите скорую, пожалуйста.","fr":"Appelez une ambulance, s'il vous plaît.","audio":"ru-urgence-02.mp3","hint":"Вызовите …","vocab":["скорую"],"rom":"Vyzovite skoruyu, pozhaluysta."},
+{"id":"ru-urgence-03","en":"Я потерял паспорт.","fr":"J'ai perdu mon passeport.","audio":"ru-urgence-03.mp3","hint":"Я …","vocab":["потерял","паспорт"],"rom":"Ya poteryal pasport."},
+{"id":"ru-urgence-04","en":"У меня украли кошелёк.","fr":"On m'a volé mon portefeuille.","audio":"ru-urgence-04.mp3","hint":"У меня …","vocab":["украли","кошелёк"],"rom":"U menya ukrali koshelyok."},
+{"id":"ru-urgence-05","en":"Где ближайшая аптека?","fr":"Où est la pharmacie la plus proche ?","audio":"ru-urgence-05.mp3","hint":"Где …","vocab":["ближайшая","аптека"],"rom":"Gde blizhayshaya apteka?"},
+{"id":"ru-urgence-06","en":"Мне очень плохо.","fr":"Je ne me sens pas bien du tout.","audio":"ru-urgence-06.mp3","hint":"Мне …","vocab":["плохо"],"rom":"Mne ochen' plokho."},
+{"id":"ru-urgence-07","en":"У меня аллергия на пенициллин.","fr":"Je suis allergique à la pénicilline.","audio":"ru-urgence-07.mp3","hint":"У меня …","vocab":["аллергия","пенициллин"],"rom":"U menya allergiya na penitsillin."},
+{"id":"ru-urgence-08","en":"Где находится полиция?","fr":"Où se trouve la police ?","audio":"ru-urgence-08.mp3","hint":"Где …","vocab":["полиция"],"rom":"Gde nakhoditsya politsiya?"},
+{"id":"ru-urgence-09","en":"Вы говорите по-французски?","fr":"Parlez-vous français ?","audio":"ru-urgence-09.mp3","hint":"Вы …","vocab":["говорите","по-французски"],"rom":"Vy govorite po-frantsuzski?"},
+{"id":"ru-urgence-10","en":"Говорите, пожалуйста, медленнее.","fr":"Parlez plus lentement, s'il vous plaît.","audio":"ru-urgence-10.mp3","hint":"Говорите, …","vocab":["медленнее"],"rom":"Govorite, pozhaluysta, medlennee."}
+]}

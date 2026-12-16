@@ -1,0 +1,142 @@
+{
+ "id": "da-book",
+ "title": "Parler d'un livre ou d'un film",
+ "lang": "da",
+ "icon": "📚",
+ "order": 51,
+ "cefr": "C2",
+ "phrases": [
+  {
+   "id": "da-book-01",
+   "en": "Jeg fik endelig læst den roman, som alle har snakket om, og jeg må indrømme, at jeg er noget splittet.",
+   "fr": "J'ai enfin lu ce roman dont tout le monde parle, et je dois avouer que je suis plutôt partagé.",
+   "audio": "da-book-01.mp3",
+   "hint": "Jeg fik endelig læst den roman, som alle …",
+   "vocab": [
+    "roman",
+    "splittet"
+   ]
+  },
+  {
+   "id": "da-book-02",
+   "en": "Splittet hvordan? Jeg ville have troet, at en bog, der har vundet alle de store priser, var svær at kritisere.",
+   "fr": "Partagé comment ? J'aurais cru qu'un livre qui a gagné tous les grands prix serait difficile à critiquer.",
+   "audio": "da-book-02.mp3",
+   "hint": "Splittet hvordan? Jeg ville have troet, at en …",
+   "vocab": [
+    "priser",
+    "kritisere"
+   ]
+  },
+  {
+   "id": "da-book-03",
+   "en": "Priser belønner tit ambition frem for succes; sproget er blændende, men plottet snor sig som en flod, der aldrig når havet.",
+   "fr": "Les prix récompensent souvent l'ambition plutôt que la réussite ; la prose est éblouissante, mais l'intrigue serpente comme un fleuve qui n'atteint jamais la mer.",
+   "audio": "da-book-03.mp3",
+   "hint": "Priser belønner tit ambition frem for succes; sproget …",
+   "vocab": [
+    "blændende",
+    "plottet"
+   ]
+  },
+  {
+   "id": "da-book-04",
+   "en": "Det er da lidt hårdt. Jeg fandt slutningen knusende, på en stille og underspillet måde, som blev hængende i mig i dagevis.",
+   "fr": "C'est un peu dur. J'ai trouvé la fin bouleversante, d'une manière discrète et sobre qui m'est restée des jours.",
+   "audio": "da-book-04.mp3",
+   "hint": "Det er da lidt hårdt. Jeg fandt slutningen knusende, …",
+   "vocab": [
+    "slutningen",
+    "underspillet"
+   ]
+  },
+  {
+   "id": "da-book-05",
+   "en": "Åh, slutningen er mesterlig, det skal jeg ikke benægte; det er de seks hundrede sider op til den, der sætter tålmodigheden på prøve.",
+   "fr": "Oh, la fin est magistrale, je ne le nie pas ; ce sont les six cents pages qui y mènent qui mettent la patience à l'épreuve.",
+   "audio": "da-book-05.mp3",
+   "hint": "Åh, slutningen er mesterlig, det skal jeg ikke benægte; …",
+   "vocab": [
+    "mesterlig",
+    "tålmodigheden"
+   ]
+  },
+  {
+   "id": "da-book-06",
+   "en": "Er det ikke netop pointen? Kedsomheden er bevidst, og det får den endelige afsløring til at ramme så meget hårdere.",
+   "fr": "N'est-ce pas justement le but ? L'ennui est voulu, et la révélation finale n'en frappe que plus fort.",
+   "audio": "da-book-06.mp3",
+   "hint": "Er det ikke netop pointen? Kedsomheden er bevidst, …",
+   "vocab": [
+    "Kedsomheden",
+    "afsløring"
+   ]
+  },
+  {
+   "id": "da-book-07",
+   "en": "Det er en velvillig læsning, og måske endda en rimelig, men jeg har mistanke om, at du tillægger forfatteren hensigt, hvor der kun var tilfældighed.",
+   "fr": "C'est une lecture bienveillante, et peut-être même plausible, mais je soupçonne que tu prêtes à l'auteur une intention là où il n'y avait que du hasard.",
+   "audio": "da-book-07.mp3",
+   "hint": "Det er en velvillig læsning, og måske endda en rimelig, men …",
+   "vocab": [
+    "velvillig",
+    "tilfældighed"
+   ]
+  },
+  {
+   "id": "da-book-08",
+   "en": "Måske, men det er netop det smukke ved god litteratur: Den betyder forskellige ting for forskellige læsere og sjældent det, forfatteren havde tænkt sig.",
+   "fr": "Peut-être, mais c'est la beauté de la bonne littérature : elle signifie des choses différentes selon les lecteurs, et rarement ce que l'auteur avait prévu.",
+   "audio": "da-book-08.mp3",
+   "hint": "Måske, men det er netop det smukke ved god litteratur: …",
+   "vocab": [
+    "litteratur",
+    "læsere"
+   ]
+  },
+  {
+   "id": "da-book-09",
+   "en": "Apropos, har du set filmatiseringen? Anmelderne sablede den ned, hvilket, helt ærligt, kun gjorde mig endnu mere nysgerrig efter at se den.",
+   "fr": "À propos, as-tu vu l'adaptation ? Les critiques l'ont éreintée, ce qui, franchement, n'a fait qu'aiguiser ma curiosité.",
+   "audio": "da-book-09.mp3",
+   "hint": "Apropos, har du set filmatiseringen? Anmelderne sablede den ned, …",
+   "vocab": [
+    "filmatiseringen",
+    "nysgerrig"
+   ]
+  },
+  {
+   "id": "da-book-10",
+   "en": "Det har jeg, og jeg vil råde dig til at spare dig selv ulejligheden; de har fjernet alt det, der gjorde bogen værd at læse.",
+   "fr": "Oui, et je te conseille de t'épargner la peine ; ils ont retiré tout ce qui rendait le livre digne d'être lu.",
+   "audio": "da-book-10.mp3",
+   "hint": "Det har jeg, og jeg vil råde dig til at …",
+   "vocab": [
+    "ulejligheden",
+    "fjernet"
+   ]
+  },
+  {
+   "id": "da-book-11",
+   "en": "Må man ikke sige, at fotograferingen i det mindste redder noget? Jeg har hørt, at åbningsscenen alene er billetten værd.",
+   "fr": "Ne peut-on pas dire que la photographie sauve au moins quelque chose ? On m'a dit que la scène d'ouverture vaut à elle seule le billet.",
+   "audio": "da-book-11.mp3",
+   "hint": "Må man ikke sige, at fotograferingen i det …",
+   "vocab": [
+    "fotograferingen",
+    "åbningsscenen"
+   ]
+  },
+  {
+   "id": "da-book-12",
+   "en": "Den er uden tvivl smuk, men skønhed uden substans er som en overdådig menu til et måltid, der aldrig bliver serveret.",
+   "fr": "Elle est indéniablement belle, mais la beauté sans substance, c'est un menu somptueux pour un repas qui n'arrive jamais.",
+   "audio": "da-book-12.mp3",
+   "hint": "Den er uden tvivl smuk, men skønhed uden …",
+   "vocab": [
+    "substans",
+    "overdådig"
+   ]
+  }
+ ]
+}

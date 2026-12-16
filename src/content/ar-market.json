@@ -1,0 +1,14 @@
+{"id":"ar-market","title":"Au marché","lang":"ar","icon":"🛒","order":10,"cefr":"A2","phrases":[
+{"id":"ar-market-01","en":"صباح الخير! ماذا تريد اليوم؟","fr":"Bonjour ! Que désirez-vous aujourd'hui ?","audio":"ar-market-01.mp3","hint":"صباح الخير! …","vocab":["تريد"],"rom":"sabah al-khayr! madha turid al-yawm?"},
+{"id":"ar-market-02","en":"أريد كيلو من التفاح من فضلك.","fr":"Je voudrais un kilo de pommes, s'il vous plaît.","audio":"ar-market-02.mp3","hint":"أريد كيلو …","vocab":["كيلو","التفاح"],"rom":"urid kilu min at-tuffah min fadlik."},
+{"id":"ar-market-03","en":"حاضر. هل تريد التفاح الأحمر؟","fr":"Entendu. Vous voulez les pommes rouges ?","audio":"ar-market-03.mp3","hint":"حاضر. هل …","vocab":["الأحمر"],"rom":"hadir. hal turid at-tuffah al-ahmar?"},
+{"id":"ar-market-04","en":"لا، الأخضر من فضلك. هل هو حلو؟","fr":"Non, les vertes, s'il vous plaît. Sont-elles sucrées ?","audio":"ar-market-04.mp3","hint":"لا، الأخضر من …","vocab":["الأخضر","حلو"],"rom":"la, al-akhdar min fadlik. hal huwa hulw?"},
+{"id":"ar-market-05","en":"فيه حموضة قليلة لكنه طازج جدا.","fr":"Elles sont un peu acides, mais très fraîches.","audio":"ar-market-05.mp3","hint":"فيه حموضة …","vocab":["حموضة","طازج"],"rom":"fihi humuda qalila lakinnahu tazij jiddan."},
+{"id":"ar-market-06","en":"حسنا، سآخذ الأخضر. بكم الكيلو؟","fr":"D'accord, je prends les vertes. Combien le kilo ?","audio":"ar-market-06.mp3","hint":"حسنا، سآخذ …","vocab":["سآخذ","بكم"],"rom":"hasanan, sa-akhudh al-akhdar. bikam al-kilu?"},
+{"id":"ar-market-07","en":"المجموع ثلاثة دنانير ونصف فقط.","fr":"Ça fait trois dinars et demi seulement.","audio":"ar-market-07.mp3","hint":"المجموع ثلاثة …","vocab":["دنانير","ونصف"],"rom":"al-majmu' thalathat dananir wa-nisf faqat."},
+{"id":"ar-market-08","en":"هل عندكم فراولة طازجة هذا الصباح؟","fr":"Avez-vous des fraises fraîches ce matin ?","audio":"ar-market-08.mp3","hint":"هل عندكم …","vocab":["فراولة","طازجة"],"rom":"hal indakum farawla tazija hadha as-sabah?"},
+{"id":"ar-market-09","en":"نعم، وصلت صباحا. جرب واحدة!","fr":"Oui, elles sont arrivées ce matin. Goûtez-en une !","audio":"ar-market-09.mp3","hint":"نعم، وصلت …","vocab":["وصلت","جرب"],"rom":"na'am, wasalat sabahan. jarrib wahida!"},
+{"id":"ar-market-10","en":"ممم، إنها لذيذة جدا! سآخذ علبتين.","fr":"Mmm, elles sont délicieuses ! Je prends deux barquettes.","audio":"ar-market-10.mp3","hint":"ممم، إنها …","vocab":["لذيذة","علبتين"],"rom":"mmm, innaha ladhidha jiddan! sa-akhudh ulbatayn."},
+{"id":"ar-market-11","en":"تفضل. هل تريد شيئا آخر؟","fr":"Voilà. Vous désirez autre chose ?","audio":"ar-market-11.mp3","hint":"تفضل. هل …","vocab":["شيئا آخر"],"rom":"tafaddal. hal turid shay'an akhar?"},
+{"id":"ar-market-12","en":"لا، هذا كل شيء. هل تقبلون البطاقة؟","fr":"Non, c'est tout. Vous acceptez la carte ?","audio":"ar-market-12.mp3","hint":"لا، هذا كل …","vocab":["كل شيء","تقبلون"],"rom":"la, hadha kull shay'. hal taqbalun al-bitaqa?"}
+]}

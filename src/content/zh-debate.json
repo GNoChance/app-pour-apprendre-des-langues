@@ -1,0 +1,149 @@
+{
+ "id": "zh-debate",
+ "title": "Débat d'actualité",
+ "lang": "zh",
+ "icon": "🗣️",
+ "order": 32,
+ "cefr": "B2",
+ "phrases": [
+  {
+   "id": "zh-debate-01",
+   "en": "今晚的问题是：城市是否应该彻底禁止私家车进入市中心。",
+   "fr": "La question de ce soir : les villes doivent-elles interdire totalement les voitures privées en centre-ville ?",
+   "audio": "zh-debate-01.mp3",
+   "hint": "今晚的问题是：城市是否…",
+   "vocab": [
+    "禁止",
+    "私家车"
+   ],
+   "rom": "Jīnwǎn de wèntí shì: chéngshì shìfǒu yīnggāi chèdǐ jìnzhǐ sījiā chē jìnrù shìzhōngxīn."
+  },
+  {
+   "id": "zh-debate-02",
+   "en": "我坚决赞成。空气污染每年都在夺走成千上万人的生命。",
+   "fr": "Je suis résolument pour. La pollution de l'air tue des milliers de personnes chaque année.",
+   "audio": "zh-debate-02.mp3",
+   "hint": "我坚决赞成。空气污染…",
+   "vocab": [
+    "污染"
+   ],
+   "rom": "Wǒ jiānjué zànchéng. Kōngqì wūrǎn měi nián dōu zài duózǒu chéngqiān shàngwàn rén de shēngmìng."
+  },
+  {
+   "id": "zh-debate-03",
+   "en": "这样说太简单化了。禁令对那些住不起市中心的人打击最大。",
+   "fr": "C'est trop simpliste. Une interdiction frapperait surtout ceux qui n'ont pas les moyens d'habiter en centre-ville.",
+   "audio": "zh-debate-03.mp3",
+   "hint": "这样说太简单化了。禁令…",
+   "vocab": [
+    "简单化",
+    "打击"
+   ],
+   "rom": "Zhèyàng shuō tài jiǎndānhuà le. Jìnlìng duì nàxiē zhù bu qǐ shìzhōngxīn de rén dǎjī zuì dà."
+  },
+  {
+   "id": "zh-debate-04",
+   "en": "如果大力投资公共交通就不会，那比多修马路便宜得多。",
+   "fr": "Pas si on investit massivement dans les transports en commun, ce qui coûte bien moins cher que construire des routes.",
+   "audio": "zh-debate-04.mp3",
+   "hint": "如果大力投资公共交…",
+   "vocab": [
+    "投资",
+    "公共交通"
+   ],
+   "rom": "Rúguǒ dàlì tóuzī gōnggòng jiāotōng jiù bú huì, nà bǐ duō xiū mǎlù piányi de duō."
+  },
+  {
+   "id": "zh-debate-05",
+   "en": "理论上是这样，但在实践中，我们那一带的公交车经常晚点，而且特别拥挤。",
+   "fr": "En théorie oui, mais en pratique, les bus de mon quartier sont souvent en retard et bondés.",
+   "audio": "zh-debate-05.mp3",
+   "hint": "理论上是这样，但在实践中，我…",
+   "vocab": [
+    "拥挤",
+    "实践"
+   ],
+   "rom": "Lǐlùn shàng shì zhèyàng, dàn zài shíjiàn zhōng, wǒmen nà yídài de gōngjiāochē jīngcháng wǎndiǎn, érqiě tèbié yōngjǐ."
+  },
+  {
+   "id": "zh-debate-06",
+   "en": "这恰恰说明，钱应该花在这里，而不是去补贴有车一族。",
+   "fr": "C'est précisément pourquoi l'argent devrait aller là plutôt que subventionner les automobilistes.",
+   "audio": "zh-debate-06.mp3",
+   "hint": "这恰恰说明，钱应该花…",
+   "vocab": [
+    "补贴"
+   ],
+   "rom": "Zhè qiàqià shuōmíng, qián yīnggāi huā zài zhèlǐ, ér búshì qù bǔtiē yǒu chē yì zú."
+  },
+  {
+   "id": "zh-debate-07",
+   "en": "也别忘了本地的商店，它们要靠开车来的顾客才能生存。",
+   "fr": "N'oublions pas les commerces locaux, qui dépendent des clients venus en voiture.",
+   "audio": "zh-debate-07.mp3",
+   "hint": "也别忘了本地的商店…",
+   "vocab": [
+    "顾客",
+    "生存"
+   ],
+   "rom": "Yě bié wàng le běndì de shāngdiàn, tāmen yào kào kāichē lái de gùkè cái néng shēngcún."
+  },
+  {
+   "id": "zh-debate-08",
+   "en": "实际上有研究表明，总体来看，步行的人比开车的人花得更多。",
+   "fr": "En réalité, des études montrent que les piétons dépensent globalement plus que les automobilistes.",
+   "audio": "zh-debate-08.mp3",
+   "hint": "实际上有研究表明，总体…",
+   "vocab": [
+    "研究"
+   ],
+   "rom": "Shíjì shàng yǒu yánjiū biǎomíng, zǒngtǐ lái kàn, bùxíng de rén bǐ kāichē de rén huā de gèng duō."
+  },
+  {
+   "id": "zh-debate-09",
+   "en": "我想看看这些数据，因为它们和我从店主那里听到的完全相反。",
+   "fr": "J'aimerais voir ces chiffres, car ils contredisent tout ce que disent les commerçants.",
+   "audio": "zh-debate-09.mp3",
+   "hint": "我想看看这些数据，因为…",
+   "vocab": [
+    "数据",
+    "相反"
+   ],
+   "rom": "Wǒ xiǎng kànkan zhèxiē shùjù, yīnwèi tāmen hé wǒ cóng diànzhǔ nàlǐ tīngdào de wánquán xiāngfǎn."
+  },
+  {
+   "id": "zh-debate-10",
+   "en": "好吧，也许答案就在两者之间，比如可以考虑征收拥堵费。",
+   "fr": "Soit. La solution est peut-être entre les deux, comme une taxe de congestion.",
+   "audio": "zh-debate-10.mp3",
+   "hint": "好吧，也许答案就在两…",
+   "vocab": [
+    "拥堵费"
+   ],
+   "rom": "Hǎo ba, yěxǔ dá'àn jiù zài liǎng zhě zhījiān, bǐrú kěyǐ kǎolǜ zhēngshōu yōngdǔfèi."
+  },
+  {
+   "id": "zh-debate-11",
+   "en": "收费至少能减少不必要的出行，又不至于把任何人完全拒之门外。",
+   "fr": "Une taxe décourage au moins les trajets inutiles sans exclure totalement personne.",
+   "audio": "zh-debate-11.mp3",
+   "hint": "收费至少能减少不必要的…",
+   "vocab": [
+    "出行"
+   ],
+   "rom": "Shōufèi zhìshǎo néng jiǎnshǎo bú bìyào de chūxíng, yòu bú zhìyú bǎ rènhé rén wánquán jù zhī mén wài."
+  },
+  {
+   "id": "zh-debate-12",
+   "en": "只要这笔收入用来改善公交和自行车道，我可以接受。",
+   "fr": "J'accepte, à condition que les recettes servent à améliorer les bus et les pistes cyclables.",
+   "audio": "zh-debate-12.mp3",
+   "hint": "只要这笔收入用来改…",
+   "vocab": [
+    "改善",
+    "收入"
+   ],
+   "rom": "Zhǐyào zhè bǐ shōurù yònglái gǎishàn gōngjiāo hé zìxíngchēdào, wǒ kěyǐ jiēshòu."
+  }
+ ]
+}

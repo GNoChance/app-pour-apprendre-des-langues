@@ -1,0 +1,153 @@
+{
+ "id": "ja-directions",
+ "title": "Demander son chemin",
+ "lang": "ja",
+ "icon": "🧭",
+ "order": 11,
+ "cefr": "A2",
+ "phrases": [
+  {
+   "id": "ja-directions-01",
+   "en": "すみません、駅はどこですか。",
+   "fr": "Excusez-moi, où est la gare ?",
+   "audio": "ja-directions-01.mp3",
+   "hint": "すみません、…",
+   "vocab": [
+    "すみません",
+    "駅"
+   ],
+   "rom": "sumimasen, eki wa doko desu ka."
+  },
+  {
+   "id": "ja-directions-02",
+   "en": "近いですよ。この道をまっすぐです。",
+   "fr": "Ce n'est pas loin. Allez tout droit dans cette rue.",
+   "audio": "ja-directions-02.mp3",
+   "hint": "近いですよ。こ…",
+   "vocab": [
+    "近い",
+    "まっすぐ"
+   ],
+   "rom": "chikai desu yo. kono michi o massugu desu."
+  },
+  {
+   "id": "ja-directions-03",
+   "en": "歩いて何分ですか。荷物が重くて。",
+   "fr": "Il faut combien de temps à pied ? J'ai un sac lourd.",
+   "audio": "ja-directions-03.mp3",
+   "hint": "歩いて何分です…",
+   "vocab": [
+    "歩いて",
+    "重くて"
+   ],
+   "rom": "aruite nanpun desu ka. nimotsu ga omokute."
+  },
+  {
+   "id": "ja-directions-04",
+   "en": "十分ほどです。信号を左ですよ。",
+   "fr": "Environ dix minutes. Ensuite, à gauche au feu.",
+   "audio": "ja-directions-04.mp3",
+   "hint": "十分ほどです…",
+   "vocab": [
+    "十分",
+    "信号"
+   ],
+   "rom": "jippun hodo desu. shingō o hidari desu yo."
+  },
+  {
+   "id": "ja-directions-05",
+   "en": "信号を左ですね。そのあとは？",
+   "fr": "À gauche au feu. Et ensuite ?",
+   "audio": "ja-directions-05.mp3",
+   "hint": "信号を左です…",
+   "vocab": [
+    "左",
+    "そのあと"
+   ],
+   "rom": "shingō o hidari desu ne. sono ato wa?"
+  },
+  {
+   "id": "ja-directions-06",
+   "en": "角に銀行があります。駅はその裏です。",
+   "fr": "Il y a une banque au coin. La gare est juste derrière.",
+   "audio": "ja-directions-06.mp3",
+   "hint": "角に銀行があり…",
+   "vocab": [
+    "角",
+    "銀行"
+   ],
+   "rom": "kado ni ginkō ga arimasu. eki wa sono ura desu."
+  },
+  {
+   "id": "ja-directions-07",
+   "en": "空港行きのバスはありますか。",
+   "fr": "Et il y a un bus pour l'aéroport ?",
+   "audio": "ja-directions-07.mp3",
+   "hint": "空港行きのバ…",
+   "vocab": [
+    "空港行き",
+    "バス"
+   ],
+   "rom": "kūkō-yuki no basu wa arimasu ka."
+  },
+  {
+   "id": "ja-directions-08",
+   "en": "十二番のバスです。停留所は向かい側です。",
+   "fr": "Le numéro douze. L'arrêt est en face.",
+   "audio": "ja-directions-08.mp3",
+   "hint": "十二番のバス…",
+   "vocab": [
+    "十二番",
+    "停留所"
+   ],
+   "rom": "jūni-ban no basu desu. teiryūjo wa mukaigawa desu."
+  },
+  {
+   "id": "ja-directions-09",
+   "en": "もう一度ゆっくりお願いします。",
+   "fr": "Pardon, pourriez-vous répéter, plus lentement ?",
+   "audio": "ja-directions-09.mp3",
+   "hint": "もう一度ゆっ…",
+   "vocab": [
+    "もう一度",
+    "ゆっくり"
+   ],
+   "rom": "mō ichido yukkuri onegai shimasu."
+  },
+  {
+   "id": "ja-directions-10",
+   "en": "はい。道を渡って、薬局の隣です。",
+   "fr": "Bien sûr. Traversez la rue, c'est à côté de la pharmacie.",
+   "audio": "ja-directions-10.mp3",
+   "hint": "はい。道を渡っ…",
+   "vocab": [
+    "渡って",
+    "隣"
+   ],
+   "rom": "hai. michi o watatte, yakkyoku no tonari desu."
+  },
+  {
+   "id": "ja-directions-11",
+   "en": "わかりました。ありがとうございます。",
+   "fr": "J'ai compris. Merci beaucoup pour votre aide !",
+   "audio": "ja-directions-11.mp3",
+   "hint": "わかりました。あ…",
+   "vocab": [
+    "わかりました"
+   ],
+   "rom": "wakarimashita. arigatō gozaimasu."
+  },
+  {
+   "id": "ja-directions-12",
+   "en": "どういたしまして。良い旅を！",
+   "fr": "Je vous en prie. Bon voyage !",
+   "audio": "ja-directions-12.mp3",
+   "hint": "どういたしま…",
+   "vocab": [
+    "どういたしまして",
+    "旅"
+   ],
+   "rom": "dō itashimashite. yoi tabi o!"
+  }
+ ]
+}

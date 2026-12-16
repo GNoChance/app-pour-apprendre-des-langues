@@ -1,0 +1,142 @@
+{
+ "id": "pl-complaint",
+ "title": "Retard et réclamation",
+ "lang": "pl",
+ "icon": "🧾",
+ "order": 22,
+ "cefr": "B1",
+ "phrases": [
+  {
+   "id": "pl-complaint-01",
+   "en": "Dobry wieczór, obsługa klienta. W czym mogę Panu pomóc?",
+   "fr": "Bonsoir, service client. En quoi puis-je vous aider ?",
+   "audio": "pl-complaint-01.mp3",
+   "hint": "Dobry wieczór, obsługa klienta.…",
+   "vocab": [
+    "wieczór",
+    "klienta"
+   ]
+  },
+  {
+   "id": "pl-complaint-02",
+   "en": "Mój lot opóźnił się o pięć godzin i nikt nie wyjaśnił dlaczego.",
+   "fr": "Mon vol a eu cinq heures de retard et personne n'a expliqué pourquoi.",
+   "audio": "pl-complaint-02.mp3",
+   "hint": "Mój lot opóźnił się o…",
+   "vocab": [
+    "wyjaśnił",
+    "dlaczego"
+   ]
+  },
+  {
+   "id": "pl-complaint-03",
+   "en": "Bardzo Pana przepraszam. Wystąpiła usterka techniczna samolotu, która wymagała naprawy.",
+   "fr": "Je suis vraiment désolé. Il y a eu une panne technique de l'avion qui a nécessité une réparation.",
+   "audio": "pl-complaint-03.mp3",
+   "hint": "Bardzo Pana przepraszam. Wystąpiła…",
+   "vocab": [
+    "przepraszam",
+    "techniczna"
+   ]
+  },
+  {
+   "id": "pl-complaint-04",
+   "en": "Rozumiem, ale przez to opóźnienie spóźniłem się na ważne spotkanie.",
+   "fr": "Je comprends, mais à cause de ce retard, je suis arrivé en retard à une réunion importante.",
+   "audio": "pl-complaint-04.mp3",
+   "hint": "Rozumiem, ale przez to…",
+   "vocab": [
+    "opóźnienie",
+    "spóźniłem"
+   ]
+  },
+  {
+   "id": "pl-complaint-05",
+   "en": "Możemy zaproponować Panu voucher na kolejny lot naszymi liniami.",
+   "fr": "Nous pouvons vous proposer un bon de voyage pour votre prochain vol avec nous.",
+   "audio": "pl-complaint-05.mp3",
+   "hint": "Możemy zaproponować Panu voucher…",
+   "vocab": [
+    "zaproponować",
+    "kolejny"
+   ]
+  },
+  {
+   "id": "pl-complaint-06",
+   "en": "Voucher to za mało. Chciałbym otrzymać zwrot pieniędzy za bilet.",
+   "fr": "Un bon ne suffit pas. Je voudrais être remboursé du billet.",
+   "audio": "pl-complaint-06.mp3",
+   "hint": "Voucher to za mało.…",
+   "vocab": [
+    "zwrot",
+    "pieniędzy"
+   ]
+  },
+  {
+   "id": "pl-complaint-07",
+   "en": "Niestety nie mogę tego zatwierdzić, ponieważ opóźnienie nastąpiło z przyczyn od nas niezależnych.",
+   "fr": "Malheureusement, je ne peux pas l'approuver, car le retard est dû à des causes indépendantes de notre volonté.",
+   "audio": "pl-complaint-07.mp3",
+   "hint": "Niestety nie mogę tego…",
+   "vocab": [
+    "zatwierdzić",
+    "przyczyn"
+   ]
+  },
+  {
+   "id": "pl-complaint-08",
+   "en": "W takim razie chciałbym porozmawiać z Pani kierownikiem, jeśli to możliwe.",
+   "fr": "Dans ce cas, j'aimerais parler à votre responsable, si c'est possible.",
+   "audio": "pl-complaint-08.mp3",
+   "hint": "W takim razie chciałbym…",
+   "vocab": [
+    "porozmawiać",
+    "kierownikiem"
+   ]
+  },
+  {
+   "id": "pl-complaint-09",
+   "en": "Dzisiaj go nie ma, ale mogę spisać Pana dane i poprosić, żeby oddzwonił.",
+   "fr": "Il n'est pas là aujourd'hui, mais je peux noter vos coordonnées et lui demander de vous rappeler.",
+   "audio": "pl-complaint-09.mp3",
+   "hint": "Dzisiaj go nie ma, ale…",
+   "vocab": [
+    "spisać",
+    "oddzwonił"
+   ]
+  },
+  {
+   "id": "pl-complaint-10",
+   "en": "Wolałbym złożyć formalną reklamację. Dokąd mam ją wysłać?",
+   "fr": "Je préfère déposer une réclamation formelle. Où dois-je l'envoyer ?",
+   "audio": "pl-complaint-10.mp3",
+   "hint": "Wolałbym złożyć formalną…",
+   "vocab": [
+    "formalną",
+    "reklamację"
+   ]
+  },
+  {
+   "id": "pl-complaint-11",
+   "en": "Może Pan wypełnić ten formularz, a odpowiemy w ciągu dwóch tygodni.",
+   "fr": "Vous pouvez remplir ce formulaire, et nous répondrons sous deux semaines.",
+   "audio": "pl-complaint-11.mp3",
+   "hint": "Może Pan wypełnić ten…",
+   "vocab": [
+    "formularz",
+    "odpowiemy"
+   ]
+  },
+  {
+   "id": "pl-complaint-12",
+   "en": "Dziękuję. Mam nadzieję, że to się nie powtórzy, bo często z Państwem latam.",
+   "fr": "Merci. J'espère que cela ne se reproduira pas, car je voyage souvent avec vous.",
+   "audio": "pl-complaint-12.mp3",
+   "hint": "Dziękuję. Mam nadzieję, że to…",
+   "vocab": [
+    "Dziękuję",
+    "powtórzy"
+   ]
+  }
+ ]
+}

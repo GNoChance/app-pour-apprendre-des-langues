@@ -1,0 +1,14 @@
+{"id":"nl-market","title":"Au marché","lang":"nl","icon":"🛒","order":10,"cefr":"A2","phrases":[
+ {"id":"nl-market-01","en":"Goedemorgen! Wat mag het zijn?","fr":"Bonjour ! Qu'est-ce que je vous sers ?","audio":"nl-market-01.mp3","hint":"Goedemorgen! Wat …","vocab":["Wat mag het zijn"]},
+ {"id":"nl-market-02","en":"Ik wil graag een kilo appels.","fr":"Je voudrais un kilo de pommes.","audio":"nl-market-02.mp3","hint":"Ik wil …","vocab":["kilo","appels"]},
+ {"id":"nl-market-03","en":"Natuurlijk. Wilt u de rode?","fr":"Bien sûr. Vous voulez les rouges ?","audio":"nl-market-03.mp3","hint":"Natuurlijk. Wilt …","vocab":["rode"]},
+ {"id":"nl-market-04","en":"Nee, de groene graag. Zijn ze zoet?","fr":"Non, les vertes, s'il vous plaît. Elles sont sucrées ?","audio":"nl-market-04.mp3","hint":"Nee, de groene …","vocab":["groene","zoet"]},
+ {"id":"nl-market-05","en":"Ze zijn een beetje zuur, maar heel vers.","fr":"Elles sont un peu acides, mais très fraîches.","audio":"nl-market-05.mp3","hint":"Ze zijn een …","vocab":["zuur","vers"]},
+ {"id":"nl-market-06","en":"Goed, ik neem ze. Hoeveel is dat?","fr":"D'accord, je les prends. Ça fait combien ?","audio":"nl-market-06.mp3","hint":"Goed, ik neem …","vocab":["Hoeveel"]},
+ {"id":"nl-market-07","en":"Dat is drie euro vijftig.","fr":"Ça fait trois euros cinquante.","audio":"nl-market-07.mp3","hint":"Dat is …","vocab":["euro"]},
+ {"id":"nl-market-08","en":"Heeft u vandaag ook aardbeien?","fr":"Vous avez aussi des fraises aujourd'hui ?","audio":"nl-market-08.mp3","hint":"Heeft u …","vocab":["aardbeien"]},
+ {"id":"nl-market-09","en":"Ja, ze zijn vanochtend binnengekomen. Proef maar!","fr":"Oui, elles sont arrivées ce matin. Goûtez !","audio":"nl-market-09.mp3","hint":"Ja, ze zijn …","vocab":["vanochtend","Proef"]},
+ {"id":"nl-market-10","en":"Mmm, heerlijk! Ik neem twee bakjes.","fr":"Mmm, délicieux ! J'en prends deux barquettes.","audio":"nl-market-10.mp3","hint":"Mmm, heerlijk! …","vocab":["heerlijk","bakjes"]},
+ {"id":"nl-market-11","en":"Alstublieft. Wilt u nog iets anders?","fr":"Voilà. Désirez-vous autre chose ?","audio":"nl-market-11.mp3","hint":"Alstublieft. Wilt …","vocab":["nog iets anders"]},
+ {"id":"nl-market-12","en":"Nee, dat was het. Kan ik pinnen?","fr":"Non, ce sera tout. Je peux payer par carte ?","audio":"nl-market-12.mp3","hint":"Nee, dat was …","vocab":["pinnen"]}
+]}

@@ -1,0 +1,12 @@
+{"id":"ru-airport","title":"À l'aéroport","lang":"ru","icon":"✈️","order":1,"cefr":"A1","phrases":[
+{"id":"ru-airport-01","en":"Доброе утро! Паспорт, пожалуйста.","fr":"Bonjour ! Passeport, s'il vous plaît.","audio":"ru-airport-01.mp3","hint":"Доброе утро! …","vocab":["Паспорт"],"rom":"Dobroe utro! Pasport, pozhaluysta."},
+{"id":"ru-airport-02","en":"Вот мой паспорт.","fr":"Voici mon passeport.","audio":"ru-airport-02.mp3","hint":"Вот …","vocab":["паспорт"],"rom":"Vot moy pasport."},
+{"id":"ru-airport-03","en":"Куда вы летите?","fr":"Où allez-vous (en avion) ?","audio":"ru-airport-03.mp3","hint":"Куда …","vocab":["летите"],"rom":"Kuda vy letite?"},
+{"id":"ru-airport-04","en":"Я лечу в Лондон.","fr":"Je vais à Londres.","audio":"ru-airport-04.mp3","hint":"Я лечу …","vocab":["лечу"],"rom":"Ya lechu v London."},
+{"id":"ru-airport-05","en":"У окна или у прохода?","fr":"Côté hublot ou côté couloir ?","audio":"ru-airport-05.mp3","hint":"У окна …","vocab":["окна","прохода"],"rom":"U okna ili u prokhoda?"},
+{"id":"ru-airport-06","en":"Я хочу место у окна.","fr":"Je voudrais une place côté hublot.","audio":"ru-airport-06.mp3","hint":"Я хочу …","vocab":["место","окна"],"rom":"Ya khochu mesto u okna."},
+{"id":"ru-airport-07","en":"Вы будете сдавать багаж?","fr":"Avez-vous des bagages à enregistrer ?","audio":"ru-airport-07.mp3","hint":"Вы будете …","vocab":["сдавать","багаж"],"rom":"Vy budete sdavat' bagazh?"},
+{"id":"ru-airport-08","en":"Только один чемодан.","fr":"Juste une valise.","audio":"ru-airport-08.mp3","hint":"Только …","vocab":["чемодан"],"rom":"Tol'ko odin chemodan."},
+{"id":"ru-airport-09","en":"Вот ваш посадочный талон.","fr":"Voici votre carte d'embarquement.","audio":"ru-airport-09.mp3","hint":"Вот ваш …","vocab":["посадочный","талон"],"rom":"Vot vash posadochnyy talon."},
+{"id":"ru-airport-10","en":"Какой это выход?","fr":"C'est quelle porte ?","audio":"ru-airport-10.mp3","hint":"Какой …","vocab":["выход"],"rom":"Kakoy eto vykhod?"}
+]}

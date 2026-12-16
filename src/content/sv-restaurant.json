@@ -1,0 +1,12 @@
+{"id":"sv-restaurant","title":"Au restaurant","lang":"sv","icon":"🍽️","order":2,"cefr":"A1","phrases":[
+{"id":"sv-restaurant-01","en":"Ett bord för två, tack.","fr":"Une table pour deux, s'il vous plaît.","audio":"sv-restaurant-01.mp3","hint":"Ett bord …","vocab":["bord"]},
+{"id":"sv-restaurant-02","en":"Kan jag få se menyn, tack?","fr":"Puis-je voir la carte, s'il vous plaît ?","audio":"sv-restaurant-02.mp3","hint":"Kan jag …","vocab":["menyn"]},
+{"id":"sv-restaurant-03","en":"Vad rekommenderar du?","fr":"Que me recommandez-vous ?","audio":"sv-restaurant-03.mp3","hint":"Vad rekommenderar …","vocab":["rekommenderar"]},
+{"id":"sv-restaurant-04","en":"Jag tar kycklingen.","fr":"Je prends le poulet.","audio":"sv-restaurant-04.mp3","hint":"Jag tar …","vocab":["kycklingen"]},
+{"id":"sv-restaurant-05","en":"Innehåller den nötter?","fr":"Est-ce que ça contient des noix ?","audio":"sv-restaurant-05.mp3","hint":"Innehåller den …","vocab":["nötter"]},
+{"id":"sv-restaurant-06","en":"Lite vatten, tack.","fr":"Un peu d'eau, s'il vous plaît.","audio":"sv-restaurant-06.mp3","hint":"Lite vatten, …","vocab":["vatten"]},
+{"id":"sv-restaurant-07","en":"Det här är jättegott!","fr":"C'est délicieux !","audio":"sv-restaurant-07.mp3","hint":"Det här …","vocab":["jättegott"]},
+{"id":"sv-restaurant-08","en":"Kan jag få notan, tack?","fr":"Puis-je avoir l'addition, s'il vous plaît ?","audio":"sv-restaurant-08.mp3","hint":"Kan jag …","vocab":["notan"]},
+{"id":"sv-restaurant-09","en":"Kan jag betala med kort?","fr":"Puis-je payer par carte ?","audio":"sv-restaurant-09.mp3","hint":"Kan jag …","vocab":["betala","kort"]},
+{"id":"sv-restaurant-10","en":"Du kan behålla växeln.","fr":"Gardez la monnaie.","audio":"sv-restaurant-10.mp3","hint":"Du kan …","vocab":["behålla","växeln"]}
+]}

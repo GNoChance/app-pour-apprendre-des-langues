@@ -1,0 +1,126 @@
+{
+ "id": "ja-airport",
+ "title": "À l'aéroport",
+ "lang": "ja",
+ "icon": "✈️",
+ "order": 1,
+ "cefr": "A1",
+ "phrases": [
+  {
+   "id": "ja-airport-01",
+   "en": "パスポートをお願いします。",
+   "fr": "Votre passeport, s'il vous plaît.",
+   "audio": "ja-airport-01.mp3",
+   "hint": "パスポートを…",
+   "vocab": [
+    "パスポート",
+    "お願いします"
+   ],
+   "rom": "pasupōto o onegai shimasu."
+  },
+  {
+   "id": "ja-airport-02",
+   "en": "はい、こちらです。",
+   "fr": "Oui, voici mon passeport.",
+   "audio": "ja-airport-02.mp3",
+   "hint": "はい、こ…",
+   "vocab": [
+    "こちら"
+   ],
+   "rom": "hai, kochira desu."
+  },
+  {
+   "id": "ja-airport-03",
+   "en": "どちらまで行きますか。",
+   "fr": "Où allez-vous ?",
+   "audio": "ja-airport-03.mp3",
+   "hint": "どちらまで…",
+   "vocab": [
+    "どちら",
+    "行きます"
+   ],
+   "rom": "dochira made ikimasu ka."
+  },
+  {
+   "id": "ja-airport-04",
+   "en": "ロンドンへ行きます。",
+   "fr": "Je vais à Londres.",
+   "audio": "ja-airport-04.mp3",
+   "hint": "ロンドン…",
+   "vocab": [
+    "ロンドン"
+   ],
+   "rom": "rondon e ikimasu."
+  },
+  {
+   "id": "ja-airport-05",
+   "en": "窓側と通路側、どちらですか。",
+   "fr": "Côté hublot ou couloir ?",
+   "audio": "ja-airport-05.mp3",
+   "hint": "窓側と通路側…",
+   "vocab": [
+    "窓側",
+    "通路側"
+   ],
+   "rom": "madogawa to tsūrogawa, dochira desu ka."
+  },
+  {
+   "id": "ja-airport-06",
+   "en": "窓側の席をお願いします。",
+   "fr": "Je voudrais un siège côté fenêtre.",
+   "audio": "ja-airport-06.mp3",
+   "hint": "窓側の席を…",
+   "vocab": [
+    "窓側",
+    "席"
+   ],
+   "rom": "madogawa no seki o onegai shimasu."
+  },
+  {
+   "id": "ja-airport-07",
+   "en": "預ける荷物はありますか。",
+   "fr": "Avez-vous des bagages à enregistrer ?",
+   "audio": "ja-airport-07.mp3",
+   "hint": "預ける荷物…",
+   "vocab": [
+    "預ける",
+    "荷物"
+   ],
+   "rom": "azukeru nimotsu wa arimasu ka."
+  },
+  {
+   "id": "ja-airport-08",
+   "en": "スーツケースが一つだけです。",
+   "fr": "Juste une valise.",
+   "audio": "ja-airport-08.mp3",
+   "hint": "スーツケース…",
+   "vocab": [
+    "スーツケース",
+    "一つ"
+   ],
+   "rom": "sūtsukēsu ga hitotsu dake desu."
+  },
+  {
+   "id": "ja-airport-09",
+   "en": "搭乗券です。どうぞ。",
+   "fr": "Voici votre carte d'embarquement.",
+   "audio": "ja-airport-09.mp3",
+   "hint": "搭乗券で…",
+   "vocab": [
+    "搭乗券"
+   ],
+   "rom": "tōjōken desu. dōzo."
+  },
+  {
+   "id": "ja-airport-10",
+   "en": "搭乗口はどこですか。",
+   "fr": "Où est la porte d'embarquement ?",
+   "audio": "ja-airport-10.mp3",
+   "hint": "搭乗口は…",
+   "vocab": [
+    "搭乗口"
+   ],
+   "rom": "tōjōguchi wa doko desu ka."
+  }
+ ]
+}

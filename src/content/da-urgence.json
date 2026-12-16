@@ -1,0 +1,113 @@
+{
+ "id": "da-urgence",
+ "title": "En cas de problème",
+ "lang": "da",
+ "icon": "🆘",
+ "order": 5,
+ "cefr": "A1",
+ "phrases": [
+  {
+   "id": "da-urgence-01",
+   "en": "Jeg har brug for hjælp.",
+   "fr": "J'ai besoin d'aide.",
+   "audio": "da-urgence-01.mp3",
+   "hint": "Jeg har …",
+   "vocab": [
+    "hjælp"
+   ]
+  },
+  {
+   "id": "da-urgence-02",
+   "en": "Ring efter en ambulance, tak.",
+   "fr": "Appelez une ambulance, s'il vous plaît.",
+   "audio": "da-urgence-02.mp3",
+   "hint": "Ring efter …",
+   "vocab": [
+    "ambulance"
+   ]
+  },
+  {
+   "id": "da-urgence-03",
+   "en": "Jeg har mistet mit pas.",
+   "fr": "J'ai perdu mon passeport.",
+   "audio": "da-urgence-03.mp3",
+   "hint": "Jeg har …",
+   "vocab": [
+    "mistet",
+    "pas"
+   ]
+  },
+  {
+   "id": "da-urgence-04",
+   "en": "Min tegnebog er blevet stjålet.",
+   "fr": "On m'a volé mon portefeuille.",
+   "audio": "da-urgence-04.mp3",
+   "hint": "Min tegnebog …",
+   "vocab": [
+    "tegnebog",
+    "stjålet"
+   ]
+  },
+  {
+   "id": "da-urgence-05",
+   "en": "Hvor er det nærmeste apotek?",
+   "fr": "Où est la pharmacie la plus proche ?",
+   "audio": "da-urgence-05.mp3",
+   "hint": "Hvor er …",
+   "vocab": [
+    "apotek"
+   ]
+  },
+  {
+   "id": "da-urgence-06",
+   "en": "Jeg har det ikke godt.",
+   "fr": "Je ne me sens pas bien.",
+   "audio": "da-urgence-06.mp3",
+   "hint": "Jeg har …",
+   "vocab": [
+    "har det ikke godt"
+   ]
+  },
+  {
+   "id": "da-urgence-07",
+   "en": "Jeg er allergisk over for penicillin.",
+   "fr": "Je suis allergique à la pénicilline.",
+   "audio": "da-urgence-07.mp3",
+   "hint": "Jeg er …",
+   "vocab": [
+    "allergisk",
+    "penicillin"
+   ]
+  },
+  {
+   "id": "da-urgence-08",
+   "en": "Hvor er politistationen?",
+   "fr": "Où est le commissariat ?",
+   "audio": "da-urgence-08.mp3",
+   "hint": "Hvor …",
+   "vocab": [
+    "politistationen"
+   ]
+  },
+  {
+   "id": "da-urgence-09",
+   "en": "Taler du fransk?",
+   "fr": "Parlez-vous français ?",
+   "audio": "da-urgence-09.mp3",
+   "hint": "Taler …",
+   "vocab": [
+    "fransk"
+   ]
+  },
+  {
+   "id": "da-urgence-10",
+   "en": "Kan du tale lidt langsommere?",
+   "fr": "Pouvez-vous parler plus lentement ?",
+   "audio": "da-urgence-10.mp3",
+   "hint": "Kan du …",
+   "vocab": [
+    "langsommere"
+   ]
+  }
+ ]
+}

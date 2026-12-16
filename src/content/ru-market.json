@@ -1,0 +1,14 @@
+{"id":"ru-market","title":"Au marché","lang":"ru","icon":"🛒","order":10,"cefr":"A2","phrases":[
+{"id":"ru-market-01","en":"Добрый день! Что вам взвесить?","fr":"Bonjour ! Qu'est-ce que je vous pèse ?","audio":"ru-market-01.mp3","hint":"Добрый день! …","vocab":["взвесить"],"rom":"Dobryy den'! Chto vam vzvesit'?"},
+{"id":"ru-market-02","en":"Мне, пожалуйста, килограмм яблок.","fr":"Je voudrais un kilo de pommes, s'il vous plaît.","audio":"ru-market-02.mp3","hint":"Мне, пожалуйста, …","vocab":["килограмм","яблок"],"rom":"Mne, pozhaluysta, kilogramm yablok."},
+{"id":"ru-market-03","en":"Пожалуйста. Вам красные или зелёные?","fr":"Voilà. Vous les voulez rouges ou vertes ?","audio":"ru-market-03.mp3","hint":"Пожалуйста. Вам …","vocab":["красные","зелёные"],"rom":"Pozhaluysta. Vam krasnye ili zelyonye?"},
+{"id":"ru-market-04","en":"Лучше зелёные. А они сладкие?","fr":"Plutôt les vertes. Et elles sont sucrées ?","audio":"ru-market-04.mp3","hint":"Лучше зелёные. …","vocab":["зелёные","сладкие"],"rom":"Luchshe zelyonye. A oni sladkie?"},
+{"id":"ru-market-05","en":"Немного кисловатые, зато совсем свежие.","fr":"Un peu acidulées, mais très fraîches.","audio":"ru-market-05.mp3","hint":"Немного кисловатые, …","vocab":["кисловатые","свежие"],"rom":"Nemnogo kislovatye, zato sovsem svezhie."},
+{"id":"ru-market-06","en":"Хорошо, возьму. Сколько с меня?","fr":"D'accord, je les prends. Combien je vous dois ?","audio":"ru-market-06.mp3","hint":"Хорошо, возьму. …","vocab":["возьму"],"rom":"Khorosho, voz'mu. Skol'ko s menya?"},
+{"id":"ru-market-07","en":"С вас триста пятьдесят рублей.","fr":"Ça fait trois cent cinquante roubles.","audio":"ru-market-07.mp3","hint":"С вас …","vocab":["триста","рублей"],"rom":"S vas trista pyat'desyat rubley."},
+{"id":"ru-market-08","en":"А свежая клубника сегодня есть?","fr":"Et avez-vous des fraises fraîches aujourd'hui ?","audio":"ru-market-08.mp3","hint":"А свежая …","vocab":["клубника"],"rom":"A svezhaya klubnika segodnya est'?"},
+{"id":"ru-market-09","en":"Есть, утром привезли. Попробуйте ягодку!","fr":"Oui, elles sont arrivées ce matin. Goûtez-en une !","audio":"ru-market-09.mp3","hint":"Есть, утром …","vocab":["привезли","ягодку"],"rom":"Est', utrom privezli. Poprobuyte yagodku!"},
+{"id":"ru-market-10","en":"Ммм, очень вкусно! Дайте две коробки.","fr":"Mmm, c'est délicieux ! Donnez-m'en deux barquettes.","audio":"ru-market-10.mp3","hint":"Ммм, очень …","vocab":["вкусно","коробки"],"rom":"Mmm, ochen' vkusno! Dayte dve korobki."},
+{"id":"ru-market-11","en":"Вот, пожалуйста. Вам что-нибудь ещё?","fr":"Tenez. Il vous faut autre chose ?","audio":"ru-market-11.mp3","hint":"Вот, пожалуйста. …","vocab":["что-нибудь","ещё"],"rom":"Vot, pozhaluysta. Vam chto-nibud' eshchyo?"},
+{"id":"ru-market-12","en":"Нет, это всё. Можно картой?","fr":"Non, ce sera tout. Je peux payer par carte ?","audio":"ru-market-12.mp3","hint":"Нет, это …","vocab":["всё","картой"],"rom":"Net, eto vsyo. Mozhno kartoy?"}
+]}

@@ -1,0 +1,11 @@
+{"id": "pt-transport", "title": "Dans les transports", "lang": "pt", "icon": "🚆", "order": 4, "cefr": "A1", "phrases": [{"id": "pt-transport-01", "en": "Onde fica a estação de comboios?", "fr": "Où est la gare ?", "audio": "pt-transport-01.mp3", "hint": "Onde fica a …", "vocab": ["estação", "comboios"]},
+{"id": "pt-transport-02", "en": "Um bilhete para o centro, por favor.", "fr": "Un billet pour le centre, s'il vous plaît.", "audio": "pt-transport-02.mp3", "hint": "Um bilhete para …", "vocab": ["bilhete", "centro"]},
+{"id": "pt-transport-03", "en": "Quanto custa o bilhete?", "fr": "Combien coûte le billet ?", "audio": "pt-transport-03.mp3", "hint": "Quanto custa …", "vocab": ["custa"]},
+{"id": "pt-transport-04", "en": "De que linha parte o comboio?", "fr": "De quel quai part le train ?", "audio": "pt-transport-04.mp3", "hint": "De que linha …", "vocab": ["linha", "comboio"]},
+{"id": "pt-transport-05", "en": "Este autocarro vai ao aeroporto?", "fr": "Ce bus va-t-il à l'aéroport ?", "audio": "pt-transport-05.mp3", "hint": "Este autocarro …", "vocab": ["autocarro", "aeroporto"]},
+{"id": "pt-transport-06", "en": "Este lugar está ocupado?", "fr": "Cette place est-elle occupée ?", "audio": "pt-transport-06.mp3", "hint": "Este lugar …", "vocab": ["lugar", "ocupado"]},
+{"id": "pt-transport-07", "en": "Onde devo sair?", "fr": "Où dois-je descendre ?", "audio": "pt-transport-07.mp3", "hint": "Onde devo …", "vocab": ["sair"]},
+{"id": "pt-transport-08", "en": "Pode avisar quando chegarmos?", "fr": "Pouvez-vous me prévenir quand nous arriverons ?", "audio": "pt-transport-08.mp3", "hint": "Pode avisar …", "vocab": ["avisar", "chegarmos"]},
+{"id": "pt-transport-09", "en": "Para esta morada, por favor.", "fr": "À cette adresse, s'il vous plaît.", "audio": "pt-transport-09.mp3", "hint": "Para esta …", "vocab": ["morada"]},
+{"id": "pt-transport-10", "en": "Quanto tempo demora?", "fr": "Combien de temps ça prend ?", "audio": "pt-transport-10.mp3", "hint": "Quanto tempo …", "vocab": ["demora"]}
+]}

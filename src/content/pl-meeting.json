@@ -1,0 +1,142 @@
+{
+ "id": "pl-meeting",
+ "title": "Réunion : donner son avis",
+ "lang": "pl",
+ "icon": "📊",
+ "order": 31,
+ "cefr": "B2",
+ "phrases": [
+  {
+   "id": "pl-meeting-01",
+   "en": "Zaczynajmy. Głównym punktem jest to, czy wypuścić nową aplikację jeszcze przed latem.",
+   "fr": "Commençons. Le point principal est de savoir si l'on lance la nouvelle appli avant l'été.",
+   "audio": "pl-meeting-01.mp3",
+   "hint": "Zaczynajmy. Głównym punktem jest to,…",
+   "vocab": [
+    "Zaczynajmy",
+    "aplikację"
+   ]
+  },
+  {
+   "id": "pl-meeting-02",
+   "en": "Osobiście uważam, że to za wcześnie, bo nie przetestowaliśmy jej na wystarczającej liczbie użytkowników.",
+   "fr": "Personnellement, je trouve que c'est trop tôt : nous ne l'avons pas testée sur assez d'utilisateurs.",
+   "audio": "pl-meeting-02.mp3",
+   "hint": "Osobiście uważam, że to za wcześnie,…",
+   "vocab": [
+    "przetestowaliśmy",
+    "wystarczającej"
+   ]
+  },
+  {
+   "id": "pl-meeting-03",
+   "en": "Rozumiem ten argument, ale jeśli poczekamy jeszcze dłużej, konkurencja nas wyprzedzi i zajmie nasze miejsce.",
+   "fr": "Je comprends l'argument, mais si nous attendons encore, la concurrence nous devancera et prendra notre place.",
+   "audio": "pl-meeting-03.mp3",
+   "hint": "Rozumiem ten argument, ale jeśli poczekamy…",
+   "vocab": [
+    "poczekamy",
+    "konkurencja"
+   ]
+  },
+  {
+   "id": "pl-meeting-04",
+   "en": "To uzasadniona obawa, choć wadliwa premiera mogłaby zaszkodzić naszej reputacji znacznie bardziej.",
+   "fr": "C'est une crainte justifiée, mais un lancement bogué pourrait nuire bien davantage à notre réputation.",
+   "audio": "pl-meeting-04.mp3",
+   "hint": "To uzasadniona obawa, choć wadliwa…",
+   "vocab": [
+    "uzasadniona",
+    "zaszkodzić"
+   ]
+  },
+  {
+   "id": "pl-meeting-05",
+   "en": "Czy moglibyśmy najpierw udostępnić ograniczoną wersję beta jedynie niewielkiej grupie wybranych testerów?",
+   "fr": "Pourrions-nous d'abord diffuser une version bêta limitée à un petit groupe de testeurs choisis ?",
+   "audio": "pl-meeting-05.mp3",
+   "hint": "Czy moglibyśmy najpierw udostępnić ograniczoną…",
+   "vocab": [
+    "ograniczoną",
+    "niewielkiej"
+   ]
+  },
+  {
+   "id": "pl-meeting-06",
+   "en": "Nie jestem przekonany, że to rozwiąże problem, zważywszy na nasz bardzo napięty budżet.",
+   "fr": "Je ne suis pas convaincu que cela règle le problème, vu notre budget très serré.",
+   "audio": "pl-meeting-06.mp3",
+   "hint": "Nie jestem przekonany, że to…",
+   "vocab": [
+    "przekonany",
+    "zważywszy"
+   ]
+  },
+  {
+   "id": "pl-meeting-07",
+   "en": "Z całym szacunkiem, beta kosztowałaby bardzo mało w porównaniu z nieudaną premierą.",
+   "fr": "Avec tout le respect que je vous dois, une bêta coûterait très peu comparée à un lancement raté.",
+   "audio": "pl-meeting-07.mp3",
+   "hint": "Z całym szacunkiem, beta kosztowałaby…",
+   "vocab": [
+    "szacunkiem",
+    "kosztowałaby"
+   ]
+  },
+  {
+   "id": "pl-meeting-08",
+   "en": "Pozwólcie, że zagram adwokata diabła: co, jeśli opinie z bety okażą się przytłaczająco negatywne?",
+   "fr": "Permettez-moi de jouer l'avocat du diable : et si les retours de la bêta étaient très négatifs ?",
+   "audio": "pl-meeting-08.mp3",
+   "hint": "Pozwólcie, że zagram adwokata diabła: co,…",
+   "vocab": [
+    "Pozwólcie",
+    "przytłaczająco"
+   ]
+  },
+  {
+   "id": "pl-meeting-09",
+   "en": "Wtedy uniknęlibyśmy znacznie droższego błędu i zaoszczędzilibyśmy sporo pieniędzy oraz czasu, prawda?",
+   "fr": "Alors nous aurions évité une erreur bien plus coûteuse et économisé beaucoup d'argent et de temps, non ?",
+   "audio": "pl-meeting-09.mp3",
+   "hint": "Wtedy uniknęlibyśmy znacznie droższego błędu…",
+   "vocab": [
+    "uniknęlibyśmy",
+    "zaoszczędzilibyśmy"
+   ]
+  },
+  {
+   "id": "pl-meeting-10",
+   "en": "Dobra uwaga. Zgodzę się na kompromis, pod warunkiem że do końca miesiąca naprawimy krytyczne błędy.",
+   "fr": "Bonne remarque. J'accepte un compromis, à condition de corriger les bugs critiques d'ici la fin du mois.",
+   "audio": "pl-meeting-10.mp3",
+   "hint": "Dobra uwaga. Zgodzę się na kompromis,…",
+   "vocab": [
+    "kompromis",
+    "warunkiem"
+   ]
+  },
+  {
+   "id": "pl-meeting-11",
+   "en": "Podsumowując: przeprowadzamy dwutygodniową betę z udziałem klientów, a potem decydujemy, czy wchodzimy na rynek.",
+   "fr": "En résumé : nous menons une bêta de deux semaines avec des clients, puis nous décidons du lancement.",
+   "audio": "pl-meeting-11.mp3",
+   "hint": "Podsumowując: przeprowadzamy dwutygodniową betę z udziałem…",
+   "vocab": [
+    "przeprowadzamy",
+    "dwutygodniową"
+   ]
+  },
+  {
+   "id": "pl-meeting-12",
+   "en": "Zgoda. Przygotuję szczegółowy harmonogram i roześlę go wszystkim zainteresowanym jeszcze przed końcem tygodnia.",
+   "fr": "D'accord. Je prépare un calendrier détaillé et je l'envoie à toutes les personnes concernées avant la fin de la semaine.",
+   "audio": "pl-meeting-12.mp3",
+   "hint": "Zgoda. Przygotuję szczegółowy harmonogram i…",
+   "vocab": [
+    "szczegółowy",
+    "zainteresowanym"
+   ]
+  }
+ ]
+}

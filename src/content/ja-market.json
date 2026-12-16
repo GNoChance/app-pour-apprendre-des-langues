@@ -1,0 +1,151 @@
+{
+ "id": "ja-market",
+ "title": "Au marché",
+ "lang": "ja",
+ "icon": "🛒",
+ "order": 10,
+ "cefr": "A2",
+ "phrases": [
+  {
+   "id": "ja-market-01",
+   "en": "いらっしゃいませ。何にしますか。",
+   "fr": "Bonjour ! Qu'est-ce que je vous sers ?",
+   "audio": "ja-market-01.mp3",
+   "hint": "いらっしゃいま…",
+   "vocab": [
+    "いらっしゃいませ",
+    "何に"
+   ],
+   "rom": "irasshaimase. nani ni shimasu ka."
+  },
+  {
+   "id": "ja-market-02",
+   "en": "りんごを一キロください。",
+   "fr": "Je voudrais un kilo de pommes, s'il vous plaît.",
+   "audio": "ja-market-02.mp3",
+   "hint": "りんごを一…",
+   "vocab": [
+    "りんご",
+    "一キロ"
+   ],
+   "rom": "ringo o ichi-kiro kudasai."
+  },
+  {
+   "id": "ja-market-03",
+   "en": "はい。赤いのでいいですか。",
+   "fr": "Bien sûr. Vous voulez les rouges ?",
+   "audio": "ja-market-03.mp3",
+   "hint": "はい。赤いの…",
+   "vocab": [
+    "赤い"
+   ],
+   "rom": "hai. akai no de ii desu ka."
+  },
+  {
+   "id": "ja-market-04",
+   "en": "いえ、青いのをください。甘いですか。",
+   "fr": "Non, les vertes, s'il vous plaît. Elles sont sucrées ?",
+   "audio": "ja-market-04.mp3",
+   "hint": "いえ、青いのをく…",
+   "vocab": [
+    "青い",
+    "甘い"
+   ],
+   "rom": "ie, aoi no o kudasai. amai desu ka."
+  },
+  {
+   "id": "ja-market-05",
+   "en": "少し酸っぱいけど、新鮮ですよ。",
+   "fr": "Elles sont un peu acides, mais bien fraîches.",
+   "audio": "ja-market-05.mp3",
+   "hint": "少し酸っぱい…",
+   "vocab": [
+    "酸っぱい",
+    "新鮮"
+   ],
+   "rom": "sukoshi suppai kedo, shinsen desu yo."
+  },
+  {
+   "id": "ja-market-06",
+   "en": "じゃあ、それをください。いくらですか。",
+   "fr": "D'accord, je les prends. Ça fait combien ?",
+   "audio": "ja-market-06.mp3",
+   "hint": "じゃあ、それをく…",
+   "vocab": [
+    "それ",
+    "いくら"
+   ],
+   "rom": "jā, sore o kudasai. ikura desu ka."
+  },
+  {
+   "id": "ja-market-07",
+   "en": "全部で三百五十円です。",
+   "fr": "Ça fait trois cent cinquante yens.",
+   "audio": "ja-market-07.mp3",
+   "hint": "全部で三百…",
+   "vocab": [
+    "三百五十円"
+   ],
+   "rom": "zenbu de sanbyaku gojū en desu."
+  },
+  {
+   "id": "ja-market-08",
+   "en": "今日はいちごがありますか。",
+   "fr": "Vous avez des fraises aujourd'hui ?",
+   "audio": "ja-market-08.mp3",
+   "hint": "今日はいちご…",
+   "vocab": [
+    "いちご",
+    "今日"
+   ],
+   "rom": "kyō wa ichigo ga arimasu ka."
+  },
+  {
+   "id": "ja-market-09",
+   "en": "今朝入りましたよ。味見してください。",
+   "fr": "Elles sont arrivées ce matin. Goûtez-en une !",
+   "audio": "ja-market-09.mp3",
+   "hint": "今朝入りましたよ…",
+   "vocab": [
+    "今朝",
+    "味見"
+   ],
+   "rom": "kesa hairimashita yo. ajimi shite kudasai."
+  },
+  {
+   "id": "ja-market-10",
+   "en": "おいしい！二パックお願いします。",
+   "fr": "Mmm, délicieux ! J'en prends deux barquettes.",
+   "audio": "ja-market-10.mp3",
+   "hint": "おいしい！二パ…",
+   "vocab": [
+    "おいしい",
+    "二パック"
+   ],
+   "rom": "oishii! ni-pakku onegai shimasu."
+  },
+  {
+   "id": "ja-market-11",
+   "en": "はい、どうぞ。ほかにありますか。",
+   "fr": "Voilà pour vous. Autre chose ?",
+   "audio": "ja-market-11.mp3",
+   "hint": "はい、どうぞ。…",
+   "vocab": [
+    "ほかに"
+   ],
+   "rom": "hai, dōzo. hoka ni arimasu ka."
+  },
+  {
+   "id": "ja-market-12",
+   "en": "いえ、以上です。カードは使えますか。",
+   "fr": "Non, ce sera tout. Je peux payer par carte ?",
+   "audio": "ja-market-12.mp3",
+   "hint": "いえ、以上です。…",
+   "vocab": [
+    "以上",
+    "カード"
+   ],
+   "rom": "ie, ijō desu. kādo wa tsukaemasu ka."
+  }
+ ]
+}

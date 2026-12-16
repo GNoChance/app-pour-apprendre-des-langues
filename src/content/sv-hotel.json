@@ -1,0 +1,12 @@
+{"id":"sv-hotel","title":"À l'hôtel","lang":"sv","icon":"🏨","order":3,"cefr":"A1","phrases":[
+{"id":"sv-hotel-01","en":"Jag har en bokning.","fr":"J'ai une réservation.","audio":"sv-hotel-01.mp3","hint":"Jag har …","vocab":["bokning"]},
+{"id":"sv-hotel-02","en":"Den är på namnet Martin.","fr":"C'est au nom de Martin.","audio":"sv-hotel-02.mp3","hint":"Den är …","vocab":["namnet"]},
+{"id":"sv-hotel-03","en":"När serveras frukosten?","fr":"À quelle heure est servi le petit-déjeuner ?","audio":"sv-hotel-03.mp3","hint":"När serveras …","vocab":["frukosten"]},
+{"id":"sv-hotel-04","en":"Finns det wifi här?","fr":"Y a-t-il du Wi-Fi ici ?","audio":"sv-hotel-04.mp3","hint":"Finns det …","vocab":["wifi"]},
+{"id":"sv-hotel-05","en":"Kan jag få checka ut senare?","fr":"Puis-je libérer la chambre plus tard ?","audio":"sv-hotel-05.mp3","hint":"Kan jag …","vocab":["checka ut","senare"]},
+{"id":"sv-hotel-06","en":"Luftkonditioneringen fungerar inte.","fr":"La climatisation ne marche pas.","audio":"sv-hotel-06.mp3","hint":"Luftkonditioneringen fungerar …","vocab":["Luftkonditioneringen","fungerar"]},
+{"id":"sv-hotel-07","en":"Kan du ringa en taxi åt mig?","fr":"Pourriez-vous m'appeler un taxi ?","audio":"sv-hotel-07.mp3","hint":"Kan du ringa …","vocab":["ringa","taxi"]},
+{"id":"sv-hotel-08","en":"Kan jag lämna min väska här?","fr":"Puis-je laisser mon sac ici ?","audio":"sv-hotel-08.mp3","hint":"Kan jag …","vocab":["lämna","väska"]},
+{"id":"sv-hotel-09","en":"Vad är lösenordet till wifi?","fr":"Quel est le mot de passe du Wi-Fi ?","audio":"sv-hotel-09.mp3","hint":"Vad är …","vocab":["lösenordet"]},
+{"id":"sv-hotel-10","en":"Tack, vi har trivts så bra.","fr":"Merci, nous nous sommes très bien plu ici.","audio":"sv-hotel-10.mp3","hint":"Tack, vi …","vocab":["trivts"]}
+]}

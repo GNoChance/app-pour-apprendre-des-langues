@@ -5,7 +5,7 @@
   import { playPhrase } from '../lib/audio'
   import { setCefr, setLevel, setPlaced } from '../lib/progress'
   import { guard } from '../lib/busy'
-  import { AID_LABEL, CEFRS, CEFR_LABEL, type Cefr, type Lang } from '../content/types'
+  import { AID_LABEL, CEFRS, CEFR_LABEL, LANG_INFO, type Cefr, type Lang } from '../content/types'
 
   let { lang, onDone }: { lang: Lang; onDone: () => void } = $props()
   const bank = buildBank(scenariosFor(lang))
@@ -34,7 +34,8 @@
   <p class="mono muted">◢ Test de placement · {st.asked + 1}/{PLACEMENT_MAX} maximum</p>
   <Panel title="Écoute, puis choisis le sens">
     <button class="btn" onclick={() => playPhrase(q.phrase)}>🔊 Écouter</button>
-    {#if showText}<p class="txt">{q.phrase.en}</p>{/if}
+    {#if showText}<p class="txt" dir={LANG_INFO[lang].rtl ? 'rtl' : 'auto'}>{q.phrase.en}</p>{/if}
+    {#if q.phrase.rom && showText}<p class="mono muted">{q.phrase.rom}</p>{/if}
   </Panel>
   {#each q.options as opt, k}
     <button class="btn opt" onclick={() => answer(k)}>{opt}</button>

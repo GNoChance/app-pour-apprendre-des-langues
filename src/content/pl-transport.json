@@ -1,0 +1,119 @@
+{
+ "id": "pl-transport",
+ "title": "Dans les transports",
+ "lang": "pl",
+ "icon": "🚆",
+ "order": 4,
+ "cefr": "A1",
+ "phrases": [
+  {
+   "id": "pl-transport-01",
+   "en": "Gdzie jest dworzec kolejowy?",
+   "fr": "Où est la gare ?",
+   "audio": "pl-transport-01.mp3",
+   "hint": "Gdzie jest…",
+   "vocab": [
+    "dworzec",
+    "kolejowy"
+   ]
+  },
+  {
+   "id": "pl-transport-02",
+   "en": "Poproszę bilet do centrum.",
+   "fr": "Un billet pour le centre, s'il vous plaît.",
+   "audio": "pl-transport-02.mp3",
+   "hint": "Poproszę bilet…",
+   "vocab": [
+    "Poproszę",
+    "centrum"
+   ]
+  },
+  {
+   "id": "pl-transport-03",
+   "en": "Ile to kosztuje?",
+   "fr": "Combien ça coûte ?",
+   "audio": "pl-transport-03.mp3",
+   "hint": "Ile…",
+   "vocab": [
+    "kosztuje"
+   ]
+  },
+  {
+   "id": "pl-transport-04",
+   "en": "Z którego peronu odjeżdża?",
+   "fr": "De quel quai part-il ?",
+   "audio": "pl-transport-04.mp3",
+   "hint": "Z którego…",
+   "vocab": [
+    "którego",
+    "odjeżdża"
+   ]
+  },
+  {
+   "id": "pl-transport-05",
+   "en": "Czy ten autobus jedzie na lotnisko?",
+   "fr": "Ce bus va-t-il à l'aéroport ?",
+   "audio": "pl-transport-05.mp3",
+   "hint": "Czy ten…",
+   "vocab": [
+    "autobus",
+    "lotnisko"
+   ]
+  },
+  {
+   "id": "pl-transport-06",
+   "en": "Czy to miejsce jest wolne?",
+   "fr": "Cette place est-elle libre ?",
+   "audio": "pl-transport-06.mp3",
+   "hint": "Czy to…",
+   "vocab": [
+    "miejsce",
+    "wolne"
+   ]
+  },
+  {
+   "id": "pl-transport-07",
+   "en": "Gdzie mam wysiąść?",
+   "fr": "Où dois-je descendre ?",
+   "audio": "pl-transport-07.mp3",
+   "hint": "Gdzie…",
+   "vocab": [
+    "Gdzie",
+    "wysiąść"
+   ]
+  },
+  {
+   "id": "pl-transport-08",
+   "en": "Proszę mi powiedzieć, kiedy dojedziemy.",
+   "fr": "Dites-moi quand nous arriverons, s'il vous plaît.",
+   "audio": "pl-transport-08.mp3",
+   "hint": "Proszę mi powiedzieć,…",
+   "vocab": [
+    "powiedzieć",
+    "dojedziemy"
+   ]
+  },
+  {
+   "id": "pl-transport-09",
+   "en": "Pod ten adres, proszę.",
+   "fr": "À cette adresse, s'il vous plaît.",
+   "audio": "pl-transport-09.mp3",
+   "hint": "Pod ten…",
+   "vocab": [
+    "adres",
+    "proszę"
+   ]
+  },
+  {
+   "id": "pl-transport-10",
+   "en": "Jak długo to trwa?",
+   "fr": "Combien de temps ça prend ?",
+   "audio": "pl-transport-10.mp3",
+   "hint": "Jak długo…",
+   "vocab": [
+    "długo",
+    "trwa"
+   ]
+  }
+ ]
+}

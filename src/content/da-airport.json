@@ -1,0 +1,112 @@
+{
+ "id": "da-airport",
+ "title": "À l'aéroport",
+ "lang": "da",
+ "icon": "✈️",
+ "order": 1,
+ "cefr": "A1",
+ "phrases": [
+  {
+   "id": "da-airport-01",
+   "en": "God morgen! Pas, tak.",
+   "fr": "Bonjour ! Passeport, s'il vous plaît.",
+   "audio": "da-airport-01.mp3",
+   "hint": "God morgen! …",
+   "vocab": [
+    "pas"
+   ]
+  },
+  {
+   "id": "da-airport-02",
+   "en": "Her er mit pas.",
+   "fr": "Voici mon passeport.",
+   "audio": "da-airport-02.mp3",
+   "hint": "Her er …",
+   "vocab": [
+    "pas"
+   ]
+  },
+  {
+   "id": "da-airport-03",
+   "en": "Hvor flyver du hen?",
+   "fr": "Où allez-vous ?",
+   "audio": "da-airport-03.mp3",
+   "hint": "Hvor flyver …",
+   "vocab": [
+    "flyver"
+   ]
+  },
+  {
+   "id": "da-airport-04",
+   "en": "Jeg flyver til London.",
+   "fr": "Je vais à Londres.",
+   "audio": "da-airport-04.mp3",
+   "hint": "Jeg flyver …",
+   "vocab": [
+    "flyver"
+   ]
+  },
+  {
+   "id": "da-airport-05",
+   "en": "Vindue eller gang?",
+   "fr": "Hublot ou couloir ?",
+   "audio": "da-airport-05.mp3",
+   "hint": "Vindue …",
+   "vocab": [
+    "Vindue",
+    "gang"
+   ]
+  },
+  {
+   "id": "da-airport-06",
+   "en": "Jeg vil gerne have en vinduesplads.",
+   "fr": "Je voudrais une place côté hublot.",
+   "audio": "da-airport-06.mp3",
+   "hint": "Jeg vil …",
+   "vocab": [
+    "vinduesplads"
+   ]
+  },
+  {
+   "id": "da-airport-07",
+   "en": "Har du bagage til indcheckning?",
+   "fr": "Avez-vous des bagages à enregistrer ?",
+   "audio": "da-airport-07.mp3",
+   "hint": "Har du …",
+   "vocab": [
+    "bagage",
+    "indcheckning"
+   ]
+  },
+  {
+   "id": "da-airport-08",
+   "en": "Kun én kuffert.",
+   "fr": "Juste une valise.",
+   "audio": "da-airport-08.mp3",
+   "hint": "Kun …",
+   "vocab": [
+    "kuffert"
+   ]
+  },
+  {
+   "id": "da-airport-09",
+   "en": "Her er dit boardingkort.",
+   "fr": "Voici votre carte d'embarquement.",
+   "audio": "da-airport-09.mp3",
+   "hint": "Her er …",
+   "vocab": [
+    "boardingkort"
+   ]
+  },
+  {
+   "id": "da-airport-10",
+   "en": "Hvilken gate er det?",
+   "fr": "C'est quelle porte ?",
+   "audio": "da-airport-10.mp3",
+   "hint": "Hvilken gate …",
+   "vocab": [
+    "gate"
+   ]
+  }
+ ]
+}

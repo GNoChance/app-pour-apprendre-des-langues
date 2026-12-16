@@ -1,0 +1,154 @@
+{
+ "id": "zh-nuance",
+ "title": "Argumenter avec nuance",
+ "lang": "zh",
+ "icon": "⚖️",
+ "order": 50,
+ "cefr": "C2",
+ "phrases": [
+  {
+   "id": "zh-nuance-01",
+   "en": "人们很容易断定科技让我们变得更孤独了，可现有的证据其实同时指向好几个不同的方向。",
+   "fr": "Il serait tentant de conclure que la technologie nous a rendus plus solitaires, mais les preuves, telles qu'elles sont, vont dans plusieurs directions à la fois.",
+   "audio": "zh-nuance-01.mp3",
+   "hint": "人们很容易断定科技让我们变得更孤…",
+   "vocab": [
+    "断定",
+    "证据"
+   ],
+   "rom": "Rénmen hěn róngyì duàndìng kējì ràng wǒmen biàn de gèng gūdú le, kě xiànyǒu de zhèngjù qíshí tóngshí zhǐxiàng hǎo jǐ ge bùtóng de fāngxiàng."
+  },
+  {
+   "id": "zh-nuance-02",
+   "en": "这话不假，但您总不至于否认，屏幕时间的暴增已经改变了我们彼此相处的方式，无论是好是坏。",
+   "fr": "Certes, mais vous admettrez sûrement que l'explosion du temps d'écran a changé notre façon de nous relier, en bien ou en mal.",
+   "audio": "zh-nuance-02.mp3",
+   "hint": "这话不假，但您总不至于否认，屏幕时间…",
+   "vocab": [
+    "否认",
+    "相处"
+   ],
+   "rom": "Zhè huà bù jiǎ, dàn nín zǒng bú zhìyú fǒurèn, píngmù shíjiān de bàozēng yǐjīng gǎibiàn le wǒmen bǐcǐ xiāngchǔ de fāngshì, wúlùn shì hǎo shì huài."
+  },
+  {
+   "id": "zh-nuance-03",
+   "en": "这一点我承认，但我不赞同把改变等同于退步；当年印刷术出现时，人们说的也是一模一样的话。",
+   "fr": "J'en conviens, mais je me refuse à assimiler changement et déclin ; on disait exactement la même chose de l'imprimerie.",
+   "audio": "zh-nuance-03.mp3",
+   "hint": "这一点我承认，但我不赞同把改变等同…",
+   "vocab": [
+    "等同于",
+    "印刷术"
+   ],
+   "rom": "Zhè yì diǎn wǒ chéngrèn, dàn wǒ bú zàntóng bǎ gǎibiàn děngtóng yú tuìbù; dāngnián yìnshuāshù chūxiàn shí, rénmen shuō de yě shì yìmú yíyàng de huà."
+  },
+  {
+   "id": "zh-nuance-04",
+   "en": "这个类比有一定道理，但区别在于，从来没有哪台印刷机会为了向读者推销东西而记录他们每一次犹豫。",
+   "fr": "Analogie recevable, à ceci près qu'aucune presse n'a jamais enregistré chaque hésitation de ses lecteurs pour leur vendre quelque chose.",
+   "audio": "zh-nuance-04.mp3",
+   "hint": "这个类比有一定道理，但区别在于，从来没…",
+   "vocab": [
+    "类比",
+    "推销"
+   ],
+   "rom": "Zhège lèibǐ yǒu yídìng dàolǐ, dàn qūbié zàiyú, cónglái méiyǒu nǎ tái yìnshuājī huì wèile xiàng dúzhě tuīxiāo dōngxi ér jìlù tāmen měi yí cì yóuyù."
+  },
+  {
+   "id": "zh-nuance-05",
+   "en": "这恰恰印证了我的观点：问题与其说出在工具本身，不如说出在那些操纵工具的人所追求的利益上。",
+   "fr": "Ce qui confirme mon point de vue : le problème tient moins aux outils qu'aux intérêts de ceux qui les manient.",
+   "audio": "zh-nuance-05.mp3",
+   "hint": "这恰恰印证了我的观点：问题与其说出…",
+   "vocab": [
+    "印证",
+    "利益"
+   ],
+   "rom": "Zhè qiàqià yìnzhèng le wǒ de guāndiǎn: wèntí yǔqí shuō chū zài gōngjù běnshēn, bùrú shuō chū zài nàxiē cāozòng gōngjù de rén suǒ zhuīqiú de lìyì shàng."
+  },
+  {
+   "id": "zh-nuance-06",
+   "en": "然而也可以说，一个被设计成让人上瘾的工具，无论使用者初衷如何，都很难被称作中立的器具。",
+   "fr": "Pourtant, un outil conçu pour rendre dépendant n'est guère un instrument neutre, quelles que soient les intentions de ses utilisateurs.",
+   "audio": "zh-nuance-06.mp3",
+   "hint": "然而也可以说，一个被设计成让人上瘾…",
+   "vocab": [
+    "上瘾",
+    "中立"
+   ],
+   "rom": "Rán'ér yě kěyǐ shuō, yí ge bèi shèjì chéng ràng rén shàngyǐn de gōngjù, wúlùn shǐyòngzhě chūzhōng rúhé, dōu hěn nán bèi chēngzuò zhōnglì de qìjù."
+  },
+  {
+   "id": "zh-nuance-07",
+   "en": "我承认，中立确实是个方便的神话；可认为我们只是任由算法牵线的木偶，同样也是另一种神话。",
+   "fr": "Je vous l'accorde, la neutralité est un mythe commode, mais croire que nous sommes des marionnettes manipulées par un algorithme en est un autre.",
+   "audio": "zh-nuance-07.mp3",
+   "hint": "我承认，中立确实是个方便的神话；可认…",
+   "vocab": [
+    "神话",
+    "算法"
+   ],
+   "rom": "Wǒ chéngrèn, zhōnglì quèshí shì ge fāngbiàn de shénhuà; kě rènwéi wǒmen zhǐshì rènyóu suànfǎ qiānxiàn de mù'ǒu, tóngyàng yě shì lìng yì zhǒng shénhuà."
+  },
+  {
+   "id": "zh-nuance-08",
+   "en": "无助倒谈不上，但假装自由意志丝毫不受影响，也未免太不坦诚，毕竟有数十亿资金正花在设计如何左右我们的冲动上。",
+   "fr": "Impuissants, non ; mais prétendre que le libre arbitre reste intact serait malhonnête quand des milliards servent à façonner nos impulsions.",
+   "audio": "zh-nuance-08.mp3",
+   "hint": "无助倒谈不上，但假装自由意志丝毫不受影响，也…",
+   "vocab": [
+    "自由意志",
+    "左右"
+   ],
+   "rom": "Wúzhù dào tán bú shàng, dàn jiǎzhuāng zìyóu yìzhì sīháo bú shòu yǐngxiǎng, yě wèimiǎn tài bù tǎnchéng, bìjìng yǒu shù shí yì zījīn zhèng huā zài shèjì rúhé zuǒyòu wǒmen de chōngdòng shàng."
+  },
+  {
+   "id": "zh-nuance-09",
+   "en": "我们在这儿辩论这件事，本身就有点讽刺，因为我们中的大多数人今晚睡觉前八成还是会去看手机。",
+   "fr": "Il y a une certaine ironie à en débattre, puisque la plupart d'entre nous regarderont leur téléphone avant de se coucher ce soir.",
+   "audio": "zh-nuance-09.mp3",
+   "hint": "我们在这儿辩论这件事，本身就有点讽…",
+   "vocab": [
+    "讽刺",
+    "八成"
+   ],
+   "rom": "Wǒmen zài zhèr biànlùn zhè jiàn shì, běnshēn jiù yǒudiǎn fěngcì, yīnwèi wǒmen zhōng de dàduōshù rén jīnwǎn shuìjiào qián bāchéng háishi huì qù kàn shǒujī."
+  },
+  {
+   "id": "zh-nuance-10",
+   "en": "讽刺归讽刺，真正的问题不在于要不要彻底戒掉，而在于怎样才能用好这些工具，而不是被它们所用。",
+   "fr": "Ironie mise à part, la vraie question n'est pas de s'abstenir, mais de savoir utiliser ces outils sans qu'ils nous utilisent.",
+   "audio": "zh-nuance-10.mp3",
+   "hint": "讽刺归讽刺，真正的问题不在于要不要…",
+   "vocab": [
+    "戒掉",
+    "工具"
+   ],
+   "rom": "Fěngcì guī fěngcì, zhēnzhèng de wèntí bú zàiyú yào bu yào chèdǐ jiè diào, ér zàiyú zěnyàng cái néng yòng hǎo zhèxiē gōngjù, ér búshì bèi tāmen suǒ yòng."
+  },
+  {
+   "id": "zh-nuance-11",
+   "en": "我完全赞同，不过我有一种预感，答案与其说取决于个人的自律，不如说更取决于集体层面的监管。",
+   "fr": "Entièrement d'accord, mais je soupçonne que la réponse relève moins de la discipline individuelle que de la régulation collective.",
+   "audio": "zh-nuance-11.mp3",
+   "hint": "我完全赞同，不过我有一种预感，答案与…",
+   "vocab": [
+    "自律",
+    "监管"
+   ],
+   "rom": "Wǒ wánquán zàntóng, búguò wǒ yǒu yì zhǒng yùgǎn, dá'àn yǔqí shuō qǔjuéyú gèrén de zìlǜ, bùrú shuō gèng qǔjuéyú jítǐ céngmiàn de jiānguǎn."
+  },
+  {
+   "id": "zh-nuance-12",
+   "en": "也许吧，可历史表明，监管往往恰好在最没用的时候才姗姗来迟，而且晚到了足以让一切都无济于事的地步。",
+   "fr": "Peut-être, mais l'histoire montre que la régulation arrive souvent au moment où elle sert le moins, et bien trop tard pour changer quoi que ce soit.",
+   "audio": "zh-nuance-12.mp3",
+   "hint": "也许吧，可历史表明，监管往往恰好在最没用…",
+   "vocab": [
+    "姗姗来迟",
+    "无济于事"
+   ],
+   "rom": "Yěxǔ ba, kě lìshǐ biǎomíng, jiānguǎn wǎngwǎng qiàhǎo zài zuì méi yòng de shíhou cái shānshān láichí, érqiě wǎn dào le zúyǐ ràng yíqiè dōu wú jì yú shì de dìbù."
+  }
+ ]
+}

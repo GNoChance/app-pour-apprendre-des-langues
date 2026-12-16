@@ -1,0 +1,138 @@
+{
+ "id": "da-market",
+ "title": "Au marché",
+ "lang": "da",
+ "icon": "🛒",
+ "order": 10,
+ "cefr": "A2",
+ "phrases": [
+  {
+   "id": "da-market-01",
+   "en": "Godmorgen! Hvad skulle det være?",
+   "fr": "Bonjour ! Qu'est-ce qui vous ferait plaisir ?",
+   "audio": "da-market-01.mp3",
+   "hint": "Godmorgen! Hvad …",
+   "vocab": [
+    "Hvad skulle det være"
+   ]
+  },
+  {
+   "id": "da-market-02",
+   "en": "Jeg vil gerne have et kilo æbler.",
+   "fr": "Je voudrais un kilo de pommes.",
+   "audio": "da-market-02.mp3",
+   "hint": "Jeg vil gerne …",
+   "vocab": [
+    "kilo",
+    "æbler"
+   ]
+  },
+  {
+   "id": "da-market-03",
+   "en": "Selvfølgelig. Vil du have de røde?",
+   "fr": "Bien sûr. Vous voulez les rouges ?",
+   "audio": "da-market-03.mp3",
+   "hint": "Selvfølgelig. Vil …",
+   "vocab": [
+    "røde"
+   ]
+  },
+  {
+   "id": "da-market-04",
+   "en": "Nej, de grønne. Er de søde?",
+   "fr": "Non, les vertes. Sont-elles sucrées ?",
+   "audio": "da-market-04.mp3",
+   "hint": "Nej, de …",
+   "vocab": [
+    "grønne",
+    "søde"
+   ]
+  },
+  {
+   "id": "da-market-05",
+   "en": "De er lidt sure, men meget friske.",
+   "fr": "Elles sont un peu acides, mais très fraîches.",
+   "audio": "da-market-05.mp3",
+   "hint": "De er lidt …",
+   "vocab": [
+    "sure",
+    "friske"
+   ]
+  },
+  {
+   "id": "da-market-06",
+   "en": "Okay, dem tager jeg. Hvad koster de?",
+   "fr": "D'accord, je les prends. Elles coûtent combien ?",
+   "audio": "da-market-06.mp3",
+   "hint": "Okay, dem tager …",
+   "vocab": [
+    "tager",
+    "koster"
+   ]
+  },
+  {
+   "id": "da-market-07",
+   "en": "Det bliver i alt femogfyrre kroner.",
+   "fr": "Ça fait quarante-cinq couronnes en tout.",
+   "audio": "da-market-07.mp3",
+   "hint": "Det bliver …",
+   "vocab": [
+    "femogfyrre",
+    "kroner"
+   ]
+  },
+  {
+   "id": "da-market-08",
+   "en": "Har I jordbær i dag?",
+   "fr": "Avez-vous des fraises aujourd'hui ?",
+   "audio": "da-market-08.mp3",
+   "hint": "Har I …",
+   "vocab": [
+    "jordbær"
+   ]
+  },
+  {
+   "id": "da-market-09",
+   "en": "Ja, de kom i morges. Smag en!",
+   "fr": "Oui, elles sont arrivées ce matin. Goûtez-en une !",
+   "audio": "da-market-09.mp3",
+   "hint": "Ja, de kom …",
+   "vocab": [
+    "morges",
+    "Smag"
+   ]
+  },
+  {
+   "id": "da-market-10",
+   "en": "Mmm, de er lækre! Jeg tager to bakker.",
+   "fr": "Mmm, elles sont délicieuses ! Je prends deux barquettes.",
+   "audio": "da-market-10.mp3",
+   "hint": "Mmm, de er …",
+   "vocab": [
+    "lækre",
+    "bakker"
+   ]
+  },
+  {
+   "id": "da-market-11",
+   "en": "Værsgo. Skal det være andet?",
+   "fr": "Voilà. Et avec ça ?",
+   "audio": "da-market-11.mp3",
+   "hint": "Værsgo. Skal …",
+   "vocab": [
+    "Værsgo",
+    "andet"
+   ]
+  },
+  {
+   "id": "da-market-12",
+   "en": "Nej tak. Kan jeg bruge kort?",
+   "fr": "Non merci. Je peux utiliser ma carte ?",
+   "audio": "da-market-12.mp3",
+   "hint": "Nej tak. …",
+   "vocab": [
+    "kort"
+   ]
+  }
+ ]
+}

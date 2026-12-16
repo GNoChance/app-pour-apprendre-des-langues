@@ -1,0 +1,128 @@
+{
+ "id": "ja-urgence",
+ "title": "En cas de problème",
+ "lang": "ja",
+ "icon": "🆘",
+ "order": 5,
+ "cefr": "A1",
+ "phrases": [
+  {
+   "id": "ja-urgence-01",
+   "en": "助けてください。",
+   "fr": "Aidez-moi, s'il vous plaît.",
+   "audio": "ja-urgence-01.mp3",
+   "hint": "助けてく…",
+   "vocab": [
+    "助けて"
+   ],
+   "rom": "tasukete kudasai."
+  },
+  {
+   "id": "ja-urgence-02",
+   "en": "救急車を呼んでください。",
+   "fr": "Appelez une ambulance, s'il vous plaît.",
+   "audio": "ja-urgence-02.mp3",
+   "hint": "救急車を呼…",
+   "vocab": [
+    "救急車",
+    "呼んで"
+   ],
+   "rom": "kyūkyūsha o yonde kudasai."
+  },
+  {
+   "id": "ja-urgence-03",
+   "en": "パスポートをなくしました。",
+   "fr": "J'ai perdu mon passeport.",
+   "audio": "ja-urgence-03.mp3",
+   "hint": "パスポートを…",
+   "vocab": [
+    "パスポート",
+    "なくしました"
+   ],
+   "rom": "pasupōto o nakushimashita."
+  },
+  {
+   "id": "ja-urgence-04",
+   "en": "財布を盗まれました。",
+   "fr": "On m'a volé mon portefeuille.",
+   "audio": "ja-urgence-04.mp3",
+   "hint": "財布を盗…",
+   "vocab": [
+    "財布",
+    "盗まれました"
+   ],
+   "rom": "saifu o nusumaremashita."
+  },
+  {
+   "id": "ja-urgence-05",
+   "en": "一番近い薬局はどこですか。",
+   "fr": "Où est la pharmacie la plus proche ?",
+   "audio": "ja-urgence-05.mp3",
+   "hint": "一番近い薬局…",
+   "vocab": [
+    "近い",
+    "薬局"
+   ],
+   "rom": "ichiban chikai yakkyoku wa doko desu ka."
+  },
+  {
+   "id": "ja-urgence-06",
+   "en": "気分が悪いです。",
+   "fr": "Je ne me sens pas bien.",
+   "audio": "ja-urgence-06.mp3",
+   "hint": "気分が悪…",
+   "vocab": [
+    "気分",
+    "悪い"
+   ],
+   "rom": "kibun ga warui desu."
+  },
+  {
+   "id": "ja-urgence-07",
+   "en": "ペニシリンのアレルギーです。",
+   "fr": "Je suis allergique à la pénicilline.",
+   "audio": "ja-urgence-07.mp3",
+   "hint": "ペニシリンの…",
+   "vocab": [
+    "ペニシリン",
+    "アレルギー"
+   ],
+   "rom": "penishirin no arerugī desu."
+  },
+  {
+   "id": "ja-urgence-08",
+   "en": "交番はどこですか。",
+   "fr": "Où est le commissariat ?",
+   "audio": "ja-urgence-08.mp3",
+   "hint": "交番はど…",
+   "vocab": [
+    "交番"
+   ],
+   "rom": "kōban wa doko desu ka."
+  },
+  {
+   "id": "ja-urgence-09",
+   "en": "フランス語は話せますか。",
+   "fr": "Parlez-vous français ?",
+   "audio": "ja-urgence-09.mp3",
+   "hint": "フランス語…",
+   "vocab": [
+    "フランス語",
+    "話せます"
+   ],
+   "rom": "furansugo wa hanasemasu ka."
+  },
+  {
+   "id": "ja-urgence-10",
+   "en": "もっとゆっくり話してください。",
+   "fr": "Pourriez-vous parler plus lentement ?",
+   "audio": "ja-urgence-10.mp3",
+   "hint": "もっとゆっく…",
+   "vocab": [
+    "ゆっくり",
+    "話して"
+   ],
+   "rom": "motto yukkuri hanashite kudasai."
+  }
+ ]
+}

@@ -2,7 +2,7 @@ import Dexie, { type Table } from 'dexie'
 import type { Card } from 'ts-fsrs'
 
 export type CardRow = { id: string; card: Card; due: number }
-export type ExtraRow = { id: string; en: string; fr: string; lang?: 'en' | 'it' | 'es' }
+export type ExtraRow = { id: string; en: string; fr: string; lang?: string }
 export type MetaRow = { key: string; value: unknown }
 /** Journal d'XP : une ligne par gain, envoyée au serveur (`sent` : 0 à envoyer, 1 envoyé — IndexedDB n'indexe pas les booléens). */
 export type XpEventRow = { id: string; at: number; amount: number; lang: string; weekly: boolean; sent: 0 | 1 }

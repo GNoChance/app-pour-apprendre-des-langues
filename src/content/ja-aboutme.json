@@ -1,0 +1,151 @@
+{
+ "id": "ja-aboutme",
+ "title": "Parler de soi",
+ "lang": "ja",
+ "icon": "🙋",
+ "order": 12,
+ "cefr": "A2",
+ "phrases": [
+  {
+   "id": "ja-aboutme-01",
+   "en": "はじめまして、サラです。よろしく。",
+   "fr": "Enchantée, moi c'est Sarah. Ravie de vous connaître !",
+   "audio": "ja-aboutme-01.mp3",
+   "hint": "はじめまして、…",
+   "vocab": [
+    "はじめまして",
+    "よろしく"
+   ],
+   "rom": "hajimemashite, Sara desu. yoroshiku."
+  },
+  {
+   "id": "ja-aboutme-02",
+   "en": "ポールです。フランスから来ました。",
+   "fr": "Moi, c'est Paul. Je viens de France.",
+   "audio": "ja-aboutme-02.mp3",
+   "hint": "ポールです。フ…",
+   "vocab": [
+    "フランス",
+    "来ました"
+   ],
+   "rom": "Pōru desu. Furansu kara kimashita."
+  },
+  {
+   "id": "ja-aboutme-03",
+   "en": "いいですね！どこに住んでいますか。",
+   "fr": "Sympa ! Vous habitez dans quelle ville ?",
+   "audio": "ja-aboutme-03.mp3",
+   "hint": "いいですね！ど…",
+   "vocab": [
+    "住んで"
+   ],
+   "rom": "ii desu ne! doko ni sunde imasu ka."
+  },
+  {
+   "id": "ja-aboutme-04",
+   "en": "リヨンで家族と住んでいます。",
+   "fr": "J'habite à Lyon avec ma famille.",
+   "audio": "ja-aboutme-04.mp3",
+   "hint": "リヨンで家族…",
+   "vocab": [
+    "リヨン",
+    "家族"
+   ],
+   "rom": "Riyon de kazoku to sunde imasu."
+  },
+  {
+   "id": "ja-aboutme-05",
+   "en": "素敵ですね。お仕事は何ですか。",
+   "fr": "Ça a l'air agréable. Vous faites quoi dans la vie ?",
+   "audio": "ja-aboutme-05.mp3",
+   "hint": "素敵ですね。…",
+   "vocab": [
+    "お仕事"
+   ],
+   "rom": "suteki desu ne. oshigoto wa nan desu ka."
+  },
+  {
+   "id": "ja-aboutme-06",
+   "en": "看護師です。病院で働いています。",
+   "fr": "Je suis infirmier. Je travaille dans un hôpital.",
+   "audio": "ja-aboutme-06.mp3",
+   "hint": "看護師です。病…",
+   "vocab": [
+    "看護師",
+    "働いて"
+   ],
+   "rom": "kangoshi desu. byōin de hataraite imasu."
+  },
+  {
+   "id": "ja-aboutme-07",
+   "en": "大変なお仕事ですね。好きですか。",
+   "fr": "C'est un métier difficile. Ça vous plaît ?",
+   "audio": "ja-aboutme-07.mp3",
+   "hint": "大変なお仕事で…",
+   "vocab": [
+    "大変",
+    "好き"
+   ],
+   "rom": "taihen na oshigoto desu ne. suki desu ka."
+  },
+  {
+   "id": "ja-aboutme-08",
+   "en": "はい、好きですが、よく疲れます。",
+   "fr": "Oui, j'aime ça, mais je suis souvent fatigué.",
+   "audio": "ja-aboutme-08.mp3",
+   "hint": "はい、好きです…",
+   "vocab": [
+    "好き",
+    "疲れます"
+   ],
+   "rom": "hai, suki desu ga, yoku tsukaremasu."
+  },
+  {
+   "id": "ja-aboutme-09",
+   "en": "休みの日は何をしていますか。",
+   "fr": "Que faites-vous pendant votre temps libre ?",
+   "audio": "ja-aboutme-09.mp3",
+   "hint": "休みの日は何…",
+   "vocab": [
+    "休みの日"
+   ],
+   "rom": "yasumi no hi wa nani o shite imasu ka."
+  },
+  {
+   "id": "ja-aboutme-10",
+   "en": "土曜はサッカーをして、料理もします。",
+   "fr": "Je joue au foot le samedi, et je cuisine aussi.",
+   "audio": "ja-aboutme-10.mp3",
+   "hint": "土曜はサッカーを…",
+   "vocab": [
+    "サッカー",
+    "料理"
+   ],
+   "rom": "doyō wa sakkā o shite, ryōri mo shimasu."
+  },
+  {
+   "id": "ja-aboutme-11",
+   "en": "日本語が上手ですね。どうして勉強しているんですか。",
+   "fr": "Votre japonais est très bon. Pourquoi l'apprenez-vous ?",
+   "audio": "ja-aboutme-11.mp3",
+   "hint": "日本語が上手…",
+   "vocab": [
+    "上手",
+    "勉強"
+   ],
+   "rom": "Nihongo ga jōzu desu ne. dōshite benkyō shite iru n desu ka."
+  },
+  {
+   "id": "ja-aboutme-12",
+   "en": "来年、日本へ旅行に行くんです。連絡を取り合いましょう。",
+   "fr": "Je pars au Japon l'an prochain. Gardons le contact !",
+   "audio": "ja-aboutme-12.mp3",
+   "hint": "来年、日本へ…",
+   "vocab": [
+    "来年",
+    "旅行"
+   ],
+   "rom": "rainen, Nihon e ryokō ni iku n desu. renraku o toriaimashō."
+  }
+ ]
+}

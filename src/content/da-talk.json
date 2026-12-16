@@ -1,0 +1,142 @@
+{
+ "id": "da-talk",
+ "title": "Exposé professionnel",
+ "lang": "da",
+ "icon": "🎤",
+ "order": 41,
+ "cefr": "C1",
+ "phrases": [
+  {
+   "id": "da-talk-01",
+   "en": "Godmorgen, alle sammen. I dag vil jeg gennemgå hovedresultaterne af vores årelange undersøgelse af kundefastholdelse.",
+   "fr": "Bonjour à tous. Aujourd'hui, je vais présenter les principaux résultats de notre étude pluriannuelle sur la fidélisation des clients.",
+   "audio": "da-talk-01.mp3",
+   "hint": "Godmorgen, alle sammen. I dag vil …",
+   "vocab": [
+    "hovedresultaterne",
+    "kundefastholdelse"
+   ]
+  },
+  {
+   "id": "da-talk-02",
+   "en": "Inden jeg går i dybden, vil jeg understrege, at tallene er foreløbige og bør tolkes med en vis forsigtighed.",
+   "fr": "Avant d'entrer dans le détail, précisons que ces chiffres sont préliminaires et à interpréter avec prudence.",
+   "audio": "da-talk-02.mp3",
+   "hint": "Inden jeg går i dybden, vil jeg understrege, …",
+   "vocab": [
+    "foreløbige",
+    "forsigtighed"
+   ]
+  },
+  {
+   "id": "da-talk-03",
+   "en": "Hovedtallet er slående: Frafaldet dalede med næsten en tredjedel, efter at vi havde omlagt hele onboarding-forløbet.",
+   "fr": "Le chiffre clé est frappant : l'attrition a baissé de près d'un tiers après la refonte de l'accueil des clients.",
+   "audio": "da-talk-03.mp3",
+   "hint": "Hovedtallet er slående: Frafaldet dalede med …",
+   "vocab": [
+    "slående",
+    "Frafaldet"
+   ]
+  },
+  {
+   "id": "da-talk-04",
+   "en": "Korrelation er ikke det samme som kausalitet, så vi gennemførte et kontrolleret forsøg for at udelukke sæsonudsving.",
+   "fr": "Corrélation n'est pas causalité, nous avons donc mené une expérience contrôlée pour écarter les effets saisonniers.",
+   "audio": "da-talk-04.mp3",
+   "hint": "Korrelation er ikke det samme som kausalitet, …",
+   "vocab": [
+    "kausalitet",
+    "sæsonudsving"
+   ]
+  },
+  {
+   "id": "da-talk-05",
+   "en": "Som I kan se på dette slide, vokser forskellen mellem de to grupper støt efter den tredje måned.",
+   "fr": "Comme vous le voyez sur cette diapositive, l'écart entre les deux groupes se creuse régulièrement après le troisième mois.",
+   "audio": "da-talk-05.mp3",
+   "hint": "Som I kan se på dette slide, …",
+   "vocab": [
+    "forskellen",
+    "støt"
+   ]
+  },
+  {
+   "id": "da-talk-06",
+   "en": "Det, der overraskede os mest, var, at rabatterne, som vi troede var den vigtigste drivkraft, næsten ikke gjorde en forskel.",
+   "fr": "Ce qui nous a le plus surpris, c'est que les remises, que nous croyions déterminantes, n'ont presque rien changé.",
+   "audio": "da-talk-06.mp3",
+   "hint": "Det, der overraskede os mest, var, at rabatterne, …",
+   "vocab": [
+    "overraskede",
+    "rabatterne"
+   ]
+  },
+  {
+   "id": "da-talk-07",
+   "en": "Det udfordrer en gammel antagelse i vores branche, nemlig at loyalitet bare kan købes for penge.",
+   "fr": "Cela remet en cause une vieille idée de notre secteur : la fidélité s'achèterait simplement.",
+   "audio": "da-talk-07.mp3",
+   "hint": "Det udfordrer en gammel antagelse i …",
+   "vocab": [
+    "antagelse",
+    "loyalitet"
+   ]
+  },
+  {
+   "id": "da-talk-08",
+   "en": "Jeg vil gerne være åben om en begrænsning: Vores stikprøve har en overvægt af bykunder, hvilket kan begrænse, hvor langt vi kan generalisere.",
+   "fr": "Je tiens à être transparent sur une limite : notre échantillon penche vers les clients urbains, ce qui restreint la portée de nos généralisations.",
+   "audio": "da-talk-08.mp3",
+   "hint": "Jeg vil gerne være åben om en begrænsning: Vores …",
+   "vocab": [
+    "begrænsning",
+    "stikprøve"
+   ]
+  },
+  {
+   "id": "da-talk-09",
+   "en": "Når det er sagt, virker den underliggende mekanisme robust, og den stemmer godt overens med, hvad forskningen ville forudsige.",
+   "fr": "Cela dit, le mécanisme sous-jacent semble robuste et concorde avec ce que prédirait la recherche.",
+   "audio": "da-talk-09.mp3",
+   "hint": "Når det er sagt, virker den underliggende mekanisme …",
+   "vocab": [
+    "mekanisme",
+    "forskningen"
+   ]
+  },
+  {
+   "id": "da-talk-10",
+   "en": "Som næste skridt anbefaler vi at udrulle det nye onboarding-forløb i alle regioner inden udgangen af første kvartal.",
+   "fr": "Comme prochaine étape, nous recommandons de déployer le nouveau parcours d'accueil dans toutes les régions avant la fin du premier trimestre.",
+   "audio": "da-talk-10.mp3",
+   "hint": "Som næste skridt anbefaler vi at udrulle …",
+   "vocab": [
+    "udrulle",
+    "kvartal"
+   ]
+  },
+  {
+   "id": "da-talk-11",
+   "en": "For at runde af er pointen enkel: Invester i de første halvfems dage, så ordner resten sig som regel selv.",
+   "fr": "Pour conclure, le message est simple : investissez dans les quatre-vingt-dix premiers jours, le reste suit généralement.",
+   "audio": "da-talk-11.mp3",
+   "hint": "For at runde af er pointen enkel: Invester …",
+   "vocab": [
+    "Invester",
+    "halvfems"
+   ]
+  },
+  {
+   "id": "da-talk-12",
+   "en": "Tak for jeres opmærksomhed. Jeg tager meget gerne imod spørgsmål, også de ubehagelige, som ingen rigtig tør stille.",
+   "fr": "Merci de votre attention. Je réponds volontiers aux questions, même aux plus gênantes, que personne n'ose vraiment poser.",
+   "audio": "da-talk-12.mp3",
+   "hint": "Tak for jeres opmærksomhed. Jeg tager meget …",
+   "vocab": [
+    "opmærksomhed",
+    "ubehagelige"
+   ]
+  }
+ ]
+}

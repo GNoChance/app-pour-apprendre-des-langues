@@ -15,7 +15,7 @@ export async function addXp(n: number, lang = 'en'): Promise<number> {
   })
 }
 
-import { LANGS, LEVELS, type Lang, type Level } from '../content/types'
+import { DEFAULT_LANGS, LANGS, LEVELS, type Lang, type Level } from '../content/types'
 
 /** Clé de réglage propre à une langue (l'anglais garde les clés historiques). */
 export const langKey = (base: string, lang: Lang = 'en') => (lang === 'en' ? base : `${base}:${lang}`)
@@ -59,7 +59,7 @@ export async function setPlaced(lang: Lang = 'en'): Promise<void> {
 export async function getEnabledLangs(): Promise<Lang[]> {
   const v = (await db.meta.get('langs'))?.value
   const ok = Array.isArray(v) ? LANGS.filter((l) => v.includes(l)) : []
-  return ok.length ? ok : [...LANGS]
+  return ok.length ? ok : [...DEFAULT_LANGS]
 }
 
 export async function setEnabledLangs(langs: Lang[]): Promise<void> {

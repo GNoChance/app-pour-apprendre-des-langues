@@ -1,0 +1,14 @@
+{"id":"ro-directions","title":"Demander son chemin","lang":"ro","icon":"🧭","order":11,"cefr":"A2","phrases":[
+ {"id":"ro-directions-01","en":"Scuzați-mă, unde este gara, vă rog?","fr":"Excusez-moi, où est la gare, s'il vous plaît ?","audio":"ro-directions-01.mp3","hint":"Scuzați-mă, unde …","vocab":["scuzați-mă","gara"]},
+ {"id":"ro-directions-02","en":"Nu este departe. Mergeți drept pe această stradă.","fr":"Ce n'est pas loin. Allez tout droit dans cette rue.","audio":"ro-directions-02.mp3","hint":"Nu este departe. …","vocab":["departe","drept"]},
+ {"id":"ro-directions-03","en":"Cât durează? Am o geantă foarte grea.","fr":"Combien de temps ça prend ? J'ai un sac très lourd.","audio":"ro-directions-03.mp3","hint":"Cât durează? Am …","vocab":["durează","geantă"]},
+ {"id":"ro-directions-04","en":"Vreo zece minute pe jos, apoi o luați la stânga la semafor.","fr":"Environ dix minutes à pied, puis à gauche au feu.","audio":"ro-directions-04.mp3","hint":"Vreo zece minute pe …","vocab":["pe jos","semafor"]},
+ {"id":"ro-directions-05","en":"La stânga la semafor. Și după aceea?","fr":"À gauche au feu. Et après ?","audio":"ro-directions-05.mp3","hint":"La stânga …","vocab":["stânga","după aceea"]},
+ {"id":"ro-directions-06","en":"Gara este chiar în spatele băncii mari.","fr":"La gare est juste derrière la grande banque.","audio":"ro-directions-06.mp3","hint":"Gara este chiar …","vocab":["spatele","băncii"]},
+ {"id":"ro-directions-07","en":"Perfect, mulțumesc. Există autobuz spre aeroport?","fr":"Parfait, merci. Y a-t-il un bus pour l'aéroport ?","audio":"ro-directions-07.mp3","hint":"Perfect, mulțumesc. …","vocab":["autobuz","aeroport"]},
+ {"id":"ro-directions-08","en":"Da, linia doisprezece. Stația este peste drum.","fr":"Oui, la ligne douze. L'arrêt est de l'autre côté de la rue.","audio":"ro-directions-08.mp3","hint":"Da, linia doisprezece. …","vocab":["linia","peste drum"]},
+ {"id":"ro-directions-09","en":"Scuzați-mă, puteți repeta mai rar, vă rog?","fr":"Excusez-moi, pouvez-vous répéter plus lentement, s'il vous plaît ?","audio":"ro-directions-09.mp3","hint":"Scuzați-mă, puteți repeta …","vocab":["repeta","mai rar"]},
+ {"id":"ro-directions-10","en":"Sigur. Traversați strada, iar stația e lângă farmacie.","fr":"Bien sûr. Traversez la rue, l'arrêt est à côté de la pharmacie.","audio":"ro-directions-10.mp3","hint":"Sigur. Traversați strada, …","vocab":["traversați","farmacie"]},
+ {"id":"ro-directions-11","en":"Acum am înțeles. Vă mulțumesc mult pentru ajutor!","fr":"Maintenant j'ai compris. Merci beaucoup pour votre aide !","audio":"ro-directions-11.mp3","hint":"Acum am înțeles. …","vocab":["am înțeles","ajutor"]},
+ {"id":"ro-directions-12","en":"Cu plăcere. Drum bun și călătorie plăcută!","fr":"Avec plaisir. Bonne route et bon voyage !","audio":"ro-directions-12.mp3","hint":"Cu plăcere. Drum …","vocab":["cu plăcere","drum bun"]}
+]}

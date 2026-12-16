@@ -1,0 +1,142 @@
+{
+ "id": "da-complaint",
+ "title": "Retard et réclamation",
+ "lang": "da",
+ "icon": "🧾",
+ "order": 22,
+ "cefr": "B1",
+ "phrases": [
+  {
+   "id": "da-complaint-01",
+   "en": "Godaften, kundeservice. Hvad kan jeg hjælpe dig med?",
+   "fr": "Bonsoir, service client. En quoi puis-je vous aider ?",
+   "audio": "da-complaint-01.mp3",
+   "hint": "Godaften, kundeservice. Hvad …",
+   "vocab": [
+    "kundeservice",
+    "hjælpe"
+   ]
+  },
+  {
+   "id": "da-complaint-02",
+   "en": "Mit fly var fem timer forsinket, og ingen fortalte os hvorfor.",
+   "fr": "Mon vol a eu cinq heures de retard et personne ne nous a dit pourquoi.",
+   "audio": "da-complaint-02.mp3",
+   "hint": "Mit fly var fem timer …",
+   "vocab": [
+    "fly",
+    "forsinket"
+   ]
+  },
+  {
+   "id": "da-complaint-03",
+   "en": "Det må jeg undskylde. Der var et teknisk problem med flyet.",
+   "fr": "Je suis vraiment désolé. Il y a eu un problème technique avec l'avion.",
+   "audio": "da-complaint-03.mp3",
+   "hint": "Det må jeg undskylde. …",
+   "vocab": [
+    "undskylde",
+    "teknisk"
+   ]
+  },
+  {
+   "id": "da-complaint-04",
+   "en": "Jeg forstår det, men jeg gik glip af et vigtigt møde på grund af forsinkelsen.",
+   "fr": "Je comprends, mais j'ai raté une réunion importante à cause de ce retard.",
+   "audio": "da-complaint-04.mp3",
+   "hint": "Jeg forstår det, men jeg …",
+   "vocab": [
+    "gik glip af",
+    "forsinkelsen"
+   ]
+  },
+  {
+   "id": "da-complaint-05",
+   "en": "Vi kan tilbyde dig en rejsevoucher til din næste flyvning hos os.",
+   "fr": "Nous pouvons vous offrir un bon de voyage pour votre prochain vol chez nous.",
+   "audio": "da-complaint-05.mp3",
+   "hint": "Vi kan tilbyde dig en …",
+   "vocab": [
+    "tilbyde",
+    "rejsevoucher"
+   ]
+  },
+  {
+   "id": "da-complaint-06",
+   "en": "En voucher er ikke nok. Jeg vil gerne have billetten refunderet.",
+   "fr": "Un bon ne suffit pas. Je voudrais un remboursement du billet.",
+   "audio": "da-complaint-06.mp3",
+   "hint": "En voucher er ikke …",
+   "vocab": [
+    "voucher",
+    "refunderet"
+   ]
+  },
+  {
+   "id": "da-complaint-07",
+   "en": "Det kan jeg desværre ikke godkende, fordi forsinkelsen lå uden for vores kontrol.",
+   "fr": "Je ne peux malheureusement pas l'approuver, car le retard échappait à notre contrôle.",
+   "audio": "da-complaint-07.mp3",
+   "hint": "Det kan jeg desværre ikke …",
+   "vocab": [
+    "godkende",
+    "kontrol"
+   ]
+  },
+  {
+   "id": "da-complaint-08",
+   "en": "Så vil jeg gerne tale med din chef, hvis det er muligt.",
+   "fr": "Alors je voudrais parler à votre responsable, si c'est possible.",
+   "audio": "da-complaint-08.mp3",
+   "hint": "Så vil jeg gerne tale …",
+   "vocab": [
+    "chef",
+    "muligt"
+   ]
+  },
+  {
+   "id": "da-complaint-09",
+   "en": "Hun er der ikke i aften, men hun kan ringe til dig i morgen.",
+   "fr": "Elle n'est pas là ce soir, mais elle peut vous rappeler demain.",
+   "audio": "da-complaint-09.mp3",
+   "hint": "Hun er der ikke i aften, …",
+   "vocab": [
+    "aften",
+    "ringe"
+   ]
+  },
+  {
+   "id": "da-complaint-10",
+   "en": "Jeg vil hellere skrive en officiel klage. Hvor skal jeg sende den hen?",
+   "fr": "Je préfère écrire une réclamation officielle. Où dois-je l'envoyer ?",
+   "audio": "da-complaint-10.mp3",
+   "hint": "Jeg vil hellere skrive en …",
+   "vocab": [
+    "officiel klage",
+    "sende"
+   ]
+  },
+  {
+   "id": "da-complaint-11",
+   "en": "Du kan udfylde denne formular, så svarer vi inden for to uger.",
+   "fr": "Vous pouvez remplir ce formulaire et nous répondrons sous deux semaines.",
+   "audio": "da-complaint-11.mp3",
+   "hint": "Du kan udfylde denne formular, …",
+   "vocab": [
+    "formular",
+    "svarer"
+   ]
+  },
+  {
+   "id": "da-complaint-12",
+   "en": "Tak. Jeg håber, det ikke sker igen, for jeg flyver ofte med jer.",
+   "fr": "Merci. J'espère que ça ne se reproduira pas, car je voyage souvent avec vous.",
+   "audio": "da-complaint-12.mp3",
+   "hint": "Tak. Jeg håber, det ikke …",
+   "vocab": [
+    "håber",
+    "ofte"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,14 @@
+{"id":"sv-directions","title":"Demander son chemin","lang":"sv","icon":"🧭","order":11,"cefr":"A2","phrases":[
+{"id":"sv-directions-01","en":"Ursäkta, var ligger centralstationen?","fr":"Excusez-moi, où est la gare centrale ?","audio":"sv-directions-01.mp3","hint":"Ursäkta, …","vocab":["Ursäkta","centralstationen"]},
+{"id":"sv-directions-02","en":"Det är inte långt. Gå rakt fram längs gatan.","fr":"Ce n'est pas loin. Allez tout droit le long de la rue.","audio":"sv-directions-02.mp3","hint":"Det är inte långt. …","vocab":["rakt fram","gatan"]},
+{"id":"sv-directions-03","en":"Hur långt är det? Jag har en tung väska.","fr":"C'est à quelle distance ? J'ai un sac lourd.","audio":"sv-directions-03.mp3","hint":"Hur långt är det? …","vocab":["tung","väska"]},
+{"id":"sv-directions-04","en":"Cirka tio minuter till fots. Sväng vänster vid trafikljuset.","fr":"Environ dix minutes à pied. Tournez à gauche au feu.","audio":"sv-directions-04.mp3","hint":"Cirka tio minuter …","vocab":["till fots","vänster"]},
+{"id":"sv-directions-05","en":"Vänster vid trafikljuset. Och sedan då?","fr":"À gauche au feu. Et ensuite ?","audio":"sv-directions-05.mp3","hint":"Vänster vid …","vocab":["trafikljuset"]},
+{"id":"sv-directions-06","en":"Sedan ser du en stor bank. Stationen ligger bakom.","fr":"Ensuite, vous verrez une grande banque. La gare est derrière.","audio":"sv-directions-06.mp3","hint":"Sedan ser du en …","vocab":["bank","bakom"]},
+{"id":"sv-directions-07","en":"Tack! Går det en buss till flygplatsen?","fr":"Merci ! Y a-t-il un bus pour l'aéroport ?","audio":"sv-directions-07.mp3","hint":"Tack! Går det …","vocab":["buss","flygplatsen"]},
+{"id":"sv-directions-08","en":"Ja, nummer tolv. Hållplatsen ligger mittemot.","fr":"Oui, le numéro douze. L'arrêt est en face.","audio":"sv-directions-08.mp3","hint":"Ja, nummer …","vocab":["Hållplatsen","mittemot"]},
+{"id":"sv-directions-09","en":"Förlåt, kan du säga det igen, lite långsammare?","fr":"Pardon, pouvez-vous le redire un peu plus lentement ?","audio":"sv-directions-09.mp3","hint":"Förlåt, kan du …","vocab":["Förlåt","långsammare"]},
+{"id":"sv-directions-10","en":"Visst. Gå över gatan, hållplatsen ligger bredvid apoteket.","fr":"Bien sûr. Traversez la rue, l'arrêt est à côté de la pharmacie.","audio":"sv-directions-10.mp3","hint":"Visst. Gå över …","vocab":["över gatan","bredvid"]},
+{"id":"sv-directions-11","en":"Nu förstår jag. Tack så mycket för hjälpen!","fr":"Maintenant je comprends. Merci beaucoup pour votre aide !","audio":"sv-directions-11.mp3","hint":"Nu förstår jag. …","vocab":["förstår","hjälpen"]},
+{"id":"sv-directions-12","en":"Ingen orsak. Ha en trevlig resa!","fr":"Je vous en prie. Bon voyage !","audio":"sv-directions-12.mp3","hint":"Ingen orsak. …","vocab":["Ingen orsak","resa"]}
+]}

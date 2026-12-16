@@ -1,0 +1,142 @@
+{
+ "id": "da-negotiate",
+ "title": "Négocier",
+ "lang": "da",
+ "icon": "🤝",
+ "order": 40,
+ "cefr": "C1",
+ "phrases": [
+  {
+   "id": "da-negotiate-01",
+   "en": "Tak, fordi I har afsat tid. Jeg regner med, at vi i dag kan finde fælles fodslag om leveranceaftalen.",
+   "fr": "Merci d'avoir pris le temps. J'espère que nous trouverons aujourd'hui un terrain d'entente sur le contrat d'approvisionnement.",
+   "audio": "da-negotiate-01.mp3",
+   "hint": "Tak, fordi I har afsat tid. Jeg regner …",
+   "vocab": [
+    "fælles fodslag",
+    "leveranceaftalen"
+   ]
+  },
+  {
+   "id": "da-negotiate-02",
+   "en": "Det er vi bestemt åbne for, men vi skal være ærlige: Jeres seneste tilbud ligger noget over vores budget.",
+   "fr": "Nous y sommes ouverts, mais soyons francs : votre dernière offre dépasse nettement notre budget.",
+   "audio": "da-negotiate-02.mp3",
+   "hint": "Det er vi bestemt åbne for, men vi …",
+   "vocab": [
+    "ærlige",
+    "tilbud"
+   ]
+  },
+  {
+   "id": "da-negotiate-03",
+   "en": "Tak for ærligheden. Til gengæld afspejler vores priser den kvalitet og pålidelighed, som vi har leveret år efter år.",
+   "fr": "Merci de votre franchise. En revanche, nos prix reflètent la qualité et la fiabilité que nous offrons année après année.",
+   "audio": "da-negotiate-03.mp3",
+   "hint": "Tak for ærligheden. Til gengæld afspejler vores priser …",
+   "vocab": [
+    "afspejler",
+    "pålidelighed"
+   ]
+  },
+  {
+   "id": "da-negotiate-04",
+   "en": "Det bestrider ingen. Alligevel bliver vi friet til af to andre leverandører, som vil underbyde jer med femten procent.",
+   "fr": "Personne ne le conteste. Pourtant, deux autres fournisseurs nous courtisent et sont prêts à vous sous-coter de quinze pour cent.",
+   "audio": "da-negotiate-04.mp3",
+   "hint": "Det bestrider ingen. Alligevel bliver vi friet til …",
+   "vocab": [
+    "friet til",
+    "underbyde"
+   ]
+  },
+  {
+   "id": "da-negotiate-05",
+   "en": "Billigst er ikke altid bedst, som I måske har erfaret på den hårde måde med jeres forrige leverandør.",
+   "fr": "Le moins cher n'est pas toujours le meilleur, comme vous l'avez peut-être appris à vos dépens avec votre précédent fournisseur.",
+   "audio": "da-negotiate-05.mp3",
+   "hint": "Billigst er ikke altid bedst, som I …",
+   "vocab": [
+    "Billigst",
+    "hårde måde"
+   ]
+  },
+  {
+   "id": "da-negotiate-06",
+   "en": "Touché. Hvis vi nu forpligtede os på tre år, ville det så give jer luft til at justere stykprisen?",
+   "fr": "Touché. Et si nous nous engagions sur trois ans, cela vous laisserait-il de la marge sur le prix unitaire ?",
+   "audio": "da-negotiate-06.mp3",
+   "hint": "Touché. Hvis vi nu forpligtede os på tre …",
+   "vocab": [
+    "forpligtede",
+    "stykprisen"
+   ]
+  },
+  {
+   "id": "da-negotiate-07",
+   "en": "En længere binding ville give mig mere at arbejde med, hvis vi også tager betalingsbetingelserne op, som er ret hårde for os.",
+   "fr": "Un engagement plus long me donnerait plus de marge, si nous revoyons aussi les conditions de paiement, assez dures pour nous.",
+   "audio": "da-negotiate-07.mp3",
+   "hint": "En længere binding ville give mig mere at arbejde …",
+   "vocab": [
+    "binding",
+    "betalingsbetingelserne"
+   ]
+  },
+  {
+   "id": "da-negotiate-08",
+   "en": "Vi kan godt strække os til tres dage, men jeg vil have noget til gengæld, måske et prisstop i hele perioden.",
+   "fr": "Nous pouvons aller jusqu'à soixante jours, mais je veux une contrepartie, peut-être un gel des prix sur toute la durée.",
+   "audio": "da-negotiate-08.mp3",
+   "hint": "Vi kan godt strække os til tres dage, …",
+   "vocab": [
+    "strække os",
+    "prisstop"
+   ]
+  },
+  {
+   "id": "da-negotiate-09",
+   "en": "Et fuldt prisstop er for meget forlangt, men et loft over de årlige stigninger, koblet til inflationen, kunne gå.",
+   "fr": "Un gel total est beaucoup demander, mais un plafond sur les hausses annuelles, indexé sur l'inflation, pourrait passer.",
+   "audio": "da-negotiate-09.mp3",
+   "hint": "Et fuldt prisstop er for meget forlangt, men …",
+   "vocab": [
+    "loft",
+    "inflationen"
+   ]
+  },
+  {
+   "id": "da-negotiate-10",
+   "en": "Det er et skridt i den rigtige retning. Min røde linje er enhver bod, der udløses automatisk.",
+   "fr": "C'est un pas dans la bonne direction. Ma ligne rouge, c'est toute pénalité qui se déclenche automatiquement.",
+   "audio": "da-negotiate-10.mp3",
+   "hint": "Det er et skridt i den rigtige …",
+   "vocab": [
+    "røde linje",
+    "bod"
+   ]
+  },
+  {
+   "id": "da-negotiate-11",
+   "en": "Forstået. Lad os lægge det til side og vende tilbage, når hovedtallene er på plads.",
+   "fr": "Compris. Mettons cela de côté et revenons-y quand les chiffres principaux seront fixés.",
+   "audio": "da-negotiate-11.mp3",
+   "hint": "Forstået. Lad os lægge det til …",
+   "vocab": [
+    "lægge det til side",
+    "hovedtallene"
+   ]
+  },
+  {
+   "id": "da-negotiate-12",
+   "en": "Jeg tager det med til bestyrelsen, men jeg er forsigtigt optimistisk og tror, vi kan give håndslag inden fredag.",
+   "fr": "J'en parlerai à mon conseil, mais je suis prudemment optimiste : nous pourrions nous serrer la main d'ici vendredi.",
+   "audio": "da-negotiate-12.mp3",
+   "hint": "Jeg tager det med til bestyrelsen, men jeg …",
+   "vocab": [
+    "bestyrelsen",
+    "håndslag"
+   ]
+  }
+ ]
+}

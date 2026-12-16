@@ -1,0 +1,119 @@
+{
+ "id": "pl-airport",
+ "title": "À l'aéroport",
+ "lang": "pl",
+ "icon": "✈️",
+ "order": 1,
+ "cefr": "A1",
+ "phrases": [
+  {
+   "id": "pl-airport-01",
+   "en": "Dzień dobry! Paszport, proszę.",
+   "fr": "Bonjour ! Passeport, s'il vous plaît.",
+   "audio": "pl-airport-01.mp3",
+   "hint": "Dzień dobry!…",
+   "vocab": [
+    "Paszport",
+    "proszę"
+   ]
+  },
+  {
+   "id": "pl-airport-02",
+   "en": "Oto mój paszport.",
+   "fr": "Voici mon passeport.",
+   "audio": "pl-airport-02.mp3",
+   "hint": "Oto…",
+   "vocab": [
+    "paszport"
+   ]
+  },
+  {
+   "id": "pl-airport-03",
+   "en": "Dokąd Pan leci?",
+   "fr": "Où allez-vous ?",
+   "audio": "pl-airport-03.mp3",
+   "hint": "Dokąd…",
+   "vocab": [
+    "Dokąd",
+    "leci"
+   ]
+  },
+  {
+   "id": "pl-airport-04",
+   "en": "Lecę do Londynu.",
+   "fr": "Je vais à Londres.",
+   "audio": "pl-airport-04.mp3",
+   "hint": "Lecę…",
+   "vocab": [
+    "Lecę",
+    "Londynu"
+   ]
+  },
+  {
+   "id": "pl-airport-05",
+   "en": "Okno czy korytarz?",
+   "fr": "Hublot ou couloir ?",
+   "audio": "pl-airport-05.mp3",
+   "hint": "Okno…",
+   "vocab": [
+    "Okno",
+    "korytarz"
+   ]
+  },
+  {
+   "id": "pl-airport-06",
+   "en": "Poproszę miejsce przy oknie.",
+   "fr": "Je voudrais une place côté fenêtre.",
+   "audio": "pl-airport-06.mp3",
+   "hint": "Poproszę miejsce…",
+   "vocab": [
+    "Poproszę",
+    "miejsce"
+   ]
+  },
+  {
+   "id": "pl-airport-07",
+   "en": "Czy ma Pan bagaż do nadania?",
+   "fr": "Avez-vous des bagages à enregistrer ?",
+   "audio": "pl-airport-07.mp3",
+   "hint": "Czy ma…",
+   "vocab": [
+    "bagaż",
+    "nadania"
+   ]
+  },
+  {
+   "id": "pl-airport-08",
+   "en": "Tylko jedną walizkę.",
+   "fr": "Juste une valise.",
+   "audio": "pl-airport-08.mp3",
+   "hint": "Tylko…",
+   "vocab": [
+    "jedną",
+    "walizkę"
+   ]
+  },
+  {
+   "id": "pl-airport-09",
+   "en": "Oto Pana karta pokładowa.",
+   "fr": "Voici votre carte d'embarquement.",
+   "audio": "pl-airport-09.mp3",
+   "hint": "Oto Pana…",
+   "vocab": [
+    "karta",
+    "pokładowa"
+   ]
+  },
+  {
+   "id": "pl-airport-10",
+   "en": "Które to wyjście?",
+   "fr": "Quelle est la porte ?",
+   "audio": "pl-airport-10.mp3",
+   "hint": "Które…",
+   "vocab": [
+    "Które",
+    "wyjście"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,142 @@
+{
+ "id": "pl-nuance",
+ "title": "Argumenter avec nuance",
+ "lang": "pl",
+ "icon": "⚖️",
+ "order": 50,
+ "cefr": "C2",
+ "phrases": [
+  {
+   "id": "pl-nuance-01",
+   "en": "Kuszące byłoby uznać, że technologia uczyniła nas bardziej samotnymi, a przecież dowody, jeśli w ogóle można je tak nazwać, wskazują jednocześnie w kilku kierunkach.",
+   "fr": "Il serait tentant de conclure que la technologie nous a rendus plus seuls, or les preuves, si l'on peut les appeler ainsi, pointent dans plusieurs directions à la fois.",
+   "audio": "pl-nuance-01.mp3",
+   "hint": "Kuszące byłoby uznać, że technologia uczyniła nas bardziej samotnymi, a…",
+   "vocab": [
+    "technologia",
+    "jednocześnie"
+   ]
+  },
+  {
+   "id": "pl-nuance-02",
+   "en": "Zgoda, ale z pewnością przyzna Pan, że sama ilość czasu spędzanego przed ekranem zmieniła nasze relacje, na lepsze czy na gorsze.",
+   "fr": "Soit, mais vous concéderez sûrement que le temps passé devant les écrans a transformé nos relations, en bien ou en mal.",
+   "audio": "pl-nuance-02.mp3",
+   "hint": "Zgoda, ale z pewnością przyzna Pan, że sama…",
+   "vocab": [
+    "pewnością",
+    "spędzanego"
+   ]
+  },
+  {
+   "id": "pl-nuance-03",
+   "en": "Tyle przyznam, choć stanowczo oponowałbym przeciwko utożsamianiu zmiany z pogorszeniem, bo dokładnie to samo ludzie mówili kiedyś o wynalazku Gutenberga.",
+   "fr": "Je le concède, mais je refuserais d'assimiler changement et déclin : on disait exactement la même chose de l'imprimerie.",
+   "audio": "pl-nuance-03.mp3",
+   "hint": "Tyle przyznam, choć stanowczo oponowałbym przeciwko utożsamianiu zmiany…",
+   "vocab": [
+    "utożsamianiu",
+    "pogorszeniem"
+   ]
+  },
+  {
+   "id": "pl-nuance-04",
+   "en": "Trafna analogia, ale tylko do pewnego stopnia, bo żadna prasa drukarska nie śledziła każdego wahania czytelnika po to, by coś mu sprzedać.",
+   "fr": "Analogie juste, jusqu'à un certain point : aucune presse d'imprimerie ne traquait chaque hésitation de son lecteur pour lui vendre quelque chose.",
+   "audio": "pl-nuance-04.mp3",
+   "hint": "Trafna analogia, ale tylko do pewnego stopnia, bo żadna…",
+   "vocab": [
+    "drukarska",
+    "czytelnika"
+   ]
+  },
+  {
+   "id": "pl-nuance-05",
+   "en": "Co raczej potwierdza moją tezę, że problem tkwi mniej w samych narzędziach, a bardziej w interesach tych, którzy nimi władają.",
+   "fr": "Ce qui confirme plutôt ma thèse : le problème tient moins aux outils eux-mêmes qu'aux intérêts de ceux qui les manient.",
+   "audio": "pl-nuance-05.mp3",
+   "hint": "Co raczej potwierdza moją tezę, że problem tkwi…",
+   "vocab": [
+    "potwierdza",
+    "narzędziach"
+   ]
+  },
+  {
+   "id": "pl-nuance-06",
+   "en": "A jednak można by twierdzić, że narzędzie świadomie zaprojektowane tak, by uzależniać, trudno nazwać neutralnym, niezależnie od dobrych intencji tych, którzy go używają.",
+   "fr": "Et pourtant, on pourrait soutenir qu'un outil conçu pour rendre dépendant est difficilement neutre, quelles que soient les bonnes intentions de ses utilisateurs.",
+   "audio": "pl-nuance-06.mp3",
+   "hint": "A jednak można by twierdzić, że narzędzie świadomie zaprojektowane…",
+   "vocab": [
+    "zaprojektowane",
+    "niezależnie"
+   ]
+  },
+  {
+   "id": "pl-nuance-07",
+   "en": "Neutralność to wygodny mit, przyznaję, ale równie wygodny jest pogląd, że jesteśmy bezradnymi marionetkami, za których sznurki pociąga jakiś algorytm.",
+   "fr": "La neutralité est un mythe commode, je l'admets, mais l'idée que nous serions des marionnettes dont un algorithme tire les ficelles l'est tout autant.",
+   "audio": "pl-nuance-07.mp3",
+   "hint": "Neutralność to wygodny mit, przyznaję, ale równie wygodny…",
+   "vocab": [
+    "Neutralność",
+    "marionetkami"
+   ]
+  },
+  {
+   "id": "pl-nuance-08",
+   "en": "Bezradnymi nie, lecz byłoby nieszczerze udawać, że wolna wola działa bez zakłóceń, gdy miliardy wydaje się na projektowanie naszych impulsów.",
+   "fr": "Impuissants, non ; mais il serait malhonnête de prétendre que le libre arbitre fonctionne sans entrave quand on dépense des milliards à façonner nos impulsions.",
+   "audio": "pl-nuance-08.mp3",
+   "hint": "Bezradnymi nie, lecz byłoby nieszczerze udawać, że wolna…",
+   "vocab": [
+    "nieszczerze",
+    "projektowanie"
+   ]
+  },
+  {
+   "id": "pl-nuance-09",
+   "en": "Jest w tym pewna ironia, że w ogóle o tym dyskutujemy, skoro większość z nas jeszcze przed końcem wieczoru zerknie na telefon.",
+   "fr": "Il y a une certaine ironie à en débattre, sachant que la plupart d'entre nous regarderont leur téléphone avant la fin de la soirée.",
+   "audio": "pl-nuance-09.mp3",
+   "hint": "Jest w tym pewna ironia, że w ogóle o…",
+   "vocab": [
+    "dyskutujemy",
+    "większość"
+   ]
+  },
+  {
+   "id": "pl-nuance-10",
+   "en": "Ironię na bok: prawdziwe pytanie nie brzmi, czy mamy całkiem z nich zrezygnować, lecz jak z nich korzystać, nie dając się im wykorzystywać.",
+   "fr": "Ironie mise à part, la vraie question n'est pas de s'en passer tout à fait, mais de les utiliser sans se laisser utiliser par eux.",
+   "audio": "pl-nuance-10.mp3",
+   "hint": "Ironię na bok: prawdziwe pytanie nie brzmi, czy mamy…",
+   "vocab": [
+    "zrezygnować",
+    "wykorzystywać"
+   ]
+  },
+  {
+   "id": "pl-nuance-11",
+   "en": "Zgadzam się całkowicie, choć podejrzewam, że odpowiedź okaże się w dłuższej perspektywie mniej kwestią indywidualnej dyscypliny, a bardziej wspólnych regulacji prawnych.",
+   "fr": "Tout à fait d'accord, même si je soupçonne que la réponse relèvera à terme moins de la discipline individuelle que d'une régulation collective.",
+   "audio": "pl-nuance-11.mp3",
+   "hint": "Zgadzam się całkowicie, choć podejrzewam, że odpowiedź okaże…",
+   "vocab": [
+    "perspektywie",
+    "indywidualnej"
+   ]
+  },
+  {
+   "id": "pl-nuance-12",
+   "en": "Być może, choć historia uczy, że regulacje pojawiają się zwykle wtedy, gdy są najmniej przydatne, i to o wiele za późno, by cokolwiek zmienić.",
+   "fr": "Peut-être, mais l'histoire montre que la régulation arrive d'ordinaire quand elle est le moins utile, et bien trop tard pour changer quoi que ce soit.",
+   "audio": "pl-nuance-12.mp3",
+   "hint": "Być może, choć historia uczy, że regulacje pojawiają się zwykle…",
+   "vocab": [
+    "regulacje",
+    "przydatne"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,14 @@
+{"id":"nl-aboutme","title":"Parler de soi","lang":"nl","icon":"🙋","order":12,"cefr":"A2","phrases":[
+ {"id":"nl-aboutme-01","en":"Hoi, ik ben Sarah. Leuk je te ontmoeten!","fr":"Salut, moi c'est Sarah. Enchantée !","audio":"nl-aboutme-01.mp3","hint":"Hoi, ik ben …","vocab":["Leuk","ontmoeten"]},
+ {"id":"nl-aboutme-02","en":"Ook leuk! Ik ben Paul, uit Frankrijk.","fr":"Enchanté aussi ! Je suis Paul, de France.","audio":"nl-aboutme-02.mp3","hint":"Ook leuk! Ik …","vocab":["Frankrijk"]},
+ {"id":"nl-aboutme-03","en":"Oh, gaaf! In welke stad woon je?","fr":"Oh, sympa ! Dans quelle ville tu habites ?","audio":"nl-aboutme-03.mp3","hint":"Oh, gaaf! In …","vocab":["stad","woon"]},
+ {"id":"nl-aboutme-04","en":"Ik woon in Lyon met mijn gezin.","fr":"J'habite à Lyon avec ma famille.","audio":"nl-aboutme-04.mp3","hint":"Ik woon in …","vocab":["woon","gezin"]},
+ {"id":"nl-aboutme-05","en":"Dat klinkt fijn. Wat voor werk doe je?","fr":"Ça a l'air agréable. Tu fais quoi comme travail ?","audio":"nl-aboutme-05.mp3","hint":"Dat klinkt fijn. …","vocab":["werk"]},
+ {"id":"nl-aboutme-06","en":"Ik ben verpleegkundige, in een groot ziekenhuis.","fr":"Je suis infirmier, dans un grand hôpital.","audio":"nl-aboutme-06.mp3","hint":"Ik ben verpleegkundige, …","vocab":["verpleegkundige","ziekenhuis"]},
+ {"id":"nl-aboutme-07","en":"Wow, zwaar werk. Vind je het leuk?","fr":"Waouh, un travail dur. Ça te plaît ?","audio":"nl-aboutme-07.mp3","hint":"Wow, zwaar werk. …","vocab":["zwaar"]},
+ {"id":"nl-aboutme-08","en":"Ja, maar ik ben vaak moe.","fr":"Oui, mais je suis souvent fatigué.","audio":"nl-aboutme-08.mp3","hint":"Ja, maar …","vocab":["vaak","moe"]},
+ {"id":"nl-aboutme-09","en":"Wat doe je in je vrije tijd?","fr":"Qu'est-ce que tu fais pendant ton temps libre ?","audio":"nl-aboutme-09.mp3","hint":"Wat doe je …","vocab":["vrije tijd"]},
+ {"id":"nl-aboutme-10","en":"Ik voetbal op zaterdag en kook graag.","fr":"Je joue au foot le samedi et j'aime cuisiner.","audio":"nl-aboutme-10.mp3","hint":"Ik voetbal op …","vocab":["voetbal","kook"]},
+ {"id":"nl-aboutme-11","en":"Je Nederlands is goed. Waarom leer je het?","fr":"Ton néerlandais est bon. Pourquoi tu l'apprends ?","audio":"nl-aboutme-11.mp3","hint":"Je Nederlands is …","vocab":["Nederlands","leer"]},
+ {"id":"nl-aboutme-12","en":"Dank je! Volgend jaar wil ik reizen.","fr":"Merci ! L'année prochaine, je veux voyager.","audio":"nl-aboutme-12.mp3","hint":"Dank je! Volgend …","vocab":["Volgend jaar","reizen"]}
+]}

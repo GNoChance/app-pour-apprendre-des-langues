@@ -17,7 +17,7 @@
   import { startAutoSync, syncNow, type SyncResult } from './lib/sync'
   import { getCefr, getEnabledLangs, getLang, getTheme, isPlaced, setLang } from './lib/progress'
   import { applyTheme } from './lib/themes'
-  import type { Lang } from './content/types'
+  import { DEFAULT_LANGS, type Lang } from './content/types'
   import { db, requestPersistence } from './lib/db'
   import { unlockAudio, warmAudio } from './lib/audio'
   import { scenariosAt } from './content'
@@ -25,7 +25,7 @@
   type Screen = 'home' | 'session' | 'review' | 'settings' | 'placement' | 'chat' | 'auth' | 'profile' | 'stats' | 'friends' | 'leaderboard' | 'admin'
   let screen = $state<Screen>('home')
   let user = $state<UserInfo | null>(null)
-  let langs = $state<Lang[]>(['en', 'it', 'es'])
+  let langs = $state<Lang[]>([...DEFAULT_LANGS])
   let status = $state('Non synchronisé')
   let refresh = $state(0)
   let run = $state<{ id: string; lang: Lang }>({ id: '', lang: 'en' })

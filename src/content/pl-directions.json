@@ -1,0 +1,142 @@
+{
+ "id": "pl-directions",
+ "title": "Demander son chemin",
+ "lang": "pl",
+ "icon": "🧭",
+ "order": 11,
+ "cefr": "A2",
+ "phrases": [
+  {
+   "id": "pl-directions-01",
+   "en": "Przepraszam, gdzie jest dworzec kolejowy?",
+   "fr": "Excusez-moi, où est la gare ?",
+   "audio": "pl-directions-01.mp3",
+   "hint": "Przepraszam, gdzie…",
+   "vocab": [
+    "Przepraszam",
+    "kolejowy"
+   ]
+  },
+  {
+   "id": "pl-directions-02",
+   "en": "To niedaleko. Proszę iść prosto tą ulicą.",
+   "fr": "Ce n'est pas loin. Allez tout droit dans cette rue.",
+   "audio": "pl-directions-02.mp3",
+   "hint": "To niedaleko. Proszę…",
+   "vocab": [
+    "niedaleko",
+    "prosto"
+   ]
+  },
+  {
+   "id": "pl-directions-03",
+   "en": "Ile to zajmie? Mam ciężką torbę.",
+   "fr": "Combien de temps ça prend ? J'ai un sac lourd.",
+   "audio": "pl-directions-03.mp3",
+   "hint": "Ile to…",
+   "vocab": [
+    "zajmie",
+    "ciężką"
+   ]
+  },
+  {
+   "id": "pl-directions-04",
+   "en": "Około dziesięciu minut pieszo. Potem w lewo przy światłach.",
+   "fr": "Environ dix minutes à pied. Puis à gauche au feu.",
+   "audio": "pl-directions-04.mp3",
+   "hint": "Około dziesięciu minut pieszo.…",
+   "vocab": [
+    "dziesięciu",
+    "światłach"
+   ]
+  },
+  {
+   "id": "pl-directions-05",
+   "en": "W lewo przy światłach. A potem?",
+   "fr": "À gauche au feu. Et ensuite ?",
+   "audio": "pl-directions-05.mp3",
+   "hint": "W lewo…",
+   "vocab": [
+    "światłach",
+    "potem"
+   ]
+  },
+  {
+   "id": "pl-directions-06",
+   "en": "Potem zobaczy Pan duży bank na rogu.",
+   "fr": "Ensuite vous verrez une grande banque au coin.",
+   "audio": "pl-directions-06.mp3",
+   "hint": "Potem zobaczy Pan…",
+   "vocab": [
+    "Potem",
+    "zobaczy"
+   ]
+  },
+  {
+   "id": "pl-directions-07",
+   "en": "Świetnie, dziękuję. Czy jedzie stąd autobus na lotnisko?",
+   "fr": "Super, merci. Y a-t-il un bus d'ici pour l'aéroport ?",
+   "audio": "pl-directions-07.mp3",
+   "hint": "Świetnie, dziękuję. Czy…",
+   "vocab": [
+    "Świetnie",
+    "lotnisko"
+   ]
+  },
+  {
+   "id": "pl-directions-08",
+   "en": "Tak, numer dwanaście. Przystanek jest po drugiej stronie.",
+   "fr": "Oui, le douze. L'arrêt est de l'autre côté.",
+   "audio": "pl-directions-08.mp3",
+   "hint": "Tak, numer dwanaście.…",
+   "vocab": [
+    "dwanaście",
+    "Przystanek"
+   ]
+  },
+  {
+   "id": "pl-directions-09",
+   "en": "Przepraszam, czy może Pan powtórzyć wolniej?",
+   "fr": "Pardon, pouvez-vous répéter plus lentement ?",
+   "audio": "pl-directions-09.mp3",
+   "hint": "Przepraszam, czy…",
+   "vocab": [
+    "Przepraszam",
+    "powtórzyć"
+   ]
+  },
+  {
+   "id": "pl-directions-10",
+   "en": "Oczywiście. Proszę przejść przez ulicę, przystanek jest obok apteki.",
+   "fr": "Bien sûr. Traversez la rue, l'arrêt est à côté de la pharmacie.",
+   "audio": "pl-directions-10.mp3",
+   "hint": "Oczywiście. Proszę przejść przez…",
+   "vocab": [
+    "Oczywiście",
+    "przystanek"
+   ]
+  },
+  {
+   "id": "pl-directions-11",
+   "en": "Teraz rozumiem. Bardzo dziękuję za pomoc!",
+   "fr": "Maintenant je comprends. Merci beaucoup pour votre aide !",
+   "audio": "pl-directions-11.mp3",
+   "hint": "Teraz rozumiem.…",
+   "vocab": [
+    "rozumiem",
+    "dziękuję"
+   ]
+  },
+  {
+   "id": "pl-directions-12",
+   "en": "Nie ma za co. Miłej podróży!",
+   "fr": "Je vous en prie. Bon voyage !",
+   "audio": "pl-directions-12.mp3",
+   "hint": "Nie ma…",
+   "vocab": [
+    "Miłej",
+    "podróży"
+   ]
+  }
+ ]
+}

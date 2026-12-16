@@ -4,6 +4,12 @@ import { similarity, listenOnce, speechSupported, MATCH_THRESHOLD } from './spee
 afterEach(() => vi.unstubAllGlobals())
 
 describe('similarity', () => {
+  it('japonais/chinois (sans espaces) : comparaison caractère par caractère', () => {
+    expect(similarity('いくらですか', 'いくらですか', true)).toBe(1)
+    expect(similarity('いくらですか', 'いくらです', true)).toBeGreaterThan(0.75)
+    expect(similarity('いくらですか', 'ありがとう', true)).toBeLessThan(0.3)
+    expect(similarity('いくらですか', 'いくらです')).toBe(0)
+  })
   it('1 pour une phrase identique, sans tenir compte de la casse ni de la ponctuation', () => {
     expect(similarity("I'd like a window seat.", "i'd like a window seat")).toBe(1)
   })

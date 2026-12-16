@@ -1,0 +1,118 @@
+{
+ "id": "pl-hotel",
+ "title": "À l'hôtel",
+ "lang": "pl",
+ "icon": "🏨",
+ "order": 3,
+ "cefr": "A1",
+ "phrases": [
+  {
+   "id": "pl-hotel-01",
+   "en": "Mam tu rezerwację.",
+   "fr": "J'ai une réservation ici.",
+   "audio": "pl-hotel-01.mp3",
+   "hint": "Mam…",
+   "vocab": [
+    "rezerwację"
+   ]
+  },
+  {
+   "id": "pl-hotel-02",
+   "en": "Na nazwisko Martin.",
+   "fr": "Au nom de Martin.",
+   "audio": "pl-hotel-02.mp3",
+   "hint": "Na…",
+   "vocab": [
+    "nazwisko",
+    "Martin"
+   ]
+  },
+  {
+   "id": "pl-hotel-03",
+   "en": "O której jest śniadanie?",
+   "fr": "À quelle heure est le petit-déjeuner ?",
+   "audio": "pl-hotel-03.mp3",
+   "hint": "O której…",
+   "vocab": [
+    "której",
+    "śniadanie"
+   ]
+  },
+  {
+   "id": "pl-hotel-04",
+   "en": "Czy jest tu Wi-Fi?",
+   "fr": "Y a-t-il du Wi-Fi ici ?",
+   "audio": "pl-hotel-04.mp3",
+   "hint": "Czy jest…",
+   "vocab": [
+    "Wi-Fi"
+   ]
+  },
+  {
+   "id": "pl-hotel-05",
+   "en": "Czy mogę wymeldować się później?",
+   "fr": "Puis-je libérer la chambre plus tard ?",
+   "audio": "pl-hotel-05.mp3",
+   "hint": "Czy mogę…",
+   "vocab": [
+    "wymeldować",
+    "później"
+   ]
+  },
+  {
+   "id": "pl-hotel-06",
+   "en": "Klimatyzacja nie działa.",
+   "fr": "La climatisation ne marche pas.",
+   "audio": "pl-hotel-06.mp3",
+   "hint": "Klimatyzacja…",
+   "vocab": [
+    "Klimatyzacja",
+    "działa"
+   ]
+  },
+  {
+   "id": "pl-hotel-07",
+   "en": "Czy może Pan zamówić taksówkę?",
+   "fr": "Pourriez-vous commander un taxi ?",
+   "audio": "pl-hotel-07.mp3",
+   "hint": "Czy może…",
+   "vocab": [
+    "zamówić",
+    "taksówkę"
+   ]
+  },
+  {
+   "id": "pl-hotel-08",
+   "en": "Czy mogę zostawić tu bagaż?",
+   "fr": "Puis-je laisser mes bagages ici ?",
+   "audio": "pl-hotel-08.mp3",
+   "hint": "Czy mogę…",
+   "vocab": [
+    "zostawić",
+    "bagaż"
+   ]
+  },
+  {
+   "id": "pl-hotel-09",
+   "en": "Jakie jest hasło do Wi-Fi?",
+   "fr": "Quel est le mot de passe du Wi-Fi ?",
+   "audio": "pl-hotel-09.mp3",
+   "hint": "Jakie jest…",
+   "vocab": [
+    "hasło",
+    "Wi-Fi"
+   ]
+  },
+  {
+   "id": "pl-hotel-10",
+   "en": "Dziękujemy, pobyt był udany.",
+   "fr": "Merci, le séjour était agréable.",
+   "audio": "pl-hotel-10.mp3",
+   "hint": "Dziękujemy, pobyt…",
+   "vocab": [
+    "Dziękujemy",
+    "udany"
+   ]
+  }
+ ]
+}

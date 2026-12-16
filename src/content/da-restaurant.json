@@ -1,0 +1,112 @@
+{
+ "id": "da-restaurant",
+ "title": "Au restaurant",
+ "lang": "da",
+ "icon": "🍽️",
+ "order": 2,
+ "cefr": "A1",
+ "phrases": [
+  {
+   "id": "da-restaurant-01",
+   "en": "Et bord til to, tak.",
+   "fr": "Une table pour deux, s'il vous plaît.",
+   "audio": "da-restaurant-01.mp3",
+   "hint": "Et bord …",
+   "vocab": [
+    "bord"
+   ]
+  },
+  {
+   "id": "da-restaurant-02",
+   "en": "Må jeg se menuen, tak?",
+   "fr": "Puis-je voir la carte, s'il vous plaît ?",
+   "audio": "da-restaurant-02.mp3",
+   "hint": "Må jeg …",
+   "vocab": [
+    "menuen"
+   ]
+  },
+  {
+   "id": "da-restaurant-03",
+   "en": "Hvad kan du anbefale?",
+   "fr": "Que me conseillez-vous ?",
+   "audio": "da-restaurant-03.mp3",
+   "hint": "Hvad kan …",
+   "vocab": [
+    "anbefale"
+   ]
+  },
+  {
+   "id": "da-restaurant-04",
+   "en": "Jeg tager kyllingen.",
+   "fr": "Je prends le poulet.",
+   "audio": "da-restaurant-04.mp3",
+   "hint": "Jeg …",
+   "vocab": [
+    "kyllingen"
+   ]
+  },
+  {
+   "id": "da-restaurant-05",
+   "en": "Er der nødder i?",
+   "fr": "Y a-t-il des noix dedans ?",
+   "audio": "da-restaurant-05.mp3",
+   "hint": "Er der …",
+   "vocab": [
+    "nødder"
+   ]
+  },
+  {
+   "id": "da-restaurant-06",
+   "en": "Et glas vand, tak.",
+   "fr": "Un verre d'eau, s'il vous plaît.",
+   "audio": "da-restaurant-06.mp3",
+   "hint": "Et glas …",
+   "vocab": [
+    "vand"
+   ]
+  },
+  {
+   "id": "da-restaurant-07",
+   "en": "Det smager dejligt!",
+   "fr": "C'est délicieux !",
+   "audio": "da-restaurant-07.mp3",
+   "hint": "Det …",
+   "vocab": [
+    "smager",
+    "dejligt"
+   ]
+  },
+  {
+   "id": "da-restaurant-08",
+   "en": "Må jeg bede om regningen?",
+   "fr": "Puis-je avoir l'addition ?",
+   "audio": "da-restaurant-08.mp3",
+   "hint": "Må jeg …",
+   "vocab": [
+    "regningen"
+   ]
+  },
+  {
+   "id": "da-restaurant-09",
+   "en": "Kan jeg betale med kort?",
+   "fr": "Puis-je payer par carte ?",
+   "audio": "da-restaurant-09.mp3",
+   "hint": "Kan jeg …",
+   "vocab": [
+    "betale",
+    "kort"
+   ]
+  },
+  {
+   "id": "da-restaurant-10",
+   "en": "Behold resten, tak.",
+   "fr": "Gardez la monnaie.",
+   "audio": "da-restaurant-10.mp3",
+   "hint": "Behold …",
+   "vocab": [
+    "resten"
+   ]
+  }
+ ]
+}

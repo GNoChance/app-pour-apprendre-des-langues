@@ -1,4 +1,4 @@
-import { CEFRS, LANGS, LEVELS, type Cefr, type Lang, type Phrase, type Scenario } from './types'
+import { CEFRS, LANGS, LANG_INFO, LEVELS, type Cefr, type Lang, type Phrase, type Scenario } from './types'
 
 const isObj = (v: unknown): v is Record<string, unknown> => typeof v === 'object' && v !== null && !Array.isArray(v)
 
@@ -20,6 +20,7 @@ function phrase(raw: unknown, where: string, lang: Lang): Phrase {
     audio: str(raw, 'audio', where),
     hint: str(raw, 'hint', where, true),
     vocab: vocab as string[],
+    ...(LANG_INFO[lang].rom ? { rom: str(raw, 'rom', where) } : {}),
   }
 }
 

@@ -1,0 +1,140 @@
+{
+ "id": "da-directions",
+ "title": "Demander son chemin",
+ "lang": "da",
+ "icon": "🧭",
+ "order": 11,
+ "cefr": "A2",
+ "phrases": [
+  {
+   "id": "da-directions-01",
+   "en": "Undskyld, hvor ligger banegården henne?",
+   "fr": "Excusez-moi, où se trouve la gare ?",
+   "audio": "da-directions-01.mp3",
+   "hint": "Undskyld, hvor …",
+   "vocab": [
+    "ligger",
+    "banegården"
+   ]
+  },
+  {
+   "id": "da-directions-02",
+   "en": "Det er ikke langt. Gå ligeud herfra.",
+   "fr": "Ce n'est pas loin. Allez tout droit d'ici.",
+   "audio": "da-directions-02.mp3",
+   "hint": "Det er ikke …",
+   "vocab": [
+    "langt",
+    "ligeud"
+   ]
+  },
+  {
+   "id": "da-directions-03",
+   "en": "Hvor lang tid tager det? Jeg har tung bagage.",
+   "fr": "Combien de temps ça prend ? J'ai des bagages lourds.",
+   "audio": "da-directions-03.mp3",
+   "hint": "Hvor lang tid tager …",
+   "vocab": [
+    "tung",
+    "bagage"
+   ]
+  },
+  {
+   "id": "da-directions-04",
+   "en": "Cirka ti minutter til fods. Drej til venstre ved lyskrydset.",
+   "fr": "Environ dix minutes à pied. Tournez à gauche au feu.",
+   "audio": "da-directions-04.mp3",
+   "hint": "Cirka ti minutter til …",
+   "vocab": [
+    "til fods",
+    "venstre"
+   ]
+  },
+  {
+   "id": "da-directions-05",
+   "en": "Til venstre ved lyskrydset. Og hvad så?",
+   "fr": "À gauche au feu. Et ensuite ?",
+   "audio": "da-directions-05.mp3",
+   "hint": "Til venstre ved …",
+   "vocab": [
+    "lyskrydset"
+   ]
+  },
+  {
+   "id": "da-directions-06",
+   "en": "Så ser du en bank. Stationen ligger lige bagved.",
+   "fr": "Ensuite vous verrez une banque. La gare est juste derrière.",
+   "audio": "da-directions-06.mp3",
+   "hint": "Så ser du en …",
+   "vocab": [
+    "bank",
+    "bagved"
+   ]
+  },
+  {
+   "id": "da-directions-07",
+   "en": "Tak. Kører der en bus til lufthavnen?",
+   "fr": "Merci. Y a-t-il un bus pour l'aéroport ?",
+   "audio": "da-directions-07.mp3",
+   "hint": "Tak. Kører der …",
+   "vocab": [
+    "bus",
+    "lufthavnen"
+   ]
+  },
+  {
+   "id": "da-directions-08",
+   "en": "Ja, linje tolv. Stoppestedet er lige overfor.",
+   "fr": "Oui, la ligne douze. L'arrêt est juste en face.",
+   "audio": "da-directions-08.mp3",
+   "hint": "Ja, linje tolv. …",
+   "vocab": [
+    "Stoppestedet",
+    "overfor"
+   ]
+  },
+  {
+   "id": "da-directions-09",
+   "en": "Undskyld, kan du gentage det lidt langsommere?",
+   "fr": "Pardon, pouvez-vous répéter un peu plus lentement ?",
+   "audio": "da-directions-09.mp3",
+   "hint": "Undskyld, kan du …",
+   "vocab": [
+    "gentage",
+    "langsommere"
+   ]
+  },
+  {
+   "id": "da-directions-10",
+   "en": "Selvfølgelig. Gå over vejen, stoppestedet er ved apoteket.",
+   "fr": "Bien sûr. Traversez la rue, l'arrêt est près de la pharmacie.",
+   "audio": "da-directions-10.mp3",
+   "hint": "Selvfølgelig. Gå over …",
+   "vocab": [
+    "vejen",
+    "apoteket"
+   ]
+  },
+  {
+   "id": "da-directions-11",
+   "en": "Nu forstår jeg det. Tusind tak for hjælpen!",
+   "fr": "Maintenant je comprends. Merci mille fois pour votre aide !",
+   "audio": "da-directions-11.mp3",
+   "hint": "Nu forstår jeg …",
+   "vocab": [
+    "forstår",
+    "hjælpen"
+   ]
+  },
+  {
+   "id": "da-directions-12",
+   "en": "Det var så lidt. God tur!",
+   "fr": "Je vous en prie. Bon voyage !",
+   "audio": "da-directions-12.mp3",
+   "hint": "Det var …",
+   "vocab": [
+    "God tur"
+   ]
+  }
+ ]
+}

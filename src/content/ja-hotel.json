@@ -1,0 +1,125 @@
+{
+ "id": "ja-hotel",
+ "title": "À l'hôtel",
+ "lang": "ja",
+ "icon": "🏨",
+ "order": 3,
+ "cefr": "A1",
+ "phrases": [
+  {
+   "id": "ja-hotel-01",
+   "en": "予約しています。",
+   "fr": "J'ai une réservation.",
+   "audio": "ja-hotel-01.mp3",
+   "hint": "予約して…",
+   "vocab": [
+    "予約"
+   ],
+   "rom": "yoyaku shite imasu."
+  },
+  {
+   "id": "ja-hotel-02",
+   "en": "名前はマルタンです。",
+   "fr": "C'est au nom de Martin.",
+   "audio": "ja-hotel-02.mp3",
+   "hint": "名前は…",
+   "vocab": [
+    "名前"
+   ],
+   "rom": "namae wa Marutan desu."
+  },
+  {
+   "id": "ja-hotel-03",
+   "en": "朝食は何時ですか。",
+   "fr": "À quelle heure est le petit-déjeuner ?",
+   "audio": "ja-hotel-03.mp3",
+   "hint": "朝食は何…",
+   "vocab": [
+    "朝食",
+    "何時"
+   ],
+   "rom": "chōshoku wa nanji desu ka."
+  },
+  {
+   "id": "ja-hotel-04",
+   "en": "ワイファイはありますか。",
+   "fr": "Y a-t-il du Wi-Fi ?",
+   "audio": "ja-hotel-04.mp3",
+   "hint": "ワイファイ…",
+   "vocab": [
+    "ワイファイ"
+   ],
+   "rom": "waifai wa arimasu ka."
+  },
+  {
+   "id": "ja-hotel-05",
+   "en": "チェックアウトを遅くできますか。",
+   "fr": "Puis-je libérer la chambre plus tard ?",
+   "audio": "ja-hotel-05.mp3",
+   "hint": "チェックアウト…",
+   "vocab": [
+    "チェックアウト",
+    "遅く"
+   ],
+   "rom": "chekkuauto o osoku dekimasu ka."
+  },
+  {
+   "id": "ja-hotel-06",
+   "en": "エアコンが動きません。",
+   "fr": "La climatisation ne marche pas.",
+   "audio": "ja-hotel-06.mp3",
+   "hint": "エアコンが…",
+   "vocab": [
+    "エアコン",
+    "動きません"
+   ],
+   "rom": "eakon ga ugokimasen."
+  },
+  {
+   "id": "ja-hotel-07",
+   "en": "タクシーを呼んでください。",
+   "fr": "Pourriez-vous m'appeler un taxi ?",
+   "audio": "ja-hotel-07.mp3",
+   "hint": "タクシーを呼…",
+   "vocab": [
+    "タクシー",
+    "呼んで"
+   ],
+   "rom": "takushī o yonde kudasai."
+  },
+  {
+   "id": "ja-hotel-08",
+   "en": "荷物を預けてもいいですか。",
+   "fr": "Puis-je laisser mes bagages ici ?",
+   "audio": "ja-hotel-08.mp3",
+   "hint": "荷物を預けて…",
+   "vocab": [
+    "荷物",
+    "預けて"
+   ],
+   "rom": "nimotsu o azukete mo ii desu ka."
+  },
+  {
+   "id": "ja-hotel-09",
+   "en": "ワイファイのパスワードは何ですか。",
+   "fr": "Quel est le mot de passe du Wi-Fi ?",
+   "audio": "ja-hotel-09.mp3",
+   "hint": "ワイファイの…",
+   "vocab": [
+    "パスワード"
+   ],
+   "rom": "waifai no pasuwādo wa nan desu ka."
+  },
+  {
+   "id": "ja-hotel-10",
+   "en": "ありがとうございました。とても快適でした。",
+   "fr": "Merci, le séjour a été très agréable.",
+   "audio": "ja-hotel-10.mp3",
+   "hint": "ありがとう…",
+   "vocab": [
+    "快適"
+   ],
+   "rom": "arigatō gozaimashita. totemo kaiteki deshita."
+  }
+ ]
+}

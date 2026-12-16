@@ -15,11 +15,19 @@ describe('contenu multilingue', () => {
   })
   it('les nouvelles situations ont 12 phrases de plus en plus longues', () => {
     for (const l of LANGS) {
-      const mean = (c: 'A2' | 'B1' | 'B2' | 'C1' | 'C2') => { const w = scenariosAt(l, c).flatMap((s) => s.variants.A0.map((p) => p.en.split(/\s+/).length)); return w.reduce((a, b) => a + b, 0) / w.length }
+      const mean = (c: 'A2' | 'B1' | 'B2' | 'C1' | 'C2') => { const len = (t: string) => (LANG_INFO[l].chars ? t.replace(/\s/g, '').length : t.split(/\s+/).length); const w = scenariosAt(l, c).flatMap((s) => s.variants.A0.map((p) => len(p.en))); return w.reduce((a, b) => a + b, 0) / w.length }
       for (const s of scenariosFor(l).filter((x) => x.cefr !== 'A1')) expect(s.variants.A0.length, s.id).toBe(12)
       const m = (['A2', 'B1', 'B2', 'C1', 'C2'] as const).map(mean)
       for (let i = 1; i < m.length; i++) expect(m[i], `${l} niveau ${i}`).toBeGreaterThan(m[i - 1])
     }
+  })
+  it('toutes les langues ont voix, code de synthèse, drapeau et nom ; codes uniques', () => {
+    expect(LANGS.length).toBeGreaterThanOrEqual(18)
+    for (const l of LANGS) { const i = LANG_INFO[l]; expect(i.voice.startsWith(i.tts), l).toBe(true); expect(i.flag && i.name && i.prompt, l).toBeTruthy() }
+    expect(new Set(LANGS.map((l) => LANG_INFO[l].voice)).size).toBe(LANGS.length)
+  })
+  it('les langues à écriture non latine exigent une transcription sur chaque phrase', () => {
+    for (const l of LANGS.filter((x) => LANG_INFO[x].rom)) for (const s of scenariosFor(l)) for (const p of s.variants.A0) expect(p.rom, p.id).toBeTruthy()
   })
   it('les 3 langues ont une voix et un code de synthèse', () => {
     expect(LANG_INFO.it.tts).toBe('it-IT'); expect(LANG_INFO.es.tts).toBe('es-ES'); expect(LANG_INFO.en.tts).toBe('en-US')

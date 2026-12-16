@@ -11,7 +11,7 @@ function hash(s: string): string {
   return h.toString(36)
 }
 
-const toPhrase = (r: { id: string; en: string; fr: string; lang?: Lang }): Phrase => ({ ...r, audio: '', hint: '', vocab: [] })
+const toPhrase = (r: { id: string; en: string; fr: string; lang?: string }): Phrase => ({ ...r, lang: r.lang as Lang | undefined, audio: '', hint: '', vocab: [] })
 
 /** Une phrase proposée par l'IA : stockée une fois, puis programmée à la révision. */
 export async function addExtraPhrase(p: { en: string; fr: string }, lang: Lang = 'en'): Promise<Phrase> {

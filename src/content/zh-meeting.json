@@ -1,0 +1,149 @@
+{
+ "id": "zh-meeting",
+ "title": "Réunion : donner son avis",
+ "lang": "zh",
+ "icon": "📊",
+ "order": 31,
+ "cefr": "B2",
+ "phrases": [
+  {
+   "id": "zh-meeting-01",
+   "en": "我们开始吧。今天的主要议题是，要不要在夏天之前发布新应用。",
+   "fr": "Commençons. Le sujet principal : faut-il lancer la nouvelle appli avant l'été ?",
+   "audio": "zh-meeting-01.mp3",
+   "hint": "我们开始吧。今天的主要…",
+   "vocab": [
+    "议题",
+    "发布"
+   ],
+   "rom": "Wǒmen kāishǐ ba. Jīntiān de zhǔyào yìtí shì, yào bu yào zài xiàtiān zhīqián fābù xīn yìngyòng."
+  },
+  {
+   "id": "zh-meeting-02",
+   "en": "我个人认为现在还太早，我们还没有让足够多的真实用户测试过。",
+   "fr": "Personnellement, je pense que c'est trop tôt : nous ne l'avons pas assez testée avec de vrais utilisateurs.",
+   "audio": "zh-meeting-02.mp3",
+   "hint": "我个人认为现在还太早，我…",
+   "vocab": [
+    "测试",
+    "用户"
+   ],
+   "rom": "Wǒ gèrén rènwéi xiànzài hái tài zǎo, wǒmen hái méiyǒu ràng zúgòu duō de zhēnshí yònghù cèshì guo."
+  },
+  {
+   "id": "zh-meeting-03",
+   "en": "我明白你的意思，可是再等下去，竞争对手就会抢在我们前面了。",
+   "fr": "Je vois, mais si on attend davantage, nos concurrents nous devanceront.",
+   "audio": "zh-meeting-03.mp3",
+   "hint": "我明白你的意思，可是再…",
+   "vocab": [
+    "竞争对手"
+   ],
+   "rom": "Wǒ míngbai nǐ de yìsi, kěshì zài děng xiàqù, jìngzhēng duìshǒu jiù huì qiǎng zài wǒmen qiánmiàn le."
+  },
+  {
+   "id": "zh-meeting-04",
+   "en": "这个担心有道理，不过带着漏洞上线对声誉的伤害要大得多。",
+   "fr": "La crainte est justifiée, mais un lancement bogué nuirait bien plus à notre réputation.",
+   "audio": "zh-meeting-04.mp3",
+   "hint": "这个担心有道理，不过带…",
+   "vocab": [
+    "漏洞",
+    "声誉"
+   ],
+   "rom": "Zhège dānxīn yǒu dàolǐ, búguò dàizhe lòudòng shàngxiàn duì shēngyù de shānghài yào dà de duō."
+  },
+  {
+   "id": "zh-meeting-05",
+   "en": "那我们能不能先向一小部分人发布一个有限的测试版？",
+   "fr": "Pourrait-on d'abord sortir une bêta limitée pour un petit groupe ?",
+   "audio": "zh-meeting-05.mp3",
+   "hint": "那我们能不能先向一…",
+   "vocab": [
+    "测试版"
+   ],
+   "rom": "Nà wǒmen néng bu néng xiān xiàng yì xiǎo bùfen rén fābù yí ge yǒuxiàn de cèshìbǎn?"
+  },
+  {
+   "id": "zh-meeting-06",
+   "en": "考虑到我们预算这么紧张，我不确定这能解决问题。",
+   "fr": "Je ne suis pas convaincu que cela règle le problème, vu notre budget serré.",
+   "audio": "zh-meeting-06.mp3",
+   "hint": "考虑到我们预算这…",
+   "vocab": [
+    "预算"
+   ],
+   "rom": "Kǎolǜ dào wǒmen yùsuàn zhème jǐnzhāng, wǒ bú quèdìng zhè néng jiějué wèntí."
+  },
+  {
+   "id": "zh-meeting-07",
+   "en": "恕我直言，和失败的发布相比，测试版的成本几乎可以忽略不计。",
+   "fr": "Sauf votre respect, une bêta coûte très peu comparée à un lancement raté.",
+   "audio": "zh-meeting-07.mp3",
+   "hint": "恕我直言，和失败的发布…",
+   "vocab": [
+    "成本"
+   ],
+   "rom": "Shù wǒ zhíyán, hé shībài de fābù xiāngbǐ, cèshìbǎn de chéngběn jīhū kěyǐ hūlüè bú jì."
+  },
+  {
+   "id": "zh-meeting-08",
+   "en": "我来唱个反调：如果测试版收到的反馈几乎全是负面的呢？",
+   "fr": "Je fais l'avocat du diable : et si les retours de la bêta sont massivement négatifs ?",
+   "audio": "zh-meeting-08.mp3",
+   "hint": "我来唱个反调：如果测试…",
+   "vocab": [
+    "反调",
+    "反馈"
+   ],
+   "rom": "Wǒ lái chàng ge fǎndiào: rúguǒ cèshìbǎn shōudào de fǎnkuì jīhū quán shì fùmiàn de ne?"
+  },
+  {
+   "id": "zh-meeting-09",
+   "en": "那样我们就避免了一个代价高得多的错误，不是吗？",
+   "fr": "Alors nous aurions évité une erreur bien plus coûteuse, non ?",
+   "audio": "zh-meeting-09.mp3",
+   "hint": "那样我们就避免了…",
+   "vocab": [
+    "避免",
+    "代价"
+   ],
+   "rom": "Nàyàng wǒmen jiù bìmiǎn le yí ge dàijià gāo de duō de cuòwù, bú shì ma?"
+  },
+  {
+   "id": "zh-meeting-10",
+   "en": "有道理。只要我们在月底前修复关键漏洞，我愿意妥协。",
+   "fr": "Bon point. Je veux bien un compromis, à condition de corriger les bogues critiques d'ici la fin du mois.",
+   "audio": "zh-meeting-10.mp3",
+   "hint": "有道理。只要我们在月…",
+   "vocab": [
+    "妥协",
+    "修复"
+   ],
+   "rom": "Yǒu dàolǐ. Zhǐyào wǒmen zài yuèdǐ qián xiūfù guānjiàn lòudòng, wǒ yuànyì tuǒxié."
+  },
+  {
+   "id": "zh-meeting-11",
+   "en": "那就总结一下：先做两周的测试，再决定是否正式上线。",
+   "fr": "Résumons : une bêta de deux semaines, puis on décide du lancement.",
+   "audio": "zh-meeting-11.mp3",
+   "hint": "那就总结一下：先做两…",
+   "vocab": [
+    "总结"
+   ],
+   "rom": "Nà jiù zǒngjié yíxià: xiān zuò liǎng zhōu de cèshì, zài juédìng shìfǒu zhèngshì shàngxiàn."
+  },
+  {
+   "id": "zh-meeting-12",
+   "en": "同意。我来起草一份时间表，本周结束前发给大家。",
+   "fr": "D'accord. Je rédige un calendrier et je le diffuse avant la fin de la semaine.",
+   "audio": "zh-meeting-12.mp3",
+   "hint": "同意。我来起草一份…",
+   "vocab": [
+    "起草",
+    "时间表"
+   ],
+   "rom": "Tóngyì. Wǒ lái qǐcǎo yí fèn shíjiānbiǎo, běn zhōu jiéshù qián fā gěi dàjiā."
+  }
+ ]
+}

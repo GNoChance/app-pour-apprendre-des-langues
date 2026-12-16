@@ -1,0 +1,154 @@
+{
+ "id": "ja-meeting",
+ "title": "Réunion : donner son avis",
+ "lang": "ja",
+ "icon": "📊",
+ "order": 31,
+ "cefr": "B2",
+ "phrases": [
+  {
+   "id": "ja-meeting-01",
+   "en": "では始めましょう。今日の議題は、新しいアプリを夏前にリリースすべきかです。",
+   "fr": "Commençons. Le point du jour : faut-il lancer la nouvelle appli avant l'été ?",
+   "audio": "ja-meeting-01.mp3",
+   "hint": "では始めましょう。今日の議題は…",
+   "vocab": [
+    "議題",
+    "リリース"
+   ],
+   "rom": "dewa hajimemashō. kyō no gidai wa, atarashii apuri o natsu mae ni rirīsu subeki ka desu."
+  },
+  {
+   "id": "ja-meeting-02",
+   "en": "個人的には、まだ早いと思います。実際のユーザーでの検証が十分ではありません。",
+   "fr": "Personnellement, je pense que c'est trop tôt. Nous ne l'avons pas assez testée avec de vrais utilisateurs.",
+   "audio": "ja-meeting-02.mp3",
+   "hint": "個人的には、まだ早いと思います。…",
+   "vocab": [
+    "個人的",
+    "検証"
+   ],
+   "rom": "kojinteki ni wa, mada hayai to omoimasu. jissai no yūzā de no kenshō ga jūbun de wa arimasen."
+  },
+  {
+   "id": "ja-meeting-03",
+   "en": "お気持ちはわかりますが、これ以上待てば、競合に先を越されてしまいます。",
+   "fr": "Je comprends, mais si nous attendons plus, nos concurrents nous devanceront.",
+   "audio": "ja-meeting-03.mp3",
+   "hint": "お気持ちはわかりますが、これ…",
+   "vocab": [
+    "競合",
+    "先を越されて"
+   ],
+   "rom": "okimochi wa wakarimasu ga, kore ijō mateba, kyōgō ni saki o kosarete shimaimasu."
+  },
+  {
+   "id": "ja-meeting-04",
+   "en": "懸念はもっともですが、不具合だらけのリリースは評判をはるかに損ないます。",
+   "fr": "L'inquiétude est légitime, mais un lancement plein de bugs nuirait bien davantage à notre réputation.",
+   "audio": "ja-meeting-04.mp3",
+   "hint": "懸念はもっともですが、不具合だ…",
+   "vocab": [
+    "懸念",
+    "評判"
+   ],
+   "rom": "kenen wa mottomo desu ga, fuguai darake no rirīsu wa hyōban o haruka ni sokonaimasu."
+  },
+  {
+   "id": "ja-meeting-05",
+   "en": "まず、少人数に限定したベータ版を公開してみてはどうでしょうか。",
+   "fr": "Pourrions-nous d'abord publier une version bêta limitée à un petit groupe ?",
+   "audio": "ja-meeting-05.mp3",
+   "hint": "まず、少人数に限定したベー…",
+   "vocab": [
+    "ベータ版",
+    "限定"
+   ],
+   "rom": "mazu, shōninzū ni gentei shita bēta-ban o kōkai shite mite wa dō deshō ka."
+  },
+  {
+   "id": "ja-meeting-06",
+   "en": "それで問題が解決するとは思えません。予算がこれだけ厳しい状況ですから。",
+   "fr": "Je ne suis pas convaincu que cela règle le problème, vu à quel point notre budget est serré.",
+   "audio": "ja-meeting-06.mp3",
+   "hint": "それで問題が解決するとは思え…",
+   "vocab": [
+    "解決",
+    "予算"
+   ],
+   "rom": "sore de mondai ga kaiketsu suru to wa omoemasen. yosan ga kore dake kibishii jōkyō desu kara."
+  },
+  {
+   "id": "ja-meeting-07",
+   "en": "失礼ですが、ベータ版の費用は、失敗した発売に比べればごくわずかですよ。",
+   "fr": "Avec tout le respect que je vous dois, une bêta coûte très peu comparée à un lancement raté.",
+   "audio": "ja-meeting-07.mp3",
+   "hint": "失礼ですが、ベータ版の費用は…",
+   "vocab": [
+    "費用",
+    "わずか"
+   ],
+   "rom": "shitsurei desu ga, bēta-ban no hiyō wa, shippai shita hatsubai ni kurabereba goku wazuka desu yo."
+  },
+  {
+   "id": "ja-meeting-08",
+   "en": "あえて反対意見を言いますが、ベータ版の反応が圧倒的に悪かったらどうしますか。",
+   "fr": "Laissez-moi jouer l'avocat du diable : et si les retours de la bêta sont massivement négatifs ?",
+   "audio": "ja-meeting-08.mp3",
+   "hint": "あえて反対意見を言いますが、ベー…",
+   "vocab": [
+    "反対意見",
+    "反応"
+   ],
+   "rom": "aete hantai iken o iimasu ga, bēta-ban no hannō ga attōteki ni warukattara dō shimasu ka."
+  },
+  {
+   "id": "ja-meeting-09",
+   "en": "それなら、はるかに高くつく間違いを未然に防げたことになりませんか。",
+   "fr": "Alors nous nous serions épargné une erreur bien plus coûteuse, non ?",
+   "audio": "ja-meeting-09.mp3",
+   "hint": "それなら、はるかに高くつく間…",
+   "vocab": [
+    "高くつく",
+    "未然に"
+   ],
+   "rom": "sore nara, haruka ni takakutsuku machigai o mizen ni fusegeta koto ni narimasen ka."
+  },
+  {
+   "id": "ja-meeting-10",
+   "en": "ごもっともです。月末までに重大な不具合を直すことを条件に、譲歩します。",
+   "fr": "Bonne remarque. Je suis prêt à faire un compromis, à condition de corriger les bugs critiques d'ici la fin du mois.",
+   "audio": "ja-meeting-10.mp3",
+   "hint": "ごもっともです。月末までに重大…",
+   "vocab": [
+    "ごもっとも",
+    "条件"
+   ],
+   "rom": "gomottomo desu. getsumatsu made ni jūdai na fuguai o naosu koto o jōken ni, jōho shimasu."
+  },
+  {
+   "id": "ja-meeting-11",
+   "en": "では、二週間のベータ版を実施してから公開を判断する、ということですね。",
+   "fr": "Donc, pour résumer : une bêta de deux semaines, puis nous décidons de la mise en ligne.",
+   "audio": "ja-meeting-11.mp3",
+   "hint": "では、二週間のベータ版を実施…",
+   "vocab": [
+    "実施",
+    "判断"
+   ],
+   "rom": "dewa, nishūkan no bēta-ban o jisshi shite kara kōkai o handan suru, to iu koto desu ne."
+  },
+  {
+   "id": "ja-meeting-12",
+   "en": "はい。私がスケジュール案をまとめて、今週中に皆さんに共有します。",
+   "fr": "D'accord. Je rédigerai un calendrier et le ferai circuler cette semaine.",
+   "audio": "ja-meeting-12.mp3",
+   "hint": "はい。私がスケジュール案を…",
+   "vocab": [
+    "スケジュール案",
+    "共有"
+   ],
+   "rom": "hai. watashi ga sukejūru-an o matomete, konshūchū ni minasan ni kyōyū shimasu."
+  }
+ ]
+}

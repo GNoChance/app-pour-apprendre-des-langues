@@ -1,0 +1,12 @@
+{"id":"ar-transport","title":"Dans les transports","lang":"ar","icon":"🚆","order":4,"cefr":"A1","phrases":[
+{"id":"ar-transport-01","en":"أين محطة القطار؟","fr":"Où est la gare ?","audio":"ar-transport-01.mp3","hint":"أين …","vocab":["محطة","القطار"],"rom":"ayna mahattat al-qitar?"},
+{"id":"ar-transport-02","en":"تذكرة إلى وسط المدينة من فضلك.","fr":"Un billet pour le centre-ville, s'il vous plaît.","audio":"ar-transport-02.mp3","hint":"تذكرة إلى …","vocab":["تذكرة","وسط المدينة"],"rom":"tadhkira ila wasat al-madina min fadlik."},
+{"id":"ar-transport-03","en":"كم سعر هذه التذكرة؟","fr":"Combien coûte ce billet ?","audio":"ar-transport-03.mp3","hint":"كم سعر …","vocab":["سعر"],"rom":"kam si'r hadhihi at-tadhkira?"},
+{"id":"ar-transport-04","en":"من أي رصيف يغادر القطار؟","fr":"De quel quai part le train ?","audio":"ar-transport-04.mp3","hint":"من أي …","vocab":["رصيف","يغادر"],"rom":"min ayy rasif yughadir al-qitar?"},
+{"id":"ar-transport-05","en":"هل تذهب هذه الحافلة إلى المطار؟","fr":"Ce bus va-t-il à l'aéroport ?","audio":"ar-transport-05.mp3","hint":"هل تذهب …","vocab":["الحافلة","المطار"],"rom":"hal tadhhab hadhihi al-hafila ila al-matar?"},
+{"id":"ar-transport-06","en":"هل هذا المقعد محجوز؟","fr":"Cette place est-elle prise ?","audio":"ar-transport-06.mp3","hint":"هل هذا …","vocab":["المقعد"],"rom":"hal hadha al-maq'ad mahjuz?"},
+{"id":"ar-transport-07","en":"أين يجب أن أنزل؟","fr":"Où dois-je descendre ?","audio":"ar-transport-07.mp3","hint":"أين يجب …","vocab":["أنزل"],"rom":"ayna yajib an anzil?"},
+{"id":"ar-transport-08","en":"هل تخبرني عندما نصل؟","fr":"Pouvez-vous me prévenir quand nous arrivons ?","audio":"ar-transport-08.mp3","hint":"هل تخبرني …","vocab":["تخبرني","نصل"],"rom":"hal tukhbiruni indama nasil?"},
+{"id":"ar-transport-09","en":"إلى هذا العنوان من فضلك.","fr":"À cette adresse, s'il vous plaît.","audio":"ar-transport-09.mp3","hint":"إلى هذا …","vocab":["العنوان"],"rom":"ila hadha al-unwan min fadlik."},
+{"id":"ar-transport-10","en":"كم تستغرق الرحلة؟","fr":"Combien de temps dure le trajet ?","audio":"ar-transport-10.mp3","hint":"كم …","vocab":["تستغرق"],"rom":"kam tastaghriq ar-rihla?"}
+]}

@@ -11,11 +11,11 @@
 
   let { run, onDone }: { run: { id: string; lang: Lang }; onDone: () => void } = $props()
   const scenario = listScenarios().find((s) => s.id === run.id) ?? listScenarios()[0]
-  const OPENERS: Record<Lang, string[]> = { en: ['Hello!', 'Good morning!', 'Excuse me.'], it: ['Buongiorno!', 'Salve!', 'Scusi.'], es: ['¡Hola!', '¡Buenos días!', 'Disculpe.'] }
+  const OPENERS: Partial<Record<Lang, string[]>> = { en: ['Hello!', 'Good morning!', 'Excuse me.'], it: ['Buongiorno!', 'Salve!', 'Scusi.'], es: ['¡Hola!', '¡Buenos días!', 'Disculpe.'] }
   let level = $state<Level>('A0')
   let turns = $state<{ role: 'user' | 'assistant'; text: string }[]>([])
   let last = $state<AiReply | null>(null)
-  let suggestions = $state<string[]>(OPENERS[scenario.lang])
+  let suggestions = $state<string[]>(OPENERS[scenario.lang] ?? [])
   let input = $state(''), error = $state(''), learned = $state(0)
 
   onMount(async () => { level = await getLevel(scenario.lang) })

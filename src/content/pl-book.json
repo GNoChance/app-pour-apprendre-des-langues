@@ -1,0 +1,142 @@
+{
+ "id": "pl-book",
+ "title": "Parler d'un livre ou d'un film",
+ "lang": "pl",
+ "icon": "📚",
+ "order": 51,
+ "cefr": "C2",
+ "phrases": [
+  {
+   "id": "pl-book-01",
+   "en": "Wreszcie zabrałem się za tę powieść, o której wszyscy rozprawiają z zachwytem, i szczerze mówiąc muszę przyznać, że jestem mocno rozdarty.",
+   "fr": "J'ai enfin lu ce roman dont tout le monde parle avec enthousiasme, et je dois avouer que je suis très partagé.",
+   "audio": "pl-book-01.mp3",
+   "hint": "Wreszcie zabrałem się za tę powieść, o której…",
+   "vocab": [
+    "rozprawiają",
+    "zachwytem"
+   ]
+  },
+  {
+   "id": "pl-book-02",
+   "en": "Rozdarty w jakim sensie? Wydawało mi się, że książce, która zgarnęła wszystkie ważniejsze nagrody, naprawdę trudno z czystym sumieniem cokolwiek zarzucić.",
+   "fr": "Partagé comment ? Je pensais qu'un livre couronné de tous les grands prix était difficile à prendre en défaut.",
+   "audio": "pl-book-02.mp3",
+   "hint": "Rozdarty w jakim sensie? Wydawało mi się, że…",
+   "vocab": [
+    "ważniejsze",
+    "sumieniem"
+   ]
+  },
+  {
+   "id": "pl-book-03",
+   "en": "Nagrody częściej wynagradzają ambicję niż jej spełnienie: proza jest olśniewająca, ale fabuła meandruje jak rzeka, która nie ma ujścia do żadnego morza.",
+   "fr": "Les prix récompensent l'ambition plus que la réussite : la prose est éblouissante, mais l'intrigue serpente comme un fleuve sans mer où se jeter.",
+   "audio": "pl-book-03.mp3",
+   "hint": "Nagrody częściej wynagradzają ambicję niż jej spełnienie: proza jest…",
+   "vocab": [
+    "wynagradzają",
+    "olśniewająca"
+   ]
+  },
+  {
+   "id": "pl-book-04",
+   "en": "To dość surowa ocena. Mnie zakończenie zdruzgotało, w cichy, niedopowiedziany sposób, który nie dawał mi spokoju przez wiele kolejnych dni.",
+   "fr": "C'est assez dur. Moi, la fin m'a dévasté, d'une façon discrète et feutrée qui m'a hanté pendant des jours.",
+   "audio": "pl-book-04.mp3",
+   "hint": "To dość surowa ocena. Mnie zakończenie zdruzgotało, w…",
+   "vocab": [
+    "zakończenie",
+    "niedopowiedziany"
+   ]
+  },
+  {
+   "id": "pl-book-05",
+   "en": "Zakończenie jest mistrzowskie, nie zaprzeczam; to te sześćset stron, które do niego prowadzą, wystawiają cierpliwość czytelnika na naprawdę ciężką próbę.",
+   "fr": "La fin est magistrale, je ne le nie pas ; ce sont les six cents pages qui y mènent qui mettent la patience à rude épreuve.",
+   "audio": "pl-book-05.mp3",
+   "hint": "Zakończenie jest mistrzowskie, nie zaprzeczam; to te sześćset…",
+   "vocab": [
+    "Zakończenie",
+    "mistrzowskie"
+   ]
+  },
+  {
+   "id": "pl-book-06",
+   "en": "Czy nie na tym polega cały sens? Nuda jest zamierzona, dzięki niej końcowe odkrycie uderza z o wiele większą siłą.",
+   "fr": "N'est-ce pas justement le but ? L'ennui est voulu, il rend la révélation finale bien plus puissante.",
+   "audio": "pl-book-06.mp3",
+   "hint": "Czy nie na tym polega cały sens? Nuda…",
+   "vocab": [
+    "zamierzona",
+    "odkrycie"
+   ]
+  },
+  {
+   "id": "pl-book-07",
+   "en": "To hojna interpretacja i całkiem prawdopodobna, ale podejrzewam, że przypisujesz autorowi zamysł tam, gdzie w rzeczywistości był tylko zwykły, szczęśliwy przypadek.",
+   "fr": "Lecture généreuse et plausible, mais je crois que tu prêtes à l'auteur un dessein là où il n'y avait qu'un heureux hasard.",
+   "audio": "pl-book-07.mp3",
+   "hint": "To hojna interpretacja i całkiem prawdopodobna, ale podejrzewam,…",
+   "vocab": [
+    "interpretacja",
+    "rzeczywistości"
+   ]
+  },
+  {
+   "id": "pl-book-08",
+   "en": "Być może, ale na tym polega piękno wielkiej literatury: znaczy co innego dla każdego czytelnika i rzadko to, co zamierzył autor.",
+   "fr": "Peut-être, mais c'est la beauté de la grande littérature : elle signifie autre chose pour chaque lecteur, et rarement ce que l'auteur voulait.",
+   "audio": "pl-book-08.mp3",
+   "hint": "Być może, ale na tym polega piękno wielkiej…",
+   "vocab": [
+    "literatury",
+    "czytelnika"
+   ]
+  },
+  {
+   "id": "pl-book-09",
+   "en": "Skoro już o tym mowa, widziałeś ekranizację tej książki? Recenzje były druzgocące, co, szczerze mówiąc, tylko jeszcze bardziej rozbudziło moją ciekawość.",
+   "fr": "À ce propos, as-tu vu l'adaptation ? Les critiques étaient cinglantes, ce qui, franchement, n'a fait qu'aiguiser ma curiosité.",
+   "audio": "pl-book-09.mp3",
+   "hint": "Skoro już o tym mowa, widziałeś ekranizację tej…",
+   "vocab": [
+    "ekranizację",
+    "rozbudziło"
+   ]
+  },
+  {
+   "id": "pl-book-10",
+   "en": "Widziałem i radzę ci oszczędzić sobie fatygi: odarli ją ze wszystkiego, co sprawiało, że książkę w ogóle warto było czytać.",
+   "fr": "Je l'ai vue, et je te conseille de t'épargner la peine : on l'a vidée de tout ce qui rendait le livre digne d'être lu.",
+   "audio": "pl-book-10.mp3",
+   "hint": "Widziałem i radzę ci oszczędzić sobie fatygi: odarli…",
+   "vocab": [
+    "oszczędzić",
+    "wszystkiego"
+   ]
+  },
+  {
+   "id": "pl-book-11",
+   "en": "Ale chyba zdjęcia choć trochę ratują sytuację? Słyszałem, że sama scena otwierająca jest warta ceny biletu, i to z nawiązką.",
+   "fr": "Mais l'image la rachète un peu, non ? On m'a dit que la séquence d'ouverture vaut à elle seule le prix du billet, et largement.",
+   "audio": "pl-book-11.mp3",
+   "hint": "Ale chyba zdjęcia choć trochę ratują sytuację? Słyszałem,…",
+   "vocab": [
+    "Słyszałem",
+    "otwierająca"
+   ]
+  },
+  {
+   "id": "pl-book-12",
+   "en": "Są niewątpliwie przepiękne, ale piękno bez treści jest jak wystawne menu do uczty, która nigdy nie zostanie podana na stół.",
+   "fr": "Elle est sans conteste superbe, mais la beauté sans substance, c'est un menu somptueux pour un festin qui n'arrive jamais.",
+   "audio": "pl-book-12.mp3",
+   "hint": "Są niewątpliwie przepiękne, ale piękno bez treści jest…",
+   "vocab": [
+    "niewątpliwie",
+    "przepiękne"
+   ]
+  }
+ ]
+}

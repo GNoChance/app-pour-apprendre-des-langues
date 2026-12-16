@@ -1,0 +1,12 @@
+{"id":"hi-restaurant","title":"Au restaurant","lang":"hi","icon":"🍽️","order":2,"cefr":"A1","phrases":[
+{"id":"hi-restaurant-01","en":"दो लोगों के लिए एक मेज़ चाहिए।","fr":"Une table pour deux, s'il vous plaît.","audio":"hi-restaurant-01.mp3","hint":"दो लोगों …","vocab":["मेज़","चाहिए"],"rom":"Do logon ke liye ek mez chahiye."},
+{"id":"hi-restaurant-02","en":"क्या मैं मेनू देख सकता हूँ?","fr":"Puis-je voir la carte ?","audio":"hi-restaurant-02.mp3","hint":"क्या मैं …","vocab":["मेनू","देख सकता हूँ"],"rom":"Kya main menu dekh sakta hoon?"},
+{"id":"hi-restaurant-03","en":"आप क्या सुझाव देंगे?","fr":"Que me conseillez-vous ?","audio":"hi-restaurant-03.mp3","hint":"आप क्या …","vocab":["सुझाव"],"rom":"Aap kya sujhaav denge?"},
+{"id":"hi-restaurant-04","en":"मैं बटर चिकन लूँगा।","fr":"Je prendrai le poulet au beurre.","audio":"hi-restaurant-04.mp3","hint":"मैं बटर …","vocab":["बटर चिकन","लूँगा"],"rom":"Main butter chicken loonga."},
+{"id":"hi-restaurant-05","en":"क्या इसमें मेवे हैं?","fr":"Est-ce que ça contient des fruits à coque ?","audio":"hi-restaurant-05.mp3","hint":"क्या इसमें …","vocab":["मेवे"],"rom":"Kya isme mewe hain?"},
+{"id":"hi-restaurant-06","en":"कृपया पानी दीजिए।","fr":"De l'eau, s'il vous plaît.","audio":"hi-restaurant-06.mp3","hint":"कृपया …","vocab":["पानी"],"rom":"Kripya paani dijiye."},
+{"id":"hi-restaurant-07","en":"यह बहुत स्वादिष्ट है!","fr":"C'est très bon !","audio":"hi-restaurant-07.mp3","hint":"यह बहुत …","vocab":["स्वादिष्ट"],"rom":"Yah bahut swaadisht hai!"},
+{"id":"hi-restaurant-08","en":"कृपया बिल ले आइए।","fr":"L'addition, s'il vous plaît.","audio":"hi-restaurant-08.mp3","hint":"कृपया बिल …","vocab":["बिल"],"rom":"Kripya bill le aaiye."},
+{"id":"hi-restaurant-09","en":"क्या मैं कार्ड से भुगतान कर सकता हूँ?","fr":"Puis-je payer par carte ?","audio":"hi-restaurant-09.mp3","hint":"क्या मैं कार्ड …","vocab":["कार्ड","भुगतान"],"rom":"Kya main card se bhugtaan kar sakta hoon?"},
+{"id":"hi-restaurant-10","en":"बाकी पैसे रख लीजिए।","fr":"Gardez la monnaie.","audio":"hi-restaurant-10.mp3","hint":"बाकी पैसे …","vocab":["बाकी पैसे"],"rom":"Baaki paise rakh lijiye."}
+]}

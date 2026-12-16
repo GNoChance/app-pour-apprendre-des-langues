@@ -1,10 +1,11 @@
-export type Lang = 'en' | 'it' | 'es'
-export const LANGS: Lang[] = ['en', 'it', 'es']
-export const LANG_INFO: Record<Lang, { name: string; flag: string; tts: string; voice: string; prompt: string }> = {
-  en: { name: 'Anglais', flag: '🇬🇧', tts: 'en-US', voice: 'en-US-AriaNeural', prompt: 'anglais' },
-  it: { name: 'Italien', flag: '🇮🇹', tts: 'it-IT', voice: 'it-IT-ElsaNeural', prompt: 'italien' },
-  es: { name: 'Espagnol', flag: '🇪🇸', tts: 'es-ES', voice: 'es-ES-ElviraNeural', prompt: 'espagnol' },
-}
+import langsJson from '../langs.json'
+
+/** Langues apprenables : voir `src/langs.json` (aussi lu par scripts/gen-audio.mjs). Ajouter une langue : une entrée là + 20 JSON + `npm run audio`. */
+export type Lang = keyof typeof langsJson
+export const LANGS = Object.keys(langsJson) as Lang[]
+/** Langues activées par défaut sur un nouvel appareil. */
+export const DEFAULT_LANGS: Lang[] = ['en', 'it', 'es']
+export const LANG_INFO = langsJson as Record<Lang, { name: string; flag: string; tts: string; voice: string; prompt: string; rom?: boolean; rtl?: boolean; chars?: boolean }>
 
 /** Niveau d'AIDE (clé `level:<lang>`, valeurs historiques) : A0 = phrase donnée, A1 = indices, A2 = libre. */
 export type Level = 'A0' | 'A1' | 'A2'
@@ -25,6 +26,8 @@ export type Phrase = {
   audio: string
   hint: string
   vocab: string[]
+  /** Transcription en lettres latines, pour les écritures non latines (japonais, russe, arabe…). */
+  rom?: string
 }
 
 export type Scenario = {

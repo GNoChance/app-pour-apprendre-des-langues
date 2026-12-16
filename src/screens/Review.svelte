@@ -24,7 +24,7 @@
 {#if cur}
   <Panel title="À revoir · {queue.length}">
     <p class="fr">{cur.fr}</p>
-    {#if shown}<p class="en">{cur.en}</p>{/if}
+    {#if shown}<p class="en">{cur.en}</p>{#if cur.rom}<p class="mono muted">{cur.rom}</p>{/if}{/if}
   </Panel>
   <button class="btn" onclick={() => { shown = true; void playPhrase(cur, { rate: rateVoice }) }}>🔊 Voir et écouter</button>
   <div class="row">

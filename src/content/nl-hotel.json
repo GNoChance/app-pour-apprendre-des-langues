@@ -1,0 +1,12 @@
+{"id":"nl-hotel","title":"À l'hôtel","lang":"nl","icon":"🏨","order":3,"cefr":"A1","phrases":[
+ {"id":"nl-hotel-01","en":"Ik heb een reservering.","fr":"J'ai une réservation.","audio":"nl-hotel-01.mp3","hint":"Ik heb …","vocab":["reservering"]},
+ {"id":"nl-hotel-02","en":"Het is op naam van Martin.","fr":"C'est au nom de Martin.","audio":"nl-hotel-02.mp3","hint":"Het is …","vocab":["naam"]},
+ {"id":"nl-hotel-03","en":"Hoe laat is het ontbijt?","fr":"À quelle heure est le petit-déjeuner ?","audio":"nl-hotel-03.mp3","hint":"Hoe laat …","vocab":["ontbijt"]},
+ {"id":"nl-hotel-04","en":"Is er wifi?","fr":"Y a-t-il du Wi-Fi ?","audio":"nl-hotel-04.mp3","hint":"Is …","vocab":["wifi"]},
+ {"id":"nl-hotel-05","en":"Kan ik later uitchecken?","fr":"Puis-je libérer la chambre plus tard ?","audio":"nl-hotel-05.mp3","hint":"Kan ik …","vocab":["uitchecken"]},
+ {"id":"nl-hotel-06","en":"De airco werkt niet.","fr":"La climatisation ne marche pas.","audio":"nl-hotel-06.mp3","hint":"De airco …","vocab":["airco"]},
+ {"id":"nl-hotel-07","en":"Kunt u een taxi bellen?","fr":"Pourriez-vous appeler un taxi ?","audio":"nl-hotel-07.mp3","hint":"Kunt u …","vocab":["taxi"]},
+ {"id":"nl-hotel-08","en":"Mag mijn bagage hier blijven?","fr":"Puis-je laisser mes bagages ici ?","audio":"nl-hotel-08.mp3","hint":"Mag mijn …","vocab":["bagage"]},
+ {"id":"nl-hotel-09","en":"Wat is het wifi-wachtwoord?","fr":"Quel est le mot de passe du Wi-Fi ?","audio":"nl-hotel-09.mp3","hint":"Wat is …","vocab":["wachtwoord"]},
+ {"id":"nl-hotel-10","en":"Bedankt, we hebben genoten.","fr":"Merci, nous avons apprécié notre séjour.","audio":"nl-hotel-10.mp3","hint":"Bedankt, we …","vocab":["genoten"]}
+]}

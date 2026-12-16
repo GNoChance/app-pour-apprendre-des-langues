@@ -1,0 +1,12 @@
+{"id":"ru-hotel","title":"À l'hôtel","lang":"ru","icon":"🏨","order":3,"cefr":"A1","phrases":[
+{"id":"ru-hotel-01","en":"У меня забронирован номер.","fr":"J'ai une réservation.","audio":"ru-hotel-01.mp3","hint":"У меня …","vocab":["забронирован","номер"],"rom":"U menya zabronirovan nomer."},
+{"id":"ru-hotel-02","en":"Бронь на фамилию Мартин.","fr":"C'est au nom de Martin.","audio":"ru-hotel-02.mp3","hint":"Бронь на …","vocab":["Бронь","фамилию"],"rom":"Bron' na familiyu Martin."},
+{"id":"ru-hotel-03","en":"Во сколько завтрак?","fr":"À quelle heure est le petit-déjeuner ?","audio":"ru-hotel-03.mp3","hint":"Во …","vocab":["завтрак"],"rom":"Vo skol'ko zavtrak?"},
+{"id":"ru-hotel-04","en":"Здесь есть вайфай?","fr":"Y a-t-il du wifi ici ?","audio":"ru-hotel-04.mp3","hint":"Здесь …","vocab":["вайфай"],"rom":"Zdes' est' vayfay?"},
+{"id":"ru-hotel-05","en":"Можно поздний выезд?","fr":"Puis-je avoir un départ tardif ?","audio":"ru-hotel-05.mp3","hint":"Можно …","vocab":["поздний","выезд"],"rom":"Mozhno pozdniy vyezd?"},
+{"id":"ru-hotel-06","en":"Кондиционер не работает.","fr":"La climatisation ne marche pas.","audio":"ru-hotel-06.mp3","hint":"Кондиционер …","vocab":["Кондиционер","работает"],"rom":"Konditsioner ne rabotaet."},
+{"id":"ru-hotel-07","en":"Вызовите мне такси, пожалуйста.","fr":"Pourriez-vous m'appeler un taxi, s'il vous plaît ?","audio":"ru-hotel-07.mp3","hint":"Вызовите мне …","vocab":["Вызовите","такси"],"rom":"Vyzovite mne taksi, pozhaluysta."},
+{"id":"ru-hotel-08","en":"Можно оставить здесь чемодан?","fr":"Puis-je laisser ma valise ici ?","audio":"ru-hotel-08.mp3","hint":"Можно оставить …","vocab":["оставить","чемодан"],"rom":"Mozhno ostavit' zdes' chemodan?"},
+{"id":"ru-hotel-09","en":"Какой пароль от вайфая?","fr":"Quel est le mot de passe du wifi ?","audio":"ru-hotel-09.mp3","hint":"Какой пароль …","vocab":["пароль","вайфая"],"rom":"Kakoy parol' ot vayfaya?"},
+{"id":"ru-hotel-10","en":"Спасибо, нам очень понравилось.","fr":"Merci, nous avons beaucoup aimé notre séjour.","audio":"ru-hotel-10.mp3","hint":"Спасибо, нам …","vocab":["понравилось"],"rom":"Spasibo, nam ochen' ponravilos'."}
+]}

@@ -1,0 +1,11 @@
+{"id": "pt-urgence", "title": "En cas de problème", "lang": "pt", "icon": "🆘", "order": 5, "cefr": "A1", "phrases": [{"id": "pt-urgence-01", "en": "Preciso de ajuda.", "fr": "J'ai besoin d'aide.", "audio": "pt-urgence-01.mp3", "hint": "Preciso de …", "vocab": ["ajuda"]},
+{"id": "pt-urgence-02", "en": "Chame uma ambulância, por favor.", "fr": "Appelez une ambulance, s'il vous plaît.", "audio": "pt-urgence-02.mp3", "hint": "Chame uma …", "vocab": ["ambulância"]},
+{"id": "pt-urgence-03", "en": "Perdi o meu passaporte.", "fr": "J'ai perdu mon passeport.", "audio": "pt-urgence-03.mp3", "hint": "Perdi o …", "vocab": ["Perdi", "passaporte"]},
+{"id": "pt-urgence-04", "en": "Roubaram-me a carteira.", "fr": "On m'a volé mon portefeuille.", "audio": "pt-urgence-04.mp3", "hint": "Roubaram-me a …", "vocab": ["Roubaram", "carteira"]},
+{"id": "pt-urgence-05", "en": "Onde fica a farmácia mais próxima?", "fr": "Où est la pharmacie la plus proche ?", "audio": "pt-urgence-05.mp3", "hint": "Onde fica a …", "vocab": ["farmácia", "próxima"]},
+{"id": "pt-urgence-06", "en": "Não me sinto bem.", "fr": "Je ne me sens pas bien.", "audio": "pt-urgence-06.mp3", "hint": "Não me …", "vocab": ["sinto"]},
+{"id": "pt-urgence-07", "en": "Sou alérgico à penicilina.", "fr": "Je suis allergique à la pénicilline.", "audio": "pt-urgence-07.mp3", "hint": "Sou alérgico …", "vocab": ["alérgico", "penicilina"]},
+{"id": "pt-urgence-08", "en": "Onde fica a esquadra da polícia?", "fr": "Où est le commissariat de police ?", "audio": "pt-urgence-08.mp3", "hint": "Onde fica a …", "vocab": ["esquadra", "polícia"]},
+{"id": "pt-urgence-09", "en": "Alguém aqui fala francês?", "fr": "Quelqu'un parle français ici ?", "audio": "pt-urgence-09.mp3", "hint": "Alguém aqui …", "vocab": ["Alguém", "francês"]},
+{"id": "pt-urgence-10", "en": "Pode falar mais devagar?", "fr": "Pouvez-vous parler plus lentement ?", "audio": "pt-urgence-10.mp3", "hint": "Pode falar …", "vocab": ["devagar"]}
+]}

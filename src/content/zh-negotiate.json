@@ -1,0 +1,154 @@
+{
+ "id": "zh-negotiate",
+ "title": "Négocier",
+ "lang": "zh",
+ "icon": "🤝",
+ "order": 40,
+ "cefr": "C1",
+ "phrases": [
+  {
+   "id": "zh-negotiate-01",
+   "en": "感谢各位抽出时间。我相信今天下午我们能在供货合同上找到共同点。",
+   "fr": "Merci à tous d'avoir pris le temps. J'espère que nous trouverons un terrain d'entente sur le contrat d'approvisionnement cet après-midi.",
+   "audio": "zh-negotiate-01.mp3",
+   "hint": "感谢各位抽出时间。我相信今…",
+   "vocab": [
+    "共同点",
+    "供货"
+   ],
+   "rom": "Gǎnxiè gèwèi chōuchū shíjiān. Wǒ xiāngxìn jīntiān xiàwǔ wǒmen néng zài gōnghuò hétong shàng zhǎodào gòngtóngdiǎn."
+  },
+  {
+   "id": "zh-negotiate-02",
+   "en": "我们当然愿意，不过要坦率地说：贵方最新的报价大大超出了我们的预算。",
+   "fr": "Volontiers, mais soyons francs : votre dernier devis dépasse largement notre budget.",
+   "audio": "zh-negotiate-02.mp3",
+   "hint": "我们当然愿意，不过要坦率地…",
+   "vocab": [
+    "报价",
+    "坦率"
+   ],
+   "rom": "Wǒmen dāngrán yuànyì, búguò yào tǎnshuài de shuō: guìfāng zuìxīn de bàojià dàdà chāochū le wǒmen de yùsuàn."
+  },
+  {
+   "id": "zh-negotiate-03",
+   "en": "感谢您的坦诚。话虽如此，我们的价格反映了多年来始终如一的质量和可靠性。",
+   "fr": "Je vous remercie de votre franchise. Cela dit, nos prix reflètent la qualité et la fiabilité que nous offrons depuis des années.",
+   "audio": "zh-negotiate-03.mp3",
+   "hint": "感谢您的坦诚。话虽如此，我们的…",
+   "vocab": [
+    "可靠性",
+    "始终如一"
+   ],
+   "rom": "Gǎnxiè nín de tǎnchéng. Huà suī rúcǐ, wǒmen de jiàgé fǎnyìng le duō nián lái shǐzhōng rúyī de zhìliàng hé kěkàoxìng."
+  },
+  {
+   "id": "zh-negotiate-04",
+   "en": "这一点没人质疑。但另外两家供应商也在争取我们，他们愿意把价格压得比你们低百分之十五。",
+   "fr": "Personne ne le conteste. Mais deux autres fournisseurs nous courtisent et sont prêts à vous sous-coter de quinze pour cent.",
+   "audio": "zh-negotiate-04.mp3",
+   "hint": "这一点没人质疑。但另外两家供应商也…",
+   "vocab": [
+    "质疑",
+    "争取"
+   ],
+   "rom": "Zhè yì diǎn méi rén zhìyí. Dàn lìngwài liǎng jiā gōngyìngshāng yě zài zhēngqǔ wǒmen, tāmen yuànyì bǎ jiàgé yā de bǐ nǐmen dī bǎi fēn zhī shíwǔ."
+  },
+  {
+   "id": "zh-negotiate-05",
+   "en": "便宜不一定就是好，这个道理，你们在上一家供应商那里大概已经吃过苦头，有所体会了吧。",
+   "fr": "Moins cher n'est pas toujours mieux, vous l'avez peut-être appris à vos dépens avec votre précédent fournisseur.",
+   "audio": "zh-negotiate-05.mp3",
+   "hint": "便宜不一定就是好，这个道理，你们在…",
+   "vocab": [
+    "苦头",
+    "体会"
+   ],
+   "rom": "Piányi bù yídìng jiù shì hǎo, zhège dàolǐ, nǐmen zài shàng yì jiā gōngyìngshāng nàlǐ dàgài yǐjīng chīguo kǔtou, yǒusuǒ tǐhuì le ba."
+  },
+  {
+   "id": "zh-negotiate-06",
+   "en": "这一点我认了。假如我们承诺签三年，您能不能在单价上给我们一些调整空间？",
+   "fr": "Touché. Si nous nous engagions sur trois ans, auriez-vous une marge de manœuvre sur le prix unitaire ?",
+   "audio": "zh-negotiate-06.mp3",
+   "hint": "这一点我认了。假如我们承诺签…",
+   "vocab": [
+    "承诺",
+    "单价"
+   ],
+   "rom": "Zhè yì diǎn wǒ rèn le. Jiǎrú wǒmen chéngnuò qiān sān nián, nín néng bu néng zài dānjià shàng gěi wǒmen yìxiē tiáozhěng kōngjiān?"
+  },
+  {
+   "id": "zh-negotiate-07",
+   "en": "更长的合作期确实会让我愿意算得更精细，前提是付款条件也要重新谈，目前对我们相当苛刻。",
+   "fr": "Un engagement plus long m'inciterait à affiner mes chiffres, à condition de revoir aussi les délais de paiement, plutôt pénalisants pour nous.",
+   "audio": "zh-negotiate-07.mp3",
+   "hint": "更长的合作期确实会让我愿意算得更…",
+   "vocab": [
+    "付款条件",
+    "苛刻"
+   ],
+   "rom": "Gèng cháng de hézuòqī quèshí huì ràng wǒ yuànyì suàn de gèng jīngxì, qiántí shì fùkuǎn tiáojiàn yě yào chóngxīn tán, mùqián duì wǒmen xiāngdāng kēkè."
+  },
+  {
+   "id": "zh-negotiate-08",
+   "en": "账期可以延长到六十天，但我需要得到回报，比如整个合同期内价格冻结。",
+   "fr": "Nous pouvons aller à soixante jours, mais il me faudrait une contrepartie, comme un gel des prix sur toute la durée.",
+   "audio": "zh-negotiate-08.mp3",
+   "hint": "账期可以延长到六十天，但我…",
+   "vocab": [
+    "账期",
+    "冻结"
+   ],
+   "rom": "Zhàngqī kěyǐ yáncháng dào liùshí tiān, dàn wǒ xūyào dédào huíbào, bǐrú zhěnggè hétongqī nèi jiàgé dòngjié."
+  },
+  {
+   "id": "zh-negotiate-09",
+   "en": "全程冻结价格有些勉强，但如果每年涨幅设上限，并与通胀挂钩，也许可行。",
+   "fr": "Un gel complet est difficile, mais un plafond de hausse annuelle indexé sur l'inflation pourrait être envisageable.",
+   "audio": "zh-negotiate-09.mp3",
+   "hint": "全程冻结价格有些勉强，但如…",
+   "vocab": [
+    "涨幅",
+    "挂钩"
+   ],
+   "rom": "Quánchéng dòngjié jiàgé yǒuxiē miǎnqiǎng, dàn rúguǒ měi nián zhǎngfú shè shàngxiàn, bìng yǔ tōngzhàng guàgōu, yěxǔ kěxíng."
+  },
+  {
+   "id": "zh-negotiate-10",
+   "en": "这是朝着正确方向迈出的一步。我的底线是任何自动触发的违约金条款。",
+   "fr": "C'est un pas dans la bonne direction. Ma ligne rouge, c'est toute clause de pénalité automatique.",
+   "audio": "zh-negotiate-10.mp3",
+   "hint": "这是朝着正确方向迈出的一…",
+   "vocab": [
+    "底线",
+    "违约金"
+   ],
+   "rom": "Zhè shì cháozhe zhèngquè fāngxiàng màichū de yí bù. Wǒ de dǐxiàn shì rènhé zìdòng chùfā de wéiyuējīn tiáokuǎn."
+  },
+  {
+   "id": "zh-negotiate-11",
+   "en": "明白。这一条我们先搁置，等核心数字敲定之后再回过头来商量，您看如何？",
+   "fr": "Entendu. Mettons ce point de côté et revenons-y une fois les chiffres principaux fixés, qu'en dites-vous ?",
+   "audio": "zh-negotiate-11.mp3",
+   "hint": "明白。这一条我们先搁置，等核…",
+   "vocab": [
+    "搁置",
+    "敲定"
+   ],
+   "rom": "Míngbai. Zhè yì tiáo wǒmen xiān gēzhì, děng héxīn shùzì qiāodìng zhīhòu zài huí guò tóu lái shāngliang, nín kàn rúhé?"
+  },
+  {
+   "id": "zh-negotiate-12",
+   "en": "我会向董事会汇报，不过我谨慎乐观，相信周五之前我们就能握手成交。",
+   "fr": "J'en parlerai à mon conseil, mais je suis prudemment optimiste : nous devrions conclure d'ici vendredi.",
+   "audio": "zh-negotiate-12.mp3",
+   "hint": "我会向董事会汇报，不过我谨…",
+   "vocab": [
+    "董事会",
+    "成交"
+   ],
+   "rom": "Wǒ huì xiàng dǒngshìhuì huìbào, búguò wǒ jǐnshèn lèguān, xiāngxìn zhōuwǔ zhīqián wǒmen jiù néng wòshǒu chéngjiāo."
+  }
+ ]
+}

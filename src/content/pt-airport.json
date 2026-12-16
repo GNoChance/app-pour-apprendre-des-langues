@@ -1,0 +1,11 @@
+{"id": "pt-airport", "title": "À l'aéroport", "lang": "pt", "icon": "✈️", "order": 1, "cefr": "A1", "phrases": [{"id": "pt-airport-01", "en": "Bom dia! O passaporte, por favor.", "fr": "Bonjour ! Passeport, s'il vous plaît.", "audio": "pt-airport-01.mp3", "hint": "Bom dia! O …", "vocab": ["passaporte"]},
+{"id": "pt-airport-02", "en": "Aqui está o meu passaporte.", "fr": "Voici mon passeport.", "audio": "pt-airport-02.mp3", "hint": "Aqui está …", "vocab": ["passaporte"]},
+{"id": "pt-airport-03", "en": "Para onde vai viajar?", "fr": "Où allez-vous ?", "audio": "pt-airport-03.mp3", "hint": "Para onde …", "vocab": ["viajar"]},
+{"id": "pt-airport-04", "en": "Vou para Londres.", "fr": "Je vais à Londres.", "audio": "pt-airport-04.mp3", "hint": "Vou para …", "vocab": ["Londres"]},
+{"id": "pt-airport-05", "en": "Janela ou corredor?", "fr": "Hublot ou couloir ?", "audio": "pt-airport-05.mp3", "hint": "Janela ou …", "vocab": ["Janela", "corredor"]},
+{"id": "pt-airport-06", "en": "Queria um lugar à janela.", "fr": "Je voudrais un siège côté fenêtre.", "audio": "pt-airport-06.mp3", "hint": "Queria um …", "vocab": ["lugar", "janela"]},
+{"id": "pt-airport-07", "en": "Tem bagagem para despachar?", "fr": "Avez-vous des bagages à enregistrer ?", "audio": "pt-airport-07.mp3", "hint": "Tem bagagem …", "vocab": ["bagagem", "despachar"]},
+{"id": "pt-airport-08", "en": "Só uma mala.", "fr": "Juste une valise.", "audio": "pt-airport-08.mp3", "hint": "Só uma …", "vocab": ["mala"]},
+{"id": "pt-airport-09", "en": "Aqui tem o seu cartão de embarque.", "fr": "Voici votre carte d'embarquement.", "audio": "pt-airport-09.mp3", "hint": "Aqui tem o …", "vocab": ["cartão", "embarque"]},
+{"id": "pt-airport-10", "en": "Qual é a porta de embarque?", "fr": "Quelle est la porte d'embarquement ?", "audio": "pt-airport-10.mp3", "hint": "Qual é a …", "vocab": ["porta"]}
+]}

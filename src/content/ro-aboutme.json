@@ -1,0 +1,14 @@
+{"id":"ro-aboutme","title":"Parler de soi","lang":"ro","icon":"🙋","order":12,"cefr":"A2","phrases":[
+ {"id":"ro-aboutme-01","en":"Bună, sunt Sara. Încântată de cunoștință!","fr":"Bonjour, je suis Sara. Enchantée !","audio":"ro-aboutme-01.mp3","hint":"Bună, sunt …","vocab":["încântată","cunoștință"]},
+ {"id":"ro-aboutme-02","en":"Încântat și eu. Sunt Paul, din Franța.","fr":"Enchanté aussi. Je suis Paul, de France.","audio":"ro-aboutme-02.mp3","hint":"Încântat și eu. …","vocab":["încântat","Franța"]},
+ {"id":"ro-aboutme-03","en":"Ce bine! În ce oraș locuiți?","fr":"Super ! Dans quelle ville habitez-vous ?","audio":"ro-aboutme-03.mp3","hint":"Ce bine! …","vocab":["oraș","locuiți"]},
+ {"id":"ro-aboutme-04","en":"Locuiesc la Lyon, cu soția și cei doi copii.","fr":"J'habite à Lyon, avec ma femme et nos deux enfants.","audio":"ro-aboutme-04.mp3","hint":"Locuiesc la Lyon, cu …","vocab":["soția","copii"]},
+ {"id":"ro-aboutme-05","en":"Sună minunat. Cu ce vă ocupați?","fr":"Ça a l'air merveilleux. Que faites-vous dans la vie ?","audio":"ro-aboutme-05.mp3","hint":"Sună minunat. …","vocab":["ocupați"]},
+ {"id":"ro-aboutme-06","en":"Sunt asistent medical la un spital mare.","fr":"Je suis infirmier dans un grand hôpital.","audio":"ro-aboutme-06.mp3","hint":"Sunt asistent medical …","vocab":["asistent medical","spital"]},
+ {"id":"ro-aboutme-07","en":"Ce meserie grea! Vă place ce faceți?","fr":"Quel métier difficile ! Aimez-vous ce que vous faites ?","audio":"ro-aboutme-07.mp3","hint":"Ce meserie grea! …","vocab":["meserie","vă place"]},
+ {"id":"ro-aboutme-08","en":"Da, îmi place să ajut oamenii, dar obosesc des.","fr":"Oui, j'aime aider les gens, mais je me fatigue souvent.","audio":"ro-aboutme-08.mp3","hint":"Da, îmi place să …","vocab":["ajut","obosesc"]},
+ {"id":"ro-aboutme-09","en":"Ce faceți în timpul liber?","fr":"Que faites-vous pendant votre temps libre ?","audio":"ro-aboutme-09.mp3","hint":"Ce faceți …","vocab":["timpul liber"]},
+ {"id":"ro-aboutme-10","en":"Sâmbăta joc fotbal și îmi place să gătesc.","fr":"Le samedi je joue au foot et j'aime cuisiner.","audio":"ro-aboutme-10.mp3","hint":"Sâmbăta joc fotbal …","vocab":["fotbal","gătesc"]},
+ {"id":"ro-aboutme-11","en":"Vorbiți foarte bine românește. De ce o învățați?","fr":"Vous parlez très bien roumain. Pourquoi l'apprenez-vous ?","audio":"ro-aboutme-11.mp3","hint":"Vorbiți foarte bine …","vocab":["românește","învățați"]},
+ {"id":"ro-aboutme-12","en":"Mulțumesc! Vreau să călătoresc în România anul viitor. Ținem legătura!","fr":"Merci ! Je veux voyager en Roumanie l'an prochain. Gardons le contact !","audio":"ro-aboutme-12.mp3","hint":"Mulțumesc! Vreau să …","vocab":["călătoresc","legătura"]}
+]}

@@ -1,0 +1,12 @@
+{"id":"tr-airport","title":"À l'aéroport","lang":"tr","icon":"✈️","order":1,"cefr":"A1","phrases":[
+{"id":"tr-airport-01","en":"Günaydın! Pasaportunuzu alabilir miyim?","fr":"Bonjour ! Puis-je avoir votre passeport ?","audio":"tr-airport-01.mp3","hint":"Günaydın! Pasaportunuzu…","vocab":["Günaydın","Pasaportunuzu"]},
+{"id":"tr-airport-02","en":"Buyurun, işte pasaportum.","fr":"Tenez, voici mon passeport.","audio":"tr-airport-02.mp3","hint":"Buyurun, işte…","vocab":["Buyurun","pasaportum"]},
+{"id":"tr-airport-03","en":"Bugün nereye uçuyorsunuz?","fr":"Où allez-vous en avion aujourd'hui ?","audio":"tr-airport-03.mp3","hint":"Bugün nereye…","vocab":["nereye","uçuyorsunuz"]},
+{"id":"tr-airport-04","en":"Ben Londra'ya uçuyorum.","fr":"Je vais à Londres en avion.","audio":"tr-airport-04.mp3","hint":"Ben Londra'ya…","vocab":["Londra'ya","uçuyorum"]},
+{"id":"tr-airport-05","en":"Cam kenarı mı, koridor mu?","fr":"Côté hublot ou côté couloir ?","audio":"tr-airport-05.mp3","hint":"Cam kenarı…","vocab":["Cam kenarı","koridor"]},
+{"id":"tr-airport-06","en":"Cam kenarı bir koltuk istiyorum.","fr":"Je voudrais une place côté hublot.","audio":"tr-airport-06.mp3","hint":"Cam kenarı…","vocab":["koltuk","istiyorum"]},
+{"id":"tr-airport-07","en":"Teslim edecek bagajınız var mı?","fr":"Avez-vous des bagages à enregistrer ?","audio":"tr-airport-07.mp3","hint":"Teslim edecek…","vocab":["bagajınız","Teslim"]},
+{"id":"tr-airport-08","en":"Sadece bir valizim var.","fr":"Je n'ai qu'une valise.","audio":"tr-airport-08.mp3","hint":"Sadece bir…","vocab":["valizim","Sadece"]},
+{"id":"tr-airport-09","en":"İşte biniş kartınız, iyi uçuşlar.","fr":"Voici votre carte d'embarquement, bon vol.","audio":"tr-airport-09.mp3","hint":"İşte biniş…","vocab":["biniş kartınız","iyi uçuşlar"]},
+{"id":"tr-airport-10","en":"Hangi kapıdan biniyorum?","fr":"À quelle porte dois-je embarquer ?","audio":"tr-airport-10.mp3","hint":"Hangi kapıdan…","vocab":["kapıdan","biniyorum"]}
+]}

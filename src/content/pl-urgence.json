@@ -1,0 +1,119 @@
+{
+ "id": "pl-urgence",
+ "title": "En cas de problème",
+ "lang": "pl",
+ "icon": "🆘",
+ "order": 5,
+ "cefr": "A1",
+ "phrases": [
+  {
+   "id": "pl-urgence-01",
+   "en": "Potrzebuję natychmiast pomocy.",
+   "fr": "J'ai besoin d'aide tout de suite.",
+   "audio": "pl-urgence-01.mp3",
+   "hint": "Potrzebuję…",
+   "vocab": [
+    "Potrzebuję",
+    "natychmiast"
+   ]
+  },
+  {
+   "id": "pl-urgence-02",
+   "en": "Proszę wezwać karetkę.",
+   "fr": "Appelez une ambulance, s'il vous plaît.",
+   "audio": "pl-urgence-02.mp3",
+   "hint": "Proszę…",
+   "vocab": [
+    "wezwać",
+    "karetkę"
+   ]
+  },
+  {
+   "id": "pl-urgence-03",
+   "en": "Zgubiłem paszport.",
+   "fr": "J'ai perdu mon passeport.",
+   "audio": "pl-urgence-03.mp3",
+   "hint": "Zgubiłem…",
+   "vocab": [
+    "Zgubiłem",
+    "paszport"
+   ]
+  },
+  {
+   "id": "pl-urgence-04",
+   "en": "Ukradziono mi portfel.",
+   "fr": "On m'a volé mon portefeuille.",
+   "audio": "pl-urgence-04.mp3",
+   "hint": "Ukradziono…",
+   "vocab": [
+    "Ukradziono",
+    "portfel"
+   ]
+  },
+  {
+   "id": "pl-urgence-05",
+   "en": "Gdzie jest najbliższa apteka?",
+   "fr": "Où est la pharmacie la plus proche ?",
+   "audio": "pl-urgence-05.mp3",
+   "hint": "Gdzie jest…",
+   "vocab": [
+    "najbliższa",
+    "apteka"
+   ]
+  },
+  {
+   "id": "pl-urgence-06",
+   "en": "Źle się czuję.",
+   "fr": "Je ne me sens pas bien.",
+   "audio": "pl-urgence-06.mp3",
+   "hint": "Źle…",
+   "vocab": [
+    "czuję"
+   ]
+  },
+  {
+   "id": "pl-urgence-07",
+   "en": "Mam uczulenie na penicylinę.",
+   "fr": "Je suis allergique à la pénicilline.",
+   "audio": "pl-urgence-07.mp3",
+   "hint": "Mam uczulenie…",
+   "vocab": [
+    "uczulenie",
+    "penicylinę"
+   ]
+  },
+  {
+   "id": "pl-urgence-08",
+   "en": "Gdzie jest komisariat policji?",
+   "fr": "Où est le commissariat ?",
+   "audio": "pl-urgence-08.mp3",
+   "hint": "Gdzie jest…",
+   "vocab": [
+    "komisariat",
+    "policji"
+   ]
+  },
+  {
+   "id": "pl-urgence-09",
+   "en": "Czy mówi Pan po francusku?",
+   "fr": "Parlez-vous français ?",
+   "audio": "pl-urgence-09.mp3",
+   "hint": "Czy mówi…",
+   "vocab": [
+    "mówi",
+    "francusku"
+   ]
+  },
+  {
+   "id": "pl-urgence-10",
+   "en": "Proszę mówić wolniej.",
+   "fr": "Parlez plus lentement, s'il vous plaît.",
+   "audio": "pl-urgence-10.mp3",
+   "hint": "Proszę…",
+   "vocab": [
+    "Proszę",
+    "wolniej"
+   ]
+  }
+ ]
+}

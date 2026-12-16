@@ -1,0 +1,12 @@
+{"id":"sv-urgence","title":"En cas de problème","lang":"sv","icon":"🆘","order":5,"cefr":"A1","phrases":[
+{"id":"sv-urgence-01","en":"Jag behöver hjälp.","fr":"J'ai besoin d'aide.","audio":"sv-urgence-01.mp3","hint":"Jag behöver …","vocab":["hjälp"]},
+{"id":"sv-urgence-02","en":"Ring efter en ambulans, tack.","fr":"Appelez une ambulance, s'il vous plaît.","audio":"sv-urgence-02.mp3","hint":"Ring efter …","vocab":["ambulans"]},
+{"id":"sv-urgence-03","en":"Jag har tappat mitt pass.","fr":"J'ai perdu mon passeport.","audio":"sv-urgence-03.mp3","hint":"Jag har …","vocab":["tappat","pass"]},
+{"id":"sv-urgence-04","en":"Min plånbok har blivit stulen.","fr":"On m'a volé mon portefeuille.","audio":"sv-urgence-04.mp3","hint":"Min plånbok …","vocab":["plånbok","stulen"]},
+{"id":"sv-urgence-05","en":"Var ligger närmaste apotek?","fr":"Où est la pharmacie la plus proche ?","audio":"sv-urgence-05.mp3","hint":"Var ligger …","vocab":["apotek"]},
+{"id":"sv-urgence-06","en":"Jag mår inte bra.","fr":"Je ne me sens pas bien.","audio":"sv-urgence-06.mp3","hint":"Jag mår …","vocab":["mår"]},
+{"id":"sv-urgence-07","en":"Jag är allergisk mot penicillin.","fr":"Je suis allergique à la pénicilline.","audio":"sv-urgence-07.mp3","hint":"Jag är …","vocab":["allergisk"]},
+{"id":"sv-urgence-08","en":"Var ligger polisstationen?","fr":"Où est le commissariat ?","audio":"sv-urgence-08.mp3","hint":"Var ligger …","vocab":["polisstationen"]},
+{"id":"sv-urgence-09","en":"Talar du franska?","fr":"Parlez-vous français ?","audio":"sv-urgence-09.mp3","hint":"Talar du …","vocab":["franska"]},
+{"id":"sv-urgence-10","en":"Kan du prata lite långsammare?","fr":"Pourriez-vous parler un peu plus lentement ?","audio":"sv-urgence-10.mp3","hint":"Kan du …","vocab":["långsammare"]}
+]}

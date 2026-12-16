@@ -1,0 +1,113 @@
+{
+ "id": "da-transport",
+ "title": "Dans les transports",
+ "lang": "da",
+ "icon": "🚆",
+ "order": 4,
+ "cefr": "A1",
+ "phrases": [
+  {
+   "id": "da-transport-01",
+   "en": "Hvor er banegården?",
+   "fr": "Où est la gare ?",
+   "audio": "da-transport-01.mp3",
+   "hint": "Hvor …",
+   "vocab": [
+    "banegården"
+   ]
+  },
+  {
+   "id": "da-transport-02",
+   "en": "En billet til centrum, tak.",
+   "fr": "Un billet pour le centre-ville, s'il vous plaît.",
+   "audio": "da-transport-02.mp3",
+   "hint": "En billet …",
+   "vocab": [
+    "billet",
+    "centrum"
+   ]
+  },
+  {
+   "id": "da-transport-03",
+   "en": "Hvad koster det?",
+   "fr": "Combien ça coûte ?",
+   "audio": "da-transport-03.mp3",
+   "hint": "Hvad …",
+   "vocab": [
+    "koster"
+   ]
+  },
+  {
+   "id": "da-transport-04",
+   "en": "Fra hvilket spor kører toget?",
+   "fr": "De quel quai part le train ?",
+   "audio": "da-transport-04.mp3",
+   "hint": "Fra hvilket …",
+   "vocab": [
+    "spor",
+    "toget"
+   ]
+  },
+  {
+   "id": "da-transport-05",
+   "en": "Kører denne bus til lufthavnen?",
+   "fr": "Ce bus va-t-il à l'aéroport ?",
+   "audio": "da-transport-05.mp3",
+   "hint": "Kører denne …",
+   "vocab": [
+    "bus",
+    "lufthavnen"
+   ]
+  },
+  {
+   "id": "da-transport-06",
+   "en": "Er denne plads optaget?",
+   "fr": "Cette place est-elle prise ?",
+   "audio": "da-transport-06.mp3",
+   "hint": "Er denne …",
+   "vocab": [
+    "plads"
+   ]
+  },
+  {
+   "id": "da-transport-07",
+   "en": "Hvor skal jeg stå af?",
+   "fr": "Où dois-je descendre ?",
+   "audio": "da-transport-07.mp3",
+   "hint": "Hvor skal …",
+   "vocab": [
+    "stå af"
+   ]
+  },
+  {
+   "id": "da-transport-08",
+   "en": "Kan du sige til, når vi ankommer?",
+   "fr": "Pouvez-vous me prévenir quand nous arrivons ?",
+   "audio": "da-transport-08.mp3",
+   "hint": "Kan du sige …",
+   "vocab": [
+    "ankommer"
+   ]
+  },
+  {
+   "id": "da-transport-09",
+   "en": "Til denne adresse, tak.",
+   "fr": "À cette adresse, s'il vous plaît.",
+   "audio": "da-transport-09.mp3",
+   "hint": "Til denne …",
+   "vocab": [
+    "adresse"
+   ]
+  },
+  {
+   "id": "da-transport-10",
+   "en": "Hvor lang tid tager det?",
+   "fr": "Combien de temps ça prend ?",
+   "audio": "da-transport-10.mp3",
+   "hint": "Hvor lang …",
+   "vocab": [
+    "tid"
+   ]
+  }
+ ]
+}

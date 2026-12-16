@@ -1,0 +1,14 @@
+{"id":"sv-market","title":"Au marché","lang":"sv","icon":"🛒","order":10,"cefr":"A2","phrases":[
+{"id":"sv-market-01","en":"God morgon! Vad ska det vara idag?","fr":"Bonjour ! Qu'est-ce que ce sera aujourd'hui ?","audio":"sv-market-01.mp3","hint":"God morgon! Vad …","vocab":["Vad ska det vara"]},
+{"id":"sv-market-02","en":"Jag skulle vilja ha ett kilo äpplen.","fr":"Je voudrais un kilo de pommes.","audio":"sv-market-02.mp3","hint":"Jag skulle vilja …","vocab":["kilo","äpplen"]},
+{"id":"sv-market-03","en":"Visst. Vill du ha de röda?","fr":"Bien sûr. Vous voulez les rouges ?","audio":"sv-market-03.mp3","hint":"Visst. Vill …","vocab":["röda"]},
+{"id":"sv-market-04","en":"Nej, de gröna, tack. Är de söta?","fr":"Non, les vertes, s'il vous plaît. Elles sont sucrées ?","audio":"sv-market-04.mp3","hint":"Nej, de gröna, …","vocab":["gröna","söta"]},
+{"id":"sv-market-05","en":"De är lite sura, men mycket färska.","fr":"Elles sont un peu acides, mais très fraîches.","audio":"sv-market-05.mp3","hint":"De är lite …","vocab":["sura","färska"]},
+{"id":"sv-market-06","en":"Okej, jag tar dem. Hur mycket blir det?","fr":"D'accord, je les prends. Ça fait combien ?","audio":"sv-market-06.mp3","hint":"Okej, jag tar …","vocab":["Hur mycket blir det"]},
+{"id":"sv-market-07","en":"Det blir sammanlagt trettiofem kronor, tack.","fr":"Ça fait trente-cinq couronnes en tout, merci.","audio":"sv-market-07.mp3","hint":"Det blir …","vocab":["kronor"]},
+{"id":"sv-market-08","en":"Har ni jordgubbar i dag?","fr":"Vous avez des fraises aujourd'hui ?","audio":"sv-market-08.mp3","hint":"Har ni …","vocab":["jordgubbar"]},
+{"id":"sv-market-09","en":"Ja, de kom in i morse. Smaka en!","fr":"Oui, elles sont arrivées ce matin. Goûtez-en une !","audio":"sv-market-09.mp3","hint":"Ja, de kom …","vocab":["Smaka"]},
+{"id":"sv-market-10","en":"Mmm, de är jättegoda! Jag tar två askar.","fr":"Mmm, elles sont délicieuses ! J'en prends deux barquettes.","audio":"sv-market-10.mp3","hint":"Mmm, de är …","vocab":["jättegoda","askar"]},
+{"id":"sv-market-11","en":"Varsågod. Behöver du något mer?","fr":"Voilà. Vous avez besoin d'autre chose ?","audio":"sv-market-11.mp3","hint":"Varsågod. Behöver …","vocab":["Varsågod"]},
+{"id":"sv-market-12","en":"Nej, det var allt. Går det bra att swisha?","fr":"Non, ce sera tout. Je peux payer par Swish ?","audio":"sv-market-12.mp3","hint":"Nej, det var allt. …","vocab":["det var allt","swisha"]}
+]}

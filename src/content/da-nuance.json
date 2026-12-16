@@ -1,0 +1,142 @@
+{
+ "id": "da-nuance",
+ "title": "Argumenter avec nuance",
+ "lang": "da",
+ "icon": "⚖️",
+ "order": 50,
+ "cefr": "C2",
+ "phrases": [
+  {
+   "id": "da-nuance-01",
+   "en": "Det ville være fristende at konkludere, at teknologien har gjort os ensommere, men beviserne, for så vidt som der er nogen, peger i flere retninger på én gang.",
+   "fr": "Il serait tentant de conclure que la technologie nous a rendus plus seuls, mais les preuves, s'il y en a, pointent dans plusieurs directions à la fois.",
+   "audio": "da-nuance-01.mp3",
+   "hint": "Det ville være fristende at konkludere, at teknologien har gjort os …",
+   "vocab": [
+    "fristende",
+    "beviserne"
+   ]
+  },
+  {
+   "id": "da-nuance-02",
+   "en": "Det indrømmer jeg, men du vil vel erkende, at den enorme mængde skærmtid har ændret, hvordan vi forholder os til hinanden, på godt og ondt.",
+   "fr": "Je l'admets, mais tu reconnaîtras que l'énorme quantité de temps d'écran a changé nos rapports, en bien comme en mal.",
+   "audio": "da-nuance-02.mp3",
+   "hint": "Det indrømmer jeg, men du vil vel erkende, at den …",
+   "vocab": [
+    "skærmtid",
+    "erkende"
+   ]
+  },
+  {
+   "id": "da-nuance-03",
+   "en": "Det giver jeg dig ret i, men jeg vil afvise, at forandring skulle være det samme som forfald; man sagde præcis det samme om bogtrykkerkunsten.",
+   "fr": "Je te l'accorde, mais je refuse que changement rime avec déclin ; on disait exactement la même chose de l'imprimerie.",
+   "audio": "da-nuance-03.mp3",
+   "hint": "Det giver jeg dig ret i, men jeg vil …",
+   "vocab": [
+    "afvise",
+    "forfald"
+   ]
+  },
+  {
+   "id": "da-nuance-04",
+   "en": "En fair sammenligning, så langt den rækker; forskellen er bare, at ingen trykpresse nogensinde har registreret hver eneste tøven hos sine læsere for at sælge dem noget.",
+   "fr": "Comparaison juste, jusqu'à un certain point ; mais aucune presse n'a jamais enregistré chaque hésitation de ses lecteurs pour leur vendre quelque chose.",
+   "audio": "da-nuance-04.mp3",
+   "hint": "En fair sammenligning, så langt den rækker; forskellen er bare, at …",
+   "vocab": [
+    "sammenligning",
+    "tøven"
+   ]
+  },
+  {
+   "id": "da-nuance-05",
+   "en": "Hvilket jo netop understøtter mit synspunkt: Problemet ligger mindre i selve redskaberne end i incitamenterne hos dem, der styrer dem.",
+   "fr": "Ce qui confirme justement mon point de vue : le problème tient moins aux outils eux-mêmes qu'aux motivations de ceux qui les pilotent.",
+   "audio": "da-nuance-05.mp3",
+   "hint": "Hvilket jo netop understøtter mit synspunkt: Problemet ligger …",
+   "vocab": [
+    "redskaberne",
+    "incitamenterne"
+   ]
+  },
+  {
+   "id": "da-nuance-06",
+   "en": "Og alligevel kan man hævde, at et værktøj, der er designet til at være vanedannende, næppe er neutralt, uanset brugernes gode hensigter.",
+   "fr": "Et pourtant, on pourrait soutenir qu'un outil conçu pour rendre dépendant n'est guère neutre, quelles que soient les bonnes intentions des utilisateurs.",
+   "audio": "da-nuance-06.mp3",
+   "hint": "Og alligevel kan man hævde, at et værktøj, …",
+   "vocab": [
+    "vanedannende",
+    "neutralt"
+   ]
+  },
+  {
+   "id": "da-nuance-07",
+   "en": "Neutralitet er en bekvem myte, det skal du have, men det er forestillingen om, at vi er hjælpeløse marionetter, hvis snore trækkes af en algoritme, også.",
+   "fr": "La neutralité est un mythe commode, je te l'accorde, mais l'idée que nous serions des marionnettes dont un algorithme tire les ficelles en est un aussi.",
+   "audio": "da-nuance-07.mp3",
+   "hint": "Neutralitet er en bekvem myte, det skal du have, men …",
+   "vocab": [
+    "bekvem myte",
+    "marionetter"
+   ]
+  },
+  {
+   "id": "da-nuance-08",
+   "en": "Hjælpeløse, nej; men det ville være uærligt at lade som om, den frie vilje er upåvirket, når der bruges milliarder på at konstruere vores impulser.",
+   "fr": "Impuissants, non ; mais il serait malhonnête de prétendre que le libre arbitre est intact quand on dépense des milliards à fabriquer nos impulsions.",
+   "audio": "da-nuance-08.mp3",
+   "hint": "Hjælpeløse, nej; men det ville være uærligt at lade som …",
+   "vocab": [
+    "uærligt",
+    "frie vilje"
+   ]
+  },
+  {
+   "id": "da-nuance-09",
+   "en": "Der er en vis ironi i, at vi diskuterer det her, når de fleste af os alligevel tjekker telefonen, før aftenen er omme.",
+   "fr": "Il y a une certaine ironie à en débattre alors que la plupart d'entre nous vérifieront leur téléphone avant la fin de la soirée.",
+   "audio": "da-nuance-09.mp3",
+   "hint": "Der er en vis ironi i, at vi diskuterer …",
+   "vocab": [
+    "ironi",
+    "tjekker"
+   ]
+  },
+  {
+   "id": "da-nuance-10",
+   "en": "Ironien til side er det egentlige spørgsmål ikke, om vi skal holde os helt væk, men hvordan vi bruger redskaberne uden selv at blive brugt af dem.",
+   "fr": "Ironie mise à part, la vraie question n'est pas de s'abstenir totalement, mais de savoir utiliser ces outils sans être utilisés par eux.",
+   "audio": "da-nuance-10.mp3",
+   "hint": "Ironien til side er det egentlige spørgsmål ikke, om vi skal …",
+   "vocab": [
+    "holde os helt væk",
+    "brugt af dem"
+   ]
+  },
+  {
+   "id": "da-nuance-11",
+   "en": "Det er jeg helt enig i, selv om jeg har på fornemmelsen, at svaret mere handler om fælles regulering end om personlig selvdisciplin.",
+   "fr": "Je suis tout à fait d'accord, même si j'ai le sentiment que la réponse relève davantage de la régulation collective que de la discipline personnelle.",
+   "audio": "da-nuance-11.mp3",
+   "hint": "Det er jeg helt enig i, selv om jeg …",
+   "vocab": [
+    "fornemmelsen",
+    "regulering"
+   ]
+  },
+  {
+   "id": "da-nuance-12",
+   "en": "Måske, men historien tyder på, at lovgivning plejer at komme netop, når den er mindst nyttig, og som regel et godt stykke for sent.",
+   "fr": "Peut-être, mais l'histoire suggère que la loi arrive précisément quand elle est le moins utile, et en général bien trop tard.",
+   "audio": "da-nuance-12.mp3",
+   "hint": "Måske, men historien tyder på, at lovgivning plejer at komme …",
+   "vocab": [
+    "lovgivning",
+    "for sent"
+   ]
+  }
+ ]
+}

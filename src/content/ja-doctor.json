@@ -1,0 +1,154 @@
+{
+ "id": "ja-doctor",
+ "title": "Chez le médecin",
+ "lang": "ja",
+ "icon": "🩺",
+ "order": 20,
+ "cefr": "B1",
+ "phrases": [
+  {
+   "id": "ja-doctor-01",
+   "en": "どうぞお入りください。どうされましたか。",
+   "fr": "Entrez, je vous prie. Qu'est-ce qui vous amène ?",
+   "audio": "ja-doctor-01.mp3",
+   "hint": "どうぞお入りくだ…",
+   "vocab": [
+    "お入り",
+    "どうされました"
+   ],
+   "rom": "dōzo ohairi kudasai. dō saremashita ka."
+  },
+  {
+   "id": "ja-doctor-02",
+   "en": "三日前から頭がひどく痛くて、眠れないんです。",
+   "fr": "J'ai horriblement mal à la tête depuis trois jours et je n'arrive pas à dormir.",
+   "audio": "ja-doctor-02.mp3",
+   "hint": "三日前から頭がひど…",
+   "vocab": [
+    "頭",
+    "痛くて"
+   ],
+   "rom": "mikka mae kara atama ga hidoku itakute, nemurenai n desu."
+  },
+  {
+   "id": "ja-doctor-03",
+   "en": "何か薬は飲みましたか。それとも様子を見ていましたか。",
+   "fr": "Avez-vous pris un médicament, ou avez-vous simplement attendu de voir ?",
+   "audio": "ja-doctor-03.mp3",
+   "hint": "何か薬は飲みましたか。…",
+   "vocab": [
+    "薬",
+    "様子"
+   ],
+   "rom": "nani ka kusuri wa nomimashita ka. soretomo yōsu o mite imashita ka."
+  },
+  {
+   "id": "ja-doctor-04",
+   "en": "痛み止めを飲んだんですが、あまり効かなくて、来ました。",
+   "fr": "J'ai pris un antidouleur, mais ça n'a pas beaucoup aidé, alors je suis venu.",
+   "audio": "ja-doctor-04.mp3",
+   "hint": "痛み止めを飲んだんです…",
+   "vocab": [
+    "痛み止め",
+    "効かなくて"
+   ],
+   "rom": "itamidome o nonda n desu ga, amari kikanakute, kimashita."
+  },
+  {
+   "id": "ja-doctor-05",
+   "en": "熱が出たり、首が痛んだりしませんか。",
+   "fr": "Avez-vous de la fièvre ou des douleurs dans la nuque ?",
+   "audio": "ja-doctor-05.mp3",
+   "hint": "熱が出たり、首が…",
+   "vocab": [
+    "熱",
+    "首"
+   ],
+   "rom": "netsu ga detari, kubi ga itandari shimasen ka."
+  },
+  {
+   "id": "ja-doctor-06",
+   "en": "昨日は少し熱っぽくて、首も少しこわばった感じがします。",
+   "fr": "Hier j'étais un peu fiévreux, et j'ai la nuque un peu raide.",
+   "audio": "ja-doctor-06.mp3",
+   "hint": "昨日は少し熱っぽくて…",
+   "vocab": [
+    "熱っぽくて",
+    "こわばった"
+   ],
+   "rom": "kinō wa sukoshi netsuppokute, kubi mo sukoshi kowabatta kanji ga shimasu."
+  },
+  {
+   "id": "ja-doctor-07",
+   "en": "熱を測って、診察してみましょう。",
+   "fr": "Je vais prendre votre température et vous examiner.",
+   "audio": "ja-doctor-07.mp3",
+   "hint": "熱を測って、診…",
+   "vocab": [
+    "測って",
+    "診察"
+   ],
+   "rom": "netsu o hakatte, shinsatsu shite mimashō."
+  },
+  {
+   "id": "ja-doctor-08",
+   "en": "心配ないですが、かなりお疲れのようですね。ストレスですか。",
+   "fr": "Rien de grave, mais vous semblez épuisé. Êtes-vous stressé ?",
+   "audio": "ja-doctor-08.mp3",
+   "hint": "心配ないですが、かなりお…",
+   "vocab": [
+    "心配",
+    "ストレス"
+   ],
+   "rom": "shinpai nai desu ga, kanari otsukare no yō desu ne. sutoresu desu ka."
+  },
+  {
+   "id": "ja-doctor-09",
+   "en": "はい、人手が足りなくて、残業が続いているんです。",
+   "fr": "Oui, nous manquons de personnel et je fais des heures supplémentaires sans arrêt.",
+   "audio": "ja-doctor-09.mp3",
+   "hint": "はい、人手が足りなく…",
+   "vocab": [
+    "人手",
+    "残業"
+   ],
+   "rom": "hai, hitode ga tarinakute, zangyō ga tsuzuite iru n desu."
+  },
+  {
+   "id": "ja-doctor-10",
+   "en": "もう少し強い薬を出しますが、しっかり休んでください。",
+   "fr": "Je vais prescrire quelque chose de plus fort, mais il faut vraiment vous reposer.",
+   "audio": "ja-doctor-10.mp3",
+   "hint": "もう少し強い薬を出しま…",
+   "vocab": [
+    "強い薬",
+    "休んで"
+   ],
+   "rom": "mō sukoshi tsuyoi kusuri o dashimasu ga, shikkari yasunde kudasai."
+  },
+  {
+   "id": "ja-doctor-11",
+   "en": "一日何回飲めばいいですか。副作用はありますか。",
+   "fr": "Combien de fois par jour dois-je en prendre ? Y a-t-il des effets secondaires ?",
+   "audio": "ja-doctor-11.mp3",
+   "hint": "一日何回飲めばいいで…",
+   "vocab": [
+    "何回",
+    "副作用"
+   ],
+   "rom": "ichinichi nankai nomeba ii desu ka. fukusayō wa arimasu ka."
+  },
+  {
+   "id": "ja-doctor-12",
+   "en": "一日二回、食後に飲んでください。金曜までに治らなければ、また来てください。",
+   "fr": "Deux fois par jour après les repas. Si ça ne va pas mieux d'ici vendredi, revenez me voir.",
+   "audio": "ja-doctor-12.mp3",
+   "hint": "一日二回、食後に…",
+   "vocab": [
+    "食後",
+    "治らなければ"
+   ],
+   "rom": "ichinichi nikai, shokugo ni nonde kudasai. kin'yō made ni naoranakereba, mata kite kudasai."
+  }
+ ]
+}

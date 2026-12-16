@@ -1,0 +1,154 @@
+{
+ "id": "ja-talk",
+ "title": "Exposé professionnel",
+ "lang": "ja",
+ "icon": "🎤",
+ "order": 41,
+ "cefr": "C1",
+ "phrases": [
+  {
+   "id": "ja-talk-01",
+   "en": "皆様、おはようございます。本日は、一年間にわたる顧客定着の調査で得られた主な結果をご報告いたします。",
+   "fr": "Bonjour à tous. Aujourd'hui, je vais vous présenter les principaux résultats de notre étude d'un an sur la fidélisation des clients.",
+   "audio": "ja-talk-01.mp3",
+   "hint": "皆様、おはようございます。本日は、一年間…",
+   "vocab": [
+    "顧客定着",
+    "結果"
+   ],
+   "rom": "minasama, ohayō gozaimasu. honjitsu wa, ichinenkan ni wataru kokyaku teichaku no chōsa de erareta omo na kekka o gohōkoku itashimasu."
+  },
+  {
+   "id": "ja-talk-02",
+   "en": "本題に入る前に申し添えますと、これらの数値は暫定的なものであり、慎重に解釈していただく必要があります。",
+   "fr": "Avant d'entrer dans le vif du sujet, je précise que ces chiffres sont préliminaires et doivent être interprétés avec prudence.",
+   "audio": "ja-talk-02.mp3",
+   "hint": "本題に入る前に申し添えますと、これらの数値…",
+   "vocab": [
+    "暫定的",
+    "解釈"
+   ],
+   "rom": "hondai ni hairu mae ni mōshisoemasu to, korera no sūchi wa zanteiteki na mono de ari, shinchō ni kaishaku shite itadaku hitsuyō ga arimasu."
+  },
+  {
+   "id": "ja-talk-03",
+   "en": "注目すべき数字はこちらです。新規顧客の受け入れを刷新したところ、解約率がおよそ三分の一低下しました。",
+   "fr": "Le chiffre phare est frappant : le taux d'attrition a baissé d'environ un tiers après la refonte de l'accueil des nouveaux clients.",
+   "audio": "ja-talk-03.mp3",
+   "hint": "注目すべき数字はこちらです。新規顧客の受…",
+   "vocab": [
+    "解約率",
+    "刷新"
+   ],
+   "rom": "chūmoku subeki sūji wa kochira desu. shinki kokyaku no ukeire o sasshin shita tokoro, kaiyakuritsu ga oyoso sanbun no ichi teika shimashita."
+  },
+  {
+   "id": "ja-talk-04",
+   "en": "ただし、相関は因果を意味しませんので、季節要因を除くために統制実験も行いました。",
+   "fr": "Or, corrélation ne veut pas dire causalité : nous avons donc mené une expérience contrôlée pour écarter les effets saisonniers.",
+   "audio": "ja-talk-04.mp3",
+   "hint": "ただし、相関は因果を意味しません…",
+   "vocab": [
+    "相関",
+    "統制実験"
+   ],
+   "rom": "tadashi, sōkan wa inga o imi shimasen node, kisetsu yōin o nozoku tame ni tōsei jikken mo okonaimashita."
+  },
+  {
+   "id": "ja-talk-05",
+   "en": "このスライドのとおり、二つのグループの差は三か月目以降、着実に広がっています。",
+   "fr": "Comme vous le voyez sur cette diapositive, l'écart entre les deux groupes se creuse régulièrement après le troisième mois.",
+   "audio": "ja-talk-05.mp3",
+   "hint": "このスライドのとおり、二つのグル…",
+   "vocab": [
+    "スライド",
+    "着実"
+   ],
+   "rom": "kono suraido no tōri, futatsu no gurūpu no sa wa sankagetsu-me ikō, chakujitsu ni hirogatte imasu."
+  },
+  {
+   "id": "ja-talk-06",
+   "en": "最も意外だったのは、主力の施策と考えていた割引が、ほとんど効果を生まなかったことです。",
+   "fr": "Ce qui nous a le plus surpris, c'est que les remises, que nous pensions être le principal levier, n'ont presque rien changé.",
+   "audio": "ja-talk-06.mp3",
+   "hint": "最も意外だったのは、主力の施策と考え…",
+   "vocab": [
+    "施策",
+    "割引"
+   ],
+   "rom": "mottomo igai datta no wa, shuryoku no shisaku to kangaete ita waribiki ga, hotondo kōka o umanakatta koto desu."
+  },
+  {
+   "id": "ja-talk-07",
+   "en": "これは、顧客の忠誠心はお金で買えるという、業界に根強い通説に疑問を投げかけるものです。",
+   "fr": "Cela remet en cause une idée bien ancrée dans notre secteur : la fidélité s'achèterait.",
+   "audio": "ja-talk-07.mp3",
+   "hint": "これは、顧客の忠誠心はお金で…",
+   "vocab": [
+    "忠誠心",
+    "通説"
+   ],
+   "rom": "kore wa, kokyaku no chūseishin wa okane de kaeru to iu, gyōkai ni nezuyoi tsūsetsu ni gimon o nagekakeru mono desu."
+  },
+  {
+   "id": "ja-talk-08",
+   "en": "一点、限界を正直に申し上げます。標本が都市部の顧客に偏っており、結論の適用範囲が限られかねません。",
+   "fr": "Je tiens à être transparent sur une limite : notre échantillon penche vers des clients urbains, ce qui peut restreindre la portée de nos conclusions.",
+   "audio": "ja-talk-08.mp3",
+   "hint": "一点、限界を正直に申し上げます。標本が都…",
+   "vocab": [
+    "標本",
+    "偏って"
+   ],
+   "rom": "itten, genkai o shōjiki ni mōshiagemasu. hyōhon ga toshibu no kokyaku ni katayotte ori, ketsuron no tekiyō han'i ga kagirare kanemasen."
+  },
+  {
+   "id": "ja-talk-09",
+   "en": "とはいえ、背後にある仕組みは堅固で、学術文献が予測する内容とよく一致しています。",
+   "fr": "Cela dit, le mécanisme sous-jacent semble solide et correspond bien à ce que prédirait la littérature universitaire.",
+   "audio": "ja-talk-09.mp3",
+   "hint": "とはいえ、背後にある仕組みは堅固…",
+   "vocab": [
+    "仕組み",
+    "学術文献"
+   ],
+   "rom": "to wa ie, haigo ni aru shikumi wa kengo de, gakujutsu bunken ga yosoku suru naiyō to yoku itchi shite imasu."
+  },
+  {
+   "id": "ja-talk-10",
+   "en": "今後の進め方として、第一四半期末までに、新しい受け入れ手順を全地域へ展開することを提案します。",
+   "fr": "Pour les prochaines étapes, nous recommandons de déployer la nouvelle procédure d'accueil dans toutes les régions d'ici la fin du premier trimestre.",
+   "audio": "ja-talk-10.mp3",
+   "hint": "今後の進め方として、第一四半期末までに…",
+   "vocab": [
+    "第一四半期",
+    "展開"
+   ],
+   "rom": "kongo no susumekata to shite, dai-ichi shihanki-matsu made ni, atarashii ukeire tejun o zen-chiiki e tenkai suru koto o teian shimasu."
+  },
+  {
+   "id": "ja-talk-11",
+   "en": "結論は単純です。最初の九十日に投資すれば、あとはたいてい自然とうまくいきます。",
+   "fr": "Pour conclure, le message est simple : investissez dans les quatre-vingt-dix premiers jours, et le reste suit généralement tout seul.",
+   "audio": "ja-talk-11.mp3",
+   "hint": "結論は単純です。最初の九十日に投…",
+   "vocab": [
+    "九十日",
+    "投資"
+   ],
+   "rom": "ketsuron wa tanjun desu. saisho no kyūjū-nichi ni tōshi sureba, ato wa taitei shizen to umaku ikimasu."
+  },
+  {
+   "id": "ja-talk-12",
+   "en": "ご清聴ありがとうございました。耳の痛いものも含め、ご質問は喜んでお受けします。",
+   "fr": "Merci de votre attention. Je répondrai volontiers à vos questions, y compris les plus embarrassantes.",
+   "audio": "ja-talk-12.mp3",
+   "hint": "ご清聴ありがとうございました。耳…",
+   "vocab": [
+    "ご清聴",
+    "質問"
+   ],
+   "rom": "go-seichō arigatō gozaimashita. mimi no itai mono mo fukume, goshitsumon wa yorokonde ouke shimasu."
+  }
+ ]
+}

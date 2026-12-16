@@ -1,0 +1,12 @@
+{"id":"ar-urgence","title":"En cas de problème","lang":"ar","icon":"🆘","order":5,"cefr":"A1","phrases":[
+{"id":"ar-urgence-01","en":"أحتاج إلى مساعدة.","fr":"J'ai besoin d'aide.","audio":"ar-urgence-01.mp3","hint":"أحتاج …","vocab":["مساعدة"],"rom":"ahtaj ila musa'ada."},
+{"id":"ar-urgence-02","en":"اتصل بالإسعاف من فضلك.","fr":"Appelez une ambulance, s'il vous plaît.","audio":"ar-urgence-02.mp3","hint":"اتصل بالإسعاف …","vocab":["بالإسعاف"],"rom":"ittasil bil-is'af min fadlik."},
+{"id":"ar-urgence-03","en":"أضعت جواز سفري.","fr":"J'ai perdu mon passeport.","audio":"ar-urgence-03.mp3","hint":"أضعت …","vocab":["أضعت"],"rom":"ada'tu jawaz safari."},
+{"id":"ar-urgence-04","en":"لقد سرقوا محفظتي أمس.","fr":"On m'a volé mon portefeuille hier.","audio":"ar-urgence-04.mp3","hint":"لقد سرقوا …","vocab":["سرقوا","محفظتي"],"rom":"laqad saraqu mahfazati ams."},
+{"id":"ar-urgence-05","en":"أين أقرب صيدلية؟","fr":"Où est la pharmacie la plus proche ?","audio":"ar-urgence-05.mp3","hint":"أين …","vocab":["صيدلية"],"rom":"ayna aqrab saydaliyya?"},
+{"id":"ar-urgence-06","en":"لست على ما يرام.","fr":"Je ne me sens pas bien.","audio":"ar-urgence-06.mp3","hint":"لست …","vocab":["على ما يرام"],"rom":"lastu ala ma yuram."},
+{"id":"ar-urgence-07","en":"عندي حساسية من البنسلين.","fr":"Je suis allergique à la pénicilline.","audio":"ar-urgence-07.mp3","hint":"عندي حساسية …","vocab":["حساسية","البنسلين"],"rom":"indi hassasiyya min al-binisilin."},
+{"id":"ar-urgence-08","en":"أين مركز الشرطة؟","fr":"Où est le commissariat ?","audio":"ar-urgence-08.mp3","hint":"أين …","vocab":["الشرطة"],"rom":"ayna markaz ash-shurta?"},
+{"id":"ar-urgence-09","en":"هل تتكلم الفرنسية؟","fr":"Parlez-vous français ?","audio":"ar-urgence-09.mp3","hint":"هل …","vocab":["تتكلم","الفرنسية"],"rom":"hal tatakallam al-faransiyya?"},
+{"id":"ar-urgence-10","en":"هل يمكنك التكلم ببطء؟","fr":"Pouvez-vous parler lentement ?","audio":"ar-urgence-10.mp3","hint":"هل يمكنك …","vocab":["ببطء"],"rom":"hal yumkinuka at-takallum bi-bu't?"}
+]}

@@ -1,0 +1,12 @@
+{"id":"hi-airport","title":"À l'aéroport","lang":"hi","icon":"✈️","order":1,"cefr":"A1","phrases":[
+{"id":"hi-airport-01","en":"नमस्ते! कृपया अपना पासपोर्ट दिखाइए।","fr":"Bonjour ! Votre passeport, s'il vous plaît.","audio":"hi-airport-01.mp3","hint":"नमस्ते! कृपया …","vocab":["पासपोर्ट","दिखाइए"],"rom":"Namaste! Kripya apna passport dikhaiye."},
+{"id":"hi-airport-02","en":"यह रहा मेरा पासपोर्ट।","fr":"Voici mon passeport.","audio":"hi-airport-02.mp3","hint":"यह रहा …","vocab":["पासपोर्ट"],"rom":"Yah raha mera passport."},
+{"id":"hi-airport-03","en":"आप कहाँ जा रहे हैं?","fr":"Où allez-vous ?","audio":"hi-airport-03.mp3","hint":"आप कहाँ …","vocab":["कहाँ","जा रहे हैं"],"rom":"Aap kahan ja rahe hain?"},
+{"id":"hi-airport-04","en":"मैं लंदन जा रहा हूँ।","fr":"Je vais à Londres.","audio":"hi-airport-04.mp3","hint":"मैं लंदन …","vocab":["लंदन"],"rom":"Main London ja raha hoon."},
+{"id":"hi-airport-05","en":"खिड़की वाली सीट या गलियारे वाली?","fr":"Siège côté hublot ou côté couloir ?","audio":"hi-airport-05.mp3","hint":"खिड़की वाली …","vocab":["खिड़की","गलियारे"],"rom":"Khidki wali seat ya galiyare wali?"},
+{"id":"hi-airport-06","en":"मुझे खिड़की वाली सीट चाहिए।","fr":"Je voudrais un siège côté hublot.","audio":"hi-airport-06.mp3","hint":"मुझे खिड़की …","vocab":["खिड़की","सीट"],"rom":"Mujhe khidki wali seat chahiye."},
+{"id":"hi-airport-07","en":"क्या आपके पास चेक-इन का सामान है?","fr":"Avez-vous des bagages à enregistrer ?","audio":"hi-airport-07.mp3","hint":"क्या आपके पास …","vocab":["चेक-इन","सामान"],"rom":"Kya aapke paas check-in ka saamaan hai?"},
+{"id":"hi-airport-08","en":"बस एक सूटकेस है।","fr":"Juste une valise.","audio":"hi-airport-08.mp3","hint":"बस एक …","vocab":["सूटकेस"],"rom":"Bas ek suitcase hai."},
+{"id":"hi-airport-09","en":"यह रहा आपका बोर्डिंग पास।","fr":"Voici votre carte d'embarquement.","audio":"hi-airport-09.mp3","hint":"यह रहा …","vocab":["बोर्डिंग पास"],"rom":"Yah raha aapka boarding pass."},
+{"id":"hi-airport-10","en":"गेट नंबर कौन-सा है?","fr":"Quel est le numéro de la porte ?","audio":"hi-airport-10.mp3","hint":"गेट नंबर …","vocab":["गेट","कौन-सा"],"rom":"Gate number kaun-sa hai?"}
+]}

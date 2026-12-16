@@ -1,0 +1,154 @@
+{
+ "id": "ja-nuance",
+ "title": "Argumenter avec nuance",
+ "lang": "ja",
+ "icon": "⚖️",
+ "order": 50,
+ "cefr": "C2",
+ "phrases": [
+  {
+   "id": "ja-nuance-01",
+   "en": "テクノロジーが私たちをより孤独にしたと結論づけたくなりますが、実際には証拠は複数の方向を同時に指し示しているのです。",
+   "fr": "Il serait tentant de conclure que la technologie nous a rendus plus solitaires, et pourtant les preuves vont dans plusieurs directions à la fois.",
+   "audio": "ja-nuance-01.mp3",
+   "hint": "テクノロジーが私たちをより孤独にしたと結論づけた…",
+   "vocab": [
+    "孤独",
+    "証拠"
+   ],
+   "rom": "tekunorojī ga watashitachi o yori kodoku ni shita to ketsuron zuketaku narimasu ga, jissai ni wa shōko wa fukusū no hōkō o dōji ni sashishimeshite iru no desu."
+  },
+  {
+   "id": "ja-nuance-02",
+   "en": "確かにそうですが、画面を見る時間の多さそのものが、良くも悪くも人間関係の形を変えたことは認めざるを得ないでしょう。",
+   "fr": "Certes, mais vous admettrez que le temps d'écran lui-même a transformé nos relations, en bien ou en mal.",
+   "audio": "ja-nuance-02.mp3",
+   "hint": "確かにそうですが、画面を見る時間の多さそのもの…",
+   "vocab": [
+    "画面",
+    "認めざるを得ない"
+   ],
+   "rom": "tashika ni sō desu ga, gamen o miru jikan no ōsa sono mono ga, yoku mo waruku mo ningen kankei no katachi o kaeta koto wa mitomezaru o enai deshō."
+  },
+  {
+   "id": "ja-nuance-03",
+   "en": "認めますが、変化が即、悪化だという考えには抵抗があります。印刷術が登場したときも、まったく同じことが言われました。",
+   "fr": "Je l'admets, mais je résiste à l'idée que changement rime avec détérioration : on disait exactement la même chose de l'imprimerie.",
+   "audio": "ja-nuance-03.mp3",
+   "hint": "認めますが、変化が即、悪化だという考えには抵抗…",
+   "vocab": [
+    "悪化",
+    "印刷術"
+   ],
+   "rom": "mitomemasu ga, henka ga soku akka da to iu kangae ni wa teikō ga arimasu. insatsujutsu ga tōjō shita toki mo, mattaku onaji koto ga iwaremashita."
+  },
+  {
+   "id": "ja-nuance-04",
+   "en": "ある程度は的を射た例えですが、印刷機は読者のためらいを一つ残らず追跡して、何かを売りつけようとはしませんでした。",
+   "fr": "Analogie juste, jusqu'à un certain point ; mais aucune imprimerie n'a jamais suivi chaque hésitation de ses lecteurs pour leur vendre quelque chose.",
+   "audio": "ja-nuance-04.mp3",
+   "hint": "ある程度は的を射た例えですが、印刷機は読者のた…",
+   "vocab": [
+    "的を射た",
+    "追跡"
+   ],
+   "rom": "aru teido wa mato o ita tatoe desu ga, insatsuki wa dokusha no tamerai o hitotsu nokorazu tsuiseki shite, nanika o uritsukeyō to wa shimasen deshita."
+  },
+  {
+   "id": "ja-nuance-05",
+   "en": "まさにそこが私の論点を裏付けています。問題は道具そのものより、それを操る側の思惑にあるのです。",
+   "fr": "C'est précisément ce qui appuie mon argument : le problème tient moins aux outils eux-mêmes qu'aux intérêts de ceux qui les manient.",
+   "audio": "ja-nuance-05.mp3",
+   "hint": "まさにそこが私の論点を裏付けています。…",
+   "vocab": [
+    "論点",
+    "思惑"
+   ],
+   "rom": "masa ni soko ga watashi no ronten o urazukete imasu. mondai wa dōgu sono mono yori, sore o ayatsuru gawa no omowaku ni aru no desu."
+  },
+  {
+   "id": "ja-nuance-06",
+   "en": "とはいえ、中毒性を狙って作られた道具は、使う人の意図がどうであれ、中立な道具とは到底言えない、という見方もできます。",
+   "fr": "Et pourtant, on pourrait soutenir qu'un outil conçu pour être addictif n'est guère neutre, quelles que soient les intentions de ses utilisateurs.",
+   "audio": "ja-nuance-06.mp3",
+   "hint": "とはいえ、中毒性を狙って作られた道具は、使う人の…",
+   "vocab": [
+    "中毒性",
+    "中立"
+   ],
+   "rom": "to wa ie, chūdokusei o neratte tsukurareta dōgu wa, tsukau hito no ito ga dō de are, chūritsu na dōgu to wa tōtei ienai, to iu mikata mo dekimasu."
+  },
+  {
+   "id": "ja-nuance-07",
+   "en": "中立性が都合のいい神話だとのご指摘はそのとおりですが、私たちがアルゴリズムに操られる無力な人形だという見方も同じくらい神話です。",
+   "fr": "La neutralité est un mythe commode, je vous l'accorde, mais l'idée que nous serions des marionnettes impuissantes manipulées par un algorithme l'est tout autant.",
+   "audio": "ja-nuance-07.mp3",
+   "hint": "中立性が都合のいい神話だとのご指摘はそのとおりですが…",
+   "vocab": [
+    "神話",
+    "アルゴリズム"
+   ],
+   "rom": "chūritsusei ga tsugō no ii shinwa da to no go-shiteki wa sono tōri desu ga, watashitachi ga arugorizumu ni ayatsurareru muryoku na ningyō da to iu mikata mo onaji kurai shinwa desu."
+  },
+  {
+   "id": "ja-nuance-08",
+   "en": "無力だとは言いません。ただ、衝動を形作るために何十億もの資金が投じられているのに、自由意志が妨げなく働くと言うのは不誠実でしょう。",
+   "fr": "Impuissants, non ; mais il serait malhonnête de prétendre que le libre arbitre fonctionne sans entrave quand des milliards sont dépensés pour façonner nos pulsions.",
+   "audio": "ja-nuance-08.mp3",
+   "hint": "無力だとは言いません。ただ、衝動を形作るために何十億…",
+   "vocab": [
+    "衝動",
+    "自由意志"
+   ],
+   "rom": "muryoku da to wa iimasen. tada, shōdō o katachizukuru tame ni nan-jū-oku mo no shikin ga tōjirarete iru no ni, jiyū ishi ga samatagenaku hataraku to iu no wa fuseijitsu deshō."
+  },
+  {
+   "id": "ja-nuance-09",
+   "en": "そうした議論自体に皮肉を感じますね。私たちの大半が、今夜が終わる前にスマホを見るでしょうから。",
+   "fr": "Il y a une certaine ironie à en débattre, sachant que la plupart d'entre nous regarderont leur téléphone avant la fin de la soirée.",
+   "audio": "ja-nuance-09.mp3",
+   "hint": "そうした議論自体に皮肉を感じますね。私…",
+   "vocab": [
+    "皮肉",
+    "スマホ"
+   ],
+   "rom": "sō shita giron jitai ni hiniku o kanjimasu ne. watashitachi no taihan ga, kon'ya ga owaru mae ni sumaho o miru deshō kara."
+  },
+  {
+   "id": "ja-nuance-10",
+   "en": "皮肉はさておき、本当の問いは、完全に断つべきかどうかではなく、道具に使われずに道具を使うにはどうすればいいか、ということです。",
+   "fr": "Ironie mise à part, la vraie question n'est pas de savoir s'il faut s'abstenir complètement, mais comment utiliser ces outils sans être utilisés par eux.",
+   "audio": "ja-nuance-10.mp3",
+   "hint": "皮肉はさておき、本当の問いは、完全に断つべきかどうか…",
+   "vocab": [
+    "さておき",
+    "本当の問い"
+   ],
+   "rom": "hiniku wa sate oki, hontō no toi wa, kanzen ni tatsu beki ka dō ka de wa naku, dōgu ni tsukawarezu ni dōgu o tsukau ni wa dō sureba ii ka, to iu koto desu."
+  },
+  {
+   "id": "ja-nuance-11",
+   "en": "まったく同感ですが、答えは個人の自制心というより、社会全体での規制にかかっているのではないかと思います。",
+   "fr": "Je ne pourrais être plus d'accord, bien que je soupçonne que la réponse relève moins de la discipline individuelle que de la régulation collective.",
+   "audio": "ja-nuance-11.mp3",
+   "hint": "まったく同感ですが、答えは個人の自制心とい…",
+   "vocab": [
+    "自制心",
+    "規制"
+   ],
+   "rom": "mattaku dōkan desu ga, kotae wa kojin no jiseishin to iu yori, shakai zentai de no kisei ni kakatte iru no de wa nai ka to omoimasu."
+  },
+  {
+   "id": "ja-nuance-12",
+   "en": "そうかもしれません。ただ、歴史を見ると、規制は役に立たなくなってから、つまり手遅れになってから来るものです。",
+   "fr": "Peut-être, mais l'histoire suggère que la régulation arrive quand elle est le moins utile, c'est-à-dire bien trop tard.",
+   "audio": "ja-nuance-12.mp3",
+   "hint": "そうかもしれません。ただ、歴史を見ると、規制…",
+   "vocab": [
+    "歴史",
+    "手遅れ"
+   ],
+   "rom": "sō kamo shiremasen. tada, rekishi o miru to, kisei wa yaku ni tatanaku natte kara, tsumari teokure ni natte kara kuru mono desu."
+  }
+ ]
+}

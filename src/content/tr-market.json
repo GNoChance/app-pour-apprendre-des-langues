@@ -1,0 +1,14 @@
+{"id":"tr-market","title":"Au marché","lang":"tr","icon":"🛒","order":10,"cefr":"A2","phrases":[
+{"id":"tr-market-01","en":"Günaydın efendim! Size ne verebilirim bugün?","fr":"Bonjour ! Qu'est-ce que je vous sers aujourd'hui ?","audio":"tr-market-01.mp3","hint":"Günaydın efendim! Size…","vocab":["efendim","verebilirim"]},
+{"id":"tr-market-02","en":"Bir kilo elma istiyorum, lütfen.","fr":"Je voudrais un kilo de pommes, s'il vous plaît.","audio":"tr-market-02.mp3","hint":"Bir kilo elma…","vocab":["kilo","elma"]},
+{"id":"tr-market-03","en":"Tabii. Kırmızı olanlardan mı alırsınız?","fr":"Bien sûr. Vous prenez les rouges ?","audio":"tr-market-03.mp3","hint":"Tabii. Kırmızı olanlardan…","vocab":["Kırmızı","alırsınız"]},
+{"id":"tr-market-04","en":"Hayır, yeşil olanlardan istiyorum. Tatlı mı?","fr":"Non, je voudrais les vertes. Sont-elles sucrées ?","audio":"tr-market-04.mp3","hint":"Hayır, yeşil olanlardan…","vocab":["yeşil","Tatlı"]},
+{"id":"tr-market-05","en":"Biraz ekşi ama çok taze, tezgâha yeni geldi.","fr":"Un peu acides mais très fraîches, elles viennent d'arriver à l'étal.","audio":"tr-market-05.mp3","hint":"Biraz ekşi ama…","vocab":["ekşi","taze"]},
+{"id":"tr-market-06","en":"Tamam, onlardan alayım. Hepsi ne kadar tutar?","fr":"D'accord, je les prends. Ça fait combien en tout ?","audio":"tr-market-06.mp3","hint":"Tamam, onlardan alayım…","vocab":["alayım","tutar"]},
+{"id":"tr-market-07","en":"Toplam altmış lira elli kuruş.","fr":"Ça fait soixante lires cinquante.","audio":"tr-market-07.mp3","hint":"Toplam altmış…","vocab":["lira","kuruş"]},
+{"id":"tr-market-08","en":"Bugün çileğiniz var mı acaba?","fr":"Auriez-vous des fraises aujourd'hui ?","audio":"tr-market-08.mp3","hint":"Bugün çileğiniz var…","vocab":["çileğiniz"]},
+{"id":"tr-market-09","en":"Var, taptaze! Buyurun, bir tane deneyin.","fr":"Oui, toutes fraîches ! Tenez, goûtez-en une.","audio":"tr-market-09.mp3","hint":"Var, taptaze! Buyurun,…","vocab":["taptaze","deneyin"]},
+{"id":"tr-market-10","en":"Mmm, çok lezzetli! İki kutu alayım.","fr":"Mmm, c'est délicieux ! Je vais en prendre deux barquettes.","audio":"tr-market-10.mp3","hint":"Mmm, çok…","vocab":["lezzetli","kutu"]},
+{"id":"tr-market-11","en":"Buyurun. Başka bir arzunuz var mı?","fr":"Voilà. Vous désirez autre chose ?","audio":"tr-market-11.mp3","hint":"Buyurun. Başka bir…","vocab":["Başka","arzunuz"]},
+{"id":"tr-market-12","en":"Hayır, hepsi bu kadar. Kartla ödeyebilir miyim?","fr":"Non, ce sera tout. Puis-je payer par carte ?","audio":"tr-market-12.mp3","hint":"Hayır, hepsi bu…","vocab":["hepsi","ödeyebilir"]}
+]}

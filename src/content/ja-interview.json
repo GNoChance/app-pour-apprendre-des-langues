@@ -1,0 +1,154 @@
+{
+ "id": "ja-interview",
+ "title": "Entretien d'embauche",
+ "lang": "ja",
+ "icon": "💼",
+ "order": 30,
+ "cefr": "B2",
+ "phrases": [
+  {
+   "id": "ja-interview-01",
+   "en": "本日はありがとうございます。まず、ご経歴を簡単にお聞かせください。",
+   "fr": "Merci d'être venu aujourd'hui. Pourriez-vous d'abord me présenter brièvement votre parcours ?",
+   "audio": "ja-interview-01.mp3",
+   "hint": "本日はありがとうございます。…",
+   "vocab": [
+    "経歴",
+    "簡単"
+   ],
+   "rom": "honjitsu wa arigatō gozaimasu. mazu, gokeireki o kantan ni okikase kudasai."
+  },
+  {
+   "id": "ja-interview-02",
+   "en": "最初は物流の仕事をしていましたが、その後プロジェクト管理に移り、十五人のチームを率いました。",
+   "fr": "J'ai débuté dans la logistique, puis je suis passé à la gestion de projet, où j'ai dirigé une équipe de quinze personnes.",
+   "audio": "ja-interview-02.mp3",
+   "hint": "最初は物流の仕事を…",
+   "vocab": [
+    "物流",
+    "率いました"
+   ],
+   "rom": "saisho wa butsuryū no shigoto o shite imashita ga, sono go purojekuto kanri ni utsuri, jūgonin no chīmu o hikiimashita."
+  },
+  {
+   "id": "ja-interview-03",
+   "en": "素晴らしいですね。ご自身の最大の強みは何で、それがどう役立ちましたか。",
+   "fr": "C'est impressionnant. Quel est votre plus grand atout, et en quoi vous a-t-il servi ?",
+   "audio": "ja-interview-03.mp3",
+   "hint": "素晴らしいですね。ご自身の最…",
+   "vocab": [
+    "強み",
+    "役立ち"
+   ],
+   "rom": "subarashii desu ne. gojishin no saidai no tsuyomi wa nan de, sore ga dō yakudachimashita ka."
+  },
+  {
+   "id": "ja-interview-04",
+   "en": "適応力だと思います。主要な仕入先が倒産した際、一週間で契約を結び直しました。",
+   "fr": "Je dirais l'adaptabilité. Quand notre principal fournisseur a fait faillite, j'ai renégocié les contrats en une semaine.",
+   "audio": "ja-interview-04.mp3",
+   "hint": "適応力だと思います。主要な仕入先…",
+   "vocab": [
+    "適応力",
+    "倒産"
+   ],
+   "rom": "tekiōryoku da to omoimasu. shuyō na shiiresaki ga tōsan shita sai, isshūkan de keiyaku o musubinaoshimashita."
+  },
+  {
+   "id": "ja-interview-05",
+   "en": "では弱みはどうでしょう。失敗した経験があれば、教えてください。",
+   "fr": "Et vos points faibles ? Parlez-moi d'une fois où vous avez échoué.",
+   "audio": "ja-interview-05.mp3",
+   "hint": "では弱みはどうでしょう。失…",
+   "vocab": [
+    "弱み",
+    "失敗"
+   ],
+   "rom": "dewa yowami wa dō deshō. shippai shita keiken ga areba, oshiete kudasai."
+  },
+  {
+   "id": "ja-interview-06",
+   "en": "何でも引き受けてしまいがちで、一度納期に遅れたことから、人に任せることを学びました。",
+   "fr": "J'ai tendance à tout accepter. Une fois, j'ai raté une échéance, et j'ai appris à déléguer.",
+   "audio": "ja-interview-06.mp3",
+   "hint": "何でも引き受けてしまい…",
+   "vocab": [
+    "引き受け",
+    "納期"
+   ],
+   "rom": "nandemo hikiukete shimaigachi de, ichido nōki ni okureta koto kara, hito ni makaseru koto o manabimashita."
+  },
+  {
+   "id": "ja-interview-07",
+   "en": "差し支えなければ、なぜ現在の職場を離れようと思われたのかお聞かせください。",
+   "fr": "Si je peux me permettre, pourquoi souhaitez-vous quitter votre poste actuel ?",
+   "audio": "ja-interview-07.mp3",
+   "hint": "差し支えなければ、なぜ現在の職…",
+   "vocab": [
+    "差し支えなければ",
+    "職場"
+   ],
+   "rom": "sashitsukae nakereba, naze genzai no shokuba o hanareyō to omowareta no ka okikase kudasai."
+  },
+  {
+   "id": "ja-interview-08",
+   "en": "頭打ちを感じていて、御社ならより大きな責任と成長の場があると考えました。",
+   "fr": "J'ai le sentiment d'avoir atteint un plafond ; chez vous, je trouverais plus de responsabilités et de perspectives d'évolution.",
+   "audio": "ja-interview-08.mp3",
+   "hint": "頭打ちを感じていて、御社ならよ…",
+   "vocab": [
+    "頭打ち",
+    "責任"
+   ],
+   "rom": "atamauchi o kanjite ite, onsha nara yori ōkina sekinin to seichō no ba ga aru to kangaemashita."
+  },
+  {
+   "id": "ja-interview-09",
+   "en": "チームの誰かが繰り返し成果を出せない場合、どのように対応されますか。",
+   "fr": "Comment géreriez-vous un membre de l'équipe qui sous-performe de façon répétée ?",
+   "audio": "ja-interview-09.mp3",
+   "hint": "チームの誰かが繰り返し成果を…",
+   "vocab": [
+    "成果",
+    "対応"
+   ],
+   "rom": "chīmu no dareka ga kurikaeshi seika o dasenai baai, dono yō ni taiō saremasu ka."
+  },
+  {
+   "id": "ja-interview-10",
+   "en": "まず一対一で話して背景を理解し、そのうえで明確で測定可能な目標を設定します。",
+   "fr": "Je commencerais par un tête-à-tête pour comprendre ce qui se cache derrière, puis je fixerais des objectifs clairs et mesurables.",
+   "audio": "ja-interview-10.mp3",
+   "hint": "まず一対一で話して背景を理解し、…",
+   "vocab": [
+    "一対一",
+    "目標"
+   ],
+   "rom": "mazu ichi tai ichi de hanashite haikei o rikai shi, sono ue de meikaku de sokutei kanō na mokuhyō o settei shimasu."
+  },
+  {
+   "id": "ja-interview-11",
+   "en": "もしこちらからオファーをお出しした場合、いつから勤務を始められそうですか。",
+   "fr": "Si nous vous proposions le poste, dans quel délai pourriez-vous commencer ?",
+   "audio": "ja-interview-11.mp3",
+   "hint": "もしこちらからオファーをお出し…",
+   "vocab": [
+    "オファー",
+    "勤務"
+   ],
+   "rom": "moshi kochira kara ofā o odashi shita baai, itsu kara kinmu o hajimeraresō desu ka."
+  },
+  {
+   "id": "ja-interview-12",
+   "en": "退職には一か月の予告が必要ですが、時期が重要でしたら調整いたします。",
+   "fr": "Mon préavis est d'un mois, mais je peux m'adapter si le calendrier est crucial pour vous.",
+   "audio": "ja-interview-12.mp3",
+   "hint": "退職には一か月の予告が必要で…",
+   "vocab": [
+    "予告",
+    "調整"
+   ],
+   "rom": "taishoku ni wa ikkagetsu no yokoku ga hitsuyō desu ga, jiki ga jūyō deshitara chōsei itashimasu."
+  }
+ ]
+}

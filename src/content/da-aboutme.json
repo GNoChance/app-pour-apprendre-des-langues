@@ -1,0 +1,141 @@
+{
+ "id": "da-aboutme",
+ "title": "Parler de soi",
+ "lang": "da",
+ "icon": "🙋",
+ "order": 12,
+ "cefr": "A2",
+ "phrases": [
+  {
+   "id": "da-aboutme-01",
+   "en": "Hej, jeg hedder Sarah. Hyggeligt at møde dig!",
+   "fr": "Salut, je m'appelle Sarah. Enchantée !",
+   "audio": "da-aboutme-01.mp3",
+   "hint": "Hej, jeg hedder …",
+   "vocab": [
+    "hedder",
+    "Hyggeligt"
+   ]
+  },
+  {
+   "id": "da-aboutme-02",
+   "en": "I lige måde. Jeg hedder Paul og kommer fra Frankrig.",
+   "fr": "De même. Je m'appelle Paul et je viens de France.",
+   "audio": "da-aboutme-02.mp3",
+   "hint": "I lige måde. …",
+   "vocab": [
+    "kommer fra",
+    "Frankrig"
+   ]
+  },
+  {
+   "id": "da-aboutme-03",
+   "en": "Hvor fedt! Hvilken by bor du i?",
+   "fr": "Génial ! Dans quelle ville habites-tu ?",
+   "audio": "da-aboutme-03.mp3",
+   "hint": "Hvor fedt! Hvilken …",
+   "vocab": [
+    "by",
+    "bor"
+   ]
+  },
+  {
+   "id": "da-aboutme-04",
+   "en": "Jeg bor i Lyon med min familie.",
+   "fr": "J'habite à Lyon avec ma famille.",
+   "audio": "da-aboutme-04.mp3",
+   "hint": "Jeg bor i …",
+   "vocab": [
+    "bor",
+    "familie"
+   ]
+  },
+  {
+   "id": "da-aboutme-05",
+   "en": "Hvor dejligt. Hvad laver du til daglig?",
+   "fr": "Super. Que fais-tu dans la vie ?",
+   "audio": "da-aboutme-05.mp3",
+   "hint": "Hvor dejligt. Hvad …",
+   "vocab": [
+    "laver",
+    "daglig"
+   ]
+  },
+  {
+   "id": "da-aboutme-06",
+   "en": "Jeg er sygeplejerske på et stort hospital.",
+   "fr": "Je suis infirmier dans un grand hôpital.",
+   "audio": "da-aboutme-06.mp3",
+   "hint": "Jeg er sygeplejerske …",
+   "vocab": [
+    "sygeplejerske",
+    "hospital"
+   ]
+  },
+  {
+   "id": "da-aboutme-07",
+   "en": "Ih, det er hårdt arbejde. Kan du lide det?",
+   "fr": "Oh, c'est un travail dur. Tu aimes ça ?",
+   "audio": "da-aboutme-07.mp3",
+   "hint": "Ih, det er hårdt …",
+   "vocab": [
+    "hårdt",
+    "lide"
+   ]
+  },
+  {
+   "id": "da-aboutme-08",
+   "en": "Ja, men jeg er tit træt.",
+   "fr": "Oui, mais je suis souvent fatigué.",
+   "audio": "da-aboutme-08.mp3",
+   "hint": "Ja, men …",
+   "vocab": [
+    "tit",
+    "træt"
+   ]
+  },
+  {
+   "id": "da-aboutme-09",
+   "en": "Hvad laver du i din fritid?",
+   "fr": "Que fais-tu pendant ton temps libre ?",
+   "audio": "da-aboutme-09.mp3",
+   "hint": "Hvad laver …",
+   "vocab": [
+    "fritid"
+   ]
+  },
+  {
+   "id": "da-aboutme-10",
+   "en": "Om lørdagen spiller jeg fodbold og laver mad.",
+   "fr": "Le samedi, je joue au foot et je cuisine.",
+   "audio": "da-aboutme-10.mp3",
+   "hint": "Om lørdagen spiller …",
+   "vocab": [
+    "lørdagen",
+    "fodbold"
+   ]
+  },
+  {
+   "id": "da-aboutme-11",
+   "en": "Du taler godt dansk! Hvorfor lærer du det?",
+   "fr": "Tu parles bien danois ! Pourquoi l'apprends-tu ?",
+   "audio": "da-aboutme-11.mp3",
+   "hint": "Du taler godt …",
+   "vocab": [
+    "taler",
+    "lærer"
+   ]
+  },
+  {
+   "id": "da-aboutme-12",
+   "en": "Tak! Jeg skal rejse til Danmark næste år. Vi holder kontakten!",
+   "fr": "Merci ! Je pars au Danemark l'an prochain. On garde le contact !",
+   "audio": "da-aboutme-12.mp3",
+   "hint": "Tak! Jeg skal rejse …",
+   "vocab": [
+    "rejse",
+    "kontakten"
+   ]
+  }
+ ]
+}

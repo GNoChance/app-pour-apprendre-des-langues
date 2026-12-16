@@ -1,0 +1,12 @@
+{"id":"nl-airport","title":"À l'aéroport","lang":"nl","icon":"✈️","order":1,"cefr":"A1","phrases":[
+ {"id":"nl-airport-01","en":"Goedemorgen! Paspoort, alstublieft.","fr":"Bonjour ! Passeport, s'il vous plaît.","audio":"nl-airport-01.mp3","hint":"Goedemorgen! …","vocab":["Paspoort"]},
+ {"id":"nl-airport-02","en":"Hier is mijn paspoort.","fr":"Voici mon passeport.","audio":"nl-airport-02.mp3","hint":"Hier is …","vocab":["paspoort"]},
+ {"id":"nl-airport-03","en":"Waar vliegt u naartoe?","fr":"Où allez-vous ?","audio":"nl-airport-03.mp3","hint":"Waar vliegt …","vocab":["vliegt"]},
+ {"id":"nl-airport-04","en":"Ik vlieg naar Londen.","fr":"Je vais à Londres.","audio":"nl-airport-04.mp3","hint":"Ik vlieg …","vocab":["vlieg","Londen"]},
+ {"id":"nl-airport-05","en":"Raam of gangpad?","fr":"Hublot ou couloir ?","audio":"nl-airport-05.mp3","hint":"Raam …","vocab":["Raam","gangpad"]},
+ {"id":"nl-airport-06","en":"Ik wil graag een raamplaats.","fr":"Je voudrais un siège côté fenêtre.","audio":"nl-airport-06.mp3","hint":"Ik wil …","vocab":["raamplaats"]},
+ {"id":"nl-airport-07","en":"Heeft u koffers om in te checken?","fr":"Avez-vous des bagages à enregistrer ?","audio":"nl-airport-07.mp3","hint":"Heeft u koffers …","vocab":["koffers","checken"]},
+ {"id":"nl-airport-08","en":"Maar één koffer.","fr":"Juste une valise.","audio":"nl-airport-08.mp3","hint":"Maar …","vocab":["koffer"]},
+ {"id":"nl-airport-09","en":"Hier is uw instapkaart.","fr":"Voici votre carte d'embarquement.","audio":"nl-airport-09.mp3","hint":"Hier is …","vocab":["instapkaart"]},
+ {"id":"nl-airport-10","en":"Welke gate is het?","fr":"Quelle est la porte ?","audio":"nl-airport-10.mp3","hint":"Welke gate …","vocab":["gate"]}
+]}

@@ -1,0 +1,142 @@
+{
+ "id": "da-interview",
+ "title": "Entretien d'embauche",
+ "lang": "da",
+ "icon": "💼",
+ "order": 30,
+ "cefr": "B2",
+ "phrases": [
+  {
+   "id": "da-interview-01",
+   "en": "Tak, fordi du kom i dag. Kan du fortælle lidt om din faglige baggrund?",
+   "fr": "Merci d'être venu aujourd'hui. Pouvez-vous me parler de votre parcours professionnel ?",
+   "audio": "da-interview-01.mp3",
+   "hint": "Tak, fordi du kom i …",
+   "vocab": [
+    "baggrund",
+    "faglige"
+   ]
+  },
+  {
+   "id": "da-interview-02",
+   "en": "Selvfølgelig. Jeg startede inden for logistik og gik siden over til projektledelse, hvor jeg ledede op til femten medarbejdere.",
+   "fr": "Bien sûr. J'ai débuté dans la logistique, puis je suis passé à la gestion de projet, où j'ai dirigé jusqu'à quinze personnes.",
+   "audio": "da-interview-02.mp3",
+   "hint": "Selvfølgelig. Jeg startede inden for logistik og gik …",
+   "vocab": [
+    "logistik",
+    "projektledelse"
+   ]
+  },
+  {
+   "id": "da-interview-03",
+   "en": "Det er imponerende. Hvad vil du sige er din største styrke, og hvordan har den hjulpet dig?",
+   "fr": "C'est impressionnant. Quelle est selon vous votre plus grande force, et en quoi vous a-t-elle aidé ?",
+   "audio": "da-interview-03.mp3",
+   "hint": "Det er imponerende. Hvad vil du sige …",
+   "vocab": [
+    "styrke",
+    "hjulpet"
+   ]
+  },
+  {
+   "id": "da-interview-04",
+   "en": "Jeg vil sige omstillingsparathed. Da vores største leverandør gik konkurs, genforhandlede jeg alle aftaler på en uge.",
+   "fr": "Je dirais l'adaptabilité. Quand notre principal fournisseur a fait faillite, j'ai renégocié tous les contrats en une semaine.",
+   "audio": "da-interview-04.mp3",
+   "hint": "Jeg vil sige omstillingsparathed. Da vores største …",
+   "vocab": [
+    "omstillingsparathed",
+    "genforhandlede"
+   ]
+  },
+  {
+   "id": "da-interview-05",
+   "en": "Hvad med dine svagheder? Fortæl mig om en gang, hvor det gik galt for dig.",
+   "fr": "Et vos faiblesses ? Parlez-moi d'une fois où cela a mal tourné pour vous.",
+   "audio": "da-interview-05.mp3",
+   "hint": "Hvad med dine svagheder? Fortæl mig …",
+   "vocab": [
+    "svagheder",
+    "galt"
+   ]
+  },
+  {
+   "id": "da-interview-06",
+   "en": "Jeg tager ofte for meget på mig. Engang overskred jeg en deadline, og det lærte mig at uddelegere.",
+   "fr": "J'en fais souvent trop. Une fois, j'ai dépassé une échéance, et cela m'a appris à déléguer.",
+   "audio": "da-interview-06.mp3",
+   "hint": "Jeg tager ofte for meget på mig. …",
+   "vocab": [
+    "deadline",
+    "uddelegere"
+   ]
+  },
+  {
+   "id": "da-interview-07",
+   "en": "Hvorfor vil du forlade din nuværende stilling, hvis det ikke er for personligt at spørge?",
+   "fr": "Pourquoi voulez-vous quitter votre poste actuel, si ce n'est pas trop indiscret ?",
+   "audio": "da-interview-07.mp3",
+   "hint": "Hvorfor vil du forlade din nuværende …",
+   "vocab": [
+    "nuværende stilling",
+    "forlade"
+   ]
+  },
+  {
+   "id": "da-interview-08",
+   "en": "Jeg føler, at jeg har ramt loftet. Jobbet her ville give mig mere ansvar og udvikling.",
+   "fr": "J'ai l'impression d'avoir atteint un plafond. Ce poste me donnerait plus de responsabilités et d'évolution.",
+   "audio": "da-interview-08.mp3",
+   "hint": "Jeg føler, at jeg har …",
+   "vocab": [
+    "loftet",
+    "ansvar"
+   ]
+  },
+  {
+   "id": "da-interview-09",
+   "en": "Hvordan ville du håndtere en medarbejder, som gentagne gange ikke lever op til forventningerne?",
+   "fr": "Comment géreriez-vous un collaborateur qui, à plusieurs reprises, ne répond pas aux attentes ?",
+   "audio": "da-interview-09.mp3",
+   "hint": "Hvordan ville du håndtere en medarbejder, …",
+   "vocab": [
+    "håndtere",
+    "forventningerne"
+   ]
+  },
+  {
+   "id": "da-interview-10",
+   "en": "Jeg ville starte med en fortrolig samtale for at forstå årsagen, før jeg satte klare og målbare mål.",
+   "fr": "Je commencerais par un entretien privé pour comprendre la cause, avant de fixer des objectifs clairs et mesurables.",
+   "audio": "da-interview-10.mp3",
+   "hint": "Jeg ville starte med en fortrolig samtale …",
+   "vocab": [
+    "samtale",
+    "målbare"
+   ]
+  },
+  {
+   "id": "da-interview-11",
+   "en": "Hvis vi tilbød dig jobbet, hvor hurtigt kunne du så starte hos os?",
+   "fr": "Si nous vous proposions le poste, dans combien de temps pourriez-vous commencer ?",
+   "audio": "da-interview-11.mp3",
+   "hint": "Hvis vi tilbød dig jobbet, …",
+   "vocab": [
+    "tilbød",
+    "starte"
+   ]
+  },
+  {
+   "id": "da-interview-12",
+   "en": "Jeg har tre måneders opsigelse, men jeg kan være fleksibel, hvis timingen er afgørende for jer.",
+   "fr": "J'ai trois mois de préavis, mais je peux être flexible si le calendrier est crucial pour vous.",
+   "audio": "da-interview-12.mp3",
+   "hint": "Jeg har tre måneders opsigelse, men …",
+   "vocab": [
+    "opsigelse",
+    "fleksibel"
+   ]
+  }
+ ]
+}

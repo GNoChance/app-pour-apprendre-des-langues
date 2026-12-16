@@ -1,0 +1,146 @@
+{
+ "id": "zh-rental",
+ "title": "Louer un logement",
+ "lang": "zh",
+ "icon": "🏠",
+ "order": 21,
+ "cefr": "B1",
+ "phrases": [
+  {
+   "id": "zh-rental-01",
+   "en": "谢谢您过来。公寓在三楼，没有电梯。",
+   "fr": "Merci d'être venu. L'appartement est au deuxième étage, sans ascenseur.",
+   "audio": "zh-rental-01.mp3",
+   "hint": "谢谢您过来。公…",
+   "vocab": [
+    "公寓",
+    "电梯"
+   ],
+   "rom": "Xièxie nín guòlái. Gōngyù zài sān lóu, méiyǒu diàntī."
+  },
+  {
+   "id": "zh-rental-02",
+   "en": "没关系，只要采光好就行。可以先看看厨房吗？",
+   "fr": "Pas de souci, tant qu'il est lumineux. Je peux voir la cuisine d'abord ?",
+   "audio": "zh-rental-02.mp3",
+   "hint": "没关系，只要采光…",
+   "vocab": [
+    "采光",
+    "厨房"
+   ],
+   "rom": "Méi guānxi, zhǐyào cǎiguāng hǎo jiù xíng. Kěyǐ xiān kànkan chúfáng ma?"
+  },
+  {
+   "id": "zh-rental-03",
+   "en": "当然可以。去年刚装修过，所有东西几乎都是新的。",
+   "fr": "Bien sûr. Elle a été rénovée l'an dernier, tout est presque neuf.",
+   "audio": "zh-rental-03.mp3",
+   "hint": "当然可以。去年刚装…",
+   "vocab": [
+    "装修"
+   ],
+   "rom": "Dāngrán kěyǐ. Qùnián gāng zhuāngxiū guo, suǒyǒu dōngxi jīhū dōu shì xīn de."
+  },
+  {
+   "id": "zh-rental-04",
+   "en": "看起来很不错。房租多少？包括水电费吗？",
+   "fr": "Ça a l'air très bien. Quel est le loyer ? L'eau et l'électricité sont comprises ?",
+   "audio": "zh-rental-04.mp3",
+   "hint": "看起来很不错…",
+   "vocab": [
+    "房租",
+    "水电费"
+   ],
+   "rom": "Kàn qǐlái hěn búcuò. Fángzū duōshao? Bāokuò shuǐdiànfèi ma?"
+  },
+  {
+   "id": "zh-rental-05",
+   "en": "一个月三千五，不过电费和网费要您自己付。",
+   "fr": "Trois mille cinq cents par mois, mais l'électricité et internet sont à votre charge.",
+   "audio": "zh-rental-05.mp3",
+   "hint": "一个月三千五，不…",
+   "vocab": [
+    "电费"
+   ],
+   "rom": "Yí ge yuè sānqiān wǔ, búguò diànfèi hé wǎngfèi yào nín zìjǐ fù."
+  },
+  {
+   "id": "zh-rental-06",
+   "en": "比我想的要贵一点。这个价格能商量吗？",
+   "fr": "C'est un peu plus que prévu. Le prix est-il négociable ?",
+   "audio": "zh-rental-06.mp3",
+   "hint": "比我想的要贵…",
+   "vocab": [
+    "商量"
+   ],
+   "rom": "Bǐ wǒ xiǎng de yào guì yìdiǎn. Zhège jiàgé néng shāngliang ma?"
+  },
+  {
+   "id": "zh-rental-07",
+   "en": "如果您签两年的合同，我可以便宜一点。",
+   "fr": "Si vous signez un bail de deux ans, je peux baisser un peu.",
+   "audio": "zh-rental-07.mp3",
+   "hint": "如果您签两年…",
+   "vocab": [
+    "合同"
+   ],
+   "rom": "Rúguǒ nín qiān liǎng nián de hétong, wǒ kěyǐ piányi yìdiǎn."
+  },
+  {
+   "id": "zh-rental-08",
+   "en": "我想灵活一点，因为明年我的工作可能会派我出国。",
+   "fr": "Je préfère rester flexible, mon travail pourrait m'envoyer à l'étranger l'an prochain.",
+   "audio": "zh-rental-08.mp3",
+   "hint": "我想灵活一点，因为…",
+   "vocab": [
+    "灵活"
+   ],
+   "rom": "Wǒ xiǎng línghuó yìdiǎn, yīnwèi míngnián wǒ de gōngzuò kěnéng huì pài wǒ chūguó."
+  },
+  {
+   "id": "zh-rental-09",
+   "en": "那签一年也行，不过押金要两个月的房租。",
+   "fr": "Alors un an, c'est possible, mais la caution sera de deux mois de loyer.",
+   "audio": "zh-rental-09.mp3",
+   "hint": "那签一年也行，不…",
+   "vocab": [
+    "押金"
+   ],
+   "rom": "Nà qiān yì nián yě xíng, búguò yājīn yào liǎng ge yuè de fángzū."
+  },
+  {
+   "id": "zh-rental-10",
+   "en": "如果房子没有损坏，搬走的时候押金能退吗？",
+   "fr": "La caution est-elle remboursée au départ si rien n'est abîmé ?",
+   "audio": "zh-rental-10.mp3",
+   "hint": "如果房子没有损…",
+   "vocab": [
+    "损坏",
+    "退"
+   ],
+   "rom": "Rúguǒ fángzi méiyǒu sǔnhuài, bānzǒu de shíhou yājīn néng tuì ma?"
+  },
+  {
+   "id": "zh-rental-11",
+   "en": "可以，三十天内退还。对了，恐怕不能养宠物。",
+   "fr": "Oui, sous trente jours. Ah, et les animaux ne sont pas acceptés, désolé.",
+   "audio": "zh-rental-11.mp3",
+   "hint": "可以，三十天内退…",
+   "vocab": [
+    "宠物"
+   ],
+   "rom": "Kěyǐ, sānshí tiān nèi tuìhuán. Duìle, kǒngpà bù néng yǎng chǒngwù."
+  },
+  {
+   "id": "zh-rental-12",
+   "en": "没问题。我考虑一下，明天早上给您打电话。",
+   "fr": "Pas de problème. Je réfléchis et je vous appelle demain matin.",
+   "audio": "zh-rental-12.mp3",
+   "hint": "没问题。我考虑一…",
+   "vocab": [
+    "考虑"
+   ],
+   "rom": "Méi wèntí. Wǒ kǎolǜ yíxià, míngtiān zǎoshang gěi nín dǎ diànhuà."
+  }
+ ]
+}

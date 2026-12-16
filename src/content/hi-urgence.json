@@ -1,0 +1,12 @@
+{"id":"hi-urgence","title":"En cas de problème","lang":"hi","icon":"🆘","order":5,"cefr":"A1","phrases":[
+{"id":"hi-urgence-01","en":"मुझे मदद चाहिए।","fr":"J'ai besoin d'aide.","audio":"hi-urgence-01.mp3","hint":"मुझे …","vocab":["मदद"],"rom":"Mujhe madad chahiye."},
+{"id":"hi-urgence-02","en":"कृपया एम्बुलेंस बुलाइए।","fr":"Appelez une ambulance, s'il vous plaît.","audio":"hi-urgence-02.mp3","hint":"कृपया …","vocab":["एम्बुलेंस","बुलाइए"],"rom":"Kripya ambulance bulaiye."},
+{"id":"hi-urgence-03","en":"मेरा पासपोर्ट खो गया है।","fr":"J'ai perdu mon passeport.","audio":"hi-urgence-03.mp3","hint":"मेरा पासपोर्ट …","vocab":["पासपोर्ट","खो गया"],"rom":"Mera passport kho gaya hai."},
+{"id":"hi-urgence-04","en":"मेरा बटुआ चोरी हो गया।","fr":"On m'a volé mon portefeuille.","audio":"hi-urgence-04.mp3","hint":"मेरा बटुआ …","vocab":["बटुआ","चोरी"],"rom":"Mera batua chori ho gaya."},
+{"id":"hi-urgence-05","en":"सबसे पास की दवा की दुकान कहाँ है?","fr":"Où est la pharmacie la plus proche ?","audio":"hi-urgence-05.mp3","hint":"सबसे पास की …","vocab":["दवा की दुकान","सबसे पास"],"rom":"Sabse paas ki dawa ki dukaan kahan hai?"},
+{"id":"hi-urgence-06","en":"मेरी तबीयत ठीक नहीं है।","fr":"Je ne me sens pas bien.","audio":"hi-urgence-06.mp3","hint":"मेरी तबीयत …","vocab":["तबीयत","ठीक नहीं"],"rom":"Meri tabiyat theek nahin hai."},
+{"id":"hi-urgence-07","en":"मुझे पेनिसिलिन से एलर्जी है।","fr":"Je suis allergique à la pénicilline.","audio":"hi-urgence-07.mp3","hint":"मुझे पेनिसिलिन …","vocab":["पेनिसिलिन","एलर्जी"],"rom":"Mujhe penicillin se allergy hai."},
+{"id":"hi-urgence-08","en":"पुलिस थाना कहाँ है?","fr":"Où est le commissariat ?","audio":"hi-urgence-08.mp3","hint":"पुलिस थाना …","vocab":["पुलिस थाना"],"rom":"Police thana kahan hai?"},
+{"id":"hi-urgence-09","en":"क्या आप फ़्रेंच बोलते हैं?","fr":"Parlez-vous français ?","audio":"hi-urgence-09.mp3","hint":"क्या आप …","vocab":["फ़्रेंच","बोलते हैं"],"rom":"Kya aap French bolte hain?"},
+{"id":"hi-urgence-10","en":"कृपया थोड़ा धीरे बोलिए।","fr":"Pourriez-vous parler plus lentement ?","audio":"hi-urgence-10.mp3","hint":"कृपया थोड़ा …","vocab":["धीरे","बोलिए"],"rom":"Kripya thoda dheere boliye."}
+]}

@@ -1,0 +1,151 @@
+{
+ "id": "zh-interview",
+ "title": "Entretien d'embauche",
+ "lang": "zh",
+ "icon": "💼",
+ "order": 30,
+ "cefr": "B2",
+ "phrases": [
+  {
+   "id": "zh-interview-01",
+   "en": "感谢您今天过来。能请您介绍一下您的职业经历吗？",
+   "fr": "Merci d'être venu aujourd'hui. Pouvez-vous me présenter votre parcours professionnel ?",
+   "audio": "zh-interview-01.mp3",
+   "hint": "感谢您今天过来。能…",
+   "vocab": [
+    "职业经历"
+   ],
+   "rom": "Gǎnxiè nín jīntiān guòlái. Néng qǐng nín jièshào yíxià nín de zhíyè jīnglì ma?"
+  },
+  {
+   "id": "zh-interview-02",
+   "en": "好的。我最初做物流，后来转做项目管理，带过多达十五人的团队。",
+   "fr": "Bien sûr. J'ai débuté dans la logistique, puis je suis passé à la gestion de projet, où j'ai dirigé jusqu'à quinze personnes.",
+   "audio": "zh-interview-02.mp3",
+   "hint": "好的。我最初做物流，后来…",
+   "vocab": [
+    "物流",
+    "项目管理"
+   ],
+   "rom": "Hǎo de. Wǒ zuìchū zuò wùliú, hòulái zhuǎn zuò xiàngmù guǎnlǐ, dàiguo duōdá shíwǔ rén de tuánduì."
+  },
+  {
+   "id": "zh-interview-03",
+   "en": "很出色。您认为自己最大的优点是什么？它在工作中是怎么帮到您的？",
+   "fr": "Impressionnant. Quel est selon vous votre plus grand atout, et en quoi vous a-t-il aidé ?",
+   "audio": "zh-interview-03.mp3",
+   "hint": "很出色。您认为自己最大…",
+   "vocab": [
+    "优点"
+   ],
+   "rom": "Hěn chūsè. Nín rènwéi zìjǐ zuì dà de yōudiǎn shì shénme? Tā zài gōngzuò zhōng shì zěnme bāngdào nín de?"
+  },
+  {
+   "id": "zh-interview-04",
+   "en": "我觉得是适应能力。主要供应商倒闭的时候，我一周内就重新谈好了合同。",
+   "fr": "Mon adaptabilité. Quand notre principal fournisseur a fait faillite, j'ai renégocié nos contrats en une semaine.",
+   "audio": "zh-interview-04.mp3",
+   "hint": "我觉得是适应能力。主要供应…",
+   "vocab": [
+    "适应能力",
+    "供应商"
+   ],
+   "rom": "Wǒ juéde shì shìyìng nénglì. Zhǔyào gōngyìngshāng dǎobì de shíhou, wǒ yì zhōu nèi jiù chóngxīn tánhǎo le hétong."
+  },
+  {
+   "id": "zh-interview-05",
+   "en": "那您的缺点是什么？请讲一讲您曾经在某件事上失败的经历。",
+   "fr": "Et vos faiblesses ? Parlez-moi d'une fois où vous avez échoué.",
+   "audio": "zh-interview-05.mp3",
+   "hint": "那您的缺点是什么？请讲…",
+   "vocab": [
+    "缺点",
+    "失败"
+   ],
+   "rom": "Nà nín de quēdiǎn shì shénme? Qǐng jiǎng yi jiǎng nín céngjīng zài mǒu jiàn shì shàng shībài de jīnglì."
+  },
+  {
+   "id": "zh-interview-06",
+   "en": "我总是揽太多事。有一次我错过了截止日期，这让我学会了更多地授权。",
+   "fr": "J'ai tendance à trop m'engager. Une fois j'ai raté une échéance, ce qui m'a appris à déléguer davantage.",
+   "audio": "zh-interview-06.mp3",
+   "hint": "我总是揽太多事。有一次我错…",
+   "vocab": [
+    "截止日期",
+    "授权"
+   ],
+   "rom": "Wǒ zǒngshì lǎn tài duō shì. Yǒu yí cì wǒ cuòguò le jiézhǐ rìqī, zhè ràng wǒ xuéhuì le gèng duō de shòuquán."
+  },
+  {
+   "id": "zh-interview-07",
+   "en": "如果您不介意我问的话，您为什么想离开现在的岗位？",
+   "fr": "Si je puis me permettre, pourquoi souhaitez-vous quitter votre poste actuel ?",
+   "audio": "zh-interview-07.mp3",
+   "hint": "如果您不介意我问的…",
+   "vocab": [
+    "岗位"
+   ],
+   "rom": "Rúguǒ nín bú jièyì wǒ wèn de huà, nín wèishénme xiǎng líkāi xiànzài de gǎngwèi?"
+  },
+  {
+   "id": "zh-interview-08",
+   "en": "我觉得在那里已经到了天花板。这个职位能给我更大的责任和成长空间。",
+   "fr": "J'ai atteint un plafond là-bas. Ce poste m'offrirait plus de responsabilités et de perspectives.",
+   "audio": "zh-interview-08.mp3",
+   "hint": "我觉得在那里已经到了天花…",
+   "vocab": [
+    "责任",
+    "成长"
+   ],
+   "rom": "Wǒ juéde zài nàlǐ yǐjīng dào le tiānhuābǎn. Zhège zhíwèi néng gěi wǒ gèng dà de zérèn hé chéngzhǎng kōngjiān."
+  },
+  {
+   "id": "zh-interview-09",
+   "en": "如果团队里有人长期表现不佳，您打算怎么去处理这种情况？",
+   "fr": "Comment géreriez-vous un membre de l'équipe qui sous-performe de façon répétée ?",
+   "audio": "zh-interview-09.mp3",
+   "hint": "如果团队里有人长期表…",
+   "vocab": [
+    "表现",
+    "处理"
+   ],
+   "rom": "Rúguǒ tuánduì lǐ yǒu rén chángqī biǎoxiàn bù jiā, nín dǎsuàn zěnme qù chǔlǐ zhè zhǒng qíngkuàng?"
+  },
+  {
+   "id": "zh-interview-10",
+   "en": "我会先私下沟通，了解背后的原因，然后再制定清晰、可衡量的目标。",
+   "fr": "J'aurais d'abord un entretien en privé pour comprendre les causes, puis je fixerais des objectifs clairs et mesurables.",
+   "audio": "zh-interview-10.mp3",
+   "hint": "我会先私下沟通，了解背后…",
+   "vocab": [
+    "沟通",
+    "目标"
+   ],
+   "rom": "Wǒ huì xiān sīxià gōutōng, liǎojiě bèihòu de yuányīn, ránhòu zài zhìdìng qīngxī, kě héngliáng de mùbiāo."
+  },
+  {
+   "id": "zh-interview-11",
+   "en": "如果我们最终决定录用您，那么您最快什么时候可以入职？",
+   "fr": "Si nous vous proposions le poste, quand pourriez-vous commencer ?",
+   "audio": "zh-interview-11.mp3",
+   "hint": "如果我们最终决定录用…",
+   "vocab": [
+    "录用",
+    "入职"
+   ],
+   "rom": "Rúguǒ wǒmen zuìzhōng juédìng lùyòng nín, nàme nín zuì kuài shénme shíhou kěyǐ rùzhí?"
+  },
+  {
+   "id": "zh-interview-12",
+   "en": "我需要提前一个月提交辞呈，但如果时间对你们很关键，我可以灵活安排。",
+   "fr": "Je dois respecter un mois de préavis, mais je peux être flexible si le calendrier est critique pour vous.",
+   "audio": "zh-interview-12.mp3",
+   "hint": "我需要提前一个月提交辞呈…",
+   "vocab": [
+    "辞呈",
+    "灵活"
+   ],
+   "rom": "Wǒ xūyào tíqián yí ge yuè tíjiāo cíchéng, dàn rúguǒ shíjiān duì nǐmen hěn guānjiàn, wǒ kěyǐ línghuó ānpái."
+  }
+ ]
+}

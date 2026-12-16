@@ -1,0 +1,123 @@
+{
+ "id": "zh-airport",
+ "title": "À l'aéroport",
+ "lang": "zh",
+ "icon": "✈️",
+ "order": 1,
+ "cefr": "A1",
+ "phrases": [
+  {
+   "id": "zh-airport-01",
+   "en": "早上好！请出示护照。",
+   "fr": "Bonjour ! Votre passeport, s'il vous plaît.",
+   "audio": "zh-airport-01.mp3",
+   "hint": "早上好…",
+   "vocab": [
+    "护照"
+   ],
+   "rom": "Zǎoshang hǎo! Qǐng chūshì hùzhào."
+  },
+  {
+   "id": "zh-airport-02",
+   "en": "这是我的护照。",
+   "fr": "Voici mon passeport.",
+   "audio": "zh-airport-02.mp3",
+   "hint": "这是…",
+   "vocab": [
+    "护照"
+   ],
+   "rom": "Zhè shì wǒ de hùzhào."
+  },
+  {
+   "id": "zh-airport-03",
+   "en": "您要飞去哪里？",
+   "fr": "Vous allez où en avion ?",
+   "audio": "zh-airport-03.mp3",
+   "hint": "您要…",
+   "vocab": [
+    "飞"
+   ],
+   "rom": "Nín yào fēi qù nǎlǐ?"
+  },
+  {
+   "id": "zh-airport-04",
+   "en": "我要飞去伦敦。",
+   "fr": "Je vais à Londres.",
+   "audio": "zh-airport-04.mp3",
+   "hint": "我要…",
+   "vocab": [
+    "伦敦"
+   ],
+   "rom": "Wǒ yào fēi qù Lúndūn."
+  },
+  {
+   "id": "zh-airport-05",
+   "en": "要靠窗还是靠过道？",
+   "fr": "Côté hublot ou côté couloir ?",
+   "audio": "zh-airport-05.mp3",
+   "hint": "要靠窗…",
+   "vocab": [
+    "靠窗",
+    "过道"
+   ],
+   "rom": "Yào kào chuāng háishi kào guòdào?"
+  },
+  {
+   "id": "zh-airport-06",
+   "en": "我想要靠窗的座位。",
+   "fr": "Je voudrais une place côté hublot.",
+   "audio": "zh-airport-06.mp3",
+   "hint": "我想要…",
+   "vocab": [
+    "靠窗",
+    "座位"
+   ],
+   "rom": "Wǒ xiǎng yào kào chuāng de zuòwèi."
+  },
+  {
+   "id": "zh-airport-07",
+   "en": "您有行李要托运吗？",
+   "fr": "Avez-vous des bagages à enregistrer ?",
+   "audio": "zh-airport-07.mp3",
+   "hint": "您有行…",
+   "vocab": [
+    "行李",
+    "托运"
+   ],
+   "rom": "Nín yǒu xíngli yào tuōyùn ma?"
+  },
+  {
+   "id": "zh-airport-08",
+   "en": "只有一个行李箱。",
+   "fr": "Juste une valise.",
+   "audio": "zh-airport-08.mp3",
+   "hint": "只有一…",
+   "vocab": [
+    "行李箱"
+   ],
+   "rom": "Zhǐyǒu yí ge xínglixiāng."
+  },
+  {
+   "id": "zh-airport-09",
+   "en": "这是您的登机牌。",
+   "fr": "Voici votre carte d'embarquement.",
+   "audio": "zh-airport-09.mp3",
+   "hint": "这是您…",
+   "vocab": [
+    "登机牌"
+   ],
+   "rom": "Zhè shì nín de dēngjīpái."
+  },
+  {
+   "id": "zh-airport-10",
+   "en": "请问是几号登机口？",
+   "fr": "Excusez-moi, c'est quelle porte ?",
+   "audio": "zh-airport-10.mp3",
+   "hint": "请问是…",
+   "vocab": [
+    "登机口"
+   ],
+   "rom": "Qǐngwèn shì jǐ hào dēngjīkǒu?"
+  }
+ ]
+}

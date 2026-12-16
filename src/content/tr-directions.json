@@ -1,0 +1,14 @@
+{"id":"tr-directions","title":"Demander son chemin","lang":"tr","icon":"🧭","order":11,"cefr":"A2","phrases":[
+{"id":"tr-directions-01","en":"Affedersiniz, tren garı nerede acaba?","fr":"Excusez-moi, où est la gare, s'il vous plaît ?","audio":"tr-directions-01.mp3","hint":"Affedersiniz, tren garı…","vocab":["Affedersiniz","tren garı"]},
+{"id":"tr-directions-02","en":"Çok uzak değil. Bu caddeden dümdüz gidin.","fr":"Ce n'est pas loin. Allez tout droit dans cette rue.","audio":"tr-directions-02.mp3","hint":"Çok uzak değil…","vocab":["uzak","dümdüz"]},
+{"id":"tr-directions-03","en":"Ne kadar sürer? Ağır bir çantam var.","fr":"Ça prend combien de temps ? J'ai un sac lourd.","audio":"tr-directions-03.mp3","hint":"Ne kadar sürer?…","vocab":["sürer","Ağır"]},
+{"id":"tr-directions-04","en":"Yürüyerek on dakika. Sonra trafik ışığında sola dönün.","fr":"Dix minutes à pied. Ensuite, tournez à gauche au feu.","audio":"tr-directions-04.mp3","hint":"Yürüyerek on dakika…","vocab":["Yürüyerek","sola"]},
+{"id":"tr-directions-05","en":"Trafik ışığında sola. Sonra ne yapacağım?","fr":"À gauche au feu. Et ensuite, que fais-je ?","audio":"tr-directions-05.mp3","hint":"Trafik ışığında sola…","vocab":["Trafik ışığında","sola"]},
+{"id":"tr-directions-06","en":"Köşede büyük bir banka göreceksiniz. İstasyon hemen arkasında.","fr":"Vous verrez une grande banque au coin. La gare est juste derrière.","audio":"tr-directions-06.mp3","hint":"Köşede büyük bir…","vocab":["Köşede","banka","arkasında"]},
+{"id":"tr-directions-07","en":"Çok sağ olun. Havalimanına otobüs var mı?","fr":"Merci beaucoup. Y a-t-il un bus pour l'aéroport ?","audio":"tr-directions-07.mp3","hint":"Çok sağ olun…","vocab":["sağ olun","otobüs"]},
+{"id":"tr-directions-08","en":"Evet, on iki numara. Durak karşı kaldırımda.","fr":"Oui, le numéro douze. L'arrêt est en face, de l'autre côté de la rue.","audio":"tr-directions-08.mp3","hint":"Evet, on iki…","vocab":["Durak","karşı"]},
+{"id":"tr-directions-09","en":"Pardon, daha yavaş tekrar edebilir misiniz?","fr":"Pardon, pouvez-vous répéter plus lentement ?","audio":"tr-directions-09.mp3","hint":"Pardon, daha yavaş…","vocab":["tekrar","yavaş"]},
+{"id":"tr-directions-10","en":"Tabii. Karşıya geçin, durak eczanenin yanında.","fr":"Bien sûr. Traversez, l'arrêt est à côté de la pharmacie.","audio":"tr-directions-10.mp3","hint":"Tabii. Karşıya geçin,…","vocab":["Karşıya","eczanenin"]},
+{"id":"tr-directions-11","en":"Şimdi anladım. Yardımınız için çok teşekkürler!","fr":"Maintenant j'ai compris. Merci beaucoup pour votre aide !","audio":"tr-directions-11.mp3","hint":"Şimdi anladım. Yardımınız…","vocab":["anladım","Yardımınız"]},
+{"id":"tr-directions-12","en":"Rica ederim, bir şey değil. İyi yolculuklar!","fr":"Je vous en prie, de rien. Bon voyage !","audio":"tr-directions-12.mp3","hint":"Rica ederim, bir…","vocab":["Rica ederim","yolculuklar"]}
+]}

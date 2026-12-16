@@ -1,0 +1,142 @@
+{
+ "id": "da-humour",
+ "title": "Humour et sous-entendus",
+ "lang": "da",
+ "icon": "🎭",
+ "order": 42,
+ "cefr": "C1",
+ "phrases": [
+  {
+   "id": "da-humour-01",
+   "en": "Nå, har du allerede lavet rapporten? Jeg havde ærligt talt ikke regnet med den før jul.",
+   "fr": "Tiens, tu as déjà fait le rapport ? Franchement, je ne l'attendais pas avant Noël.",
+   "audio": "da-humour-01.mp3",
+   "hint": "Nå, har du allerede lavet rapporten? …",
+   "vocab": [
+    "ærligt talt",
+    "regnet med"
+   ]
+  },
+  {
+   "id": "da-humour-02",
+   "en": "Jeg tænkte, jeg ville overraske dig. Det er en sjælden fornøjelse, så nyd det, mens det varer.",
+   "fr": "Je me suis dit que je te surprendrais. C'est un plaisir rare, alors profites-en tant que ça dure.",
+   "audio": "da-humour-02.mp3",
+   "hint": "Jeg tænkte, jeg ville overraske dig. Det …",
+   "vocab": [
+    "overraske",
+    "sjælden"
+   ]
+  },
+  {
+   "id": "da-humour-03",
+   "en": "Jeg er fuldstændig overrasket. Skrev du den selv, eller har praktikanten endelig fortjent sin løn?",
+   "fr": "Me voilà totalement surpris. Tu l'as écrit toi-même, ou le stagiaire a enfin mérité son salaire ?",
+   "audio": "da-humour-03.mp3",
+   "hint": "Jeg er fuldstændig overrasket. Skrev du …",
+   "vocab": [
+    "praktikanten",
+    "fortjent"
+   ]
+  },
+  {
+   "id": "da-humour-04",
+   "en": "Av. For ordens skyld lavede praktikanten kun layoutet; de geniale dele er helt og holdent mine.",
+   "fr": "Aïe. Pour info, le stagiaire n'a fait que la mise en page ; les passages géniaux sont tout à moi.",
+   "audio": "da-humour-04.mp3",
+   "hint": "Av. For ordens skyld lavede praktikanten …",
+   "vocab": [
+    "layoutet",
+    "geniale"
+   ]
+  },
+  {
+   "id": "da-humour-05",
+   "en": "Nå, så er det derfor, side to lyder, som om en helt anden har skrevet den.",
+   "fr": "Ah, voilà pourquoi la page deux donne l'impression d'avoir été écrite par quelqu'un d'autre.",
+   "audio": "da-humour-05.mp3",
+   "hint": "Nå, så er det derfor, side …",
+   "vocab": [
+    "side to",
+    "helt anden"
+   ]
+  },
+  {
+   "id": "da-humour-06",
+   "en": "Det tager jeg som et kompliment, for jeg ved jo, at finfølelse ikke ligefrem er din stærke side.",
+   "fr": "Je le prends comme un compliment, car je sais que la finesse n'est pas ton fort.",
+   "audio": "da-humour-06.mp3",
+   "hint": "Det tager jeg som et kompliment, for …",
+   "vocab": [
+    "kompliment",
+    "finfølelse"
+   ]
+  },
+  {
+   "id": "da-humour-07",
+   "en": "Finfølelse? Mig? Jeg sagde engang til en kunde, at hans idé var interessant, og han tror stadig, jeg mente det.",
+   "fr": "De la finesse ? Moi ? J'ai dit un jour à un client que son idée était intéressante, et il croit encore que je le pensais.",
+   "audio": "da-humour-07.mp3",
+   "hint": "Finfølelse? Mig? Jeg sagde engang til en kunde, …",
+   "vocab": [
+    "kunde",
+    "interessant"
+   ]
+  },
+  {
+   "id": "da-humour-08",
+   "en": "Det er englænderen i dig. Herhjemme betyder \"interessant\" bare \"hold nu op med at snakke\".",
+   "fr": "C'est l'Anglais en toi. Ici, « intéressant » veut simplement dire « arrête de parler, maintenant ».",
+   "audio": "da-humour-08.mp3",
+   "hint": "Det er englænderen i dig. Herhjemme betyder …",
+   "vocab": [
+    "englænderen",
+    "Herhjemme"
+   ]
+  },
+  {
+   "id": "da-humour-09",
+   "en": "Sjovt, jeg har altid troet, at danskerne var så ligefremme, at de tog alt bogstaveligt, ironi inklusive.",
+   "fr": "Drôle, j'ai toujours cru que les Danois étaient si directs qu'ils prenaient tout au pied de la lettre, ironie comprise.",
+   "audio": "da-humour-09.mp3",
+   "hint": "Sjovt, jeg har altid troet, at danskerne …",
+   "vocab": [
+    "ligefremme",
+    "bogstaveligt"
+   ]
+  },
+  {
+   "id": "da-humour-10",
+   "en": "Åh, vi forstår det sagtens, vi gider bare ikke gøre os umage de fleste dage.",
+   "fr": "Oh, on comprend très bien, on n'a juste pas envie de se donner du mal la plupart du temps.",
+   "audio": "da-humour-10.mp3",
+   "hint": "Åh, vi forstår det sagtens, vi …",
+   "vocab": [
+    "sagtens",
+    "umage"
+   ]
+  },
+  {
+   "id": "da-humour-11",
+   "en": "Apropos umage, jeg kunne ikke undgå at bemærke, at du har \"arbejdet hjemmefra\" hver fredag siden marts.",
+   "fr": "À propos d'efforts, j'ai remarqué que tu « télétravailles » tous les vendredis depuis mars.",
+   "audio": "da-humour-11.mp3",
+   "hint": "Apropos umage, jeg kunne ikke undgå at …",
+   "vocab": [
+    "arbejdet hjemmefra",
+    "fredag"
+   ]
+  },
+  {
+   "id": "da-humour-12",
+   "en": "Jamen, golfbanen har fremragende wifi, og det ville være synd at lade en god forbindelse gå til spilde.",
+   "fr": "Eh bien, le golf a un excellent wifi, et ce serait dommage de gâcher une bonne connexion.",
+   "audio": "da-humour-12.mp3",
+   "hint": "Jamen, golfbanen har fremragende wifi, og det …",
+   "vocab": [
+    "golfbanen",
+    "forbindelse"
+   ]
+  }
+ ]
+}

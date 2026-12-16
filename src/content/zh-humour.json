@@ -1,0 +1,154 @@
+{
+ "id": "zh-humour",
+ "title": "Humour et sous-entendus",
+ "lang": "zh",
+ "icon": "🎭",
+ "order": 42,
+ "cefr": "C1",
+ "phrases": [
+  {
+   "id": "zh-humour-01",
+   "en": "哟，报告已经写完了？说实话，我还真以为，圣诞节之前是看不到这份报告的呢。",
+   "fr": "Tiens, le rapport est déjà fini ? Franchement, je ne l'attendais pas avant Noël.",
+   "audio": "zh-humour-01.mp3",
+   "hint": "哟，报告已经写完了？说实话，我…",
+   "vocab": [
+    "说实话",
+    "报告"
+   ],
+   "rom": "Yō, bàogào yǐjīng xiě wán le? Shuō shíhuà, wǒ hái zhēn yǐwéi, shèngdànjié zhīqián shì kàn bú dào zhè fèn bàogào de ne."
+  },
+  {
+   "id": "zh-humour-02",
+   "en": "我想给你个惊喜嘛。这种稀罕事可不常有，趁着还没过期，赶紧好好享受吧。",
+   "fr": "Je voulais te faire une surprise. C'est rare, alors profites-en tant que ça dure.",
+   "audio": "zh-humour-02.mp3",
+   "hint": "我想给你个惊喜嘛。这种稀罕…",
+   "vocab": [
+    "惊喜",
+    "稀罕"
+   ],
+   "rom": "Wǒ xiǎng gěi nǐ ge jīngxǐ ma. Zhè zhǒng xīhan shì kě bù cháng yǒu, chènzhe hái méi guòqī, gǎnjǐn hǎohāo xiǎngshòu ba."
+  },
+  {
+   "id": "zh-humour-03",
+   "en": "我可真是惊喜透了。是你自己写的，还是实习生终于配得上他的工资了？",
+   "fr": "Je suis aux anges. Tu l'as écrit toi-même, ou le stagiaire a enfin mérité son salaire ?",
+   "audio": "zh-humour-03.mp3",
+   "hint": "我可真是惊喜透了。是你自己…",
+   "vocab": [
+    "实习生",
+    "工资"
+   ],
+   "rom": "Wǒ kě zhēn shì jīngxǐ tòu le. Shì nǐ zìjǐ xiě de, háishi shíxíshēng zhōngyú pèi de shàng tā de gōngzī le?"
+  },
+  {
+   "id": "zh-humour-04",
+   "en": "哎哟。说句公道话，实习生只负责排版，精彩的部分可全是我的功劳，这点你可别抹杀。",
+   "fr": "Aïe. Pour être juste, le stagiaire a fait la mise en page ; les passages brillants sont tous de moi.",
+   "audio": "zh-humour-04.mp3",
+   "hint": "哎哟。说句公道话，实习生只负责排…",
+   "vocab": [
+    "排版",
+    "功劳"
+   ],
+   "rom": "Āiyō. Shuō jù gōngdao huà, shíxíshēng zhǐ fùzé páibǎn, jīngcǎi de bùfen kě quán shì wǒ de gōngláo, zhè diǎn nǐ kě bié mǒshā."
+  },
+  {
+   "id": "zh-humour-05",
+   "en": "哦，原来如此，难怪第二页读起来像是出自一个跟你素不相识的人之手。",
+   "fr": "Ah, voilà pourquoi la page deux a l'air d'avoir été écrite par un parfait inconnu.",
+   "audio": "zh-humour-05.mp3",
+   "hint": "哦，原来如此，难怪第二页读起…",
+   "vocab": [
+    "难怪",
+    "素不相识"
+   ],
+   "rom": "Ò, yuánlái rúcǐ, nánguài dì èr yè dú qǐlái xiàng shì chūzì yí ge gēn nǐ sù bù xiāngshí de rén zhī shǒu."
+  },
+  {
+   "id": "zh-humour-06",
+   "en": "我就当这是在夸我吧，毕竟谁都知道，委婉含蓄从来就不是你的强项。",
+   "fr": "Je vais prendre ça comme un compliment, vu que tout le monde sait que la subtilité n'est pas ton fort.",
+   "audio": "zh-humour-06.mp3",
+   "hint": "我就当这是在夸我吧，毕竟…",
+   "vocab": [
+    "委婉",
+    "含蓄"
+   ],
+   "rom": "Wǒ jiù dàng zhè shì zài kuā wǒ ba, bìjìng shéi dōu zhīdào, wěiwǎn hánxù cónglái jiù bú shì nǐ de qiángxiàng."
+  },
+  {
+   "id": "zh-humour-07",
+   "en": "委婉？我吗？我有一回对客户说“我们再研究研究”，结果他到现在还在傻等我的回音呢。",
+   "fr": "Subtil, moi ? Un jour j'ai dit à un client « on va étudier ça », et il attend toujours ma réponse.",
+   "audio": "zh-humour-07.mp3",
+   "hint": "委婉？我吗？我有一回对客户说“我们…",
+   "vocab": [
+    "再研究研究",
+    "回音"
+   ],
+   "rom": "Wěiwǎn? Wǒ ma? Wǒ yǒu yì huí duì kèhù shuō “wǒmen zài yánjiū yánjiū”, jiéguǒ tā dào xiànzài hái zài shǎ děng wǒ de huíyīn ne."
+  },
+  {
+   "id": "zh-humour-08",
+   "en": "这就是你的问题了。在咱们这行，听到“再研究研究”，基本就等于“你就别指望了”，大家都心照不宣。",
+   "fr": "C'est bien ton problème. Dans notre métier, « on va étudier ça » veut dire « n'y comptez pas », tout le monde le sait.",
+   "audio": "zh-humour-08.mp3",
+   "hint": "这就是你的问题了。在咱们这行，听到…",
+   "vocab": [
+    "心照不宣",
+    "指望"
+   ],
+   "rom": "Zhè jiù shì nǐ de wèntí le. Zài zánmen zhè háng, tīngdào “zài yánjiū yánjiū”, jīběn jiù děngyú “nǐ jiù bié zhǐwàng le”, dàjiā dōu xīn zhào bù xuān."
+  },
+  {
+   "id": "zh-humour-09",
+   "en": "有意思，我一直以为领导说的每句话都得按字面意思理解，就连讽刺挖苦也不例外。",
+   "fr": "Curieux, je croyais que chaque mot d'un chef se prenait au pied de la lettre, sarcasme compris.",
+   "audio": "zh-humour-09.mp3",
+   "hint": "有意思，我一直以为领导说的每句…",
+   "vocab": [
+    "字面意思",
+    "讽刺"
+   ],
+   "rom": "Yǒu yìsi, wǒ yìzhí yǐwéi lǐngdǎo shuō de měi jù huà dōu děi àn zìmiàn yìsi lǐjiě, jiù lián fěngcì wākǔ yě bú lìwài."
+  },
+  {
+   "id": "zh-humour-10",
+   "en": "其实我们什么都听得懂，只是大多数日子里，懒得费那个劲去回应罢了。",
+   "fr": "On comprend tout très bien, on n'a juste pas envie de se donner la peine de répondre la plupart du temps.",
+   "audio": "zh-humour-10.mp3",
+   "hint": "其实我们什么都听得懂，只是…",
+   "vocab": [
+    "懒得",
+    "回应"
+   ],
+   "rom": "Qíshí wǒmen shénme dōu tīng de dǒng, zhǐshì dà duōshù rìzi lǐ, lǎnde fèi nàge jìn qù huíyìng bà le."
+  },
+  {
+   "id": "zh-humour-11",
+   "en": "说到费劲，我忍不住要提一句：从三月到现在，你每个周五都在“居家办公”，真是敬业啊。",
+   "fr": "En parlant d'efforts, je remarque que tu « télétravailles » tous les vendredis depuis mars. Quel dévouement.",
+   "audio": "zh-humour-11.mp3",
+   "hint": "说到费劲，我忍不住要提一句：从三…",
+   "vocab": [
+    "居家办公",
+    "敬业"
+   ],
+   "rom": "Shuō dào fèi jìn, wǒ rěn bú zhù yào tí yí jù: cóng sān yuè dào xiànzài, nǐ měi ge zhōuwǔ dōu zài “jūjiā bàngōng”, zhēn shì jìngyè a."
+  },
+  {
+   "id": "zh-humour-12",
+   "en": "嗯，高尔夫球场的网络信号好得很，这么好的信号，不用岂不是太浪费了？",
+   "fr": "Eh bien, le réseau du golf est excellent, et il serait dommage de gâcher une si bonne connexion.",
+   "audio": "zh-humour-12.mp3",
+   "hint": "嗯，高尔夫球场的网络信号好…",
+   "vocab": [
+    "高尔夫",
+    "浪费"
+   ],
+   "rom": "Èn, gāo'ěrfū qiúchǎng de wǎngluò xìnhào hǎo de hěn, zhème hǎo de xìnhào, bú yòng qǐ bú shì tài làngfèi le?"
+  }
+ ]
+}

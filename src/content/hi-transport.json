@@ -1,0 +1,12 @@
+{"id":"hi-transport","title":"Dans les transports","lang":"hi","icon":"🚆","order":4,"cefr":"A1","phrases":[
+{"id":"hi-transport-01","en":"रेलवे स्टेशन कहाँ है?","fr":"Où est la gare ?","audio":"hi-transport-01.mp3","hint":"रेलवे स्टेशन …","vocab":["रेलवे स्टेशन","कहाँ"],"rom":"Railway station kahan hai?"},
+{"id":"hi-transport-02","en":"शहर के केंद्र का एक टिकट दीजिए।","fr":"Un billet pour le centre-ville, s'il vous plaît.","audio":"hi-transport-02.mp3","hint":"शहर के केंद्र …","vocab":["केंद्र","टिकट"],"rom":"Shehar ke kendra ka ek ticket dijiye."},
+{"id":"hi-transport-03","en":"इसका किराया कितना है?","fr":"Combien coûte le trajet ?","audio":"hi-transport-03.mp3","hint":"इसका किराया …","vocab":["किराया","कितना"],"rom":"Iska kiraya kitna hai?"},
+{"id":"hi-transport-04","en":"गाड़ी किस प्लेटफ़ॉर्म से जाएगी?","fr":"De quel quai part le train ?","audio":"hi-transport-04.mp3","hint":"गाड़ी किस …","vocab":["प्लेटफ़ॉर्म","गाड़ी"],"rom":"Gaadi kis platform se jaayegi?"},
+{"id":"hi-transport-05","en":"क्या यह बस हवाई अड्डे जाती है?","fr":"Ce bus va-t-il à l'aéroport ?","audio":"hi-transport-05.mp3","hint":"क्या यह बस …","vocab":["बस","हवाई अड्डे"],"rom":"Kya yah bus hawai adde jaati hai?"},
+{"id":"hi-transport-06","en":"क्या यह सीट खाली है?","fr":"Cette place est-elle libre ?","audio":"hi-transport-06.mp3","hint":"क्या यह …","vocab":["सीट","खाली"],"rom":"Kya yah seat khaali hai?"},
+{"id":"hi-transport-07","en":"मुझे कहाँ उतरना चाहिए?","fr":"Où dois-je descendre ?","audio":"hi-transport-07.mp3","hint":"मुझे कहाँ …","vocab":["उतरना"],"rom":"Mujhe kahan utarna chahiye?"},
+{"id":"hi-transport-08","en":"पहुँचने पर बता दीजिएगा।","fr":"Prévenez-moi à l'arrivée.","audio":"hi-transport-08.mp3","hint":"पहुँचने पर …","vocab":["पहुँचने","बता दीजिएगा"],"rom":"Pahunchne par bata dijiyega."},
+{"id":"hi-transport-09","en":"कृपया इस पते पर ले चलिए।","fr":"À cette adresse, s'il vous plaît.","audio":"hi-transport-09.mp3","hint":"कृपया इस …","vocab":["पते","ले चलिए"],"rom":"Kripya is pate par le chaliye."},
+{"id":"hi-transport-10","en":"इसमें कितना समय लगेगा?","fr":"Combien de temps cela prend-il ?","audio":"hi-transport-10.mp3","hint":"इसमें कितना …","vocab":["समय","लगेगा"],"rom":"Isme kitna samay lagega?"}
+]}

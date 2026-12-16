@@ -1,0 +1,142 @@
+{
+ "id": "da-meeting",
+ "title": "Réunion : donner son avis",
+ "lang": "da",
+ "icon": "📊",
+ "order": 31,
+ "cefr": "B2",
+ "phrases": [
+  {
+   "id": "da-meeting-01",
+   "en": "Lad os komme i gang. Dagens hovedpunkt er, om vi skal lancere den nye app før sommeren.",
+   "fr": "Commençons. Le point principal d'aujourd'hui : faut-il lancer la nouvelle appli avant l'été ?",
+   "audio": "da-meeting-01.mp3",
+   "hint": "Lad os komme i gang. Dagens hovedpunkt …",
+   "vocab": [
+    "hovedpunkt",
+    "lancere"
+   ]
+  },
+  {
+   "id": "da-meeting-02",
+   "en": "Personligt synes jeg, det er for tidligt. Vi har ikke testet den med nok rigtige brugere.",
+   "fr": "Personnellement, je trouve que c'est trop tôt. Nous ne l'avons pas assez testée avec de vrais utilisateurs.",
+   "audio": "da-meeting-02.mp3",
+   "hint": "Personligt synes jeg, det er for …",
+   "vocab": [
+    "tidligt",
+    "testet"
+   ]
+  },
+  {
+   "id": "da-meeting-03",
+   "en": "Jeg forstår dit synspunkt, men hvis vi venter længere, overhaler vores konkurrenter os.",
+   "fr": "Je comprends votre point de vue, mais si nous attendons, nos concurrents nous devanceront.",
+   "audio": "da-meeting-03.mp3",
+   "hint": "Jeg forstår dit synspunkt, men …",
+   "vocab": [
+    "synspunkt",
+    "konkurrenter"
+   ]
+  },
+  {
+   "id": "da-meeting-04",
+   "en": "Det er en rimelig bekymring, men en fejlbehæftet lancering kan skade vores omdømme langt mere.",
+   "fr": "C'est une inquiétude légitime, mais un lancement bogué pourrait bien plus nuire à notre réputation.",
+   "audio": "da-meeting-04.mp3",
+   "hint": "Det er en rimelig bekymring, men …",
+   "vocab": [
+    "bekymring",
+    "omdømme"
+   ]
+  },
+  {
+   "id": "da-meeting-05",
+   "en": "Kunne vi ikke først udgive en begrænset betaversion til en lille gruppe?",
+   "fr": "Ne pourrait-on pas d'abord sortir une version bêta limitée pour un petit groupe ?",
+   "audio": "da-meeting-05.mp3",
+   "hint": "Kunne vi ikke først udgive …",
+   "vocab": [
+    "betaversion",
+    "begrænset"
+   ]
+  },
+  {
+   "id": "da-meeting-06",
+   "en": "Jeg er ikke overbevist om, at det løser problemet, når vores budget er så stramt.",
+   "fr": "Je ne suis pas convaincu que cela règle le problème, vu notre budget serré.",
+   "audio": "da-meeting-06.mp3",
+   "hint": "Jeg er ikke overbevist om, at …",
+   "vocab": [
+    "overbevist",
+    "budget"
+   ]
+  },
+  {
+   "id": "da-meeting-07",
+   "en": "Med al respekt, en betatest koster meget lidt sammenlignet med en mislykket lancering.",
+   "fr": "Avec tout mon respect, une bêta coûte très peu comparée à un lancement raté.",
+   "audio": "da-meeting-07.mp3",
+   "hint": "Med al respekt, en betatest …",
+   "vocab": [
+    "respekt",
+    "mislykket"
+   ]
+  },
+  {
+   "id": "da-meeting-08",
+   "en": "Lad mig spille djævelens advokat: Hvad nu, hvis tilbagemeldingerne fra betaen er overvejende negative?",
+   "fr": "Je joue l'avocat du diable : et si les retours de la bêta sont majoritairement négatifs ?",
+   "audio": "da-meeting-08.mp3",
+   "hint": "Lad mig spille djævelens advokat: Hvad …",
+   "vocab": [
+    "djævelens advokat",
+    "tilbagemeldingerne"
+   ]
+  },
+  {
+   "id": "da-meeting-09",
+   "en": "Så ville vi have sparet os selv for en meget dyrere fejl, ikke sandt?",
+   "fr": "Alors nous nous serions épargné une erreur bien plus coûteuse, non ?",
+   "audio": "da-meeting-09.mp3",
+   "hint": "Så ville vi have sparet os …",
+   "vocab": [
+    "sparet",
+    "dyrere"
+   ]
+  },
+  {
+   "id": "da-meeting-10",
+   "en": "Godt pointeret. Jeg vil gerne indgå et kompromis, hvis vi får rettet de kritiske fejl inden månedens udgang.",
+   "fr": "Bien vu. Je suis prêt à un compromis si nous corrigeons les bugs critiques d'ici la fin du mois.",
+   "audio": "da-meeting-10.mp3",
+   "hint": "Godt pointeret. Jeg vil gerne indgå et …",
+   "vocab": [
+    "kompromis",
+    "kritiske fejl"
+   ]
+  },
+  {
+   "id": "da-meeting-11",
+   "en": "Så for at opsummere: vi kører en betatest i to uger og beslutter derefter, om vi går live.",
+   "fr": "Pour résumer : nous faisons une bêta de deux semaines, puis nous décidons de la mise en ligne.",
+   "audio": "da-meeting-11.mp3",
+   "hint": "Så for at opsummere: vi kører en …",
+   "vocab": [
+    "opsummere",
+    "beslutter"
+   ]
+  },
+  {
+   "id": "da-meeting-12",
+   "en": "Enig. Jeg laver en tidsplan og sender den rundt inden udgangen af ugen.",
+   "fr": "D'accord. Je rédige un calendrier et je le fais circuler avant la fin de la semaine.",
+   "audio": "da-meeting-12.mp3",
+   "hint": "Enig. Jeg laver en tidsplan …",
+   "vocab": [
+    "tidsplan",
+    "sender den rundt"
+   ]
+  }
+ ]
+}

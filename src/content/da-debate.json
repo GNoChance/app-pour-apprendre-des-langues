@@ -1,0 +1,142 @@
+{
+ "id": "da-debate",
+ "title": "Débat d'actualité",
+ "lang": "da",
+ "icon": "🗣️",
+ "order": 32,
+ "cefr": "B2",
+ "phrases": [
+  {
+   "id": "da-debate-01",
+   "en": "Aftenens spørgsmål er, om byerne helt skal forbyde privatbiler i deres centrum.",
+   "fr": "La question de ce soir : les villes doivent-elles interdire totalement les voitures privées dans leur centre ?",
+   "audio": "da-debate-01.mp3",
+   "hint": "Aftenens spørgsmål er, om byerne …",
+   "vocab": [
+    "forbyde",
+    "privatbiler"
+   ]
+  },
+  {
+   "id": "da-debate-02",
+   "en": "Det mener jeg bestemt, de skal. Luftforurening slår tusindvis af mennesker ihjel hvert år.",
+   "fr": "J'en suis convaincu. La pollution de l'air tue des milliers de personnes chaque année.",
+   "audio": "da-debate-02.mp3",
+   "hint": "Det mener jeg bestemt, de skal. …",
+   "vocab": [
+    "Luftforurening",
+    "tusindvis"
+   ]
+  },
+  {
+   "id": "da-debate-03",
+   "en": "Det er en forenkling. Et forbud ville ramme hårdest dem, der ikke har råd til at bo i centrum.",
+   "fr": "C'est simpliste. Une interdiction toucherait surtout ceux qui n'ont pas les moyens d'habiter en centre-ville.",
+   "audio": "da-debate-03.mp3",
+   "hint": "Det er en forenkling. Et forbud ville ramme …",
+   "vocab": [
+    "forenkling",
+    "har råd"
+   ]
+  },
+  {
+   "id": "da-debate-04",
+   "en": "Ikke hvis vi investerer massivt i den kollektive trafik, som er billigere end at bygge flere veje.",
+   "fr": "Pas si nous investissons massivement dans les transports en commun, moins chers que de construire des routes.",
+   "audio": "da-debate-04.mp3",
+   "hint": "Ikke hvis vi investerer massivt i den …",
+   "vocab": [
+    "investerer",
+    "kollektive trafik"
+   ]
+  },
+  {
+   "id": "da-debate-05",
+   "en": "I teorien ja, men i praksis er busserne ofte forsinkede og overfyldte i mit kvarter.",
+   "fr": "En théorie oui, mais en pratique les bus sont souvent en retard et bondés dans mon quartier.",
+   "audio": "da-debate-05.mp3",
+   "hint": "I teorien ja, men i praksis …",
+   "vocab": [
+    "praksis",
+    "overfyldte"
+   ]
+  },
+  {
+   "id": "da-debate-06",
+   "en": "Netop derfor bør pengene gå derhen i stedet for at støtte bilejerne.",
+   "fr": "Justement, l'argent devrait aller là plutôt que de subventionner les automobilistes.",
+   "audio": "da-debate-06.mp3",
+   "hint": "Netop derfor bør pengene gå …",
+   "vocab": [
+    "pengene",
+    "bilejerne"
+   ]
+  },
+  {
+   "id": "da-debate-07",
+   "en": "Lad os ikke glemme de lokale butikker, som lever af kunder, der kommer i bil.",
+   "fr": "N'oublions pas les commerces locaux, qui vivent de clients venant en voiture.",
+   "audio": "da-debate-07.mp3",
+   "hint": "Lad os ikke glemme de lokale …",
+   "vocab": [
+    "butikker",
+    "kunder"
+   ]
+  },
+  {
+   "id": "da-debate-08",
+   "en": "Undersøgelser viser faktisk, at fodgængere samlet set bruger flere penge end bilister.",
+   "fr": "Des études montrent en fait que les piétons dépensent globalement plus que les automobilistes.",
+   "audio": "da-debate-08.mp3",
+   "hint": "Undersøgelser viser faktisk, at fodgængere …",
+   "vocab": [
+    "Undersøgelser",
+    "fodgængere"
+   ]
+  },
+  {
+   "id": "da-debate-09",
+   "en": "Dem vil jeg gerne se, for de modsiger alt, hvad jeg har hørt fra butiksejerne.",
+   "fr": "J'aimerais voir ces études, car ils contredisent tout ce que j'ai entendu des commerçants.",
+   "audio": "da-debate-09.mp3",
+   "hint": "Dem vil jeg gerne se, for …",
+   "vocab": [
+    "modsiger",
+    "butiksejerne"
+   ]
+  },
+  {
+   "id": "da-debate-10",
+   "en": "Fair nok. Måske ligger svaret et sted midtimellem, for eksempel en betalingszone.",
+   "fr": "Soit. Peut-être que la réponse est entre les deux, par exemple une zone payante.",
+   "audio": "da-debate-10.mp3",
+   "hint": "Fair nok. Måske ligger svaret …",
+   "vocab": [
+    "midtimellem",
+    "betalingszone"
+   ]
+  },
+  {
+   "id": "da-debate-11",
+   "en": "En afgift ville i det mindste afholde folk fra unødvendige ture uden at lukke nogen helt ude.",
+   "fr": "Une taxe dissuaderait au moins les trajets inutiles sans exclure personne complètement.",
+   "audio": "da-debate-11.mp3",
+   "hint": "En afgift ville i det mindste afholde …",
+   "vocab": [
+    "afgift",
+    "unødvendige"
+   ]
+  },
+  {
+   "id": "da-debate-12",
+   "en": "Det kan jeg acceptere, så længe indtægterne går til bedre busser og cykelstier.",
+   "fr": "Je peux l'accepter, tant que les recettes servent à améliorer les bus et les pistes cyclables.",
+   "audio": "da-debate-12.mp3",
+   "hint": "Det kan jeg acceptere, så …",
+   "vocab": [
+    "indtægterne",
+    "cykelstier"
+   ]
+  }
+ ]
+}

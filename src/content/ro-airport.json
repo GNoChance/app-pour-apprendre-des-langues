@@ -1,0 +1,12 @@
+{"id":"ro-airport","title":"À l'aéroport","lang":"ro","icon":"✈️","order":1,"cefr":"A1","phrases":[
+ {"id":"ro-airport-01","en":"Bună dimineața! Pașaportul, vă rog.","fr":"Bonjour ! Votre passeport, s'il vous plaît.","audio":"ro-airport-01.mp3","hint":"Bună dimineața! …","vocab":["pașaportul","bună dimineața"]},
+ {"id":"ro-airport-02","en":"Poftiți pașaportul meu.","fr":"Voici mon passeport.","audio":"ro-airport-02.mp3","hint":"Poftiți …","vocab":["poftiți","pașaportul"]},
+ {"id":"ro-airport-03","en":"Încotro zburați astăzi?","fr":"Vous partez où aujourd'hui ?","audio":"ro-airport-03.mp3","hint":"Încotro …","vocab":["încotro","zburați"]},
+ {"id":"ro-airport-04","en":"Zbor la Londra.","fr":"Je vais à Londres en avion.","audio":"ro-airport-04.mp3","hint":"Zbor …","vocab":["zbor","Londra"]},
+ {"id":"ro-airport-05","en":"Loc la geam sau la culoar?","fr":"Place côté hublot ou côté couloir ?","audio":"ro-airport-05.mp3","hint":"Loc la …","vocab":["geam","culoar"]},
+ {"id":"ro-airport-06","en":"Un loc la geam, vă rog.","fr":"Une place côté hublot, s'il vous plaît.","audio":"ro-airport-06.mp3","hint":"Un loc …","vocab":["loc la geam"]},
+ {"id":"ro-airport-07","en":"Aveți bagaje de cală?","fr":"Avez-vous des bagages à enregistrer ?","audio":"ro-airport-07.mp3","hint":"Aveți bagaje …","vocab":["bagaje","cală"]},
+ {"id":"ro-airport-08","en":"Doar o valiză, mulțumesc.","fr":"Juste une valise, merci.","audio":"ro-airport-08.mp3","hint":"Doar o …","vocab":["valiză"]},
+ {"id":"ro-airport-09","en":"Poftiți cartea de îmbarcare.","fr":"Voici votre carte d'embarquement.","audio":"ro-airport-09.mp3","hint":"Poftiți cartea …","vocab":["cartea de îmbarcare"]},
+ {"id":"ro-airport-10","en":"Care este poarta mea?","fr":"Quelle est ma porte d'embarquement ?","audio":"ro-airport-10.mp3","hint":"Care este …","vocab":["poarta"]}
+]}

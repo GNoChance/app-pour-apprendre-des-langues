@@ -1,0 +1,12 @@
+{"id":"sv-transport","title":"Dans les transports","lang":"sv","icon":"🚆","order":4,"cefr":"A1","phrases":[
+{"id":"sv-transport-01","en":"Var ligger tågstationen?","fr":"Où est la gare ?","audio":"sv-transport-01.mp3","hint":"Var ligger …","vocab":["tågstationen"]},
+{"id":"sv-transport-02","en":"En biljett till centrum, tack.","fr":"Un billet pour le centre-ville, s'il vous plaît.","audio":"sv-transport-02.mp3","hint":"En biljett …","vocab":["biljett","centrum"]},
+{"id":"sv-transport-03","en":"Från vilket spår går tåget?","fr":"De quelle voie part le train ?","audio":"sv-transport-03.mp3","hint":"Från vilket …","vocab":["spår","tåget"]},
+{"id":"sv-transport-04","en":"Går det här tåget till Göteborg?","fr":"Ce train va-t-il à Göteborg ?","audio":"sv-transport-04.mp3","hint":"Går det …","vocab":["tåget"]},
+{"id":"sv-transport-05","en":"Hur mycket kostar biljetten?","fr":"Combien coûte le billet ?","audio":"sv-transport-05.mp3","hint":"Hur mycket …","vocab":["kostar"]},
+{"id":"sv-transport-06","en":"Är den här platsen ledig?","fr":"Cette place est-elle libre ?","audio":"sv-transport-06.mp3","hint":"Är den …","vocab":["platsen","ledig"]},
+{"id":"sv-transport-07","en":"Var ska jag kliva av?","fr":"Où dois-je descendre ?","audio":"sv-transport-07.mp3","hint":"Var ska …","vocab":["kliva av"]},
+{"id":"sv-transport-08","en":"Säg till när vi är framme.","fr":"Dites-moi quand nous arrivons.","audio":"sv-transport-08.mp3","hint":"Säg till …","vocab":["framme"]},
+{"id":"sv-transport-09","en":"Till den här adressen, tack.","fr":"À cette adresse, s'il vous plaît.","audio":"sv-transport-09.mp3","hint":"Till den …","vocab":["adressen"]},
+{"id":"sv-transport-10","en":"Hur lång tid tar det?","fr":"Combien de temps ça prend ?","audio":"sv-transport-10.mp3","hint":"Hur lång …","vocab":["tid"]}
+]}

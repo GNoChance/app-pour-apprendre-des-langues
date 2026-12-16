@@ -1,0 +1,154 @@
+{
+ "id": "ja-register",
+ "title": "Registres et expressions",
+ "lang": "ja",
+ "icon": "🎩",
+ "order": 52,
+ "cefr": "C2",
+ "phrases": [
+  {
+   "id": "ja-register-01",
+   "en": "皆様、この栄誉を賜り、心より感謝申し上げます。これはチーム全員への賛辞だと受け止めております。",
+   "fr": "Mesdames et messieurs, c'est avec une profonde gratitude que j'accepte cet honneur, que je considère comme un hommage à toute l'équipe.",
+   "audio": "ja-register-01.mp3",
+   "hint": "皆様、この栄誉を賜り、心より感謝申し上…",
+   "vocab": [
+    "栄誉",
+    "賛辞"
+   ],
+   "rom": "minasama, kono eiyo o tamawari, kokoro yori kansha mōshiagemasu. kore wa chīmu zen'in e no sanji da to uketomete orimasu."
+  },
+  {
+   "id": "ja-register-02",
+   "en": "おい、おめでとう！マジですごかったぞ。今この世でお前のこと一番喜んでるの、俺だと思うぜ。",
+   "fr": "Mec, félicitations ! Sérieux, t'as tout déchiré, et personne n'est plus content que moi en ce moment.",
+   "audio": "ja-register-02.mp3",
+   "hint": "おい、おめでとう！マジですごかったぞ…",
+   "vocab": [
+    "マジ",
+    "お前"
+   ],
+   "rom": "oi, omedetō! maji de sugokatta zo. ima kono yo de omae no koto ichiban yorokonderu no, ore da to omou ze."
+  },
+  {
+   "id": "ja-register-03",
+   "en": "誠に遺憾ながら、委員会といたしましては、現在の形での企画案を承認いたしかねるという結論に至りました。",
+   "fr": "Je crains que le comité n'ait, malheureusement, été dans l'incapacité d'approuver la proposition sous sa forme actuelle.",
+   "audio": "ja-register-03.mp3",
+   "hint": "誠に遺憾ながら、委員会といたしましては、…",
+   "vocab": [
+    "遺憾",
+    "承認いたしかねる"
+   ],
+   "rom": "makoto ni ikan nagara, iinkai to itashimashite wa, genzai no katachi de no kikakuan o shōnin itashikaneru to iu ketsuron ni itarimashita."
+  },
+  {
+   "id": "ja-register-04",
+   "en": "要するに、「ボツ」ってことですよ。向こうは丁寧すぎて、本音をはっきり言ってくれないだけでね。",
+   "fr": "Traduction : ils ont détesté, et ils sont bien trop polis pour vous le dire en face.",
+   "audio": "ja-register-04.mp3",
+   "hint": "要するに、「ボツ」ってことですよ。向こ…",
+   "vocab": [
+    "ボツ",
+    "本音"
+   ],
+   "rom": "yō suru ni, \"botsu\" tte koto desu yo. mukō wa teinei sugite, honne o hakkiri itte kurenai dake de ne."
+  },
+  {
+   "id": "ja-register-05",
+   "en": "いやはや、とんだ窮地に立たされたものです。八方塞がりで、しかも残された時間はわずかときている。",
+   "fr": "Eh bien, nous voilà dans de beaux draps : nous sommes dans l'impasse, et le temps presse.",
+   "audio": "ja-register-05.mp3",
+   "hint": "いやはや、とんだ窮地に立たされたもので…",
+   "vocab": [
+    "窮地",
+    "八方塞がり"
+   ],
+   "rom": "iyahaya, tonda kyūchi ni tatasareta mono desu. happō fusagari de, shikamo nokosareta jikan wa wazuka to kite iru."
+  },
+  {
+   "id": "ja-register-06",
+   "en": "回りくどい言い方はやめましょう。この経費を大幅に削らなければ、年内に会社が沈んでしまいますよ。",
+   "fr": "Ne tournons pas autour du pot : si nous ne réduisons pas fortement les coûts, nous serons coulés avant la fin de l'année.",
+   "audio": "ja-register-06.mp3",
+   "hint": "回りくどい言い方はやめましょう。この経…",
+   "vocab": [
+    "回りくどい",
+    "経費"
+   ],
+   "rom": "mawarikudoi iikata wa yamemashō. kono keihi o ōhaba ni kezuranakereba, nennai ni kaisha ga shizunde shimaimasu yo."
+  },
+  {
+   "id": "ja-register-07",
+   "en": "後から振り返れば、何もかも明白なのは当然ですが、予兆がなかったとは到底言えないでしょう。",
+   "fr": "Avec du recul, tout est limpide, bien sûr, mais on ne peut guère dire que les signes avant-coureurs n'étaient pas là.",
+   "audio": "ja-register-07.mp3",
+   "hint": "後から振り返れば、何もかも明白なのは…",
+   "vocab": [
+    "明白",
+    "予兆"
+   ],
+   "rom": "ato kara furikaereba, nanimokamo meihaku na no wa tōzen desu ga, yochō ga nakatta to wa tōtei ienai deshō."
+  },
+  {
+   "id": "ja-register-08",
+   "en": "「策士策に溺れる」と申しますが、周到に練った計画ほど思わぬところで狂うもの、今回もまさにそうでした。",
+   "fr": "« Les stratèges se perdent dans leurs propres stratagèmes », dit le proverbe : les plans les mieux ficelés déraillent là où on ne l'attend pas, et ce fut le cas.",
+   "audio": "ja-register-08.mp3",
+   "hint": "「策士策に溺れる」と申しますが、周到に練…",
+   "vocab": [
+    "策士策に溺れる",
+    "周到"
+   ],
+   "rom": "\"sakushi saku ni oboreru\" to mōshimasu ga, shūtō ni netta keikaku hodo omowanu tokoro de kuruu mono, konkai mo masa ni sō deshita."
+  },
+  {
+   "id": "ja-register-09",
+   "en": "いや、取り繕わずに正直に言うよ。何もかもダメになったのは、完全に俺のせいだ。言い訳なんかしない。",
+   "fr": "Écoute, je ne vais pas l'enjoliver : tout a foiré, et c'est entièrement de ma faute. Pas d'excuses.",
+   "audio": "ja-register-09.mp3",
+   "hint": "いや、取り繕わずに正直に言うよ。何もかも…",
+   "vocab": [
+    "取り繕わず",
+    "言い訳"
+   ],
+   "rom": "iya, tsukurowazu ni shōjiki ni iu yo. nanimokamo dame ni natta no wa, kanzen ni ore no sei da. iiwake nanka shinai."
+  },
+  {
+   "id": "ja-register-10",
+   "en": "責任を追及するつもりは毛頭ありませんが、どなたかが、それもかなり派手に、判断を誤られたことは明らかでしょう。",
+   "fr": "Loin de moi l'idée de pointer du doigt, mais quelqu'un a manifestement commis une erreur de jugement, et de façon plutôt spectaculaire.",
+   "audio": "ja-register-10.mp3",
+   "hint": "責任を追及するつもりは毛頭ありませんが、どな…",
+   "vocab": [
+    "追及",
+    "判断"
+   ],
+   "rom": "sekinin o tsuikyū suru tsumori wa mōtō arimasen ga, donata ka ga, sore mo kanari hade ni, handan o ayamarareta koto wa akiraka deshō."
+  },
+  {
+   "id": "ja-register-11",
+   "en": "それでも、人生で「あのときやっていれば」と悩み続けるより、挑戦して失敗するほうがずっとましだと思っています。",
+   "fr": "Malgré tout, je préfère avoir essayé et échoué plutôt que d'avoir passé ma vie à me demander ce qui aurait pu être.",
+   "audio": "ja-register-11.mp3",
+   "hint": "それでも、人生で「あのときやっていれば」と悩…",
+   "vocab": [
+    "挑戦",
+    "ましだ"
+   ],
+   "rom": "soredemo, jinsei de \"ano toki yatte ireba\" to nayami tsuzukeru yori, chōsen shite shippai suru hō ga zutto mashi da to omotte imasu."
+  },
+  {
+   "id": "ja-register-12",
+   "en": "まあ、堅い話はこのくらいにして、一杯行こうぜ。今夜はもうこれでお開きってことで、いいよな？",
+   "fr": "Bref, assez de grands discours ; allons boire un verre et arrêtons-nous là pour ce soir, d'accord ?",
+   "audio": "ja-register-12.mp3",
+   "hint": "まあ、堅い話はこのくらいにして、一杯…",
+   "vocab": [
+    "お開き",
+    "一杯"
+   ],
+   "rom": "mā, katai hanashi wa kono kurai ni shite, ippai ikō ze. kon'ya wa mō kore de ohiraki tte koto de, ii yo na?"
+  }
+ ]
+}

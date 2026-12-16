@@ -1,0 +1,142 @@
+{
+ "id": "pl-register",
+ "title": "Registres et expressions",
+ "lang": "pl",
+ "icon": "🎩",
+ "order": 52,
+ "cefr": "C2",
+ "phrases": [
+  {
+   "id": "pl-register-01",
+   "en": "Szanowni Państwo, z głębokim wzruszeniem i najszczerszą wdzięcznością przyjmuję to zaszczytne wyróżnienie, które traktuję przede wszystkim jako hołd złożony całemu zespołowi.",
+   "fr": "Mesdames et Messieurs, c'est avec une profonde émotion et une sincère gratitude que j'accepte cet honneur, que je vois avant tout comme un hommage à toute l'équipe.",
+   "audio": "pl-register-01.mp3",
+   "hint": "Szanowni Państwo, z głębokim wzruszeniem i najszczerszą wdzięcznością…",
+   "vocab": [
+    "najszczerszą",
+    "wdzięcznością"
+   ]
+  },
+  {
+   "id": "pl-register-02",
+   "en": "Stary, gratulacje! Serio, rozwaliłeś system, a nikt nie cieszy się tak bardzo jak ja, normalnie skaczę z radości pod sufit!",
+   "fr": "Mec, félicitations ! Sérieux, t'as tout déchiré, et personne n'est plus content que moi, je saute au plafond !",
+   "audio": "pl-register-02.mp3",
+   "hint": "Stary, gratulacje! Serio, rozwaliłeś system, a nikt nie…",
+   "vocab": [
+    "gratulacje",
+    "rozwaliłeś"
+   ]
+  },
+  {
+   "id": "pl-register-03",
+   "en": "Z żalem muszę poinformować, że komisja nie znalazła możliwości poparcia tej propozycji w jej obecnym kształcie, mimo szacunku dla włożonej pracy.",
+   "fr": "J'ai le regret de vous informer que le comité n'a pu soutenir la proposition en l'état, malgré son respect pour le travail fourni.",
+   "audio": "pl-register-03.mp3",
+   "hint": "Z żalem muszę poinformować, że komisja nie znalazła…",
+   "vocab": [
+    "poinformować",
+    "możliwości"
+   ]
+  },
+  {
+   "id": "pl-register-04",
+   "en": "Po ludzku: zjechali twój pomysł od góry do dołu, a są zbyt dobrze wychowani, żeby powiedzieć ci to prosto w oczy, więc posłużyli się eufemizmem.",
+   "fr": "En clair : ils ont démoli ton idée, mais sont trop bien élevés pour te le dire en face, alors ils ont usé d'un euphémisme.",
+   "audio": "pl-register-04.mp3",
+   "hint": "Po ludzku: zjechali twój pomysł od góry do dołu, a są…",
+   "vocab": [
+    "zjechali",
+    "eufemizmem"
+   ]
+  },
+  {
+   "id": "pl-register-05",
+   "en": "No pięknie, mamy przechlapane: wpadliśmy jak śliwka w kompot, a czas ucieka nam przez palce jak piasek w klepsydrze.",
+   "fr": "Ah, c'est du joli, on est fichus : on s'est fourrés dans un sacré pétrin, et le temps nous file entre les doigts comme le sable d'un sablier.",
+   "audio": "pl-register-05.mp3",
+   "hint": "No pięknie, mamy przechlapane: wpadliśmy jak śliwka…",
+   "vocab": [
+    "przechlapane",
+    "klepsydrze"
+   ]
+  },
+  {
+   "id": "pl-register-06",
+   "en": "Nie owijajmy w bawełnę: jeśli nie utniemy kosztów, to zanim skończy się rok, pójdziemy z torbami.",
+   "fr": "Ne tournons pas autour du pot : si nous ne réduisons pas les coûts, nous serons sur la paille avant la fin de l'année.",
+   "audio": "pl-register-06.mp3",
+   "hint": "Nie owijajmy w bawełnę: jeśli nie utniemy kosztów,…",
+   "vocab": [
+    "owijajmy",
+    "torbami"
+   ]
+  },
+  {
+   "id": "pl-register-07",
+   "en": "Mądry Polak po szkodzie, to prawda, ale trudno twierdzić, że nie było tego widać jak na dłoni od samego początku.",
+   "fr": "On est toujours sage après coup, c'est vrai, mais on ne peut guère dire que ce n'était pas écrit d'avance dès le début.",
+   "audio": "pl-register-07.mp3",
+   "hint": "Mądry Polak po szkodzie, to prawda, ale trudno…",
+   "vocab": [
+    "twierdzić",
+    "początku"
+   ]
+  },
+  {
+   "id": "pl-register-08",
+   "en": "„Ile cię trzeba cenić, ten tylko się dowie, kto cię stracił” — jak pisał wieszcz, i tak też się tu stało, boleśnie i dosłownie.",
+   "fr": "« Combien il faut te chérir, seul le sait celui qui t'a perdue », écrivait le poète national, et c'est ce qui s'est passé ici, douloureusement et à la lettre.",
+   "audio": "pl-register-08.mp3",
+   "hint": "„Ile cię trzeba cenić, ten tylko się dowie, kto cię…",
+   "vocab": [
+    "boleśnie",
+    "dosłownie"
+   ]
+  },
+  {
+   "id": "pl-register-09",
+   "en": "Słuchaj, nie będę ściemniać ani udawać, że jest inaczej: cała impreza wzięła w łeb i to jest w stu procentach moja wina.",
+   "fr": "Écoute, je ne vais pas enjoliver ni faire semblant : tout a capoté et c'est entièrement ma faute.",
+   "audio": "pl-register-09.mp3",
+   "hint": "Słuchaj, nie będę ściemniać ani udawać, że jest inaczej:…",
+   "vocab": [
+    "ściemniać",
+    "procentach"
+   ]
+  },
+  {
+   "id": "pl-register-10",
+   "en": "Nie ośmielę się nikogo wytykać palcami, ale ktoś ewidentnie dał ciała, i to w stylu tak spektakularnym, że aż zapiera dech w piersiach.",
+   "fr": "Loin de moi l'idée de pointer quelqu'un du doigt, mais quelqu'un a manifestement raté son coup, et de façon si spectaculaire que c'en est à couper le souffle.",
+   "audio": "pl-register-10.mp3",
+   "hint": "Nie ośmielę się nikogo wytykać palcami, ale ktoś ewidentnie…",
+   "vocab": [
+    "ewidentnie",
+    "spektakularnym"
+   ]
+  },
+  {
+   "id": "pl-register-11",
+   "en": "Mimo wszystko wolałbym spróbować i polec, niż spędzić resztę życia na zastanawianiu się, co by było, gdybym tylko znalazł w sobie odwagę.",
+   "fr": "Malgré tout, je préférerais tenter et échouer plutôt que de passer le reste de ma vie à me demander ce qui se serait passé si j'avais eu le courage.",
+   "audio": "pl-register-11.mp3",
+   "hint": "Mimo wszystko wolałbym spróbować i polec, niż spędzić resztę…",
+   "vocab": [
+    "spróbować",
+    "zastanawianiu"
+   ]
+  },
+  {
+   "id": "pl-register-12",
+   "en": "Dość już jednak tych podniosłych przemów; chodźmy lepiej na piwo, rozluźnijmy się trochę i uznajmy ten wieczór za zakończony, dobrze?",
+   "fr": "Assez de grands discours ; allons plutôt prendre une bière, détendons-nous et mettons un terme à cette soirée, d'accord ?",
+   "audio": "pl-register-12.mp3",
+   "hint": "Dość już jednak tych podniosłych przemów; chodźmy lepiej…",
+   "vocab": [
+    "podniosłych",
+    "rozluźnijmy"
+   ]
+  }
+ ]
+}

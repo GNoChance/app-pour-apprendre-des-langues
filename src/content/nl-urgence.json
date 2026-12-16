@@ -1,0 +1,12 @@
+{"id":"nl-urgence","title":"En cas de problème","lang":"nl","icon":"🆘","order":5,"cefr":"A1","phrases":[
+ {"id":"nl-urgence-01","en":"Ik heb hulp nodig.","fr":"J'ai besoin d'aide.","audio":"nl-urgence-01.mp3","hint":"Ik heb …","vocab":["hulp"]},
+ {"id":"nl-urgence-02","en":"Bel een ambulance, alstublieft.","fr":"Appelez une ambulance, s'il vous plaît.","audio":"nl-urgence-02.mp3","hint":"Bel een …","vocab":["ambulance"]},
+ {"id":"nl-urgence-03","en":"Ik ben mijn paspoort kwijt.","fr":"J'ai perdu mon passeport.","audio":"nl-urgence-03.mp3","hint":"Ik ben …","vocab":["paspoort","kwijt"]},
+ {"id":"nl-urgence-04","en":"Mijn portemonnee is gestolen.","fr":"On m'a volé mon portefeuille.","audio":"nl-urgence-04.mp3","hint":"Mijn portemonnee …","vocab":["portemonnee","gestolen"]},
+ {"id":"nl-urgence-05","en":"Waar is de dichtstbijzijnde apotheek?","fr":"Où est la pharmacie la plus proche ?","audio":"nl-urgence-05.mp3","hint":"Waar is …","vocab":["apotheek"]},
+ {"id":"nl-urgence-06","en":"Ik voel me niet goed.","fr":"Je ne me sens pas bien.","audio":"nl-urgence-06.mp3","hint":"Ik voel …","vocab":["voel"]},
+ {"id":"nl-urgence-07","en":"Ik ben allergisch voor penicilline.","fr":"Je suis allergique à la pénicilline.","audio":"nl-urgence-07.mp3","hint":"Ik ben …","vocab":["allergisch","penicilline"]},
+ {"id":"nl-urgence-08","en":"Waar is het politiebureau?","fr":"Où est le commissariat ?","audio":"nl-urgence-08.mp3","hint":"Waar is …","vocab":["politiebureau"]},
+ {"id":"nl-urgence-09","en":"Spreekt u Frans?","fr":"Parlez-vous français ?","audio":"nl-urgence-09.mp3","hint":"Spreekt …","vocab":["Frans"]},
+ {"id":"nl-urgence-10","en":"Kunt u langzamer praten?","fr":"Pourriez-vous parler plus lentement ?","audio":"nl-urgence-10.mp3","hint":"Kunt u …","vocab":["langzamer"]}
+]}

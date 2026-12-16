@@ -1,0 +1,14 @@
+{"id":"nl-directions","title":"Demander son chemin","lang":"nl","icon":"🧭","order":11,"cefr":"A2","phrases":[
+ {"id":"nl-directions-01","en":"Pardon, waar is het station?","fr":"Excusez-moi, où est la gare ?","audio":"nl-directions-01.mp3","hint":"Pardon, waar …","vocab":["station"]},
+ {"id":"nl-directions-02","en":"Het is niet ver. Loop rechtdoor.","fr":"Ce n'est pas loin. Allez tout droit.","audio":"nl-directions-02.mp3","hint":"Het is …","vocab":["ver","rechtdoor"]},
+ {"id":"nl-directions-03","en":"Hoe lang is het lopen? Mijn tas is zwaar.","fr":"Il faut combien de temps à pied ? Mon sac est lourd.","audio":"nl-directions-03.mp3","hint":"Hoe lang is het …","vocab":["lopen","zwaar"]},
+ {"id":"nl-directions-04","en":"Ongeveer tien minuten. Dan links bij het stoplicht.","fr":"Environ dix minutes. Ensuite à gauche au feu.","audio":"nl-directions-04.mp3","hint":"Ongeveer tien minuten. …","vocab":["links","stoplicht"]},
+ {"id":"nl-directions-05","en":"Links bij het stoplicht. En dan?","fr":"À gauche au feu. Et ensuite ?","audio":"nl-directions-05.mp3","hint":"Links bij …","vocab":["En dan"]},
+ {"id":"nl-directions-06","en":"Dan ziet u een bank, het station ligt erachter.","fr":"Ensuite vous verrez une banque, la gare est derrière.","audio":"nl-directions-06.mp3","hint":"Dan ziet u een …","vocab":["bank","erachter"]},
+ {"id":"nl-directions-07","en":"Top, bedankt. Is er een bus naar Schiphol?","fr":"Super, merci. Il y a un bus pour Schiphol ?","audio":"nl-directions-07.mp3","hint":"Top, bedankt. Is …","vocab":["bus"]},
+ {"id":"nl-directions-08","en":"Ja, lijn twaalf. De halte is aan de overkant.","fr":"Oui, la ligne douze. L'arrêt est en face.","audio":"nl-directions-08.mp3","hint":"Ja, lijn twaalf. De …","vocab":["halte","overkant"]},
+ {"id":"nl-directions-09","en":"Sorry, kunt u dat langzamer herhalen?","fr":"Pardon, pourriez-vous répéter plus lentement ?","audio":"nl-directions-09.mp3","hint":"Sorry, kunt …","vocab":["herhalen"]},
+ {"id":"nl-directions-10","en":"Natuurlijk. Steek over, de halte is naast de apotheek.","fr":"Bien sûr. Traversez, l'arrêt est à côté de la pharmacie.","audio":"nl-directions-10.mp3","hint":"Natuurlijk. Steek over, de …","vocab":["Steek over","apotheek"]},
+ {"id":"nl-directions-11","en":"Nu begrijp ik het. Hartelijk bedankt!","fr":"Maintenant je comprends. Merci beaucoup !","audio":"nl-directions-11.mp3","hint":"Nu begrijp …","vocab":["begrijp"]},
+ {"id":"nl-directions-12","en":"Graag gedaan. Een fijne reis nog!","fr":"Je vous en prie. Bon voyage !","audio":"nl-directions-12.mp3","hint":"Graag gedaan. …","vocab":["Graag gedaan"]}
+]}

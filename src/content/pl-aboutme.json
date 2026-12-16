@@ -1,0 +1,142 @@
+{
+ "id": "pl-aboutme",
+ "title": "Parler de soi",
+ "lang": "pl",
+ "icon": "🙋",
+ "order": 12,
+ "cefr": "A2",
+ "phrases": [
+  {
+   "id": "pl-aboutme-01",
+   "en": "Cześć, jestem Sara. Miło cię poznać!",
+   "fr": "Salut, je suis Sara. Enchantée !",
+   "audio": "pl-aboutme-01.mp3",
+   "hint": "Cześć, jestem…",
+   "vocab": [
+    "jestem",
+    "poznać"
+   ]
+  },
+  {
+   "id": "pl-aboutme-02",
+   "en": "Mnie też miło. Jestem Paweł, z Francji.",
+   "fr": "Moi aussi. Je suis Paul, de France.",
+   "audio": "pl-aboutme-02.mp3",
+   "hint": "Mnie też miło.…",
+   "vocab": [
+    "Jestem",
+    "Francji"
+   ]
+  },
+  {
+   "id": "pl-aboutme-03",
+   "en": "Super! W jakim mieście mieszkasz?",
+   "fr": "Super ! Dans quelle ville habites-tu ?",
+   "audio": "pl-aboutme-03.mp3",
+   "hint": "Super! W…",
+   "vocab": [
+    "mieście",
+    "mieszkasz"
+   ]
+  },
+  {
+   "id": "pl-aboutme-04",
+   "en": "Mieszkam w Lyonie z żoną i dwójką dzieci.",
+   "fr": "J'habite à Lyon avec ma femme et deux enfants.",
+   "audio": "pl-aboutme-04.mp3",
+   "hint": "Mieszkam w Lyonie…",
+   "vocab": [
+    "Mieszkam",
+    "dwójką"
+   ]
+  },
+  {
+   "id": "pl-aboutme-05",
+   "en": "Brzmi pięknie. A czym się zajmujesz zawodowo?",
+   "fr": "Ça a l'air bien. Et que fais-tu comme travail ?",
+   "audio": "pl-aboutme-05.mp3",
+   "hint": "Brzmi pięknie. A…",
+   "vocab": [
+    "zajmujesz",
+    "zawodowo"
+   ]
+  },
+  {
+   "id": "pl-aboutme-06",
+   "en": "Jestem pielęgniarzem w dużym szpitalu.",
+   "fr": "Je suis infirmier dans un grand hôpital.",
+   "audio": "pl-aboutme-06.mp3",
+   "hint": "Jestem pielęgniarzem…",
+   "vocab": [
+    "pielęgniarzem",
+    "szpitalu"
+   ]
+  },
+  {
+   "id": "pl-aboutme-07",
+   "en": "Wow, to ciężka praca. Lubisz ją?",
+   "fr": "Oh, c'est un travail dur. Tu l'aimes ?",
+   "audio": "pl-aboutme-07.mp3",
+   "hint": "Wow, to…",
+   "vocab": [
+    "ciężka",
+    "Lubisz"
+   ]
+  },
+  {
+   "id": "pl-aboutme-08",
+   "en": "Tak, lubię pomagać ludziom, ale często jestem zmęczony.",
+   "fr": "Oui, j'aime aider les gens, mais je suis souvent fatigué.",
+   "audio": "pl-aboutme-08.mp3",
+   "hint": "Tak, lubię pomagać…",
+   "vocab": [
+    "ludziom",
+    "zmęczony"
+   ]
+  },
+  {
+   "id": "pl-aboutme-09",
+   "en": "Co robisz w wolnym czasie?",
+   "fr": "Que fais-tu pendant ton temps libre ?",
+   "audio": "pl-aboutme-09.mp3",
+   "hint": "Co robisz…",
+   "vocab": [
+    "robisz",
+    "wolnym"
+   ]
+  },
+  {
+   "id": "pl-aboutme-10",
+   "en": "W soboty gram w piłkę i lubię gotować.",
+   "fr": "Le samedi, je joue au foot et j'aime cuisiner.",
+   "audio": "pl-aboutme-10.mp3",
+   "hint": "W soboty gram…",
+   "vocab": [
+    "soboty",
+    "gotować"
+   ]
+  },
+  {
+   "id": "pl-aboutme-11",
+   "en": "Świetnie mówisz po polsku! Dlaczego się uczysz?",
+   "fr": "Tu parles très bien polonais ! Pourquoi l'apprends-tu ?",
+   "audio": "pl-aboutme-11.mp3",
+   "hint": "Świetnie mówisz po…",
+   "vocab": [
+    "Świetnie",
+    "Dlaczego"
+   ]
+  },
+  {
+   "id": "pl-aboutme-12",
+   "en": "Dziękuję! W przyszłym roku chcę podróżować. Bądźmy w kontakcie!",
+   "fr": "Merci ! Je veux voyager l'an prochain. Restons en contact !",
+   "audio": "pl-aboutme-12.mp3",
+   "hint": "Dziękuję! W przyszłym roku…",
+   "vocab": [
+    "przyszłym",
+    "podróżować"
+   ]
+  }
+ ]
+}

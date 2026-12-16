@@ -1,0 +1,154 @@
+{
+ "id": "zh-register",
+ "title": "Registres et expressions",
+ "lang": "zh",
+ "icon": "🎩",
+ "order": 52,
+ "cefr": "C2",
+ "phrases": [
+  {
+   "id": "zh-register-01",
+   "en": "女士们，先生们，我怀着无比感激的心情接受这份荣誉，并将它视为对整个团队每一位成员辛勤付出的褒奖。",
+   "fr": "Mesdames et messieurs, c'est avec une profonde gratitude que j'accepte cet honneur, que je considère comme un hommage à toute l'équipe.",
+   "audio": "zh-register-01.mp3",
+   "hint": "女士们，先生们，我怀着无比感激的心情接受…",
+   "vocab": [
+    "荣誉",
+    "褒奖"
+   ],
+   "rom": "Nǚshìmen, xiānshengmen, wǒ huáizhe wúbǐ gǎnjī de xīnqíng jiēshòu zhè fèn róngyù, bìng jiāng tā shìwéi duì zhěnggè tuánduì měi yí wèi chéngyuán xīnqín fùchū de bāojiǎng."
+  },
+  {
+   "id": "zh-register-02",
+   "en": "哥们儿，恭喜恭喜啊！说真的，你太牛了，这回干得真叫一个漂亮，我现在比谁都激动，替你高兴得不行！",
+   "fr": "Mec, félicitations ! Sérieux, t'as tout déchiré, et personne n'est plus content que moi !",
+   "audio": "zh-register-02.mp3",
+   "hint": "哥们儿，恭喜恭喜啊！说真的，你太牛了，这…",
+   "vocab": [
+    "哥们儿",
+    "牛"
+   ],
+   "rom": "Gēmenr, gōngxǐ gōngxǐ a! Shuō zhēn de, nǐ tài niú le, zhè huí gàn de zhēn jiào yí ge piàoliang, wǒ xiànzài bǐ shéi dōu jīdòng, tì nǐ gāoxìng de bù xíng!"
+  },
+  {
+   "id": "zh-register-03",
+   "en": "很遗憾地通知您，经慎重研究，委员会认为目前尚无法对该方案按现有形式予以批准，还望见谅。",
+   "fr": "Nous regrettons de vous informer que le comité n'est pas en mesure d'approuver la proposition en l'état.",
+   "audio": "zh-register-03.mp3",
+   "hint": "很遗憾地通知您，经慎重研究，委员会认…",
+   "vocab": [
+    "委员会",
+    "予以"
+   ],
+   "rom": "Hěn yíhàn de tōngzhī nín, jīng shènzhòng yánjiū, wěiyuánhuì rènwéi mùqián shàng wúfǎ duì gāi fāng'àn àn xiànyǒu xíngshì yǔyǐ pīzhǔn, hái wàng jiànliàng."
+  },
+  {
+   "id": "zh-register-04",
+   "en": "翻译一下就是：他们压根儿就没看上，只是太讲面子，不好意思当着你的面直说罢了，懂了吧？",
+   "fr": "Traduction : ils ont détesté, mais ils sont bien trop polis pour te le dire en face.",
+   "audio": "zh-register-04.mp3",
+   "hint": "翻译一下就是：他们压根儿就没看上…",
+   "vocab": [
+    "压根儿",
+    "讲面子"
+   ],
+   "rom": "Fānyì yíxià jiù shì: tāmen yāngēnr jiù méi kàn shàng, zhǐshì tài jiǎng miànzi, bù hǎoyìsi dāngzhe nǐ de miàn zhí shuō bà le, dǒng le ba?"
+  },
+  {
+   "id": "zh-register-05",
+   "en": "这下可好，真是屋漏偏逢连夜雨，咱们现在骑虎难下，而且时间还在一分一秒地过去，眼看就要来不及了。",
+   "fr": "Voilà qui est joli : un malheur n'arrive jamais seul, nous sommes dans l'impasse et le temps file.",
+   "audio": "zh-register-05.mp3",
+   "hint": "这下可好，真是屋漏偏逢连夜雨，咱们现在…",
+   "vocab": [
+    "屋漏偏逢连夜雨",
+    "骑虎难下"
+   ],
+   "rom": "Zhè xià kě hǎo, zhēn shì wū lòu piān féng lián yè yǔ, zánmen xiànzài qí hǔ nán xià, érqiě shíjiān hái zài yì fēn yì miǎo de guòqù, yǎnkàn jiù yào láibují le."
+  },
+  {
+   "id": "zh-register-06",
+   "en": "咱们也别拐弯抹角了，说白了，要是再不狠狠削减开支，不出年底，咱们就得彻底玩完，谁也跑不了。",
+   "fr": "Ne tournons pas autour du pot : si on ne réduit pas les coûts, on coule avant la fin de l'année.",
+   "audio": "zh-register-06.mp3",
+   "hint": "咱们也别拐弯抹角了，说白了，要是再不…",
+   "vocab": [
+    "拐弯抹角",
+    "玩完"
+   ],
+   "rom": "Zánmen yě bié guǎiwān mòjiǎo le, shuō bái le, yàoshi zài bù hěnhěn xuējiǎn kāizhī, bù chū niándǐ, zánmen jiù děi chèdǐ wán wán, shéi yě pǎo bu liǎo."
+  },
+  {
+   "id": "zh-register-07",
+   "en": "事后诸葛亮当然容易，可要说这一切事先毫无征兆，那也未免太说不过去了，分明是有迹可循的。",
+   "fr": "Il est facile d'avoir raison après coup, mais on ne peut pas dire que les signes n'étaient pas là.",
+   "audio": "zh-register-07.mp3",
+   "hint": "事后诸葛亮当然容易，可要说这一切事…",
+   "vocab": [
+    "事后诸葛亮",
+    "有迹可循"
+   ],
+   "rom": "Shìhòu Zhūgě Liàng dāngrán róngyì, kě yào shuō zhè yíqiè shìxiān háo wú zhēngzhào, nà yě wèimiǎn tài shuō bu guòqù le, fēnmíng shì yǒu jì kě xún de."
+  },
+  {
+   "id": "zh-register-08",
+   "en": "古人说得好，“人算不如天算”，再周密的计划，也难免被现实狠狠捉弄一回，这次的结局便是明证。",
+   "fr": "Comme disaient les anciens, l'homme propose et le ciel dispose ; cette issue en est la preuve.",
+   "audio": "zh-register-08.mp3",
+   "hint": "古人说得好，“人算不如天算”，再周密的…",
+   "vocab": [
+    "人算不如天算",
+    "明证"
+   ],
+   "rom": "Gǔrén shuō de hǎo, “rén suàn bùrú tiān suàn”, zài zhōumì de jìhuà, yě nánmiǎn bèi xiànshí hěnhěn zhuōnòng yì huí, zhè cì de jiéjú biàn shì míngzhèng."
+  },
+  {
+   "id": "zh-register-09",
+   "en": "说实话，我也不跟你绕弯子了：整件事彻底黄了，现在说什么都晚了，全怪我，这个责任我一个人扛。",
+   "fr": "Je ne vais pas te l'enrober : tout a foiré, et c'est de ma faute, j'assume seul.",
+   "audio": "zh-register-09.mp3",
+   "hint": "说实话，我也不跟你绕弯子了：整件事彻…",
+   "vocab": [
+    "黄了",
+    "扛"
+   ],
+   "rom": "Shuō shíhuà, wǒ yě bù gēn nǐ rào wānzi le: zhěng jiàn shì chèdǐ huáng le, xiànzài shuō shénme dōu wǎn le, quán guài wǒ, zhège zérèn wǒ yí ge rén káng."
+  },
+  {
+   "id": "zh-register-10",
+   "en": "我不是要指责谁，但显然有人把事情搞砸了，而且砸得相当惊天动地，这一点大家心知肚明。",
+   "fr": "Loin de moi l'idée de pointer du doigt, mais quelqu'un a manifestement laissé tomber la balle, et de façon spectaculaire.",
+   "audio": "zh-register-10.mp3",
+   "hint": "我不是要指责谁，但显然有人把事情…",
+   "vocab": [
+    "搞砸",
+    "心知肚明"
+   ],
+   "rom": "Wǒ bú shì yào zhǐzé shéi, dàn xiǎnrán yǒu rén bǎ shìqing gǎo zá le, érqiě zá de xiāngdāng jīngtiān dòngdì, zhè yì diǎn dàjiā xīn zhī dù míng."
+  },
+  {
+   "id": "zh-register-11",
+   "en": "尽管如此，我宁愿放手一搏然后输得一败涂地，也不愿意一辈子都在琢磨“当初要是试一试，结果会怎么样”。",
+   "fr": "Malgré tout, j'aurais préféré tenter et échouer plutôt que passer ma vie à me demander ce qui aurait pu être.",
+   "audio": "zh-register-11.mp3",
+   "hint": "尽管如此，我宁愿放手一搏然后输得一败…",
+   "vocab": [
+    "宁愿",
+    "琢磨"
+   ],
+   "rom": "Jǐnguǎn rúcǐ, wǒ nìngyuàn fàngshǒu yì bó ránhòu shū de yí bài tú dì, yě bú yuànyì yíbèizi dōu zài zhuómo “dāngchū yàoshi shì yi shì, jiéguǒ huì zěnmeyàng”."
+  },
+  {
+   "id": "zh-register-12",
+   "en": "好了好了，大道理就讲到这儿吧，天都这么晚了，咱们找个地方喝两杯，今天就这样散了，怎么样？",
+   "fr": "Bon, assez de grands discours ; allons boire un verre et finissons-en pour ce soir, d'accord ?",
+   "audio": "zh-register-12.mp3",
+   "hint": "好了好了，大道理就讲到这儿吧，天都…",
+   "vocab": [
+    "大道理",
+    "喝两杯"
+   ],
+   "rom": "Hǎo le hǎo le, dà dàolǐ jiù jiǎng dào zhèr ba, tiān dōu zhème wǎn le, zánmen zhǎo ge dìfang hē liǎng bēi, jīntiān jiù zhèyàng sàn le, zěnmeyàng?"
+  }
+ ]
+}

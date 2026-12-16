@@ -1,0 +1,12 @@
+{"id":"tr-urgence","title":"En cas de problème","lang":"tr","icon":"🆘","order":5,"cefr":"A1","phrases":[
+{"id":"tr-urgence-01","en":"Yardıma ihtiyacım var.","fr":"J'ai besoin d'aide.","audio":"tr-urgence-01.mp3","hint":"Yardıma ihtiyacım…","vocab":["Yardıma","ihtiyacım"]},
+{"id":"tr-urgence-02","en":"Lütfen bir ambulans çağırın.","fr":"Appelez une ambulance, s'il vous plaît.","audio":"tr-urgence-02.mp3","hint":"Lütfen bir…","vocab":["ambulans","çağırın"]},
+{"id":"tr-urgence-03","en":"Ben pasaportumu kaybettim.","fr":"J'ai perdu mon passeport.","audio":"tr-urgence-03.mp3","hint":"Ben pasaportumu…","vocab":["pasaportumu","kaybettim"]},
+{"id":"tr-urgence-04","en":"Cüzdanım çalındı, yardım edin.","fr":"On m'a volé mon portefeuille, aidez-moi.","audio":"tr-urgence-04.mp3","hint":"Cüzdanım çalındı,…","vocab":["Cüzdanım","çalındı"]},
+{"id":"tr-urgence-05","en":"En yakın eczane nerede?","fr":"Où est la pharmacie la plus proche ?","audio":"tr-urgence-05.mp3","hint":"En yakın…","vocab":["eczane","yakın"]},
+{"id":"tr-urgence-06","en":"Kendimi iyi hissetmiyorum.","fr":"Je ne me sens pas bien.","audio":"tr-urgence-06.mp3","hint":"Kendimi iyi…","vocab":["hissetmiyorum"]},
+{"id":"tr-urgence-07","en":"Penisiline alerjim var.","fr":"Je suis allergique à la pénicilline.","audio":"tr-urgence-07.mp3","hint":"Penisiline alerjim…","vocab":["Penisiline","alerjim"]},
+{"id":"tr-urgence-08","en":"Karakol nerede acaba?","fr":"Où se trouve le commissariat, s'il vous plaît ?","audio":"tr-urgence-08.mp3","hint":"Karakol nerede…","vocab":["Karakol"]},
+{"id":"tr-urgence-09","en":"Fransızca biliyor musunuz?","fr":"Parlez-vous français ?","audio":"tr-urgence-09.mp3","hint":"Fransızca biliyor…","vocab":["Fransızca","biliyor"]},
+{"id":"tr-urgence-10","en":"Biraz daha yavaş konuşur musunuz?","fr":"Pourriez-vous parler un peu plus lentement ?","audio":"tr-urgence-10.mp3","hint":"Biraz daha…","vocab":["yavaş","konuşur"]}
+]}

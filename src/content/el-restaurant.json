@@ -1,0 +1,12 @@
+{"id":"el-restaurant","title":"Au restaurant","lang":"el","icon":"🍽️","order":2,"cefr":"A1","phrases":[
+ {"id":"el-restaurant-01","en":"Ένα τραπέζι για δύο, παρακαλώ.","fr":"Une table pour deux, s'il vous plaît.","audio":"el-restaurant-01.mp3","hint":"Ένα τραπέζι …","vocab":["τραπέζι","παρακαλώ"],"rom":"Éna trapézi yia dío, parakaló."},
+ {"id":"el-restaurant-02","en":"Μπορώ να δω τον κατάλογο;","fr":"Puis-je voir la carte ?","audio":"el-restaurant-02.mp3","hint":"Μπορώ να …","vocab":["Μπορώ","κατάλογο"],"rom":"Boró na do ton katálogo?"},
+ {"id":"el-restaurant-03","en":"Τι μου προτείνετε;","fr":"Que me conseillez-vous ?","audio":"el-restaurant-03.mp3","hint":"Τι …","vocab":["προτείνετε"],"rom":"Ti mou protínete?"},
+ {"id":"el-restaurant-04","en":"Θα πάρω το κοτόπουλο.","fr":"Je prendrai le poulet.","audio":"el-restaurant-04.mp3","hint":"Θα πάρω …","vocab":["πάρω","κοτόπουλο"],"rom":"Tha páro to kotópoulo."},
+ {"id":"el-restaurant-05","en":"Έχει ξηρούς καρπούς;","fr":"Y a-t-il des fruits à coque ?","audio":"el-restaurant-05.mp3","hint":"Έχει …","vocab":["ξηρούς","καρπούς"],"rom":"Échi xiróus karpóus?"},
+ {"id":"el-restaurant-06","en":"Λίγο νερό, παρακαλώ.","fr":"De l'eau, s'il vous plaît.","audio":"el-restaurant-06.mp3","hint":"Λίγο …","vocab":["Λίγο","νερό"],"rom":"Lígo neró, parakaló."},
+ {"id":"el-restaurant-07","en":"Αυτό είναι πεντανόστιμο!","fr":"C'est délicieux !","audio":"el-restaurant-07.mp3","hint":"Αυτό …","vocab":["πεντανόστιμο"],"rom":"Aftó íne pendanóstimo!"},
+ {"id":"el-restaurant-08","en":"Τον λογαριασμό, παρακαλώ.","fr":"L'addition, s'il vous plaît.","audio":"el-restaurant-08.mp3","hint":"Τον …","vocab":["λογαριασμό","παρακαλώ"],"rom":"Ton logariasmó, parakaló."},
+ {"id":"el-restaurant-09","en":"Μπορώ να πληρώσω με κάρτα;","fr":"Puis-je payer par carte ?","audio":"el-restaurant-09.mp3","hint":"Μπορώ να …","vocab":["Μπορώ","πληρώσω"],"rom":"Boró na pliróso me kárta?"},
+ {"id":"el-restaurant-10","en":"Κρατήστε τα ρέστα.","fr":"Gardez la monnaie.","audio":"el-restaurant-10.mp3","hint":"Κρατήστε …","vocab":["Κρατήστε","ρέστα"],"rom":"Kratíste ta résta."}
+]}

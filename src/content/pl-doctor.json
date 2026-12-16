@@ -1,0 +1,142 @@
+{
+ "id": "pl-doctor",
+ "title": "Chez le médecin",
+ "lang": "pl",
+ "icon": "🩺",
+ "order": 20,
+ "cefr": "B1",
+ "phrases": [
+  {
+   "id": "pl-doctor-01",
+   "en": "Proszę wejść i usiąść. Na co się Pan skarży?",
+   "fr": "Entrez et asseyez-vous. De quoi vous plaignez-vous ?",
+   "audio": "pl-doctor-01.mp3",
+   "hint": "Proszę wejść i usiąść.…",
+   "vocab": [
+    "usiąść",
+    "skarży"
+   ]
+  },
+  {
+   "id": "pl-doctor-02",
+   "en": "Od trzech dni strasznie boli mnie głowa i nie mogę spać.",
+   "fr": "J'ai un terrible mal de tête depuis trois jours et je ne peux pas dormir.",
+   "audio": "pl-doctor-02.mp3",
+   "hint": "Od trzech dni strasznie…",
+   "vocab": [
+    "trzech",
+    "strasznie"
+   ]
+  },
+  {
+   "id": "pl-doctor-03",
+   "en": "Czy brał Pan jakieś leki, czy czekał Pan, aż samo przejdzie?",
+   "fr": "Avez-vous pris quelque chose, ou attendu que ça passe ?",
+   "audio": "pl-doctor-03.mp3",
+   "hint": "Czy brał Pan jakieś…",
+   "vocab": [
+    "czekał",
+    "przejdzie"
+   ]
+  },
+  {
+   "id": "pl-doctor-04",
+   "en": "Wziąłem tabletki przeciwbólowe, ale prawie nie pomogły, więc przyszedłem tutaj.",
+   "fr": "J'ai pris des antidouleurs, mais ils n'ont presque pas aidé, alors je suis venu.",
+   "audio": "pl-doctor-04.mp3",
+   "hint": "Wziąłem tabletki przeciwbólowe, ale…",
+   "vocab": [
+    "przeciwbólowe",
+    "przyszedłem"
+   ]
+  },
+  {
+   "id": "pl-doctor-05",
+   "en": "Czy ma Pan gorączkę albo ból w okolicy karku i szyi?",
+   "fr": "Avez-vous de la fièvre ou mal à la nuque et au cou ?",
+   "audio": "pl-doctor-05.mp3",
+   "hint": "Czy ma Pan gorączkę…",
+   "vocab": [
+    "gorączkę",
+    "okolicy"
+   ]
+  },
+  {
+   "id": "pl-doctor-06",
+   "en": "Wczoraj miałem lekko podwyższoną temperaturę, a kark mam dość sztywny.",
+   "fr": "Hier, j'avais un peu de température, et j'ai la nuque assez raide.",
+   "audio": "pl-doctor-06.mp3",
+   "hint": "Wczoraj miałem lekko…",
+   "vocab": [
+    "podwyższoną",
+    "sztywny"
+   ]
+  },
+  {
+   "id": "pl-doctor-07",
+   "en": "Czy to może być coś poważnego? Zwykle prawie w ogóle nie choruję.",
+   "fr": "Est-ce que ça peut être grave ? D'habitude, je ne suis presque jamais malade.",
+   "audio": "pl-doctor-07.mp3",
+   "hint": "Czy to może być coś…",
+   "vocab": [
+    "Zwykle",
+    "choruję"
+   ]
+  },
+  {
+   "id": "pl-doctor-08",
+   "en": "To nic poważnego, choć wyraźnie jest Pan wyczerpany. Czy ma Pan dużo stresu?",
+   "fr": "Rien de grave, mais vous êtes visiblement épuisé. Êtes-vous très stressé ?",
+   "audio": "pl-doctor-08.mp3",
+   "hint": "To nic poważnego, choć wyraźnie…",
+   "vocab": [
+    "poważnego",
+    "wyczerpany"
+   ]
+  },
+  {
+   "id": "pl-doctor-09",
+   "en": "Tak, pracuję po dwanaście godzin dziennie, bo brakuje nam ludzi w firmie.",
+   "fr": "Oui, je travaille douze heures par jour parce qu'on manque de personnel.",
+   "audio": "pl-doctor-09.mp3",
+   "hint": "Tak, pracuję po dwanaście…",
+   "vocab": [
+    "pracuję",
+    "brakuje"
+   ]
+  },
+  {
+   "id": "pl-doctor-10",
+   "en": "Przepiszę coś mocniejszego, ale naprawdę musi Pan odpocząć.",
+   "fr": "Je vais prescrire quelque chose de plus fort, mais il faut vraiment vous reposer.",
+   "audio": "pl-doctor-10.mp3",
+   "hint": "Przepiszę coś mocniejszego,…",
+   "vocab": [
+    "Przepiszę",
+    "mocniejszego"
+   ]
+  },
+  {
+   "id": "pl-doctor-11",
+   "en": "Jak często mam brać te tabletki i czy mają skutki uboczne?",
+   "fr": "À quelle fréquence prendre ces comprimés, et ont-ils des effets secondaires ?",
+   "audio": "pl-doctor-11.mp3",
+   "hint": "Jak często mam brać…",
+   "vocab": [
+    "tabletki",
+    "uboczne"
+   ]
+  },
+  {
+   "id": "pl-doctor-12",
+   "en": "Dwa razy dziennie po jedzeniu. Jeśli do piątku nie będzie lepiej, proszę zadzwonić.",
+   "fr": "Deux fois par jour après les repas. Si ça ne va pas mieux d'ici vendredi, appelez-moi.",
+   "audio": "pl-doctor-12.mp3",
+   "hint": "Dwa razy dziennie po jedzeniu.…",
+   "vocab": [
+    "jedzeniu",
+    "zadzwonić"
+   ]
+  }
+ ]
+}

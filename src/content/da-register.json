@@ -1,0 +1,142 @@
+{
+ "id": "da-register",
+ "title": "Registres et expressions",
+ "lang": "da",
+ "icon": "🎩",
+ "order": 52,
+ "cefr": "C2",
+ "phrases": [
+  {
+   "id": "da-register-01",
+   "en": "Mine damer og herrer, det er med dyb taknemmelighed, at jeg modtager denne hæder, som jeg ser som en anerkendelse af hele holdet.",
+   "fr": "Mesdames et messieurs, c'est avec une profonde gratitude que je reçois cet honneur, que je considère comme un hommage à toute l'équipe.",
+   "audio": "da-register-01.mp3",
+   "hint": "Mine damer og herrer, det er med dyb taknemmelighed, …",
+   "vocab": [
+    "taknemmelighed",
+    "hæder"
+   ]
+  },
+  {
+   "id": "da-register-02",
+   "en": "Tillykke, mand! Helt ærligt, du leverede varen, og der er ingen, der er mere stolt af dig end mig lige nu.",
+   "fr": "Félicitations, mec ! Franchement, t'as assuré, et personne n'est plus fier de toi que moi en ce moment.",
+   "audio": "da-register-02.mp3",
+   "hint": "Tillykke, mand! Helt ærligt, du leverede varen, og …",
+   "vocab": [
+    "leverede varen",
+    "stolt"
+   ]
+  },
+  {
+   "id": "da-register-03",
+   "en": "Jeg må desværre meddele, at udvalget ikke har set sig i stand til at tilslutte sig forslaget i dets nuværende form.",
+   "fr": "J'ai le regret de vous informer que le comité n'a pas été en mesure d'approuver la proposition en l'état.",
+   "audio": "da-register-03.mp3",
+   "hint": "Jeg må desværre meddele, at udvalget …",
+   "vocab": [
+    "udvalget",
+    "tilslutte sig"
+   ]
+  },
+  {
+   "id": "da-register-04",
+   "en": "Oversat: De hadede det, og de er alt for høflige til at sige det lige op i ansigtet på dig, tro mig.",
+   "fr": "Traduction : ils ont détesté, et ils sont bien trop polis pour te le dire en face, crois-moi.",
+   "audio": "da-register-04.mp3",
+   "hint": "Oversat: De hadede det, og de er alt for …",
+   "vocab": [
+    "Oversat",
+    "høflige"
+   ]
+  },
+  {
+   "id": "da-register-05",
+   "en": "Nå, nu sidder vi godt og grundigt i suppedasen, vi står med ryggen mod muren, og tiden løber fra os hurtigere, end vi bryder os om.",
+   "fr": "Eh bien, nous voilà dans de beaux draps, dos au mur, et le temps nous file entre les doigts plus vite qu'on ne voudrait.",
+   "audio": "da-register-05.mp3",
+   "hint": "Nå, nu sidder vi godt og grundigt i suppedasen, vi står med …",
+   "vocab": [
+    "i suppedasen",
+    "ryggen mod muren"
+   ]
+  },
+  {
+   "id": "da-register-06",
+   "en": "Lad os ikke gå som katten om den varme grød: Hvis vi ikke skærer ned på udgifterne, er vi færdige, inden året er omme.",
+   "fr": "Ne tournons pas autour du pot : si nous ne réduisons pas les dépenses, nous sommes finis avant la fin de l'année.",
+   "audio": "da-register-06.mp3",
+   "hint": "Lad os ikke gå som katten om den varme grød: …",
+   "vocab": [
+    "katten om den varme grød",
+    "udgifterne"
+   ]
+  },
+  {
+   "id": "da-register-07",
+   "en": "Bagklogskab er en nem sport, men man kan næppe påstå, at skriften ikke stod på væggen længe før, det gik galt.",
+   "fr": "Il est facile d'être sage après coup, mais on ne peut guère dire que l'avertissement n'était pas écrit bien avant que cela tourne mal.",
+   "audio": "da-register-07.mp3",
+   "hint": "Bagklogskab er en nem sport, men man kan …",
+   "vocab": [
+    "Bagklogskab",
+    "skriften"
+   ]
+  },
+  {
+   "id": "da-register-08",
+   "en": "\"Den, der intet vover, intet vinder,\" sagde min farmor altid, men i dette tilfælde kostede det os faktisk ret dyrt, må man sige.",
+   "fr": "« Qui ne risque rien n'a rien », disait toujours ma grand-mère, mais en l'occurrence cela nous a plutôt coûté cher, il faut bien le dire.",
+   "audio": "da-register-08.mp3",
+   "hint": "\"Den, der intet vover, intet vinder,\" sagde min farmor …",
+   "vocab": [
+    "vover",
+    "vinder"
+   ]
+  },
+  {
+   "id": "da-register-09",
+   "en": "Hør her, jeg vil ikke stikke det under stolen eller pynte på noget: Det hele gik fuldstændig i vasken, og det er min skyld.",
+   "fr": "Écoutez, je ne vais rien cacher ni enjoliver : tout est parti à vau-l'eau, et c'est de ma faute.",
+   "audio": "da-register-09.mp3",
+   "hint": "Hør her, jeg vil ikke stikke det under stolen eller …",
+   "vocab": [
+    "stikke det under stolen",
+    "i vasken"
+   ]
+  },
+  {
+   "id": "da-register-10",
+   "en": "Det skal være mig fjernt at pege fingre, men nogen har åbenbart tabt bolden, og det endda ganske spektakulært, må jeg sige.",
+   "fr": "Loin de moi l'idée de pointer du doigt, mais quelqu'un a manifestement laissé tomber la balle, et de façon plutôt spectaculaire.",
+   "audio": "da-register-10.mp3",
+   "hint": "Det skal være mig fjernt at pege fingre, men …",
+   "vocab": [
+    "pege fingre",
+    "tabt bolden"
+   ]
+  },
+  {
+   "id": "da-register-11",
+   "en": "Trods alt vil jeg hellere have prøvet og fejlet end have brugt hele mit liv på at undre mig over, hvad der kunne have været.",
+   "fr": "Malgré tout, je préfère avoir essayé et échoué que d'avoir passé ma vie à me demander ce qui aurait pu être.",
+   "audio": "da-register-11.mp3",
+   "hint": "Trods alt vil jeg hellere have prøvet og fejlet end …",
+   "vocab": [
+    "fejlet",
+    "undre mig"
+   ]
+  },
+  {
+   "id": "da-register-12",
+   "en": "Men nu er det nok med de højstemte taler; lad os tage en øl nede på hjørnet og så sige tak for i dag, ikke?",
+   "fr": "Bon, assez de grands discours ; prenons une bière au coin de la rue et on s'arrête là pour aujourd'hui, d'accord ?",
+   "audio": "da-register-12.mp3",
+   "hint": "Men nu er det nok med de højstemte taler; …",
+   "vocab": [
+    "højstemte",
+    "en øl"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,112 @@
+{
+ "id": "da-hotel",
+ "title": "À l'hôtel",
+ "lang": "da",
+ "icon": "🏨",
+ "order": 3,
+ "cefr": "A1",
+ "phrases": [
+  {
+   "id": "da-hotel-01",
+   "en": "Jeg har en reservation.",
+   "fr": "J'ai une réservation.",
+   "audio": "da-hotel-01.mp3",
+   "hint": "Jeg har …",
+   "vocab": [
+    "reservation"
+   ]
+  },
+  {
+   "id": "da-hotel-02",
+   "en": "Den er under navnet Martin.",
+   "fr": "Elle est au nom de Martin.",
+   "audio": "da-hotel-02.mp3",
+   "hint": "Den er …",
+   "vocab": [
+    "navnet"
+   ]
+  },
+  {
+   "id": "da-hotel-03",
+   "en": "Hvornår er der morgenmad?",
+   "fr": "À quelle heure est le petit-déjeuner ?",
+   "audio": "da-hotel-03.mp3",
+   "hint": "Hvornår er …",
+   "vocab": [
+    "morgenmad"
+   ]
+  },
+  {
+   "id": "da-hotel-04",
+   "en": "Er der wifi?",
+   "fr": "Y a-t-il du wifi ?",
+   "audio": "da-hotel-04.mp3",
+   "hint": "Er …",
+   "vocab": [
+    "wifi"
+   ]
+  },
+  {
+   "id": "da-hotel-05",
+   "en": "Kan jeg få sen udtjekning?",
+   "fr": "Puis-je libérer la chambre plus tard ?",
+   "audio": "da-hotel-05.mp3",
+   "hint": "Kan jeg …",
+   "vocab": [
+    "udtjekning"
+   ]
+  },
+  {
+   "id": "da-hotel-06",
+   "en": "Airconditionen virker ikke.",
+   "fr": "La climatisation ne marche pas.",
+   "audio": "da-hotel-06.mp3",
+   "hint": "Airconditionen …",
+   "vocab": [
+    "Airconditionen",
+    "virker"
+   ]
+  },
+  {
+   "id": "da-hotel-07",
+   "en": "Kan du bestille en taxa?",
+   "fr": "Pouvez-vous m'appeler un taxi ?",
+   "audio": "da-hotel-07.mp3",
+   "hint": "Kan du …",
+   "vocab": [
+    "taxa"
+   ]
+  },
+  {
+   "id": "da-hotel-08",
+   "en": "Må jeg efterlade min bagage her?",
+   "fr": "Puis-je laisser mes bagages ici ?",
+   "audio": "da-hotel-08.mp3",
+   "hint": "Må jeg …",
+   "vocab": [
+    "bagage"
+   ]
+  },
+  {
+   "id": "da-hotel-09",
+   "en": "Hvad er koden til wifi?",
+   "fr": "Quel est le mot de passe du wifi ?",
+   "audio": "da-hotel-09.mp3",
+   "hint": "Hvad er …",
+   "vocab": [
+    "koden",
+    "wifi"
+   ]
+  },
+  {
+   "id": "da-hotel-10",
+   "en": "Tak, vi har haft et dejligt ophold.",
+   "fr": "Merci, nous avons passé un séjour très agréable.",
+   "audio": "da-hotel-10.mp3",
+   "hint": "Tak, vi har …",
+   "vocab": [
+    "ophold"
+   ]
+  }
+ ]
+}

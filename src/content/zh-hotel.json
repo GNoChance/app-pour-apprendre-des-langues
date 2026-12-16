@@ -1,0 +1,120 @@
+{
+ "id": "zh-hotel",
+ "title": "À l'hôtel",
+ "lang": "zh",
+ "icon": "🏨",
+ "order": 3,
+ "cefr": "A1",
+ "phrases": [
+  {
+   "id": "zh-hotel-01",
+   "en": "我预订了房间。",
+   "fr": "J'ai réservé une chambre.",
+   "audio": "zh-hotel-01.mp3",
+   "hint": "我预…",
+   "vocab": [
+    "预订"
+   ],
+   "rom": "Wǒ yùdìng le fángjiān."
+  },
+  {
+   "id": "zh-hotel-02",
+   "en": "是用马丁的名字订的。",
+   "fr": "La réservation est au nom de Martin.",
+   "audio": "zh-hotel-02.mp3",
+   "hint": "是用…",
+   "vocab": [
+    "名字"
+   ],
+   "rom": "Shì yòng Mǎdīng de míngzi dìng de."
+  },
+  {
+   "id": "zh-hotel-03",
+   "en": "早餐几点开始？",
+   "fr": "À quelle heure commence le petit-déjeuner ?",
+   "audio": "zh-hotel-03.mp3",
+   "hint": "早餐…",
+   "vocab": [
+    "早餐"
+   ],
+   "rom": "Zǎocān jǐ diǎn kāishǐ?"
+  },
+  {
+   "id": "zh-hotel-04",
+   "en": "这里有无线网络吗？",
+   "fr": "Y a-t-il du Wi-Fi ici ?",
+   "audio": "zh-hotel-04.mp3",
+   "hint": "这里有…",
+   "vocab": [
+    "无线网络"
+   ],
+   "rom": "Zhèlǐ yǒu wúxiàn wǎngluò ma?"
+  },
+  {
+   "id": "zh-hotel-05",
+   "en": "可以晚点退房吗？",
+   "fr": "Puis-je libérer la chambre plus tard ?",
+   "audio": "zh-hotel-05.mp3",
+   "hint": "可以晚…",
+   "vocab": [
+    "退房"
+   ],
+   "rom": "Kěyǐ wǎndiǎn tuìfáng ma?"
+  },
+  {
+   "id": "zh-hotel-06",
+   "en": "房间的空调坏了。",
+   "fr": "La climatisation est en panne.",
+   "audio": "zh-hotel-06.mp3",
+   "hint": "房间的…",
+   "vocab": [
+    "空调"
+   ],
+   "rom": "Fángjiān de kōngtiáo huài le."
+  },
+  {
+   "id": "zh-hotel-07",
+   "en": "能帮我叫辆出租车吗？",
+   "fr": "Pouvez-vous m'appeler un taxi ?",
+   "audio": "zh-hotel-07.mp3",
+   "hint": "能帮我叫…",
+   "vocab": [
+    "出租车"
+   ],
+   "rom": "Néng bāng wǒ jiào liàng chūzūchē ma?"
+  },
+  {
+   "id": "zh-hotel-08",
+   "en": "行李可以放在这里吗？",
+   "fr": "Puis-je laisser mes bagages ici ?",
+   "audio": "zh-hotel-08.mp3",
+   "hint": "行李可以…",
+   "vocab": [
+    "行李"
+   ],
+   "rom": "Xíngli kěyǐ fàng zài zhèlǐ ma?"
+  },
+  {
+   "id": "zh-hotel-09",
+   "en": "无线网的密码是什么？",
+   "fr": "Quel est le mot de passe du Wi-Fi ?",
+   "audio": "zh-hotel-09.mp3",
+   "hint": "无线网的…",
+   "vocab": [
+    "密码"
+   ],
+   "rom": "Wúxiànwǎng de mìmǎ shì shénme?"
+  },
+  {
+   "id": "zh-hotel-10",
+   "en": "谢谢，我们住得很愉快。",
+   "fr": "Merci, nous avons passé un excellent séjour.",
+   "audio": "zh-hotel-10.mp3",
+   "hint": "谢谢，我们…",
+   "vocab": [
+    "愉快"
+   ],
+   "rom": "Xièxie, wǒmen zhù de hěn yúkuài."
+  }
+ ]
+}

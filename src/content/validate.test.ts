@@ -5,6 +5,16 @@ import { listScenarios } from './index'
 
 const clone = () => JSON.parse(JSON.stringify(airport))
 
+describe('transcription', () => {
+  const ja = () => ({ id: 'ja-market', title: 'Au marché', lang: 'ja', icon: '🛒', order: 10, cefr: 'A2', phrases: [{ id: 'ja-market-01', en: 'いくらですか。', fr: 'Combien ça coûte ?', audio: 'ja-market-01.mp3', hint: 'いくら…', vocab: ['いくら'], rom: 'Ikura desu ka.' }] })
+  it('une langue non latine exige « rom » sur chaque phrase', () => {
+    expect(validateScenario(ja()).variants.A0[0].rom).toBe('Ikura desu ka.')
+    const d = ja(); delete (d.phrases[0] as { rom?: string }).rom
+    expect(() => validateScenario(d)).toThrow(/rom/)
+  })
+  it('une langue latine n’en a pas besoin', () => { expect(validateScenario(clone()).variants.A0[0].rom).toBeUndefined() })
+})
+
 describe('niveaux CECR', () => {
   const nouveau = () => ({ id: 'market', title: 'Au marché', lang: 'en', icon: '🛒', order: 10, cefr: 'A2', phrases: [{ id: 'market-01', en: 'How much is it?', fr: 'Combien ça coûte ?', audio: 'market-01.mp3', hint: 'How much…', vocab: ['much'] }] })
   it('un scénario sans cefr est A1 (les 5 voyages d’origine)', () => { expect(validateScenario(clone()).cefr).toBe('A1') })

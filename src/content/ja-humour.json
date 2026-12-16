@@ -1,0 +1,154 @@
+{
+ "id": "ja-humour",
+ "title": "Humour et sous-entendus",
+ "lang": "ja",
+ "icon": "🎭",
+ "order": 42,
+ "cefr": "C1",
+ "phrases": [
+  {
+   "id": "ja-humour-01",
+   "en": "おや、もう報告書ができたんですか。正直、クリスマスまでは出てこないと思っていましたよ。",
+   "fr": "Tiens, vous avez déjà fini le rapport ? Pour être honnête, je ne l'attendais pas avant Noël.",
+   "audio": "ja-humour-01.mp3",
+   "hint": "おや、もう報告書ができたんですか。正…",
+   "vocab": [
+    "報告書",
+    "クリスマス"
+   ],
+   "rom": "oya, mō hōkokusho ga dekita n desu ka. shōjiki, Kurisumasu made wa dete konai to omotte imashita yo."
+  },
+  {
+   "id": "ja-humour-02",
+   "en": "驚かせようと思いましてね。めったにないことですから、今のうちに味わっておいてください。",
+   "fr": "J'ai voulu vous surprendre. C'est rare, alors profitez-en tant que ça dure.",
+   "audio": "ja-humour-02.mp3",
+   "hint": "驚かせようと思いましてね。めったにな…",
+   "vocab": [
+    "驚かせよう",
+    "めったに"
+   ],
+   "rom": "odorokaseyō to omoimashite ne. mettani nai koto desu kara, ima no uchi ni ajiwatte oite kudasai."
+  },
+  {
+   "id": "ja-humour-03",
+   "en": "確かに驚きました。自分で書いたんですか。それともインターンがようやく給料分働いたとか。",
+   "fr": "Pour être surpris, je le suis. Vous l'avez écrit vous-même, ou le stagiaire a enfin mérité son salaire ?",
+   "audio": "ja-humour-03.mp3",
+   "hint": "確かに驚きました。自分で書いたんです…",
+   "vocab": [
+    "インターン",
+    "給料分"
+   ],
+   "rom": "tashika ni odorokimashita. jibun de kaita n desu ka. soretomo intān ga yōyaku kyūryō-bun hataraita toka."
+  },
+  {
+   "id": "ja-humour-04",
+   "en": "耳が痛いですね。ちなみにインターンはレイアウトだけで、光る部分は全部私の仕事です。",
+   "fr": "Aïe. Pour information, le stagiaire s'est occupé de la mise en page ; les passages brillants sont tous de moi.",
+   "audio": "ja-humour-04.mp3",
+   "hint": "耳が痛いですね。ちなみにインターン…",
+   "vocab": [
+    "耳が痛い",
+    "レイアウト"
+   ],
+   "rom": "mimi ga itai desu ne. chinami ni intān wa reiauto dake de, hikaru bubun wa zenbu watashi no shigoto desu."
+  },
+  {
+   "id": "ja-humour-05",
+   "en": "なるほど、二ページ目だけ別人が書いたように見えたのは、そのせいですか。",
+   "fr": "Ah, voilà qui explique pourquoi la page deux semble avoir été écrite par quelqu'un d'autre.",
+   "audio": "ja-humour-05.mp3",
+   "hint": "なるほど、二ページ目だけ別人…",
+   "vocab": [
+    "別人",
+    "そのせい"
+   ],
+   "rom": "naruhodo, nipēji-me dake betsujin ga kaita yō ni mieta no wa, sono sei desu ka."
+  },
+  {
+   "id": "ja-humour-06",
+   "en": "褒め言葉と受け取っておきます。繊細さがあなたの得意分野でないことは、承知していますので。",
+   "fr": "Je le prends comme un compliment, car je sais que la subtilité n'est pas vraiment votre fort.",
+   "audio": "ja-humour-06.mp3",
+   "hint": "褒め言葉と受け取っておきます。繊細さ…",
+   "vocab": [
+    "褒め言葉",
+    "繊細さ"
+   ],
+   "rom": "homekotoba to uketotte okimasu. sensaisa ga anata no tokui bun'ya de nai koto wa, shōchi shite imasu node."
+  },
+  {
+   "id": "ja-humour-07",
+   "en": "繊細？以前お客様に「前向きに検討します」と言っただけで、その方は今でも脈ありだと思っているんですよ。",
+   "fr": "Subtil, moi ? Un jour j'ai dit à un client que j'allais « y réfléchir sérieusement », et il est toujours persuadé que c'était gagné.",
+   "audio": "ja-humour-07.mp3",
+   "hint": "繊細？以前お客様に「前向きに…",
+   "vocab": [
+    "脈あり",
+    "検討"
+   ],
+   "rom": "sensai? izen okyakusama ni \"maemuki ni kentō shimasu\" to itta dake de, sono kata wa ima demo myaku ari da to omotte iru n desu yo."
+  },
+  {
+   "id": "ja-humour-08",
+   "en": "それは日本の常識ですよ。「検討します」は、たいてい「お断りします」の婉曲表現ですから。",
+   "fr": "C'est le côté japonais. Ici, « je vais y réfléchir » est en général une façon polie de dire « non merci ».",
+   "audio": "ja-humour-08.mp3",
+   "hint": "それは日本の常識ですよ。「検討します…",
+   "vocab": [
+    "常識",
+    "婉曲表現"
+   ],
+   "rom": "sore wa Nihon no jōshiki desu yo. \"kentō shimasu\" wa, taitei \"okotowari shimasu\" no enkyoku hyōgen desu kara."
+  },
+  {
+   "id": "ja-humour-09",
+   "en": "意外ですね。外国の人は、皮肉まで含めて何でも額面どおりに受け取ると思っていました。",
+   "fr": "Curieux, j'ai toujours cru que les étrangers prenaient tout au pied de la lettre, sarcasme compris.",
+   "audio": "ja-humour-09.mp3",
+   "hint": "意外ですね。外国の人は、皮肉まで含…",
+   "vocab": [
+    "皮肉",
+    "額面どおり"
+   ],
+   "rom": "igai desu ne. gaikoku no hito wa, hiniku made fukumete nandemo gakumen dōri ni uketoru to omotte imashita."
+  },
+  {
+   "id": "ja-humour-10",
+   "en": "いえいえ、ちゃんと伝わっていますよ。ただ、たいていの場合、わざわざ言い返すほどの価値がないだけです。",
+   "fr": "Oh, on comprend très bien, on trouve juste que ça ne vaut pas l'effort la plupart du temps.",
+   "audio": "ja-humour-10.mp3",
+   "hint": "いえいえ、ちゃんと伝わっていますよ。ただ…",
+   "vocab": [
+    "伝わって",
+    "言い返す"
+   ],
+   "rom": "ie ie, chanto tsutawatte imasu yo. tada, taitei no baai, wazawaza iikaesu hodo no kachi ga nai dake desu."
+  },
+  {
+   "id": "ja-humour-11",
+   "en": "ところで、気づいてしまったのですが、三月から毎週金曜日は「在宅勤務」をされていますね。",
+   "fr": "Au fait, je n'ai pas pu m'empêcher de remarquer que vous « travaillez à domicile » tous les vendredis depuis mars.",
+   "audio": "ja-humour-11.mp3",
+   "hint": "ところで、気づいてしまったのですが、…",
+   "vocab": [
+    "気づいて",
+    "在宅勤務"
+   ],
+   "rom": "tokoro de, kizuite shimatta no desu ga, sangatsu kara maishū kin'yōbi wa \"zaitaku kinmu\" o sarete imasu ne."
+  },
+  {
+   "id": "ja-humour-12",
+   "en": "いやあ、ゴルフ場の回線が実に優秀でして、せっかくの良い電波を無駄にしたくないんですよ。",
+   "fr": "Eh bien, le golf a une excellente connexion, et je détesterais gâcher un bon signal.",
+   "audio": "ja-humour-12.mp3",
+   "hint": "いやあ、ゴルフ場の回線が実に優秀でし…",
+   "vocab": [
+    "ゴルフ場",
+    "電波"
+   ],
+   "rom": "iyā, gorufu-jō no kaisen ga jitsu ni yūshū deshite, sekkaku no yoi denpa o muda ni shitakunai n desu yo."
+  }
+ ]
+}

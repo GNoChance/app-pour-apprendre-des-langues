@@ -1,0 +1,154 @@
+{
+ "id": "ja-book",
+ "title": "Parler d'un livre ou d'un film",
+ "lang": "ja",
+ "icon": "📚",
+ "order": 51,
+ "cefr": "C2",
+ "phrases": [
+  {
+   "id": "ja-book-01",
+   "en": "皆が絶賛しているあの小説をようやく読み終えましたが、正直なところ、気持ちは複雑です。",
+   "fr": "J'ai enfin lu ce roman dont tout le monde dit du bien, et à vrai dire je suis plutôt partagé.",
+   "audio": "ja-book-01.mp3",
+   "hint": "皆が絶賛しているあの小説をようやく読み終…",
+   "vocab": [
+    "絶賛",
+    "複雑"
+   ],
+   "rom": "minna ga zessan shite iru ano shōsetsu o yōyaku yomioemashita ga, shōjiki na tokoro, kimochi wa fukuzatsu desu."
+  },
+  {
+   "id": "ja-book-02",
+   "en": "複雑とは？主要な賞を総なめにした本なら、批判するのは難しいと思っていたのですが。",
+   "fr": "Partagé comment ? J'aurais cru qu'un livre ayant remporté tous les grands prix serait difficile à critiquer.",
+   "audio": "ja-book-02.mp3",
+   "hint": "複雑とは？主要な賞を総なめにし…",
+   "vocab": [
+    "総なめ",
+    "批判"
+   ],
+   "rom": "fukuzatsu to wa? shuyō na shō o sōname ni shita hon nara, hihan suru no wa muzukashii to omotte ita no desu ga."
+  },
+  {
+   "id": "ja-book-03",
+   "en": "賞はしばしば成功よりも野心を称えるものです。文章は目もくらむほど見事ですが、筋は海にたどり着けない川のように蛇行します。",
+   "fr": "Les prix récompensent souvent l'ambition plus que la réussite ; la prose est éblouissante, mais l'intrigue serpente comme un fleuve sans mer où se jeter.",
+   "audio": "ja-book-03.mp3",
+   "hint": "賞はしばしば成功よりも野心を称えるものです。文章…",
+   "vocab": [
+    "野心",
+    "蛇行"
+   ],
+   "rom": "shō wa shibashiba seikō yori mo yashin o tataeru mono desu. bunshō wa me mo kuramu hodo migoto desu ga, suji wa umi ni tadoritsukenai kawa no yō ni dakō shimasu."
+  },
+  {
+   "id": "ja-book-04",
+   "en": "ずいぶん手厳しいですね。私は結末に胸を打たれました。静かで控えめなやり方で、何日も頭から離れませんでした。",
+   "fr": "C'est plutôt sévère. La fin m'a bouleversé, d'une manière discrète et feutrée qui m'a poursuivi des jours.",
+   "audio": "ja-book-04.mp3",
+   "hint": "ずいぶん手厳しいですね。私は結末に胸を打たれ…",
+   "vocab": [
+    "手厳しい",
+    "結末"
+   ],
+   "rom": "zuibun tegibishii desu ne. watashi wa ketsumatsu ni mune o utaremashita. shizuka de hikaeme na yarikata de, nannichi mo atama kara hanaremasen deshita."
+  },
+  {
+   "id": "ja-book-05",
+   "en": "結末が見事なのは否定しません。ただ、そこへ至る六百ページが、読者の忍耐力を試してくるのです。",
+   "fr": "La fin est magistrale, je ne le nie pas ; ce sont les six cents pages qui y mènent qui mettent la patience à l'épreuve.",
+   "audio": "ja-book-05.mp3",
+   "hint": "結末が見事なのは否定しません。ただ、そ…",
+   "vocab": [
+    "忍耐力",
+    "六百ページ"
+   ],
+   "rom": "ketsumatsu ga migoto na no wa hitei shimasen. tada, soko e itaru roppyaku pēji ga, dokusha no nintairyoku o tameshite kuru no desu."
+  },
+  {
+   "id": "ja-book-06",
+   "en": "それこそが狙いではないでしょうか。退屈さは意図的で、だからこそ最後の真相がいっそう強く響くのです。",
+   "fr": "N'est-ce pas justement le but ? L'ennui est délibéré ; il rend la révélation finale d'autant plus percutante.",
+   "audio": "ja-book-06.mp3",
+   "hint": "それこそが狙いではないでしょうか。退屈さ…",
+   "vocab": [
+    "狙い",
+    "真相"
+   ],
+   "rom": "sore koso ga nerai de wa nai deshō ka. taikutsusa wa itoteki de, dakara koso saigo no shinsō ga issō tsuyoku hibiku no desu."
+  },
+  {
+   "id": "ja-book-07",
+   "en": "寛大で筋の通った読み方ですが、作者の計算だと思っているものは、実は単なる偶然だったのではないかと思います。",
+   "fr": "Une lecture généreuse, et plausible, mais je soupçonne que vous prêtez à l'auteur un calcul là où il n'y avait que du hasard.",
+   "audio": "ja-book-07.mp3",
+   "hint": "寛大で筋の通った読み方ですが、作者の計算だと…",
+   "vocab": [
+    "計算",
+    "偶然"
+   ],
+   "rom": "kandai de suji no tōtta yomikata desu ga, sakusha no keisan da to omotte iru mono wa, jitsu wa tannaru gūzen datta no de wa nai ka to omoimasu."
+  },
+  {
+   "id": "ja-book-08",
+   "en": "そうかもしれません。でもそれが優れた小説の魅力で、読む人ごとに違う意味を持ち、作者の意図とはまず一致しないのです。",
+   "fr": "Peut-être, mais c'est la beauté de la grande fiction : elle signifie des choses différentes pour chaque lecteur, rarement ce que l'auteur avait voulu.",
+   "audio": "ja-book-08.mp3",
+   "hint": "そうかもしれません。でもそれが優れた小説の魅力…",
+   "vocab": [
+    "魅力",
+    "意図"
+   ],
+   "rom": "sō kamo shiremasen. demo sore ga sugureta shōsetsu no miryoku de, yomu hito goto ni chigau imi o mochi, sakusha no ito to wa mazu itchi shinai no desu."
+  },
+  {
+   "id": "ja-book-09",
+   "en": "ところで、映画版はご覧になりましたか。批評は辛辣でしたが、正直なところ、かえって興味をそそられました。",
+   "fr": "À propos, avez-vous vu l'adaptation au cinéma ? Les critiques étaient assassines, ce qui, franchement, n'a fait qu'aiguiser ma curiosité.",
+   "audio": "ja-book-09.mp3",
+   "hint": "ところで、映画版はご覧になりましたか。批評…",
+   "vocab": [
+    "辛辣",
+    "興味"
+   ],
+   "rom": "tokoro de, eigaban wa goran ni narimashita ka. hihyō wa shinratsu deshita ga, shōjiki na tokoro, kaette kyōmi o sosoraremashita."
+  },
+  {
+   "id": "ja-book-10",
+   "en": "観ましたが、時間を無駄にしないほうがいいですよ。原作を価値あるものにしていた要素が、すべて削ぎ落とされていました。",
+   "fr": "Oui, et je vous conseille de vous épargner la peine ; on lui a retiré tout ce qui rendait le livre digne d'être lu.",
+   "audio": "ja-book-10.mp3",
+   "hint": "観ましたが、時間を無駄にしないほうがいいですよ…",
+   "vocab": [
+    "無駄",
+    "原作"
+   ],
+   "rom": "mimashita ga, jikan o muda ni shinai hō ga ii desu yo. gensaku o kachi aru mono ni shite ita yōso ga, subete sogiotosarete imashita."
+  },
+  {
+   "id": "ja-book-11",
+   "en": "映像は少しは挽回していますよね。冒頭のシーンだけで、チケット代の元が取れると聞きましたが。",
+   "fr": "L'image le rachète un peu, non ? On me dit que la séquence d'ouverture vaut à elle seule le prix du billet.",
+   "audio": "ja-book-11.mp3",
+   "hint": "映像は少しは挽回していますよね。冒頭…",
+   "vocab": [
+    "挽回",
+    "冒頭"
+   ],
+   "rom": "eizō wa sukoshi wa bankai shite imasu yo ne. bōtō no shīn dake de, chiketto-dai no moto ga toreru to kikimashita ga."
+  },
+  {
+   "id": "ja-book-12",
+   "en": "確かに文句なしに美しいですが、中身のない美しさは、いつまで待っても出てこない料理に並ぶ豪華なメニューのようなものです。",
+   "fr": "C'est indéniablement magnifique, mais la beauté sans substance est comme un menu somptueux pour un repas qui n'arrive jamais.",
+   "audio": "ja-book-12.mp3",
+   "hint": "確かに文句なしに美しいですが、中身のない美しさは…",
+   "vocab": [
+    "中身",
+    "豪華"
+   ],
+   "rom": "tashika ni monku nashi ni utsukushii desu ga, nakami no nai utsukushisa wa, itsu made matte mo dete konai ryōri ni narabu gōka na menyū no yō na mono desu."
+  }
+ ]
+}

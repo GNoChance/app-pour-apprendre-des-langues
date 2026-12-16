@@ -1,0 +1,154 @@
+{
+ "id": "ja-debate",
+ "title": "Débat d'actualité",
+ "lang": "ja",
+ "icon": "🗣️",
+ "order": 32,
+ "cefr": "B2",
+ "phrases": [
+  {
+   "id": "ja-debate-01",
+   "en": "今夜のテーマは、都市の中心部で自家用車を全面的に禁止すべきかどうかです。",
+   "fr": "Ce soir, la question est de savoir si les villes devraient interdire totalement les voitures particulières dans leur centre.",
+   "audio": "ja-debate-01.mp3",
+   "hint": "今夜のテーマは、都市の中心部で…",
+   "vocab": [
+    "自家用車",
+    "禁止"
+   ],
+   "rom": "kon'ya no tēma wa, toshi no chūshinbu de jikayōsha o zenmenteki ni kinshi subeki ka dō ka desu."
+  },
+  {
+   "id": "ja-debate-02",
+   "en": "私は禁止すべきだと確信しています。大気汚染で毎年何千人もが亡くなっています。",
+   "fr": "J'en suis convaincu : la pollution de l'air tue des milliers de personnes chaque année.",
+   "audio": "ja-debate-02.mp3",
+   "hint": "私は禁止すべきだと確信しています…",
+   "vocab": [
+    "確信",
+    "大気汚染"
+   ],
+   "rom": "watashi wa kinshi subeki da to kakushin shite imasu. taiki osen de maitoshi nan-zennin mo ga nakunatte imasu."
+  },
+  {
+   "id": "ja-debate-03",
+   "en": "単純化しすぎです。禁止で最も困るのは、都心に住む余裕のない人たちでしょう。",
+   "fr": "C'est une simplification excessive. Une interdiction toucherait surtout ceux qui n'ont pas les moyens d'habiter en centre-ville.",
+   "audio": "ja-debate-03.mp3",
+   "hint": "単純化しすぎです。禁止で最も困…",
+   "vocab": [
+    "単純化",
+    "余裕"
+   ],
+   "rom": "tanjunka shisugi desu. kinshi de mottomo komaru no wa, toshin ni sumu yoyū no nai hitotachi deshō."
+  },
+  {
+   "id": "ja-debate-04",
+   "en": "公共交通に大規模に投資すれば問題ありません。道路建設よりも安く済みます。",
+   "fr": "Pas si nous investissons massivement dans les transports en commun, ce qui coûterait moins cher que de construire des routes.",
+   "audio": "ja-debate-04.mp3",
+   "hint": "公共交通に大規模に投資すれば問…",
+   "vocab": [
+    "公共交通",
+    "投資"
+   ],
+   "rom": "kōkyō kōtsū ni daikibo ni tōshi sureba mondai arimasen. dōro kensetsu yori mo yasuku sumimasu."
+  },
+  {
+   "id": "ja-debate-05",
+   "en": "理論上はそうですが、実際には私の地域のバスは遅れてばかりで、いつも満員です。",
+   "fr": "En théorie, oui, mais en pratique, les bus de mon quartier sont toujours en retard et bondés.",
+   "audio": "ja-debate-05.mp3",
+   "hint": "理論上はそうですが、実際には私の…",
+   "vocab": [
+    "理論上",
+    "満員"
+   ],
+   "rom": "riron-jō wa sō desu ga, jissai ni wa watashi no chiiki no basu wa okurete bakari de, itsumo man'in desu."
+  },
+  {
+   "id": "ja-debate-06",
+   "en": "だからこそ、自動車所有者への補助ではなく、そちらにお金を回すべきなのです。",
+   "fr": "C'est précisément pourquoi l'argent devrait y aller plutôt que de subventionner les propriétaires de voitures.",
+   "audio": "ja-debate-06.mp3",
+   "hint": "だからこそ、自動車所有者への補…",
+   "vocab": [
+    "補助",
+    "回す"
+   ],
+   "rom": "dakara koso, jidōsha shoyūsha e no hojo de wa naku, sochira ni okane o mawasu beki na no desu."
+  },
+  {
+   "id": "ja-debate-07",
+   "en": "車で来るお客さんに頼っている地元の商店のことも、忘れてはいけません。",
+   "fr": "N'oublions pas les commerces locaux, qui dépendent de clients arrivant en voiture.",
+   "audio": "ja-debate-07.mp3",
+   "hint": "車で来るお客さんに頼っている…",
+   "vocab": [
+    "商店",
+    "頼って"
+   ],
+   "rom": "kuruma de kuru okyakusan ni tayotte iru jimoto no shōten no koto mo, wasurete wa ikemasen."
+  },
+  {
+   "id": "ja-debate-08",
+   "en": "実は調査によると、歩行者のほうが車で来る客より、合計で多くお金を使っています。",
+   "fr": "Des études montrent en réalité que les piétons dépensent davantage au total que les automobilistes.",
+   "audio": "ja-debate-08.mp3",
+   "hint": "実は調査によると、歩行者のほう…",
+   "vocab": [
+    "調査",
+    "歩行者"
+   ],
+   "rom": "jitsu wa chōsa ni yoru to, hokōsha no hō ga kuruma de kuru kyaku yori, gōkei de ōku okane o tsukatte imasu."
+  },
+  {
+   "id": "ja-debate-09",
+   "en": "その数字を見たいですね。商店主から聞いた話と、まったく食い違いますから。",
+   "fr": "J'aimerais voir ces chiffres, car ils contredisent tout ce que j'ai entendu de la part des commerçants.",
+   "audio": "ja-debate-09.mp3",
+   "hint": "その数字を見たいですね。商店主…",
+   "vocab": [
+    "数字",
+    "食い違い"
+   ],
+   "rom": "sono sūji o mitai desu ne. shōtenshu kara kiita hanashi to, mattaku kuichigaimasu kara."
+  },
+  {
+   "id": "ja-debate-10",
+   "en": "いいでしょう。答えはおそらく中間、たとえば通行料制度にあるのかもしれません。",
+   "fr": "Soit. La réponse se situe peut-être entre les deux, comme un péage urbain.",
+   "audio": "ja-debate-10.mp3",
+   "hint": "いいでしょう。答えはおそらく中間…",
+   "vocab": [
+    "中間",
+    "通行料"
+   ],
+   "rom": "ii deshō. kotae wa osoraku chūkan, tatoeba tsūkōryō seido ni aru no kamo shiremasen."
+  },
+  {
+   "id": "ja-debate-11",
+   "en": "通行料なら、誰も完全に締め出さずに、不要な走行だけは抑えられますね。",
+   "fr": "Un péage découragerait au moins les trajets inutiles sans exclure totalement qui que ce soit.",
+   "audio": "ja-debate-11.mp3",
+   "hint": "通行料なら、誰も完全に締め出…",
+   "vocab": [
+    "不要",
+    "走行"
+   ],
+   "rom": "tsūkōryō nara, dare mo kanzen ni shimedasazu ni, fuyō na sōkō dake wa osaeraremasu ne."
+  },
+  {
+   "id": "ja-debate-12",
+   "en": "収益がバスや自転車道の改善に使われるなら、私は受け入れます。",
+   "fr": "Je l'accepterais, pourvu que les recettes servent à améliorer les bus et les pistes cyclables.",
+   "audio": "ja-debate-12.mp3",
+   "hint": "収益がバスや自転車道の改…",
+   "vocab": [
+    "収益",
+    "自転車道"
+   ],
+   "rom": "shūeki ga basu ya jitensha-dō no kaizen ni tsukawareru nara, watashi wa ukeiremasu."
+  }
+ ]
+}

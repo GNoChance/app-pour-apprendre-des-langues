@@ -1,0 +1,12 @@
+{"id":"ar-airport","title":"À l'aéroport","lang":"ar","icon":"✈️","order":1,"cefr":"A1","phrases":[
+{"id":"ar-airport-01","en":"صباح الخير! جواز السفر من فضلك.","fr":"Bonjour ! Passeport, s'il vous plaît.","audio":"ar-airport-01.mp3","hint":"صباح الخير! …","vocab":["جواز السفر"],"rom":"sabah al-khayr! jawaz as-safar min fadlik."},
+{"id":"ar-airport-02","en":"تفضل، هذا جواز سفري.","fr":"Tenez, voici mon passeport.","audio":"ar-airport-02.mp3","hint":"تفضل، هذا …","vocab":["جواز سفري"],"rom":"tafaddal, hadha jawaz safari."},
+{"id":"ar-airport-03","en":"إلى أين تسافر؟","fr":"Où voyagez-vous ?","audio":"ar-airport-03.mp3","hint":"إلى …","vocab":["تسافر"],"rom":"ila ayna tusafir?"},
+{"id":"ar-airport-04","en":"أسافر إلى لندن.","fr":"Je vais à Londres.","audio":"ar-airport-04.mp3","hint":"أسافر …","vocab":["أسافر"],"rom":"usafir ila london."},
+{"id":"ar-airport-05","en":"نافذة أم ممر؟","fr":"Côté fenêtre ou côté couloir ?","audio":"ar-airport-05.mp3","hint":"نافذة …","vocab":["نافذة","ممر"],"rom":"nafidha am mamarr?"},
+{"id":"ar-airport-06","en":"أريد مقعدا بجانب النافذة.","fr":"Je voudrais un siège côté fenêtre.","audio":"ar-airport-06.mp3","hint":"أريد مقعدا …","vocab":["مقعدا","النافذة"],"rom":"urid maq'adan bijanib an-nafidha."},
+{"id":"ar-airport-07","en":"هل عندك حقائب للشحن؟","fr":"Avez-vous des bagages à enregistrer ?","audio":"ar-airport-07.mp3","hint":"هل عندك …","vocab":["حقائب","للشحن"],"rom":"hal indak haqa'ib lil-shahn?"},
+{"id":"ar-airport-08","en":"حقيبة واحدة فقط.","fr":"Une seule valise.","audio":"ar-airport-08.mp3","hint":"حقيبة …","vocab":["حقيبة"],"rom":"haqiba wahida faqat."},
+{"id":"ar-airport-09","en":"هذه بطاقة الصعود إلى الطائرة.","fr":"Voici votre carte d'embarquement.","audio":"ar-airport-09.mp3","hint":"هذه بطاقة …","vocab":["بطاقة","الصعود"],"rom":"hadhihi bitaqat as-su'ud ila at-ta'ira."},
+{"id":"ar-airport-10","en":"ما رقم البوابة؟","fr":"Quel est le numéro de la porte ?","audio":"ar-airport-10.mp3","hint":"ما رقم …","vocab":["رقم","البوابة"],"rom":"ma raqm al-bawwaba?"}
+]}

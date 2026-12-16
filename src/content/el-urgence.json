@@ -1,0 +1,12 @@
+{"id":"el-urgence","title":"En cas de problème","lang":"el","icon":"🆘","order":5,"cefr":"A1","phrases":[
+ {"id":"el-urgence-01","en":"Χρειάζομαι βοήθεια, παρακαλώ.","fr":"J'ai besoin d'aide, s'il vous plaît.","audio":"el-urgence-01.mp3","hint":"Χρειάζομαι …","vocab":["Χρειάζομαι","βοήθεια"],"rom":"Chriázome voíthia, parakaló."},
+ {"id":"el-urgence-02","en":"Καλέστε ασθενοφόρο, παρακαλώ.","fr":"Appelez une ambulance, s'il vous plaît.","audio":"el-urgence-02.mp3","hint":"Καλέστε …","vocab":["ασθενοφόρο","παρακαλώ"],"rom":"Kaléste asthenofóro, parakaló."},
+ {"id":"el-urgence-03","en":"Έχασα το διαβατήριό μου.","fr":"J'ai perdu mon passeport.","audio":"el-urgence-03.mp3","hint":"Έχασα το …","vocab":["Έχασα","διαβατήριό"],"rom":"Échasa to diavatírió mou."},
+ {"id":"el-urgence-04","en":"Μου έκλεψαν το πορτοφόλι.","fr":"On m'a volé mon portefeuille.","audio":"el-urgence-04.mp3","hint":"Μου έκλεψαν …","vocab":["έκλεψαν","πορτοφόλι"],"rom":"Mou éklepsan to portofóli."},
+ {"id":"el-urgence-05","en":"Πού είναι το πλησιέστερο φαρμακείο;","fr":"Où est la pharmacie la plus proche ?","audio":"el-urgence-05.mp3","hint":"Πού είναι …","vocab":["πλησιέστερο","φαρμακείο"],"rom":"Póu íne to plisiéstero farmakío?"},
+ {"id":"el-urgence-06","en":"Δεν αισθάνομαι καλά.","fr":"Je ne me sens pas bien.","audio":"el-urgence-06.mp3","hint":"Δεν …","vocab":["αισθάνομαι","καλά"],"rom":"Den esthánome kalá."},
+ {"id":"el-urgence-07","en":"Έχω αλλεργία στην πενικιλίνη.","fr":"Je suis allergique à la pénicilline.","audio":"el-urgence-07.mp3","hint":"Έχω αλλεργία …","vocab":["αλλεργία","πενικιλίνη"],"rom":"Écho alleryía stin penikilíni."},
+ {"id":"el-urgence-08","en":"Πού είναι το αστυνομικό τμήμα;","fr":"Où est le commissariat ?","audio":"el-urgence-08.mp3","hint":"Πού είναι …","vocab":["αστυνομικό","τμήμα"],"rom":"Póu íne to astinomikó tmíma?"},
+ {"id":"el-urgence-09","en":"Μήπως μιλάτε γαλλικά;","fr":"Parlez-vous français ?","audio":"el-urgence-09.mp3","hint":"Μήπως …","vocab":["μιλάτε","γαλλικά"],"rom":"Mípos miláte galliká?"},
+ {"id":"el-urgence-10","en":"Μπορείτε να μιλάτε πιο αργά;","fr":"Pouvez-vous parler plus lentement ?","audio":"el-urgence-10.mp3","hint":"Μπορείτε να …","vocab":["Μπορείτε","μιλάτε"],"rom":"Boríte na miláte pio argá?"}
+]}

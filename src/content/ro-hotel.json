@@ -1,0 +1,12 @@
+{"id":"ro-hotel","title":"À l'hôtel","lang":"ro","icon":"🏨","order":3,"cefr":"A1","phrases":[
+ {"id":"ro-hotel-01","en":"Bună seara! Am o rezervare.","fr":"Bonsoir ! J'ai une réservation.","audio":"ro-hotel-01.mp3","hint":"Bună seara! …","vocab":["rezervare"]},
+ {"id":"ro-hotel-02","en":"Este pe numele Martin.","fr":"C'est au nom de Martin.","audio":"ro-hotel-02.mp3","hint":"Este pe …","vocab":["pe numele"]},
+ {"id":"ro-hotel-03","en":"La ce oră se servește micul dejun?","fr":"À quelle heure sert-on le petit-déjeuner ?","audio":"ro-hotel-03.mp3","hint":"La ce oră …","vocab":["micul dejun"]},
+ {"id":"ro-hotel-04","en":"Aveți Wi-Fi în cameră?","fr":"Avez-vous le Wi-Fi dans la chambre ?","audio":"ro-hotel-04.mp3","hint":"Aveți Wi-Fi …","vocab":["Wi-Fi","cameră"]},
+ {"id":"ro-hotel-05","en":"Pot rămâne până la ora două?","fr":"Puis-je rester jusqu'à deux heures ?","audio":"ro-hotel-05.mp3","hint":"Pot rămâne …","vocab":["rămâne"]},
+ {"id":"ro-hotel-06","en":"Aerul condiționat nu funcționează.","fr":"La climatisation ne fonctionne pas.","audio":"ro-hotel-06.mp3","hint":"Aerul condiționat …","vocab":["aerul condiționat"]},
+ {"id":"ro-hotel-07","en":"Puteți chema un taxi, vă rog?","fr":"Pouvez-vous appeler un taxi, s'il vous plaît ?","audio":"ro-hotel-07.mp3","hint":"Puteți chema …","vocab":["chema","taxi"]},
+ {"id":"ro-hotel-08","en":"Pot lăsa bagajele aici?","fr":"Puis-je laisser mes bagages ici ?","audio":"ro-hotel-08.mp3","hint":"Pot lăsa …","vocab":["bagajele"]},
+ {"id":"ro-hotel-09","en":"Care este parola de Wi-Fi?","fr":"Quel est le mot de passe du Wi-Fi ?","audio":"ro-hotel-09.mp3","hint":"Care este …","vocab":["parola"]},
+ {"id":"ro-hotel-10","en":"Mulțumim, a fost o ședere plăcută.","fr":"Merci, nous avons passé un agréable séjour.","audio":"ro-hotel-10.mp3","hint":"Mulțumim, a …","vocab":["ședere"]}
+]}

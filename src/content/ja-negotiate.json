@@ -1,0 +1,154 @@
+{
+ "id": "ja-negotiate",
+ "title": "Négocier",
+ "lang": "ja",
+ "icon": "🤝",
+ "order": 40,
+ "cefr": "C1",
+ "phrases": [
+  {
+   "id": "ja-negotiate-01",
+   "en": "お時間をいただきありがとうございます。本日、供給契約の落としどころが見つかればと存じます。",
+   "fr": "Merci à tous d'avoir pris le temps. J'espère que nous trouverons aujourd'hui un terrain d'entente sur le contrat d'approvisionnement.",
+   "audio": "ja-negotiate-01.mp3",
+   "hint": "お時間をいただきありがとうございます…",
+   "vocab": [
+    "供給契約",
+    "落としどころ"
+   ],
+   "rom": "ojikan o itadaki arigatō gozaimasu. honjitsu, kyōkyū keiyaku no otoshidokoro ga mitsukareba to zonjimasu."
+  },
+  {
+   "id": "ja-negotiate-02",
+   "en": "こちらも前向きに考えておりますが、率直に申して、直近のお見積りは当初の想定を大きく上回っております。",
+   "fr": "Nous y sommes tout à fait ouverts, mais soyons francs : votre dernier devis dépasse considérablement ce que nous avions prévu.",
+   "audio": "ja-negotiate-02.mp3",
+   "hint": "こちらも前向きに考えておりますが、率直に…",
+   "vocab": [
+    "見積り",
+    "想定"
+   ],
+   "rom": "kochira mo maemuki ni kangaete orimasu ga, sotchoku ni mōshite, chokkin no omitsumori wa tōsho no sōtei o ōkiku uwamawatte orimasu."
+  },
+  {
+   "id": "ja-negotiate-03",
+   "en": "率直なご意見に感謝いたします。ただ、弊社の価格は、長年お届けしてきた品質と信頼性の表れでございます。",
+   "fr": "J'apprécie votre franchise. Cela dit, nos prix reflètent la qualité et la fiabilité que nous assurons depuis des années.",
+   "audio": "ja-negotiate-03.mp3",
+   "hint": "率直なご意見に感謝いたします。ただ、弊社…",
+   "vocab": [
+    "品質",
+    "信頼性"
+   ],
+   "rom": "sotchoku na goiken ni kansha itashimasu. tada, heisha no kakaku wa, naganen otodoke shite kita hinshitsu to shinraisei no araware de gozaimasu."
+  },
+  {
+   "id": "ja-negotiate-04",
+   "en": "それは否定しません。ただ、他の二社が、御社より十五パーセント安い条件を提示してきております。",
+   "fr": "Personne ne le conteste. Pourtant, deux autres fournisseurs nous proposent des conditions quinze pour cent moins chères que les vôtres.",
+   "audio": "ja-negotiate-04.mp3",
+   "hint": "それは否定しません。ただ、他の二社が、…",
+   "vocab": [
+    "否定",
+    "提示"
+   ],
+   "rom": "sore wa hitei shimasen. tada, hoka no nisha ga, onsha yori jūgo pāsento yasui jōken o teiji shite kite orimasu."
+  },
+  {
+   "id": "ja-negotiate-05",
+   "en": "安ければ良いとは限りません。前の取引先で、身をもって経験されたのではないでしょうか。",
+   "fr": "Moins cher n'est pas toujours mieux, comme vous l'avez peut-être appris à vos dépens avec votre précédent fournisseur.",
+   "audio": "ja-negotiate-05.mp3",
+   "hint": "安ければ良いとは限りません。前の取…",
+   "vocab": [
+    "限りません",
+    "取引先"
+   ],
+   "rom": "yasukereba yoi to wa kagirimasen. mae no torihikisaki de, mi o motte keiken sareta no de wa nai deshō ka."
+  },
+  {
+   "id": "ja-negotiate-06",
+   "en": "痛いところを突かれましたね。仮に三年契約を結ぶとしたら、単価を調整していただく余地はございますか。",
+   "fr": "Touché. Supposons que nous nous engagions sur trois ans : auriez-vous une marge pour ajuster le prix unitaire ?",
+   "audio": "ja-negotiate-06.mp3",
+   "hint": "痛いところを突かれましたね。仮に三年契約…",
+   "vocab": [
+    "三年契約",
+    "単価"
+   ],
+   "rom": "itai tokoro o tsukaremashita ne. kari ni sannen keiyaku o musubu to shitara, tanka o chōsei shite itadaku yochi wa gozaimasu ka."
+  },
+  {
+   "id": "ja-negotiate-07",
+   "en": "長期のお約束なら前向きに検討しますが、当方に負担の重い支払条件も見直していただきたいのです。",
+   "fr": "Un engagement plus long m'inciterait à faire un effort, à condition de revoir aussi des conditions de paiement assez pénalisantes pour nous.",
+   "audio": "ja-negotiate-07.mp3",
+   "hint": "長期のお約束なら前向きに検討しますが、…",
+   "vocab": [
+    "長期",
+    "支払条件"
+   ],
+   "rom": "chōki no oyakusoku nara maemuki ni kentō shimasu ga, tōhō ni futan no omoi shiharai jōken mo minaoshite itadakitai no desu."
+  },
+  {
+   "id": "ja-negotiate-08",
+   "en": "六十日までなら延ばせますが、見返りが必要です。たとえば、契約期間中の価格据え置きなど。",
+   "fr": "Nous pourrions aller jusqu'à soixante jours, mais il me faudrait une contrepartie, par exemple un gel des prix pendant toute la durée.",
+   "audio": "ja-negotiate-08.mp3",
+   "hint": "六十日までなら延ばせますが、見返りが…",
+   "vocab": [
+    "見返り",
+    "据え置き"
+   ],
+   "rom": "rokujū-nichi made nara nobasemasu ga, mikaeri ga hitsuyō desu. tatoeba, keiyaku kikan-chū no kakaku sueoki nado."
+  },
+  {
+   "id": "ja-negotiate-09",
+   "en": "全面的な据え置きは難しいですが、年間の値上げに上限を設け、物価に連動させる形なら検討の余地があります。",
+   "fr": "Un gel total est difficile, mais un plafonnement des hausses annuelles, indexé sur l'inflation, serait envisageable.",
+   "audio": "ja-negotiate-09.mp3",
+   "hint": "全面的な据え置きは難しいですが、年間の値上…",
+   "vocab": [
+    "上限",
+    "連動"
+   ],
+   "rom": "zenmenteki na sueoki wa muzukashii desu ga, nenkan no neage ni jōgen o mōke, bukka ni rendō saseru katachi nara kentō no yochi ga arimasu."
+  },
+  {
+   "id": "ja-negotiate-10",
+   "en": "前進ですね。ただ、自動的に適用される違約金条項だけは、どうしてもお受けできません。",
+   "fr": "C'est un pas dans la bonne direction. Ce que je refuserais, c'est toute clause de pénalité qui s'applique automatiquement.",
+   "audio": "ja-negotiate-10.mp3",
+   "hint": "前進ですね。ただ、自動的に適用され…",
+   "vocab": [
+    "違約金",
+    "条項"
+   ],
+   "rom": "zenshin desu ne. tada, jidōteki ni tekiyō sareru iyakukin jōkō dake wa, dōshite mo ouke dekimasen."
+  },
+  {
+   "id": "ja-negotiate-11",
+   "en": "承知しました。その点は一旦脇に置き、主要な数字が固まってから改めて協議いたしましょう。",
+   "fr": "Entendu. Mettons cela de côté pour l'instant et revenons-y une fois les chiffres principaux arrêtés.",
+   "audio": "ja-negotiate-11.mp3",
+   "hint": "承知しました。その点は一旦脇に置き、…",
+   "vocab": [
+    "一旦",
+    "協議"
+   ],
+   "rom": "shōchi shimashita. sono ten wa ittan waki ni oki, shuyō na sūji ga katamatte kara aratamete kyōgi itashimashō."
+  },
+  {
+   "id": "ja-negotiate-12",
+   "en": "取締役会に諮りますが、慎重ながら楽観しております。金曜までにまとまるかもしれません。",
+   "fr": "Je le soumettrai à mon conseil, mais je suis prudemment optimiste : nous pourrions conclure d'ici vendredi.",
+   "audio": "ja-negotiate-12.mp3",
+   "hint": "取締役会に諮りますが、慎重ながら楽…",
+   "vocab": [
+    "取締役会",
+    "楽観"
+   ],
+   "rom": "torishimariyaku-kai ni hakarimasu ga, shinchō nagara rakkan shite orimasu. kin'yō made ni matomaru kamo shiremasen."
+  }
+ ]
+}

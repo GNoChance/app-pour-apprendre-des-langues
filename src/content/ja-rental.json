@@ -1,0 +1,154 @@
+{
+ "id": "ja-rental",
+ "title": "Louer un logement",
+ "lang": "ja",
+ "icon": "🏠",
+ "order": 21,
+ "cefr": "B1",
+ "phrases": [
+  {
+   "id": "ja-rental-01",
+   "en": "三階で、エレベーターがないんですが、よろしいですか。",
+   "fr": "C'est au troisième étage, sans ascenseur. Ça vous convient ?",
+   "audio": "ja-rental-01.mp3",
+   "hint": "三階で、エレベーターが…",
+   "vocab": [
+    "三階",
+    "エレベーター"
+   ],
+   "rom": "sangai de, erebētā ga nai n desu ga, yoroshii desu ka."
+  },
+  {
+   "id": "ja-rental-02",
+   "en": "明るければ大丈夫です。先にキッチンを見せてもらえますか。",
+   "fr": "Pas de souci, tant que c'est lumineux. Je peux voir la cuisine d'abord ?",
+   "audio": "ja-rental-02.mp3",
+   "hint": "明るければ大丈夫です。先…",
+   "vocab": [
+    "明るければ",
+    "キッチン"
+   ],
+   "rom": "akarukereba daijōbu desu. saki ni kitchin o misete moraemasu ka."
+  },
+  {
+   "id": "ja-rental-03",
+   "en": "もちろん。去年リフォームしたので、ほとんど新品同様です。",
+   "fr": "Bien sûr. Elle a été rénovée l'an dernier, donc elle est quasiment neuve.",
+   "audio": "ja-rental-03.mp3",
+   "hint": "もちろん。去年リフォーム…",
+   "vocab": [
+    "リフォーム",
+    "新品同様"
+   ],
+   "rom": "mochiron. kyonen rifōmu shita node, hotondo shinpin dōyō desu."
+  },
+  {
+   "id": "ja-rental-04",
+   "en": "素敵ですね。家賃はいくらですか。光熱費は込みですか。",
+   "fr": "Elle est superbe. Quel est le loyer, et les charges sont-elles comprises ?",
+   "audio": "ja-rental-04.mp3",
+   "hint": "素敵ですね。家賃はいく…",
+   "vocab": [
+    "家賃",
+    "光熱費"
+   ],
+   "rom": "suteki desu ne. yachin wa ikura desu ka. kōnetsuhi wa komi desu ka."
+  },
+  {
+   "id": "ja-rental-05",
+   "en": "月十二万円ですが、電気とネットは別になります。",
+   "fr": "C'est cent vingt mille yens par mois, mais l'électricité et internet sont en plus.",
+   "audio": "ja-rental-05.mp3",
+   "hint": "月十二万円ですが、電…",
+   "vocab": [
+    "十二万円",
+    "別"
+   ],
+   "rom": "tsuki jūni man en desu ga, denki to netto wa betsu ni narimasu."
+  },
+  {
+   "id": "ja-rental-06",
+   "en": "予算より少し高いですね。値段は交渉できますか。",
+   "fr": "C'est un peu au-dessus de mon budget. Le prix est-il négociable ?",
+   "audio": "ja-rental-06.mp3",
+   "hint": "予算より少し高いです…",
+   "vocab": [
+    "予算",
+    "交渉"
+   ],
+   "rom": "yosan yori sukoshi takai desu ne. nedan wa kōshō dekimasu ka."
+  },
+  {
+   "id": "ja-rental-07",
+   "en": "二年契約にしていただければ、少し下げられます。",
+   "fr": "Je peux le baisser un peu si vous signez un bail de deux ans.",
+   "audio": "ja-rental-07.mp3",
+   "hint": "二年契約にしていただ…",
+   "vocab": [
+    "二年契約",
+    "下げられます"
+   ],
+   "rom": "ninen keiyaku ni shite itadakereba, sukoshi sageraremasu."
+  },
+  {
+   "id": "ja-rental-08",
+   "en": "来年は海外勤務かもしれないので、契約は短いほうがいいんです。",
+   "fr": "Mon travail pourrait m'envoyer à l'étranger l'an prochain, je préfère un bail plus court.",
+   "audio": "ja-rental-08.mp3",
+   "hint": "来年は海外勤務かもしれ…",
+   "vocab": [
+    "海外勤務",
+    "契約"
+   ],
+   "rom": "rainen wa kaigai kinmu kamo shirenai node, keiyaku wa mijikai hō ga ii n desu."
+  },
+  {
+   "id": "ja-rental-09",
+   "en": "では一年契約も可能ですが、敷金は家賃二か月分になります。",
+   "fr": "Alors un bail d'un an est possible, mais la caution serait de deux mois de loyer.",
+   "audio": "ja-rental-09.mp3",
+   "hint": "では一年契約も可能ですが…",
+   "vocab": [
+    "一年契約",
+    "敷金"
+   ],
+   "rom": "dewa ichinen keiyaku mo kanō desu ga, shikikin wa yachin nika-getsu bun ni narimasu."
+  },
+  {
+   "id": "ja-rental-10",
+   "en": "退去のとき、傷がなければ敷金は返ってきますか。",
+   "fr": "La caution est-elle rendue au départ si rien n'est abîmé ?",
+   "audio": "ja-rental-10.mp3",
+   "hint": "退去のとき、傷がなけ…",
+   "vocab": [
+    "退去",
+    "傷"
+   ],
+   "rom": "taikyo no toki, kizu ga nakereba shikikin wa kaette kimasu ka."
+  },
+  {
+   "id": "ja-rental-11",
+   "en": "はい、三十日以内にお返しします。ただ、ペットは不可なんです。",
+   "fr": "Oui, sous trente jours. Ah, et les animaux ne sont pas acceptés, malheureusement.",
+   "audio": "ja-rental-11.mp3",
+   "hint": "はい、三十日以内にお返し…",
+   "vocab": [
+    "三十日以内",
+    "ペット"
+   ],
+   "rom": "hai, sanjū-nichi inai ni okaeshi shimasu. tada, petto wa fuka na n desu."
+  },
+  {
+   "id": "ja-rental-12",
+   "en": "問題ありません。考えて、明日の朝お電話します。",
+   "fr": "Ce n'est pas un problème. Je vais y réfléchir et je vous appelle demain matin.",
+   "audio": "ja-rental-12.mp3",
+   "hint": "問題ありません。考え…",
+   "vocab": [
+    "問題",
+    "電話"
+   ],
+   "rom": "mondai arimasen. kangaete, ashita no asa odenwa shimasu."
+  }
+ ]
+}

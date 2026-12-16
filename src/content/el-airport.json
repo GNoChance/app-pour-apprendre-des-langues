@@ -1,0 +1,12 @@
+{"id":"el-airport","title":"À l'aéroport","lang":"el","icon":"✈️","order":1,"cefr":"A1","phrases":[
+ {"id":"el-airport-01","en":"Καλημέρα! Το διαβατήριό σας, παρακαλώ.","fr":"Bonjour ! Votre passeport, s'il vous plaît.","audio":"el-airport-01.mp3","hint":"Καλημέρα! Το …","vocab":["Καλημέρα","διαβατήριό"],"rom":"Kaliméra! To diavatírió sas, parakaló."},
+ {"id":"el-airport-02","en":"Ορίστε το διαβατήριό μου.","fr":"Voici mon passeport.","audio":"el-airport-02.mp3","hint":"Ορίστε το …","vocab":["Ορίστε","διαβατήριό"],"rom":"Oríste to diavatírió mou."},
+ {"id":"el-airport-03","en":"Πού ταξιδεύετε σήμερα;","fr":"Où voyagez-vous aujourd'hui ?","audio":"el-airport-03.mp3","hint":"Πού …","vocab":["ταξιδεύετε","σήμερα"],"rom":"Póu taxidévete símera?"},
+ {"id":"el-airport-04","en":"Πηγαίνω στο Λονδίνο.","fr":"Je vais à Londres.","audio":"el-airport-04.mp3","hint":"Πηγαίνω …","vocab":["Πηγαίνω","Λονδίνο"],"rom":"Piyéno sto Londíno."},
+ {"id":"el-airport-05","en":"Παράθυρο ή διάδρομο;","fr":"Côté hublot ou côté couloir ?","audio":"el-airport-05.mp3","hint":"Παράθυρο …","vocab":["Παράθυρο","διάδρομο"],"rom":"Paráthiro i diádromo?"},
+ {"id":"el-airport-06","en":"Θα ήθελα θέση δίπλα στο παράθυρο.","fr":"Je voudrais une place côté fenêtre.","audio":"el-airport-06.mp3","hint":"Θα ήθελα …","vocab":["ήθελα","παράθυρο"],"rom":"Tha íthela thési dípla sto paráthiro."},
+ {"id":"el-airport-07","en":"Έχετε αποσκευές να παραδώσετε;","fr":"Avez-vous des bagages à enregistrer ?","audio":"el-airport-07.mp3","hint":"Έχετε αποσκευές …","vocab":["αποσκευές","παραδώσετε"],"rom":"Échete aposkevés na paradósete?"},
+ {"id":"el-airport-08","en":"Μόνο μια βαλίτσα.","fr":"Juste une valise.","audio":"el-airport-08.mp3","hint":"Μόνο …","vocab":["Μόνο","βαλίτσα"],"rom":"Móno mia valítsa."},
+ {"id":"el-airport-09","en":"Ορίστε η κάρτα επιβίβασής σας.","fr":"Voici votre carte d'embarquement.","audio":"el-airport-09.mp3","hint":"Ορίστε η …","vocab":["Ορίστε","επιβίβασής"],"rom":"Oríste i kárta epivívasís sas."},
+ {"id":"el-airport-10","en":"Ποια είναι η πύλη;","fr":"Quelle est la porte ?","audio":"el-airport-10.mp3","hint":"Ποια είναι …","vocab":["Ποια","πύλη"],"rom":"Pia íne i píli?"}
+]}

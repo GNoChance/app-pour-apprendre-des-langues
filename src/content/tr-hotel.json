@@ -1,0 +1,12 @@
+{"id":"tr-hotel","title":"À l'hôtel","lang":"tr","icon":"🏨","order":3,"cefr":"A1","phrases":[
+{"id":"tr-hotel-01","en":"Benim rezervasyonum var.","fr":"J'ai une réservation.","audio":"tr-hotel-01.mp3","hint":"Benim rezervasyonum…","vocab":["rezervasyonum"]},
+{"id":"tr-hotel-02","en":"Martin adına yapıldı.","fr":"Elle est au nom de Martin.","audio":"tr-hotel-02.mp3","hint":"Martin adına…","vocab":["adına","yapıldı"]},
+{"id":"tr-hotel-03","en":"Kahvaltı saat kaçta?","fr":"À quelle heure est le petit-déjeuner ?","audio":"tr-hotel-03.mp3","hint":"Kahvaltı saat…","vocab":["Kahvaltı","kaçta"]},
+{"id":"tr-hotel-04","en":"Odada Wi-Fi var mı?","fr":"Y a-t-il du Wi-Fi dans la chambre ?","audio":"tr-hotel-04.mp3","hint":"Odada Wi-Fi…","vocab":["Odada","Wi-Fi"]},
+{"id":"tr-hotel-05","en":"Geç çıkış yapabilir miyim?","fr":"Puis-je partir plus tard (départ tardif) ?","audio":"tr-hotel-05.mp3","hint":"Geç çıkış…","vocab":["Geç çıkış"]},
+{"id":"tr-hotel-06","en":"Klima çalışmıyor, lütfen bakın.","fr":"La climatisation ne marche pas, venez voir s'il vous plaît.","audio":"tr-hotel-06.mp3","hint":"Klima çalışmıyor,…","vocab":["Klima","çalışmıyor"]},
+{"id":"tr-hotel-07","en":"Bir taksi çağırır mısınız?","fr":"Pouvez-vous appeler un taxi ?","audio":"tr-hotel-07.mp3","hint":"Bir taksi…","vocab":["taksi","çağırır"]},
+{"id":"tr-hotel-08","en":"Bavullarımı burada bırakabilir miyim?","fr":"Puis-je laisser mes valises ici ?","audio":"tr-hotel-08.mp3","hint":"Bavullarımı burada…","vocab":["Bavullarımı","bırakabilir"]},
+{"id":"tr-hotel-09","en":"Wi-Fi şifresi nedir?","fr":"Quel est le mot de passe du Wi-Fi ?","audio":"tr-hotel-09.mp3","hint":"Wi-Fi şifresi…","vocab":["şifresi"]},
+{"id":"tr-hotel-10","en":"Teşekkürler, konaklamamızdan çok memnun kaldık.","fr":"Merci, nous avons été très contents de notre séjour.","audio":"tr-hotel-10.mp3","hint":"Teşekkürler, konaklamamızdan…","vocab":["konaklamamızdan","memnun"]}
+]}

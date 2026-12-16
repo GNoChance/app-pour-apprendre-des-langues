@@ -4,7 +4,7 @@
   import { changePassword, deleteAccount, logout, updateProfile, type UserInfo } from '../lib/account'
   import { AVATARS } from '../lib/avatars'
   import { guard } from '../lib/busy'
-  import { LANGS, LANG_INFO, type Lang } from '../content/types'
+  import { DEFAULT_LANGS, LANGS, LANG_INFO, type Lang } from '../content/types'
   import { getEnabledLangs, setEnabledLangs } from '../lib/progress'
   import { syncNow } from '../lib/sync'
 
@@ -14,7 +14,7 @@
     onUser: (u: UserInfo) => void; onLogout: () => void; onLangs: (l: Lang[]) => void
   } = $props()
 
-  let enabled = $state<Lang[]>([...LANGS])
+  let enabled = $state<Lang[]>([...DEFAULT_LANGS])
   let msg = $state(''), err = $state('')
   let current = $state(''), next = $state(''), delPw = $state('')
 

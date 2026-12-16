@@ -1,0 +1,148 @@
+{
+ "id": "zh-complaint",
+ "title": "Retard et réclamation",
+ "lang": "zh",
+ "icon": "🧾",
+ "order": 22,
+ "cefr": "B1",
+ "phrases": [
+  {
+   "id": "zh-complaint-01",
+   "en": "晚上好，这里是客服中心，请问有什么可以帮您？",
+   "fr": "Bonsoir, service client, comment puis-je vous aider ?",
+   "audio": "zh-complaint-01.mp3",
+   "hint": "晚上好，这里是客服…",
+   "vocab": [
+    "客服"
+   ],
+   "rom": "Wǎnshang hǎo, zhèlǐ shì kèfù zhōngxīn, qǐngwèn yǒu shénme kěyǐ bāng nín?"
+  },
+  {
+   "id": "zh-complaint-02",
+   "en": "我的航班延误了五个小时，也没有人告诉我们原因。",
+   "fr": "Mon vol a eu cinq heures de retard et personne ne nous a dit pourquoi.",
+   "audio": "zh-complaint-02.mp3",
+   "hint": "我的航班延误了五…",
+   "vocab": [
+    "延误",
+    "原因"
+   ],
+   "rom": "Wǒ de hángbān yánwù le wǔ ge xiǎoshí, yě méiyǒu rén gàosu wǒmen yuányīn."
+  },
+  {
+   "id": "zh-complaint-03",
+   "en": "非常抱歉，是因为飞机出了技术故障。",
+   "fr": "Je suis vraiment désolé, il y a eu un problème technique sur l'avion.",
+   "audio": "zh-complaint-03.mp3",
+   "hint": "非常抱歉，是因…",
+   "vocab": [
+    "抱歉",
+    "故障"
+   ],
+   "rom": "Fēicháng bàoqiàn, shì yīnwèi fēijī chū le jìshù gùzhàng."
+  },
+  {
+   "id": "zh-complaint-04",
+   "en": "我理解，但是这次延误让我错过了一个重要的会议。",
+   "fr": "Je comprends, mais ce retard m'a fait rater une réunion importante.",
+   "audio": "zh-complaint-04.mp3",
+   "hint": "我理解，但是这次延…",
+   "vocab": [
+    "错过"
+   ],
+   "rom": "Wǒ lǐjiě, dànshì zhè cì yánwù ràng wǒ cuòguò le yí ge zhòngyào de huìyì."
+  },
+  {
+   "id": "zh-complaint-05",
+   "en": "我们可以给您一张下次乘机可用的代金券。",
+   "fr": "Nous pouvons vous offrir un bon de voyage pour votre prochain vol.",
+   "audio": "zh-complaint-05.mp3",
+   "hint": "我们可以给您一…",
+   "vocab": [
+    "代金券"
+   ],
+   "rom": "Wǒmen kěyǐ gěi nín yì zhāng xiàcì chéngjī kěyòng de dàijīnquàn."
+  },
+  {
+   "id": "zh-complaint-06",
+   "en": "代金券不够，我想要求退票并退款。",
+   "fr": "Un bon ne suffit pas, je demande le remboursement du billet.",
+   "audio": "zh-complaint-06.mp3",
+   "hint": "代金券不够，我…",
+   "vocab": [
+    "退款"
+   ],
+   "rom": "Dàijīnquàn bú gòu, wǒ xiǎng yāoqiú tuìpiào bìng tuìkuǎn."
+  },
+  {
+   "id": "zh-complaint-07",
+   "en": "很遗憾，这个我自己无法批准，因为延误不是我们能控制的。",
+   "fr": "Malheureusement je ne peux pas l'approuver moi-même, le retard était indépendant de notre volonté.",
+   "audio": "zh-complaint-07.mp3",
+   "hint": "很遗憾，这个我自己无法…",
+   "vocab": [
+    "批准",
+    "控制"
+   ],
+   "rom": "Hěn yíhàn, zhège wǒ zìjǐ wúfǎ pīzhǔn, yīnwèi yánwù bú shì wǒmen néng kòngzhì de."
+  },
+  {
+   "id": "zh-complaint-08",
+   "en": "那请让我和你们的经理谈谈，可以吗？",
+   "fr": "Alors je voudrais parler à votre responsable, c'est possible ?",
+   "audio": "zh-complaint-08.mp3",
+   "hint": "那请让我和你…",
+   "vocab": [
+    "经理"
+   ],
+   "rom": "Nà qǐng ràng wǒ hé nǐmen de jīnglǐ tántan, kěyǐ ma?"
+  },
+  {
+   "id": "zh-complaint-09",
+   "en": "她今晚不在，不过我可以记下您的信息，让她给您回电话。",
+   "fr": "Elle n'est pas là ce soir, mais je peux noter vos coordonnées et la faire vous rappeler.",
+   "audio": "zh-complaint-09.mp3",
+   "hint": "她今晚不在，不过我可…",
+   "vocab": [
+    "信息"
+   ],
+   "rom": "Tā jīnwǎn bú zài, búguò wǒ kěyǐ jì xià nín de xìnxī, ràng tā gěi nín huí diànhuà."
+  },
+  {
+   "id": "zh-complaint-10",
+   "en": "我更想写一份正式的投诉。应该寄到哪里？",
+   "fr": "Je préfère écrire une réclamation formelle. Où dois-je l'envoyer ?",
+   "audio": "zh-complaint-10.mp3",
+   "hint": "我更想写一份正…",
+   "vocab": [
+    "投诉",
+    "正式"
+   ],
+   "rom": "Wǒ gèng xiǎng xiě yí fèn zhèngshì de tóusù. Yīnggāi jì dào nǎlǐ?"
+  },
+  {
+   "id": "zh-complaint-11",
+   "en": "您可以填写这张表格，我们会在两周内答复。",
+   "fr": "Vous pouvez remplir ce formulaire, nous répondrons sous deux semaines.",
+   "audio": "zh-complaint-11.mp3",
+   "hint": "您可以填写这张…",
+   "vocab": [
+    "表格",
+    "答复"
+   ],
+   "rom": "Nín kěyǐ tiánxiě zhè zhāng biǎogé, wǒmen huì zài liǎng zhōu nèi dáfù."
+  },
+  {
+   "id": "zh-complaint-12",
+   "en": "谢谢。希望以后不要再发生这种事，我经常坐你们的航班。",
+   "fr": "Merci. J'espère que cela ne se reproduira pas, je voyage souvent avec vous.",
+   "audio": "zh-complaint-12.mp3",
+   "hint": "谢谢。希望以后不要再…",
+   "vocab": [
+    "发生",
+    "经常"
+   ],
+   "rom": "Xièxie. Xīwàng yǐhòu búyào zài fāshēng zhè zhǒng shì, wǒ jīngcháng zuò nǐmen de hángbān."
+  }
+ ]
+}

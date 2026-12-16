@@ -8,7 +8,7 @@
   import { completeRun, buildBoss, bossCefr, cefrAfter, getStamps } from '../lib/journey'
   import { recordRun, getHistory, nextLevel } from '../lib/level'
   import { setLevel, getCefr, setCefr } from '../lib/progress'
-  import { AID_LABEL, CEFR_LABEL, type Cefr, type Lang, type Level } from '../content/types'
+  import { AID_LABEL, CEFR_LABEL, LANG_INFO, type Cefr, type Lang, type Level } from '../content/types'
   import { playPhrase } from '../lib/audio'
   import { guard } from '../lib/busy'
   import { listenOnce, similarity, speechSupported, MATCH_THRESHOLD } from '../lib/speech'
@@ -58,7 +58,7 @@
     try {
       heard = await listenOnce(run.lang)
       if (step !== s) { heard = ''; return }
-      if (similarity(step.phrase.en, heard) >= MATCH_THRESHOLD) { heard = ''; await done(false) }
+      if (similarity(step.phrase.en, heard, !!LANG_INFO[run.lang].chars) >= MATCH_THRESHOLD) { heard = ''; await done(false) }
       else { step.used.repeated = true; micMsg = 'Pas tout à fait : réécoute et réessaie.' }
     } catch (e) {
       const code = (e as Error).message
@@ -95,7 +95,8 @@
 {:else if step}
   <div class="top mono"><span>◢ {i + 1}/{steps.length}</span><span class="amb">{combo >= 3 ? `COMBO ×${combo}` : ''}</span><span>⚡ {xp}</span></div>
   <Panel title="Transmission entrante">
-    <p class="en">{showEn ? step.phrase.en : '· · ·'}</p>
+    <p class="en" dir={LANG_INFO[run.lang].rtl ? 'rtl' : 'auto'}>{showEn ? step.phrase.en : '· · ·'}</p>
+    {#if showEn && step.phrase.rom}<p class="mono amb rom">{step.phrase.rom}</p>{/if}
     <p class="muted fr">{step.phrase.fr}</p>
     {#if step.mode === 'hint' && hintShown}<p class="mono amb">{step.phrase.hint}</p>{/if}
     {#if step.mode === 'free' && !revealed}<p class="mono muted">Dis la phrase à voix haute.</p>{/if}

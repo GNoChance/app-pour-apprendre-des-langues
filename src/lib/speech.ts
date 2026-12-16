@@ -6,8 +6,9 @@ const words = (s: string) =>
   s.toLowerCase().normalize('NFD').replace(/\p{Diacritic}/gu, '').replace(/['’]/g, '').replace(/[^\p{L}\p{N} ]+/gu, ' ').split(/\s+/).filter(Boolean)
 
 /** Part de mots attendus retrouvés (chaque mot compté une fois), rapportée à la plus longue des deux phrases. */
-export function similarity(expected: string, heard: string): number {
-  const e = words(expected), h = words(heard)
+export function similarity(expected: string, heard: string, chars = false): number {
+  const split = (s: string) => (chars ? [...words(s).join('')] : words(s))
+  const e = split(expected), h = split(heard)
   if (!e.length || !h.length) return 0
   const pool = [...h]
   let hit = 0

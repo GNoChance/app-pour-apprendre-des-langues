@@ -1,0 +1,138 @@
+{
+  "en": {
+    "name": "Anglais",
+    "flag": "🇬🇧",
+    "tts": "en-US",
+    "voice": "en-US-AriaNeural",
+    "prompt": "l'anglais"
+  },
+  "it": {
+    "name": "Italien",
+    "flag": "🇮🇹",
+    "tts": "it-IT",
+    "voice": "it-IT-ElsaNeural",
+    "prompt": "l'italien"
+  },
+  "es": {
+    "name": "Espagnol",
+    "flag": "🇪🇸",
+    "tts": "es-ES",
+    "voice": "es-ES-ElviraNeural",
+    "prompt": "l'espagnol"
+  },
+  "de": {
+    "name": "Allemand",
+    "flag": "🇩🇪",
+    "tts": "de-DE",
+    "voice": "de-DE-TanjaNeural",
+    "prompt": "l'allemand"
+  },
+  "pt": {
+    "name": "Portugais",
+    "flag": "🇵🇹",
+    "tts": "pt-PT",
+    "voice": "pt-PT-RaquelNeural",
+    "prompt": "le portugais (du Portugal)"
+  },
+  "nl": {
+    "name": "Néerlandais",
+    "flag": "🇳🇱",
+    "tts": "nl-NL",
+    "voice": "nl-NL-ColetteNeural",
+    "prompt": "le néerlandais"
+  },
+  "pl": {
+    "name": "Polonais",
+    "flag": "🇵🇱",
+    "tts": "pl-PL",
+    "voice": "pl-PL-ZofiaNeural",
+    "prompt": "le polonais"
+  },
+  "sv": {
+    "name": "Suédois",
+    "flag": "🇸🇪",
+    "tts": "sv-SE",
+    "voice": "sv-SE-SofieNeural",
+    "prompt": "le suédois"
+  },
+  "da": {
+    "name": "Danois",
+    "flag": "🇩🇰",
+    "tts": "da-DK",
+    "voice": "da-DK-ChristelNeural",
+    "prompt": "le danois"
+  },
+  "tr": {
+    "name": "Turc",
+    "flag": "🇹🇷",
+    "tts": "tr-TR",
+    "voice": "tr-TR-EmelNeural",
+    "prompt": "le turc"
+  },
+  "ro": {
+    "name": "Roumain",
+    "flag": "🇷🇴",
+    "tts": "ro-RO",
+    "voice": "ro-RO-AlinaNeural",
+    "prompt": "le roumain"
+  },
+  "ru": {
+    "name": "Russe",
+    "flag": "🇷🇺",
+    "tts": "ru-RU",
+    "voice": "ru-RU-SvetlanaNeural",
+    "prompt": "le russe",
+    "rom": true
+  },
+  "el": {
+    "name": "Grec",
+    "flag": "🇬🇷",
+    "tts": "el-GR",
+    "voice": "el-GR-AthinaNeural",
+    "prompt": "le grec moderne",
+    "rom": true
+  },
+  "ar": {
+    "name": "Arabe",
+    "flag": "🇸🇦",
+    "tts": "ar-SA",
+    "voice": "ar-SA-ZariyahNeural",
+    "prompt": "l'arabe standard moderne",
+    "rom": true,
+    "rtl": true
+  },
+  "hi": {
+    "name": "Hindi",
+    "flag": "🇮🇳",
+    "tts": "hi-IN",
+    "voice": "hi-IN-SwaraNeural",
+    "prompt": "le hindi",
+    "rom": true
+  },
+  "ja": {
+    "name": "Japonais",
+    "flag": "🇯🇵",
+    "tts": "ja-JP",
+    "voice": "ja-JP-NanamiNeural",
+    "prompt": "le japonais",
+    "rom": true,
+    "chars": true
+  },
+  "ko": {
+    "name": "Coréen",
+    "flag": "🇰🇷",
+    "tts": "ko-KR",
+    "voice": "ko-KR-SunHiNeural",
+    "prompt": "le coréen",
+    "rom": true
+  },
+  "zh": {
+    "name": "Chinois",
+    "flag": "🇨🇳",
+    "tts": "zh-CN",
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "prompt": "le chinois mandarin",
+    "rom": true,
+    "chars": true
+  }
+}
