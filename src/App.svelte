@@ -9,6 +9,10 @@
   import Chat from './screens/Chat.svelte'
   import Auth from './screens/Auth.svelte'
   import Profile from './screens/Profile.svelte'
+  import Stats from './screens/Stats.svelte'
+  import Friends from './screens/Friends.svelte'
+  import Leaderboard from './screens/Leaderboard.svelte'
+  import Admin from './screens/Admin.svelte'
   import { getAccount, fetchMe, type UserInfo } from './lib/account'
   import { startAutoSync, syncNow, type SyncResult } from './lib/sync'
   import { getEnabledLangs, getLang, isPlaced, setLang } from './lib/progress'
@@ -92,6 +96,14 @@
     <Auth onDone={authed} onSkip={go('home')} />
   {:else if screen === 'profile' && user}
     <Profile {user} {status} onDone={go('home')} onNav={(s) => go(s)()} onUser={(u) => (user = u)} onLogout={loggedOut} onLangs={async (l) => { langs = l; if (!l.includes(lang)) await pickLang(l[0]) }} />
+  {:else if screen === 'stats'}
+    <Stats onDone={go('profile')} />
+  {:else if screen === 'friends'}
+    <Friends onDone={go('profile')} />
+  {:else if screen === 'leaderboard'}
+    <Leaderboard onDone={go('profile')} />
+  {:else if screen === 'admin' && user?.isAdmin}
+    <Admin onDone={go('profile')} />
   {:else if screen === 'chat'}
     <Chat {run} onDone={go('home')} />
   {:else if screen === 'placement'}
