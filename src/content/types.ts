@@ -18,8 +18,12 @@ export const CEFRS: Cefr[] = ['A1', 'A2', 'B1', 'B2', 'C1', 'C2']
 export const CEFR_LABEL: Record<Cefr, string> = { A1: 'Débutant', A2: 'Élémentaire', B1: 'Intermédiaire', B2: 'Avancé', C1: 'Autonome', C2: 'Bilingue' }
 
 /** `en` = le texte dans la langue apprise (nom historique : l'appli a d'abord été écrite pour l'anglais). */
+/** Qui dit la réplique dans la scène : le personnage ou le joueur. */
+export type Role = 'other' | 'me'
+
 export type Phrase = {
   id: string
+  role?: Role
   lang?: Lang
   en: string
   fr: string

@@ -104,3 +104,17 @@ describe('langues', () => {
     expect(() => validateScenario(d)).toThrow(/préfix/)
   })
 })
+
+describe('rôles de la scène', () => {
+  const p = (n: number) => ({ id: `r-${n}`, en: `t${n}`, fr: `f${n}`, audio: `r-${n}.mp3`, hint: 'h', vocab: [] })
+  const base = { id: 'r', title: 'R', lang: 'en', phrases: [p(1), p(2), p(3)] }
+  const roles = (d: unknown) => validateScenario(d).variants.A0.map((x) => x.role)
+  it('le personnage commence par défaut, puis on alterne', () => expect(roles(base)).toEqual(['other', 'me', 'other']))
+  it('first:"me" : le joueur commence', () => expect(roles({ ...base, first: 'me' })).toEqual(['me', 'other', 'me']))
+  it('first inconnu : refusé', () => expect(() => validateScenario({ ...base, first: 'x' })).toThrow(/first/))
+  it('ancien format : mêmes règles sur les trois variantes', () => {
+    const list = [p(1), p(2)]
+    const sc = validateScenario({ id: 'r', title: 'R', lang: 'en', first: 'me', variants: { A0: list, A1: list, A2: list } })
+    for (const l of [sc.variants.A0, sc.variants.A1, sc.variants.A2]) expect(l.map((x) => x.role)).toEqual(['me', 'other'])
+  })
+})

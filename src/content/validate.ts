@@ -1,4 +1,4 @@
-import { CEFRS, LANGS, LANG_INFO, LEVELS, type Cefr, type Lang, type Phrase, type Scenario } from './types'
+import { CEFRS, LANGS, LANG_INFO, LEVELS, type Cefr, type Lang, type Phrase, type Role, type Scenario } from './types'
 
 const isObj = (v: unknown): v is Record<string, unknown> => typeof v === 'object' && v !== null && !Array.isArray(v)
 
@@ -34,10 +34,14 @@ export function validateScenario(data: unknown): Scenario {
   if (id.startsWith('boss') || id.startsWith('ai-') || id.startsWith('extra:') || id.includes(':')) throw new Error(`scenario.id « ${id} » réservé (boss, ai-, extra:)`)
   const cefr = (data.cefr ?? 'A1') as Cefr
   if (!CEFRS.includes(cefr)) throw new Error(`scenario.cefr doit valoir ${CEFRS.join(', ')}`)
+  const first = (data.first ?? 'other') as Role
+  if (first !== 'other' && first !== 'me') throw new Error('scenario.first doit valoir other ou me')
+  // Les répliques alternent : la position suffit à dire qui parle.
+  const cast = (list: Phrase[]) => list.map((p, i): Phrase => ({ ...p, role: (i % 2 === 0) === (first === 'other') ? 'other' : 'me' }))
   const variants = {} as Scenario['variants']
   if (data.phrases !== undefined) {
     if (!Array.isArray(data.phrases) || data.phrases.length === 0) throw new Error('scenario.phrases manquante ou vide')
-    const phrases = data.phrases.map((p, i) => phrase(p, `phrases[${i}]`, lang))
+    const phrases = cast(data.phrases.map((p, i) => phrase(p, `phrases[${i}]`, lang)))
     if (new Set(phrases.map((p) => p.id)).size !== phrases.length) throw new Error('phrases : id dupliqué')
     for (const lvl of LEVELS) variants[lvl] = phrases
     const icon = typeof data.icon === 'string' && data.icon ? data.icon : '◆'
@@ -47,7 +51,7 @@ export function validateScenario(data: unknown): Scenario {
   for (const lvl of LEVELS) {
     const list = data.variants[lvl]
     if (!Array.isArray(list) || list.length === 0) throw new Error(`variants.${lvl} manquante ou vide`)
-    const phrases = list.map((p, i) => phrase(p, `variants.${lvl}[${i}]`, lang))
+    const phrases = cast(list.map((p, i) => phrase(p, `variants.${lvl}[${i}]`, lang)))
     const seen = new Set<string>()
     for (const p of phrases) {
       if (seen.has(p.id)) throw new Error(`variants.${lvl} : id dupliqué « ${p.id} »`)
