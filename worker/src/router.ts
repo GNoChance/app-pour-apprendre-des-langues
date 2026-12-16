@@ -1,4 +1,5 @@
 import type { Env } from './db'
+import { aiRoutes } from './ai'
 import { authRoutes } from './auth'
 import { friendRoutes } from './friends'
 import { fail, HttpError } from './http'
@@ -9,7 +10,7 @@ export type Handler = (req: Request, env: Env, ctx: Ctx) => Promise<Response>
 export type Route = [method: string, pattern: string, handler: Handler]
 
 /** Les modules ajoutent leurs routes ici (voir les tâches suivantes). */
-export const ROUTES: Route[] = [...authRoutes, ...syncRoutes, ...friendRoutes]
+export const ROUTES: Route[] = [...authRoutes, ...syncRoutes, ...friendRoutes, ...aiRoutes]
 
 function match(pattern: string, path: string): Record<string, string> | null {
   const a = pattern.split('/')
