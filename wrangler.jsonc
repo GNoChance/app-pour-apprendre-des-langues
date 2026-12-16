@@ -12,7 +12,7 @@
     {
       "binding": "DB",
       "database_name": "holo-voyage-db",
-      "database_id": "00000000-0000-0000-0000-000000000000",
+      "database_id": "7f573fea-fd68-444b-946d-7c5e00ceffbb",
       "migrations_dir": "worker/migrations"
     }
   ]
