@@ -2,9 +2,9 @@ const ITERS = 100000 // plafond de PBKDF2 sur Workers
 
 const enc = new TextEncoder()
 const toHex = (b: ArrayBuffer | Uint8Array) => [...new Uint8Array(b)].map((x) => x.toString(16).padStart(2, '0')).join('')
-const fromHex = (h: string) => new Uint8Array((h.match(/../g) ?? []).map((x) => parseInt(x, 16)))
+const fromHex = (h: string): Uint8Array<ArrayBuffer> => new Uint8Array((h.match(/../g) ?? []).map((x) => parseInt(x, 16)))
 
-async function derive(pw: string, salt: Uint8Array, iters: number): Promise<string> {
+async function derive(pw: string, salt: Uint8Array<ArrayBuffer>, iters: number): Promise<string> {
   const key = await crypto.subtle.importKey('raw', enc.encode(pw), 'PBKDF2', false, ['deriveBits'])
   const bits = await crypto.subtle.deriveBits({ name: 'PBKDF2', hash: 'SHA-256', salt, iterations: iters }, key, 256)
   return toHex(bits)
