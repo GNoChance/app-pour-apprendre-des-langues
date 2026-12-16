@@ -3,6 +3,7 @@ import { svelte } from '@sveltejs/vite-plugin-svelte'
 import { VitePWA } from 'vite-plugin-pwa'
 
 export default defineConfig({
+  server: { proxy: { '/api': 'http://127.0.0.1:8787' } }, // `npm run dev:api` (wrangler dev) sert l'API en local
   plugins: [
     svelte(),
     VitePWA({
@@ -24,6 +25,7 @@ export default defineConfig({
         ],
       },
       workbox: {
+        navigateFallbackDenylist: [/^\/api\//],
         globPatterns: ['**/*.{js,css,html,woff2,woff,png,svg,json}'],
         runtimeCaching: [
           {

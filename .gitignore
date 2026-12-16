@@ -1,5 +1,7 @@
-node_modules
-dist
-.superpowers
 *.local
+.dev.vars
+.superpowers
+.wrangler
 dev-dist
+dist
+node_modules

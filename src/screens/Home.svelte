@@ -3,13 +3,15 @@
   import Panel from '../components/Panel.svelte'
   import Orbit from '../components/Orbit.svelte'
   import { getXp, getLevel } from '../lib/progress'
-  import { LANGS, LANG_INFO, type Lang } from '../content/types'
+  import { LANG_INFO, type Lang } from '../content/types'
+  import { avatarOf } from '../lib/avatars'
+  import type { UserInfo } from '../lib/account'
   import { acquiredCount } from '../lib/srs'
   import { duePhrases } from '../lib/extra'
   import { scenariosFor } from '../content'
   import { getStamps, bossId, bossUnlocked, isUnlocked } from '../lib/journey'
 
-  let { lang, onLang, onPlay, onChat, onReview, onSettings }: { lang: Lang; onLang: (l: Lang) => void; onPlay: (run: { id: string; lang: Lang }) => void; onChat: (run: { id: string; lang: Lang }) => void; onReview: () => void; onSettings: () => void } = $props()
+  let { lang, langs, user, onProfile, onLang, onPlay, onChat, onReview, onSettings }: { lang: Lang; langs: Lang[]; user: UserInfo | null; onProfile: () => void; onLang: (l: Lang) => void; onPlay: (run: { id: string; lang: Lang }) => void; onChat: (run: { id: string; lang: Lang }) => void; onReview: () => void; onSettings: () => void } = $props()
   let xp = $state(0), level = $state('A0'), acquired = $state(0), due = $state(0), stamps = $state<string[]>([]), selected = $state('')
   const scenarios = scenariosFor(lang)
   const boss = bossId(lang)
@@ -25,7 +27,9 @@
   const label = $derived(selected === boss ? 'Boss : test voyage' : (scenarios.find((s) => s.id === selected)?.title ?? ''))
 </script>
 
-<div class="langs" role="group" aria-label="Langue apprise">{#each LANGS as l}<button class="btn" class:on={l === lang} onclick={() => onLang(l)} aria-pressed={l === lang}>{LANG_INFO[l].flag} {LANG_INFO[l].name}</button>{/each}</div>
+<button class="btn btn-lg who" onclick={onProfile}>{user ? `${avatarOf(user.avatar).emoji} ${user.pseudo}` : '👤 Se connecter'}</button>
+
+<div class="langs" role="group" aria-label="Langue apprise" style="grid-template-columns: repeat({langs.length}, 1fr)">{#each langs as l}<button class="btn" class:on={l === lang} onclick={() => onLang(l)} aria-pressed={l === lang}>{LANG_INFO[l].flag} {LANG_INFO[l].name}</button>{/each}</div>
 
 <Panel title="Pilote · niveau {Math.floor(xp / 1000) + 1}">
   <div class="hud mono"><span>XP {lvlXp} / 1000</span><span>LANGUE {level}</span></div>
@@ -43,7 +47,8 @@
 <button class="btn" onclick={onSettings}>{empty ? '⚙ Réglages · restaurer une sauvegarde' : '⚙ Réglages'}</button>
 
 <style>
-  .langs { display: grid; grid-template-columns: repeat(3, 1fr); gap: 6px; }
+  .who { justify-self: end; }
+  .langs { display: grid; gap: 6px; }
   .langs .btn { padding: 8px 4px; font-size: 11px; }
   .langs .on { background: #4fd8ff55; color: var(--hi); }
   .hud { display: flex; justify-content: space-between; font-size: 12px; color: var(--c2); }

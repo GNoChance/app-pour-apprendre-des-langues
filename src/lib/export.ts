@@ -6,7 +6,8 @@ const VERSION = 1
 
 type Dump = { version: number; exportedAt: string; cards: { id: string; card: Card }[]; meta: MetaRow[]; extra?: ExtraRow[] }
 
-const PRIVATE_KEYS = ['ai']
+/** Jamais exportées : session, état de synchro (propres à l'appareil) et ancienne config IA. */
+const PRIVATE_KEYS = ['ai', 'account', 'syncCursor', 'xpSynced']
 
 export async function exportProgress(): Promise<string> {
   const dump: Dump = {
@@ -68,9 +69,9 @@ export async function importProgress(json: string): Promise<void> {
   const extra = (Array.isArray(d.extra) ? d.extra : []).filter((x): x is ExtraRow => !!x && typeof x.id === 'string' && typeof x.en === 'string' && typeof x.fr === 'string')
   await db.transaction('rw', db.cards, db.meta, db.extra, async () => {
     await db.cards.clear()
-    const ai = await db.meta.get('ai')
+    const keep = (await db.meta.toArray()).filter((m) => PRIVATE_KEYS.includes(m.key) && m.key !== 'ai')
     await db.meta.clear()
-    if (ai) await db.meta.put(ai)
+    await db.meta.bulkPut(keep)
     await db.extra.clear()
     await db.extra.bulkPut(extra)
     await db.cards.bulkPut(cards)

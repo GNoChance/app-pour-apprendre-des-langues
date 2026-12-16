@@ -4,10 +4,13 @@ export async function getXp(): Promise<number> {
   return ((await db.meta.get('xp'))?.value as number | undefined) ?? 0
 }
 
-export async function addXp(n: number): Promise<number> {
-  const total = (await getXp()) + n
-  await db.meta.put({ key: 'xp', value: total })
-  return total
+export async function addXp(n: number, lang = 'en'): Promise<number> {
+  return db.transaction('rw', db.meta, db.xpLog, async () => {
+    const total = (await getXp()) + n
+    await db.meta.put({ key: 'xp', value: total })
+    await db.xpLog.add({ id: crypto.randomUUID(), at: Date.now(), amount: n, lang, weekly: true, sent: 0 })
+    return total
+  })
 }
 
 import { LANGS, LEVELS, type Lang, type Level } from '../content/types'
@@ -48,4 +51,17 @@ export async function isPlaced(lang: Lang = 'en'): Promise<boolean> {
 
 export async function setPlaced(lang: Lang = 'en'): Promise<void> {
   await db.meta.put({ key: langKey('placed', lang), value: true })
+}
+
+/** Langues proposées à l'accueil (réglage de profil, synchronisé). Toutes par défaut. */
+export async function getEnabledLangs(): Promise<Lang[]> {
+  const v = (await db.meta.get('langs'))?.value
+  const ok = Array.isArray(v) ? LANGS.filter((l) => v.includes(l)) : []
+  return ok.length ? ok : [...LANGS]
+}
+
+export async function setEnabledLangs(langs: Lang[]): Promise<void> {
+  const ok = LANGS.filter((l) => langs.includes(l))
+  if (!ok.length || ok.length !== new Set(langs).size) throw new Error('Choisis au moins une langue.')
+  await db.meta.put({ key: 'langs', value: ok })
 }
