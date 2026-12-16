@@ -26,6 +26,14 @@ describe('synchro', () => {
     await sync(env, a, { cards: [{ id: 'c', data: { v: 'same-time' }, updatedAt: 20 }] })
     expect((await sync(env, a, {})).body.cards[0].data).toEqual({ v: 'new' })
   })
+  it('un envoi refusé (plus ancien) renvoie la ligne gagnante pour que l’appareil converge', async () => {
+    const env = makeEnv(); const a = await signup(env, 'ana'); const b = await second(env)
+    await sync(env, a, { cards: [{ id: 'c', data: { v: 'serveur' }, updatedAt: 50 }], kv: [{ key: 'rate', value: 1.2, updatedAt: 50 }] })
+    const first = await sync(env, b, {})
+    const r = await sync(env, b, { cursor: first.body.cursor, cards: [{ id: 'c', data: { v: 'retard' }, updatedAt: 40 }], kv: [{ key: 'rate', value: 0.7, updatedAt: 40 }] })
+    expect(r.body.cards).toEqual([{ id: 'c', data: { v: 'serveur' }, updatedAt: 50 }])
+    expect(r.body.kv).toEqual([{ key: 'rate', value: 1.2, updatedAt: 50 }])
+  })
   it('un réglage plus récent gagne', async () => {
     const env = makeEnv(); const a = await signup(env, 'ana')
     await sync(env, a, { kv: [{ key: 'rate', value: 0.9, updatedAt: 5 }] })

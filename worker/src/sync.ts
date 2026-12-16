@@ -73,11 +73,15 @@ const sync = requireAuth(async (req, env, { now }, user) => {
   ).bind(user.id).first<{ m: number | null }>()
   const at = Math.max(now, (maxRow?.m ?? 0) + 1)
   const stmts = []
+  const rejected: { type: 'card' | 'kv'; id: string }[] = []
   let wrote = false
 
   for (const c of input.cards) {
     const old = await db.prepare('SELECT updated_at FROM cards WHERE user_id = ? AND id = ?').bind(user.id, c.id).first<{ updated_at: number }>()
-    if (old && c.updatedAt <= old.updated_at) continue
+    if (old && c.updatedAt <= old.updated_at) {
+      rejected.push({ type: 'card', id: c.id })
+      continue
+    }
     stmts.push(db.prepare(
       'INSERT INTO cards (user_id, id, data, updated_at, server_at) VALUES (?, ?, ?, ?, ?) ON CONFLICT(user_id, id) DO UPDATE SET data = excluded.data, updated_at = excluded.updated_at, server_at = excluded.server_at',
     ).bind(user.id, c.id, JSON.stringify(c.data), c.updatedAt, at))
@@ -92,7 +96,10 @@ const sync = requireAuth(async (req, env, { now }, user) => {
       if (old && merged.length === (JSON.parse(old.value) as unknown[]).length) continue
       value = merged
       updatedAt = Math.max(k.updatedAt, old?.updated_at ?? 0)
-    } else if (old && k.updatedAt <= old.updated_at) continue
+    } else if (old && k.updatedAt <= old.updated_at) {
+      rejected.push({ type: 'kv', id: k.key })
+      continue
+    }
     stmts.push(db.prepare(
       'INSERT INTO kv (user_id, key, value, updated_at, server_at) VALUES (?, ?, ?, ?, ?) ON CONFLICT(user_id, key) DO UPDATE SET value = excluded.value, updated_at = excluded.updated_at, server_at = excluded.server_at',
     ).bind(user.id, k.key, JSON.stringify(value), updatedAt, at))
@@ -107,6 +114,19 @@ const sync = requireAuth(async (req, env, { now }, user) => {
   const totals = await db.prepare(
     'SELECT COALESCE(SUM(amount), 0) AS total, COALESCE(SUM(CASE WHEN weekly = 1 AND at >= ? THEN amount ELSE 0 END), 0) AS week FROM xp_events WHERE user_id = ?',
   ).bind(parisWeekStart(now), user.id).first<{ total: number; week: number }>()
+
+  // Les envois refusés (plus anciens que le serveur) renvoient la ligne gagnante : l'appareil converge même si son horloge avance mal.
+  const seen = new Set([...pulledCards.map((r) => `card:${r.id}`), ...pulledKv.map((r) => `kv:${r.key}`)])
+  for (const r of rejected) {
+    if (seen.has(`${r.type}:${r.id}`)) continue
+    if (r.type === 'card') {
+      const row = await db.prepare('SELECT id, data, updated_at, server_at FROM cards WHERE user_id = ? AND id = ?').bind(user.id, r.id).first<(typeof pulledCards)[number]>()
+      if (row) pulledCards.push({ ...row, server_at: 0 })
+    } else {
+      const row = await db.prepare('SELECT key, value, updated_at, server_at FROM kv WHERE user_id = ? AND key = ?').bind(user.id, r.id).first<(typeof pulledKv)[number]>()
+      if (row) pulledKv.push({ ...row, server_at: 0 })
+    }
+  }
 
   const pulledMax = Math.max(0, ...pulledCards.map((r) => r.server_at), ...pulledKv.map((r) => r.server_at))
   return json(200, {

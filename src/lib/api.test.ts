@@ -34,11 +34,11 @@ describe('client d’API', () => {
   })
   it('erreur réseau → ApiError(0)', async () => {
     const f = vi.fn(async () => { throw new TypeError('offline') })
-    const e = await api('/api/me', {}, f as unknown as typeof fetch).catch((x) => x)
+    const e: any = await api('/api/me', {}, f as unknown as typeof fetch).catch((x) => x)
     expect(e).toBeInstanceOf(ApiError); expect(e.status).toBe(0)
   })
   it('429 expose retryAfter ; 204 renvoie undefined', async () => {
-    const e = await api('/api/login', {}, reply(429, { error: 'Trop d’essais.', retryAfter: 120 }) as unknown as typeof fetch).catch((x) => x)
+    const e: any = await api('/api/login', {}, reply(429, { error: 'Trop d’essais.', retryAfter: 120 }) as unknown as typeof fetch).catch((x) => x)
     expect(e.retryAfter).toBe(120)
     expect(await api('/api/logout', { method: 'POST' }, reply(204) as unknown as typeof fetch)).toBeUndefined()
   })
