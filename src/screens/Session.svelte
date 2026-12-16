@@ -45,7 +45,7 @@
     const earned = gain + (combo >= 3 ? 5 : 0)
     xp += earned
     await reviewCard(step.phrase.id, rating)
-    await addXp(earned)
+    await addXp(earned, run.lang)
     hintShown = false; revealed = false
     if (i + 1 >= steps.length) await finish(); else i++
   })
