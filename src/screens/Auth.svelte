@@ -42,5 +42,5 @@
 <button class="btn btn-lg" onclick={onSkip}>Continuer sans compte</button>
 
 <style>
-  .on { background: #4fd8ff55; color: var(--hi); }
+  .on { background: var(--on); color: var(--hi); }
 </style>

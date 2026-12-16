@@ -47,5 +47,5 @@
   .user { padding: 10px 0; border-top: 1px solid var(--line); display: grid; gap: 8px; font-size: 16px; }
   .off { opacity: 0.6; }
   .q { display: flex; gap: 8px; align-items: center; }
-  .q input { width: 90px; min-height: 48px; background: #04111a; color: var(--text); border: 1px solid var(--line); padding: 0 8px; font-size: 16px; }
+  .q input { width: 90px; min-height: 48px; background: var(--input-bg); color: var(--text); border: 1px solid var(--line); padding: 0 8px; font-size: 16px; }
 </style>

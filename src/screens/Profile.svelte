@@ -102,8 +102,8 @@
 
 <style>
   .avatars { display: grid; grid-template-columns: repeat(6, 1fr); gap: 8px; margin: 10px 0; }
-  .av { min-height: 48px; font-size: 24px; background: #04111a; border: 1px solid var(--line); color: var(--text); }
-  .av.on { border-color: var(--c2); background: #ffb54733; }
+  .av { min-height: 48px; font-size: 24px; background: var(--input-bg); border: 1px solid var(--line); color: var(--text); }
+  .av.on { border-color: var(--c2); background: var(--amber-bg); }
   .chk { font-size: 16px; display: flex; gap: 8px; align-items: center; min-height: 44px; }
   .chk input { width: 22px; height: 22px; accent-color: var(--c); }
   .danger { border-color: var(--err); color: var(--err); }

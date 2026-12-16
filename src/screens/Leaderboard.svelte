@@ -36,9 +36,9 @@
 <button class="btn btn-lg" onclick={onDone}>‹ Retour</button>
 
 <style>
-  .on { background: #4fd8ff55; color: var(--hi); }
+  .on { background: var(--on); color: var(--hi); }
   ol { list-style: none; padding: 0; margin: 8px 0 0; display: grid; gap: 6px; }
   li { display: grid; grid-template-columns: 28px 1fr auto; gap: 8px; align-items: center; font-size: 18px; padding: 6px 8px; border: 1px solid var(--line); }
-  li.me { border-color: var(--c2); background: #ffb54722; }
+  li.me { border-color: var(--c2); background: var(--amber-bg); }
   .rk { font-family: var(--font-mono); color: var(--c); }
 </style>

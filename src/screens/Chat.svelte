@@ -60,13 +60,13 @@
 <style>
   .log { display: flex; flex-direction: column; gap: 8px; }
   .log p { margin: 0; padding: 10px 12px; max-width: 88%; border: 1px solid var(--line); font-size: 19px; }
-  .assistant { background: #4fd8ff12; align-self: flex-start; }
-  .user { align-self: flex-end; background: #4ade8018; border-color: var(--ok) !important; }
+  .assistant { background: var(--msg-bg); align-self: flex-start; }
+  .user { align-self: flex-end; background: var(--ok-bg); border-color: var(--ok) !important; }
   .corr { margin: 0 0 6px; } .corr b { color: var(--ok); } s { color: var(--err); }
   .amb { color: var(--c2); font-size: 12px; } .err { color: var(--err); margin: 0; }
   .sugg { display: grid; gap: 8px; }
   .sg { text-transform: none; letter-spacing: 0; font-family: var(--font-ui); font-size: 18px; justify-content: flex-start; }
   form { display: grid; grid-template-columns: 1fr auto; gap: 8px; }
-  input { min-height: 48px; background: #04111a; color: var(--text); border: 1px solid var(--c); padding: 0 12px; font: inherit; }
+  input { min-height: 48px; background: var(--input-bg); color: var(--text); border: 1px solid var(--c); padding: 0 12px; font: inherit; }
   form .btn-primary { width: auto; min-height: 48px; }
 </style>

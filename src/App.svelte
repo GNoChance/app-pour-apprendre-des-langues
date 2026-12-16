@@ -15,7 +15,8 @@
   import Admin from './screens/Admin.svelte'
   import { getAccount, fetchMe, type UserInfo } from './lib/account'
   import { startAutoSync, syncNow, type SyncResult } from './lib/sync'
-  import { getEnabledLangs, getLang, isPlaced, setLang } from './lib/progress'
+  import { getEnabledLangs, getLang, getTheme, isPlaced, setLang } from './lib/progress'
+  import { applyTheme } from './lib/themes'
   import type { Lang } from './content/types'
   import { db, requestPersistence } from './lib/db'
   import { unlockAudio, warmAudio } from './lib/audio'
@@ -59,6 +60,7 @@
   async function settle() {
     langs = await getEnabledLangs()
     lang = await getLang()
+    applyTheme(await getTheme())
     if (!langs.includes(lang)) { lang = langs[0]; await setLang(lang) }
     if (screen === 'home' && !(await isPlaced(lang))) screen = 'placement'
   }

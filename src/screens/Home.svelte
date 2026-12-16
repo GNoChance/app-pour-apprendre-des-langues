@@ -50,10 +50,10 @@
   .who { justify-self: end; }
   .langs { display: grid; gap: 6px; }
   .langs .btn { padding: 8px 4px; font-size: 11px; }
-  .langs .on { background: #4fd8ff55; color: var(--hi); }
+  .langs .on { background: var(--on); color: var(--hi); }
   .hud { display: flex; justify-content: space-between; font-size: 12px; color: var(--c2); }
   .bar { height: 8px; border: 1px solid var(--c); margin-top: 6px; }
-  .bar i { display: block; height: 100%; background: linear-gradient(90deg, #4fd8ff66, var(--c)); box-shadow: 0 0 8px var(--c); }
+  .bar i { display: block; height: 100%; background: linear-gradient(90deg, color-mix(in srgb, var(--c) 40%, transparent), var(--c)); box-shadow: 0 0 8px var(--c); }
   .pass { display: flex; gap: 10px; justify-content: center; font-size: 26px; }
   .off { opacity: 0.2; filter: grayscale(1); }
   .center { text-align: center; margin: 0; }

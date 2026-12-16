@@ -1,4 +1,5 @@
 import { db } from './db'
+import { DEFAULT_THEME, THEMES } from './themes'
 
 export async function getXp(): Promise<number> {
   return ((await db.meta.get('xp'))?.value as number | undefined) ?? 0
@@ -64,4 +65,13 @@ export async function setEnabledLangs(langs: Lang[]): Promise<void> {
   const ok = LANGS.filter((l) => langs.includes(l))
   if (!ok.length || ok.length !== new Set(langs).size) throw new Error('Choisis au moins une langue.')
   await db.meta.put({ key: 'langs', value: ok })
+}
+
+export async function getTheme(): Promise<string> {
+  const v = (await db.meta.get('theme'))?.value
+  return typeof v === 'string' && THEMES.some((t) => t.id === v) ? v : DEFAULT_THEME
+}
+
+export async function setTheme(id: string): Promise<void> {
+  await db.meta.put({ key: 'theme', value: id })
 }
