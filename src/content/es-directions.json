@@ -1,0 +1,14 @@
+{"id":"es-directions","title":"Demander son chemin","lang":"es","icon":"🧭","order":11,"cefr":"A2","phrases":[
+{"id":"es-directions-01","en":"Perdone, ¿sabe dónde está la estación?","fr":"Excusez-moi, vous savez où est la gare ?","audio":"es-directions-01.mp3","hint":"Perdone, ¿sabe dónde …","vocab":["estación"]},
+{"id":"es-directions-02","en":"Sí, siga recto y gire a la derecha.","fr":"Oui, continuez tout droit et tournez à droite.","audio":"es-directions-02.mp3","hint":"Sí, siga recto …","vocab":["recto","derecha"]},
+{"id":"es-directions-03","en":"¿Está lejos de aquí andando?","fr":"C'est loin d'ici à pied ?","audio":"es-directions-03.mp3","hint":"¿Está lejos …","vocab":["lejos","andando"]},
+{"id":"es-directions-04","en":"No, está a unos diez minutos.","fr":"Non, c'est à environ dix minutes.","audio":"es-directions-04.mp3","hint":"No, está …","vocab":["minutos"]},
+{"id":"es-directions-05","en":"¿Hay que cruzar la plaza grande?","fr":"Faut-il traverser la grande place ?","audio":"es-directions-05.mp3","hint":"¿Hay que …","vocab":["cruzar","plaza"]},
+{"id":"es-directions-06","en":"Sí, cruce la plaza y verá un supermercado.","fr":"Oui, traversez la place et vous verrez un supermarché.","audio":"es-directions-06.mp3","hint":"Sí, cruce la …","vocab":["cruce","supermercado"]},
+{"id":"es-directions-07","en":"¿Y la estación está al lado?","fr":"Et la gare est juste à côté ?","audio":"es-directions-07.mp3","hint":"¿Y la estación …","vocab":["estación","lado"]},
+{"id":"es-directions-08","en":"Justo enfrente, no tiene pérdida.","fr":"Juste en face, vous ne pouvez pas la rater.","audio":"es-directions-08.mp3","hint":"Justo enfrente, …","vocab":["enfrente","pérdida"]},
+{"id":"es-directions-09","en":"Muchas gracias, es usted muy amable.","fr":"Merci beaucoup, vous êtes très aimable.","audio":"es-directions-09.mp3","hint":"Muchas gracias, es …","vocab":["gracias","amable"]},
+{"id":"es-directions-10","en":"De nada. Si se pierde, pregunte otra vez.","fr":"De rien. Si vous vous perdez, redemandez.","audio":"es-directions-10.mp3","hint":"De nada. Si …","vocab":["pierde","pregunte"]},
+{"id":"es-directions-11","en":"Creo que ya he llegado. ¿Es aquí?","fr":"Je crois que je suis arrivé. C'est ici ?","audio":"es-directions-11.mp3","hint":"Creo que ya …","vocab":["llegado","aquí"]},
+{"id":"es-directions-12","en":"Sí, es esta. ¡Buen viaje!","fr":"Oui, c'est celle-ci. Bon voyage !","audio":"es-directions-12.mp3","hint":"Sí, es …","vocab":["viaje"]}
+]}

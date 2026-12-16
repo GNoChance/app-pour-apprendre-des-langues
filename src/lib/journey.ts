@@ -1,4 +1,4 @@
-import type { Lang, Scenario } from '../content/types'
+import { CEFRS, type Cefr, type Lang, type Scenario } from '../content/types'
 import { db } from './db'
 import { shuffle, type Rng } from './rand'
 import type { StepState } from './session'
@@ -7,6 +7,22 @@ export const STAMP_THRESHOLD = 0.8
 export const BOSS_ID = 'boss'
 export const BOSS_STEPS = 10
 export const bossId = (lang: Lang = 'en') => (lang === 'en' ? BOSS_ID : `${BOSS_ID}-${lang}`)
+
+/** A1 garde les anciens ids (tampons existants) ; les autres : `boss-b1`, `boss-it-b1`… */
+export const bossIdAt = (lang: Lang, cefr: Cefr = 'A1') => (cefr === 'A1' ? bossId(lang) : lang === 'en' ? `${BOSS_ID}-${cefr.toLowerCase()}` : `${BOSS_ID}-${lang}-${cefr.toLowerCase()}`)
+
+/** Niveau d'un id de boss (`boss-it-b1` → B1 ; `boss`, `boss-it` → A1). */
+export const bossCefr = (id: string): Cefr => {
+  const m = /-([abc][12])$/.exec(id)
+  return m ? (m[1].toUpperCase() as Cefr) : 'A1'
+}
+
+/** Niveau CECR après tamponnage : on monte d'un cran quand tous les scénarios du niveau ET son boss sont tamponnés. */
+export function cefrAfter(cefr: Cefr, scenarios: Scenario[], stamps: string[], lang: Lang): Cefr {
+  const i = CEFRS.indexOf(cefr)
+  const done = scenarios.length > 0 && scenarios.every((s) => stamps.includes(s.id)) && stamps.includes(bossIdAt(lang, cefr))
+  return done ? CEFRS[Math.min(i + 1, CEFRS.length - 1)] : cefr
+}
 
 export async function getStamps(): Promise<string[]> {
   const v = (await db.meta.get('stamps'))?.value

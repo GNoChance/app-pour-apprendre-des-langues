@@ -1,0 +1,14 @@
+{"id":"directions","title":"Demander son chemin","lang":"en","icon":"🧭","order":11,"cefr":"A2","phrases":[
+{"id":"directions-01","en":"Excuse me, where is the train station?","fr":"Excusez-moi, où est la gare ?","audio":"directions-01.mp3","hint":"Excuse me, where …","vocab":["where","station"]},
+{"id":"directions-02","en":"It's not far. Go straight down this street.","fr":"Ce n'est pas loin. Allez tout droit dans cette rue.","audio":"directions-02.mp3","hint":"It's not far. Go …","vocab":["far","straight"]},
+{"id":"directions-03","en":"How long does it take? I have a heavy bag.","fr":"Il faut combien de temps ? J'ai un sac lourd.","audio":"directions-03.mp3","hint":"How long does it …","vocab":["heavy","bag"]},
+{"id":"directions-04","en":"About ten minutes on foot. Then turn left at the traffic light.","fr":"Environ dix minutes à pied. Ensuite, tournez à gauche au feu.","audio":"directions-04.mp3","hint":"About ten minutes on …","vocab":["minutes","left"]},
+{"id":"directions-05","en":"Left at the traffic light. And then?","fr":"À gauche au feu. Et ensuite ?","audio":"directions-05.mp3","hint":"Left at the traffic …","vocab":["traffic","light"]},
+{"id":"directions-06","en":"Then you'll see a big bank on the corner. The station is just behind it.","fr":"Ensuite, vous verrez une grande banque au coin. La gare est juste derrière.","audio":"directions-06.mp3","hint":"Then you'll see a …","vocab":["bank","behind"]},
+{"id":"directions-07","en":"Great, thank you. Is there a bus to the airport?","fr":"Super, merci. Il y a un bus pour l'aéroport ?","audio":"directions-07.mp3","hint":"Great, thank you. Is …","vocab":["bus","airport"]},
+{"id":"directions-08","en":"Yes, the number twelve. The stop is across the street.","fr":"Oui, le numéro douze. L'arrêt est de l'autre côté de la rue.","audio":"directions-08.mp3","hint":"Yes, the number twelve. …","vocab":["stop","across"]},
+{"id":"directions-09","en":"Sorry, could you say that again, more slowly?","fr":"Pardon, pourriez-vous répéter, plus lentement ?","audio":"directions-09.mp3","hint":"Sorry, could you say …","vocab":["again","slowly"]},
+{"id":"directions-10","en":"Of course. Cross the street, and the stop is next to the pharmacy.","fr":"Bien sûr. Traversez la rue, l'arrêt est à côté de la pharmacie.","audio":"directions-10.mp3","hint":"Of course. Cross the …","vocab":["cross","pharmacy"]},
+{"id":"directions-11","en":"Now I understand. Thanks a lot for your help!","fr":"Maintenant je comprends. Merci beaucoup pour votre aide !","audio":"directions-11.mp3","hint":"Now I understand. Thanks …","vocab":["understand","help"]},
+{"id":"directions-12","en":"You're welcome. Have a nice trip!","fr":"Je vous en prie. Bon voyage !","audio":"directions-12.mp3","hint":"You're welcome. Have …","vocab":["welcome","trip"]}
+]}

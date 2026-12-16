@@ -1,0 +1,14 @@
+{"id":"es-aboutme","title":"Parler de soi","lang":"es","icon":"🙋","order":12,"cefr":"A2","phrases":[
+{"id":"es-aboutme-01","en":"Hola, me llamo Marta, ¿y tú?","fr":"Salut, je m'appelle Marta, et toi ?","audio":"es-aboutme-01.mp3","hint":"Hola, me llamo …","vocab":["llamo"]},
+{"id":"es-aboutme-02","en":"Yo me llamo Pablo, soy de Lyon.","fr":"Moi, je m'appelle Pablo, je suis de Lyon.","audio":"es-aboutme-02.mp3","hint":"Yo me llamo …","vocab":["llamo","soy"]},
+{"id":"es-aboutme-03","en":"¿Y a qué te dedicas, Pablo?","fr":"Et que fais-tu dans la vie, Pablo ?","audio":"es-aboutme-03.mp3","hint":"¿Y a qué …","vocab":["dedicas"]},
+{"id":"es-aboutme-04","en":"Trabajo en una oficina y estudio español.","fr":"Je travaille dans un bureau et j'étudie l'espagnol.","audio":"es-aboutme-04.mp3","hint":"Trabajo en una …","vocab":["trabajo","oficina","estudio"]},
+{"id":"es-aboutme-05","en":"¿Y por qué quieres aprender español?","fr":"Et pourquoi veux-tu apprendre l'espagnol ?","audio":"es-aboutme-05.mp3","hint":"¿Y por qué …","vocab":["aprender"]},
+{"id":"es-aboutme-06","en":"Porque mi novia es de Sevilla.","fr":"Parce que ma copine est de Séville.","audio":"es-aboutme-06.mp3","hint":"Porque mi …","vocab":["novia","Sevilla"]},
+{"id":"es-aboutme-07","en":"¡Qué bien! ¿Has estado alguna vez allí?","fr":"Super ! Tu y es déjà allé ?","audio":"es-aboutme-07.mp3","hint":"¡Qué bien! ¿Has …","vocab":["estado","allí"]},
+{"id":"es-aboutme-08","en":"Sí, he estado allí dos veces.","fr":"Oui, j'y suis allé deux fois.","audio":"es-aboutme-08.mp3","hint":"Sí, he …","vocab":["estado","veces"]},
+{"id":"es-aboutme-09","en":"¿Tienes hermanos o vives solo?","fr":"Tu as des frères et sœurs, ou tu vis seul ?","audio":"es-aboutme-09.mp3","hint":"¿Tienes hermanos …","vocab":["hermanos","vives"]},
+{"id":"es-aboutme-10","en":"Tengo una hermana y vivo con ella.","fr":"J'ai une sœur et je vis avec elle.","audio":"es-aboutme-10.mp3","hint":"Tengo una hermana …","vocab":["hermana","vivo"]},
+{"id":"es-aboutme-11","en":"¿Qué haces los fines de semana?","fr":"Que fais-tu le week-end ?","audio":"es-aboutme-11.mp3","hint":"¿Qué haces …","vocab":["haces","semana"]},
+{"id":"es-aboutme-12","en":"Paseo, leo y salgo con mis amigos.","fr":"Je me promène, je lis et je sors avec mes amis.","audio":"es-aboutme-12.mp3","hint":"Paseo, leo y …","vocab":["paseo","amigos"]}
+]}

@@ -1,4 +1,4 @@
-import { LANGS, LEVELS, type Lang, type Phrase, type Scenario } from './types'
+import { CEFRS, LANGS, LEVELS, type Cefr, type Lang, type Phrase, type Scenario } from './types'
 
 const isObj = (v: unknown): v is Record<string, unknown> => typeof v === 'object' && v !== null && !Array.isArray(v)
 
@@ -30,8 +30,19 @@ export function validateScenario(data: unknown): Scenario {
   if (!LANGS.includes(data.lang as Lang)) throw new Error(`scenario.lang doit valoir ${LANGS.join(', ')}`)
   const lang = data.lang as Lang
   if (lang !== 'en' && !id.startsWith(`${lang}-`)) throw new Error(`scenario.id doit être préfixé par « ${lang}- » (pas de collision entre langues)`)
-  if (!isObj(data.variants)) throw new Error('scenario.variants manquant')
+  if (id.startsWith('boss') || id.startsWith('ai-') || id.startsWith('extra:') || id.includes(':')) throw new Error(`scenario.id « ${id} » réservé (boss, ai-, extra:)`)
+  const cefr = (data.cefr ?? 'A1') as Cefr
+  if (!CEFRS.includes(cefr)) throw new Error(`scenario.cefr doit valoir ${CEFRS.join(', ')}`)
   const variants = {} as Scenario['variants']
+  if (data.phrases !== undefined) {
+    if (!Array.isArray(data.phrases) || data.phrases.length === 0) throw new Error('scenario.phrases manquante ou vide')
+    const phrases = data.phrases.map((p, i) => phrase(p, `phrases[${i}]`, lang))
+    if (new Set(phrases.map((p) => p.id)).size !== phrases.length) throw new Error('phrases : id dupliqué')
+    for (const lvl of LEVELS) variants[lvl] = phrases
+    const icon = typeof data.icon === 'string' && data.icon ? data.icon : '◆'
+    return { id, title, lang, icon, order: typeof data.order === 'number' ? data.order : 99, cefr, variants }
+  }
+  if (!isObj(data.variants)) throw new Error('scenario.variants manquant')
   for (const lvl of LEVELS) {
     const list = data.variants[lvl]
     if (!Array.isArray(list) || list.length === 0) throw new Error(`variants.${lvl} manquante ou vide`)
@@ -45,7 +56,7 @@ export function validateScenario(data: unknown): Scenario {
   }
   const icon = typeof data.icon === 'string' && data.icon ? data.icon : '◆'
   const order = typeof data.order === 'number' ? data.order : 99
-  return { id, title, lang, icon, order, variants }
+  return { id, title, lang, icon, order, cefr, variants }
 }
 
 /** Les ids de phrases servent de clé de progression : ils doivent être uniques dans toute l'appli. */

@@ -1,0 +1,14 @@
+{"id":"market","title":"Au marché","lang":"en","icon":"🛒","order":10,"cefr":"A2","phrases":[
+{"id":"market-01","en":"Good morning! What can I get you?","fr":"Bonjour ! Qu'est-ce que je vous sers ?","audio":"market-01.mp3","hint":"Good morning! What …","vocab":["morning","get"]},
+{"id":"market-02","en":"I'd like a kilo of apples, please.","fr":"Je voudrais un kilo de pommes, s'il vous plaît.","audio":"market-02.mp3","hint":"I'd like a kilo …","vocab":["kilo","apples"]},
+{"id":"market-03","en":"Sure. Do you want the red ones?","fr":"Bien sûr. Vous voulez les rouges ?","audio":"market-03.mp3","hint":"Sure. Do you …","vocab":["want","red"]},
+{"id":"market-04","en":"No, the green ones, please. Are they sweet?","fr":"Non, les vertes, s'il vous plaît. Elles sont sucrées ?","audio":"market-04.mp3","hint":"No, the green ones, …","vocab":["green","sweet"]},
+{"id":"market-05","en":"They're a little sour, but very fresh.","fr":"Elles sont un peu acides, mais très fraîches.","audio":"market-05.mp3","hint":"They're a little sour, …","vocab":["sour","fresh"]},
+{"id":"market-06","en":"Okay, I'll take them. How much is that?","fr":"D'accord, je les prends. Ça fait combien ?","audio":"market-06.mp3","hint":"Okay, I'll take them. …","vocab":["take","much"]},
+{"id":"market-07","en":"That's three dollars and fifty cents.","fr":"Ça fait trois dollars cinquante.","audio":"market-07.mp3","hint":"That's three dollars …","vocab":["dollars","cents"]},
+{"id":"market-08","en":"Do you have any strawberries today?","fr":"Vous avez des fraises aujourd'hui ?","audio":"market-08.mp3","hint":"Do you have any …","vocab":["strawberries","today"]},
+{"id":"market-09","en":"Yes, they came in this morning. Try one!","fr":"Oui, elles sont arrivées ce matin. Goûtez-en une !","audio":"market-09.mp3","hint":"Yes, they came in …","vocab":["came","try"]},
+{"id":"market-10","en":"Mmm, they're delicious! I'll take two boxes.","fr":"Mmm, elles sont délicieuses ! J'en prends deux barquettes.","audio":"market-10.mp3","hint":"Mmm, they're delicious! …","vocab":["delicious","boxes"]},
+{"id":"market-11","en":"Here you go. Anything else for you?","fr":"Voilà pour vous. Autre chose ?","audio":"market-11.mp3","hint":"Here you go. …","vocab":["anything","else"]},
+{"id":"market-12","en":"No, that's all. Can I pay by card?","fr":"Non, ce sera tout. Je peux payer par carte ?","audio":"market-12.mp3","hint":"No, that's all. …","vocab":["pay","card"]}
+]}

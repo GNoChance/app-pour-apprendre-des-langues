@@ -1,0 +1,14 @@
+{"id":"it-aboutme","title":"Parler de soi","lang":"it","icon":"🙋","order":12,"cefr":"A2","phrases":[
+{"id":"it-aboutme-01","en":"Piacere, mi chiamo Marco. E tu, come ti chiami?","fr":"Enchanté, je m'appelle Marco. Et toi, comment tu t'appelles ?","audio":"it-aboutme-01.mp3","hint":"Piacere, mi chiamo …","vocab":["piacere","mi chiamo"]},
+{"id":"it-aboutme-02","en":"Io sono Giulia, sono di Torino. E tu?","fr":"Moi c'est Giulia, je suis de Turin. Et toi ?","audio":"it-aboutme-02.mp3","hint":"Io sono Giulia, …","vocab":["sono di","Torino"]},
+{"id":"it-aboutme-03","en":"Io sono francese, vengo da Lione, nel sud-est.","fr":"Moi je suis français, je viens de Lyon, dans le sud-est.","audio":"it-aboutme-03.mp3","hint":"Io sono francese, …","vocab":["francese","vengo da"]},
+{"id":"it-aboutme-04","en":"Che lavoro fai? Io faccio la maestra.","fr":"Tu fais quoi comme travail ? Moi je suis institutrice.","audio":"it-aboutme-04.mp3","hint":"Che lavoro fai? …","vocab":["lavoro","maestra"]},
+{"id":"it-aboutme-05","en":"Lavoro in un ufficio, ma studio l'italiano la sera.","fr":"Je travaille dans un bureau, mais j'étudie l'italien le soir.","audio":"it-aboutme-05.mp3","hint":"Lavoro in un ufficio, …","vocab":["ufficio","studio","sera"]},
+{"id":"it-aboutme-06","en":"Perché hai deciso di imparare l'italiano?","fr":"Pourquoi as-tu décidé d'apprendre l'italien ?","audio":"it-aboutme-06.mp3","hint":"Perché hai deciso …","vocab":["deciso","imparare"]},
+{"id":"it-aboutme-07","en":"Perché amo l'Italia e a maggio vado a Roma.","fr":"Parce que j'aime l'Italie et en mai je vais à Rome.","audio":"it-aboutme-07.mp3","hint":"Perché amo l'Italia …","vocab":["amo","maggio"]},
+{"id":"it-aboutme-08","en":"Che bello! Hai fratelli o sorelle?","fr":"Génial ! Tu as des frères ou des sœurs ?","audio":"it-aboutme-08.mp3","hint":"Che bello! Hai …","vocab":["fratelli","sorelle"]},
+{"id":"it-aboutme-09","en":"Ho una sorella e un fratello più piccolo.","fr":"J'ai une sœur et un petit frère.","audio":"it-aboutme-09.mp3","hint":"Ho una sorella …","vocab":["sorella","fratello","piccolo"]},
+{"id":"it-aboutme-10","en":"Cosa ti piace fare nel tempo libero?","fr":"Qu'est-ce que tu aimes faire pendant ton temps libre ?","audio":"it-aboutme-10.mp3","hint":"Cosa ti piace …","vocab":["ti piace","tempo libero"]},
+{"id":"it-aboutme-11","en":"Mi piace cucinare, leggere e camminare in montagna.","fr":"J'aime cuisiner, lire et marcher en montagne.","audio":"it-aboutme-11.mp3","hint":"Mi piace cucinare, …","vocab":["cucinare","camminare","montagna"]},
+{"id":"it-aboutme-12","en":"Che coincidenza! Anch'io adoro camminare, andiamo insieme domenica?","fr":"Quelle coïncidence ! Moi aussi j'adore marcher, on y va ensemble dimanche ?","audio":"it-aboutme-12.mp3","hint":"Che coincidenza! Anch'io …","vocab":["coincidenza","insieme","domenica"]}
+]}

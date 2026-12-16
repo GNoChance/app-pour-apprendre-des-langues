@@ -5,6 +5,23 @@ import { listScenarios } from './index'
 
 const clone = () => JSON.parse(JSON.stringify(airport))
 
+describe('niveaux CECR', () => {
+  const nouveau = () => ({ id: 'market', title: 'Au marché', lang: 'en', icon: '🛒', order: 10, cefr: 'A2', phrases: [{ id: 'market-01', en: 'How much is it?', fr: 'Combien ça coûte ?', audio: 'market-01.mp3', hint: 'How much…', vocab: ['much'] }] })
+  it('un scénario sans cefr est A1 (les 5 voyages d’origine)', () => { expect(validateScenario(clone()).cefr).toBe('A1') })
+  it('le nouveau format « phrases » sert les trois niveaux d’aide', () => {
+    const s = validateScenario(nouveau())
+    expect(s.cefr).toBe('A2')
+    for (const l of ['A0', 'A1', 'A2'] as const) expect(s.variants[l].map((p) => p.id)).toEqual(['market-01'])
+  })
+  it('rejette un cefr inconnu, ou une liste « phrases » vide', () => {
+    expect(() => validateScenario({ ...nouveau(), cefr: 'D1' })).toThrow(/cefr/)
+    expect(() => validateScenario({ ...nouveau(), phrases: [] })).toThrow(/phrases/)
+  })
+  it('rejette un id de scénario réservé (boss, ai-, extra:)', () => {
+    expect(() => validateScenario({ ...nouveau(), id: 'boss-x' })).toThrow(/réservé/)
+  })
+})
+
 describe('validateScenario', () => {
   it('accepte le scénario Aéroport avec 3 variantes non vides', () => {
     const s = validateScenario(clone())

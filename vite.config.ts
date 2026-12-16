@@ -31,7 +31,7 @@ export default defineConfig({
           {
             urlPattern: /\/audio\/.*\.mp3$/,
             handler: 'CacheFirst',
-            options: { cacheName: 'audio', expiration: { maxEntries: 200 }, rangeRequests: true },
+            options: { cacheName: 'audio', expiration: { maxEntries: 1000 }, rangeRequests: true },
           },
         ],
       },

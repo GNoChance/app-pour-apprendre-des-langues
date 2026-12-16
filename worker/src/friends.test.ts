@@ -66,7 +66,7 @@ describe('fiche et stats', () => {
     const monday = Date.parse('2026-12-13T23:00:00Z')
     await push(env, b, {
       xp: [xp('e1', 100, monday + 3_600_000), xp('e2', 30, monday + 2 * 3_600_000), xp('e3', 20, monday + 26 * 3_600_000), xp('imp', 500, NOW - 5, false), xp('old', 9, monday - 86_400_000)],
-      kv: [{ key: 'level:it', value: 'A1', updatedAt: 1 }, { key: 'stamps', value: ['airport', 'restaurant', 'it-airport', 'boss'], updatedAt: 1 }],
+      kv: [{ key: 'level:it', value: 'A1', updatedAt: 1 }, { key: 'cefr:it', value: 'B2', updatedAt: 1 }, { key: 'stamps', value: ['airport', 'restaurant', 'it-airport', 'boss', 'boss-it-b1', 'boss-b1'], updatedAt: 1 }],
       cards: [
         { id: 'airport-01', data: { stability: 8, reps: 3, state: 2 }, updatedAt: 1 },
         { id: 'airport-02', data: { stability: 3, reps: 3, state: 2 }, updatedAt: 1 },
@@ -81,9 +81,9 @@ describe('fiche et stats', () => {
     expect(r.body).toEqual({
       pseudo: 'bob', avatar: 'a01', xpTotal: 659, xpWeek: 150, activeDaysWeek: 2,
       langs: [
-        { lang: 'en', level: 'A0', stamps: 3, acquired: 1 },
-        { lang: 'es', level: 'A0', stamps: 0, acquired: 1 },
-        { lang: 'it', level: 'A1', stamps: 1, acquired: 1 },
+        { lang: 'en', level: 'A0', cefr: 'A1', stamps: 4, acquired: 1 },
+        { lang: 'es', level: 'A0', cefr: 'A1', stamps: 0, acquired: 1 },
+        { lang: 'it', level: 'A1', cefr: 'B2', stamps: 2, acquired: 1 },
       ],
     })
   })

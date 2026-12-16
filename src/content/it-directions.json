@@ -1,0 +1,14 @@
+{"id":"it-directions","title":"Demander son chemin","lang":"it","icon":"🧭","order":11,"cefr":"A2","phrases":[
+{"id":"it-directions-01","en":"Scusi, sa dov'è la stazione centrale?","fr":"Excusez-moi, savez-vous où est la gare centrale ?","audio":"it-directions-01.mp3","hint":"Scusi, sa dov'è …","vocab":["dov'è","stazione"]},
+{"id":"it-directions-02","en":"Certo! Vada dritto e poi giri a destra.","fr":"Bien sûr ! Allez tout droit puis tournez à droite.","audio":"it-directions-02.mp3","hint":"Certo! Vada dritto …","vocab":["dritto","a destra"]},
+{"id":"it-directions-03","en":"È lontano da qui? Sono a piedi.","fr":"C'est loin d'ici ? Je suis à pied.","audio":"it-directions-03.mp3","hint":"È lontano da …","vocab":["lontano","a piedi"]},
+{"id":"it-directions-04","en":"No, ci vogliono circa dieci minuti a piedi.","fr":"Non, il faut environ dix minutes à pied.","audio":"it-directions-04.mp3","hint":"No, ci vogliono circa …","vocab":["ci vogliono","minuti"]},
+{"id":"it-directions-05","en":"Dopo il semaforo c'è una piazza con una fontana.","fr":"Après le feu, il y a une place avec une fontaine.","audio":"it-directions-05.mp3","hint":"Dopo il semaforo …","vocab":["semaforo","piazza"]},
+{"id":"it-directions-06","en":"Quindi devo attraversare la piazza, giusto?","fr":"Donc je dois traverser la place, c'est bien ça ?","audio":"it-directions-06.mp3","hint":"Quindi devo attraversare …","vocab":["attraversare","giusto"]},
+{"id":"it-directions-07","en":"Sì, e la stazione è di fronte alla chiesa.","fr":"Oui, et la gare est en face de l'église.","audio":"it-directions-07.mp3","hint":"Sì, e la …","vocab":["di fronte","chiesa"]},
+{"id":"it-directions-08","en":"Scusi, c'è una fermata dell'autobus qui vicino?","fr":"Excusez-moi, y a-t-il un arrêt de bus près d'ici ?","audio":"it-directions-08.mp3","hint":"Scusi, c'è una …","vocab":["fermata","autobus"]},
+{"id":"it-directions-09","en":"Sì, è all'angolo, accanto alla farmacia.","fr":"Oui, il est au coin, à côté de la pharmacie.","audio":"it-directions-09.mp3","hint":"Sì, è all'angolo, …","vocab":["all'angolo","accanto","farmacia"]},
+{"id":"it-directions-10","en":"Quale autobus devo prendere per il centro?","fr":"Quel bus dois-je prendre pour aller au centre ?","audio":"it-directions-10.mp3","hint":"Quale autobus devo …","vocab":["autobus","centro"]},
+{"id":"it-directions-11","en":"Il numero dodici, passa ogni dieci minuti.","fr":"Le numéro douze, il passe toutes les dix minutes.","audio":"it-directions-11.mp3","hint":"Il numero dodici, …","vocab":["passa","ogni"]},
+{"id":"it-directions-12","en":"Molto gentile, grazie mille per l'aiuto!","fr":"Très aimable, merci beaucoup pour votre aide !","audio":"it-directions-12.mp3","hint":"Molto gentile, grazie …","vocab":["gentile","aiuto"]}
+]}

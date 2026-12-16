@@ -1,4 +1,4 @@
-import type { Lang, Scenario } from './types'
+import type { Cefr, Lang, Scenario } from './types'
 import { assertUniqueIds, validateScenario } from './validate'
 
 const files = import.meta.glob('./*.json', { eager: true, import: 'default' })
@@ -28,3 +28,4 @@ export function findPhrase(id: string) {
 }
 
 export const scenariosFor = (lang: Lang): Scenario[] => listScenarios().filter((s) => s.lang === lang)
+export const scenariosAt = (lang: Lang, cefr: Cefr): Scenario[] => scenariosFor(lang).filter((s) => s.cefr === cefr)

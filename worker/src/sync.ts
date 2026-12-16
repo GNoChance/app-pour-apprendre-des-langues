@@ -10,7 +10,7 @@ const MAX_XP = 500
 const MAX_JSON = 20_000
 const MAX_BODY = 512_000 // 400 vraies cartes ≈ 100 Ko
 const IN_CHUNK = 90 // D1 : 100 paramètres liés au plus par requête
-const KV_KEY = /^(level|history|placed)(:[a-z]{2,8})?$|^(lang|rate|stamps|langs|theme)$/
+const KV_KEY = /^(level|history|placed|cefr)(:[a-z]{2,8})?$|^(lang|rate|stamps|langs|theme)$/
 
 type CardIn = { id: string; data: unknown; updatedAt: number }
 type KvIn = { key: string; value: unknown; updatedAt: number }

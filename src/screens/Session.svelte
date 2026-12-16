@@ -1,20 +1,20 @@
 <script lang="ts">
   import { onMount } from 'svelte'
   import Panel from '../components/Panel.svelte'
-  import { scenariosFor } from '../content'
+  import { scenariosFor, scenariosAt } from '../content'
   import { startSession, scoreStep, comboAfter, hintAvailable, type StepState } from '../lib/session'
   import { getLevel, getVoiceRate, addXp } from '../lib/progress'
   import { reviewCard } from '../lib/srs'
-  import { completeRun, buildBoss, bossId } from '../lib/journey'
+  import { completeRun, buildBoss, bossCefr, cefrAfter, getStamps } from '../lib/journey'
   import { recordRun, getHistory, nextLevel } from '../lib/level'
-  import { setLevel } from '../lib/progress'
-  import type { Lang, Level } from '../content/types'
+  import { setLevel, getCefr, setCefr } from '../lib/progress'
+  import { AID_LABEL, CEFR_LABEL, type Cefr, type Lang, type Level } from '../content/types'
   import { playPhrase } from '../lib/audio'
   import { guard } from '../lib/busy'
   import { listenOnce, similarity, speechSupported, MATCH_THRESHOLD } from '../lib/speech'
 
   let { run, onDone }: { run: { id: string; lang: Lang }; onDone: () => void } = $props()
-  let level = $state<Level>('A0'), title = $state(''), stamp = $state(false), newLevel = $state<Level | null>(null)
+  let level = $state<Level>('A0'), title = $state(''), stamp = $state(false), newLevel = $state<Level | null>(null), newCefr = $state<Cefr | null>(null)
   let steps = $state<StepState[]>([])
   let i = $state(0)
   let xp = $state(0), combo = $state(0), clean = $state(0)
@@ -26,10 +26,11 @@
     level = await getLevel(run.lang)
     rate = await getVoiceRate()
     const all = scenariosFor(run.lang)
-    if (run.id === bossId(run.lang)) { title = 'Boss · Test voyage'; steps = buildBoss(all) }
+    if (isBoss) { const c = bossCefr(run.id); title = `Boss · niveau ${c}`; steps = buildBoss(scenariosAt(run.lang, c)) }
     else { const sc = all.find((s) => s.id === run.id) ?? all[0]; title = sc.title; steps = startSession(sc, level) }
   })
 
+  const isBoss = run.id.startsWith('boss')
   const step = $derived(steps[i])
   const showEn = $derived(!!step && (step.mode === 'give' || revealed))
   const listen = () => step && playPhrase(step.phrase, { rate })
@@ -68,7 +69,12 @@
 
   async function finish() {
     stamp = await completeRun(run.id, clean, steps.length)
-    if (run.id !== bossId(run.lang)) {
+    if (stamp) {
+      const c = await getCefr(run.lang)
+      const nc = cefrAfter(c, scenariosAt(run.lang, c), await getStamps(), run.lang)
+      if (nc !== c) { await setCefr(nc, run.lang); newCefr = nc }
+    }
+    if (!isBoss) {
       await recordRun({ level, clean, total: steps.length }, run.lang)
       const nl = nextLevel(await getHistory(run.lang), level)
       if (nl !== level) { await setLevel(nl, run.lang); newLevel = nl }
@@ -82,7 +88,8 @@
     <h1 class="hud-title">{title}</h1>
     <p class="big">+{xp} XP · {clean}/{steps.length} sans aide</p>
     {#if stamp}<p class="ok">🛂 Tampon gagné !</p>{:else}<p class="muted">Il faut 80 % sans aide pour le tampon : rejoue pour l'obtenir.</p>{/if}
-    {#if newLevel}<p class="amb">Niveau de langue : {newLevel}</p>{/if}
+    {#if newCefr}<p class="ok">🎓 Nouveau niveau : {newCefr} · {CEFR_LABEL[newCefr]} !</p>{/if}
+    {#if newLevel}<p class="amb">Aide : {AID_LABEL[newLevel]}</p>{/if}
   </Panel>
   <button class="btn btn-primary" onclick={onDone}>▶ Continuer</button>
 {:else if step}

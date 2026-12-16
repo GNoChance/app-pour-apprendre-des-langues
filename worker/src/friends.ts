@@ -10,13 +10,13 @@ const pair = (x: number, y: number): [number, number] => (x < y ? [x, y] : [y, x
 
 type Profile = {
   pseudo: string; avatar: string; xpTotal: number; xpWeek: number; activeDaysWeek: number
-  langs: { lang: string; level: string; stamps: number; acquired: number }[]
+  langs: { lang: string; level: string; cefr: string; stamps: number; acquired: number }[]
 }
 
 /** Langue d'un identifiant de carte ou de tampon (sans préfixe = anglais). */
 export function langOfId(id: string): string {
-  let m = /^boss-([a-z]{2,8})$/.exec(id)
-  if (m) return m[1]
+  let m = /^boss(?:-([a-z]{2,3}))?(?:-[abc][12])?$/.exec(id)
+  if (m) return m[1] ?? 'en'
   if (/^ai-[^-]+$/.test(id)) return 'en' // ancien format sans langue
   m = /^ai-([a-z]{2,8})-/.exec(id)
   if (m) return m[1]
@@ -36,14 +36,16 @@ async function buildProfile(db: Db, u: { id: number; pseudo: string; avatar: str
   const kv = new Map((await db.prepare('SELECT key, value FROM kv WHERE user_id = ?').bind(u.id).all<{ key: string; value: string }>()).results.map((r) => [r.key, JSON.parse(r.value) as unknown]))
   const cards = (await db.prepare('SELECT id, data FROM cards WHERE user_id = ?').bind(u.id).all<{ id: string; data: string }>()).results
 
-  const langs = new Map<string, { level: string; stamps: number; acquired: number; touched: boolean }>()
+  const langs = new Map<string, { level: string; cefr: string; stamps: number; acquired: number; touched: boolean }>()
   const get = (l: string) => {
-    if (!langs.has(l)) langs.set(l, { level: 'A0', stamps: 0, acquired: 0, touched: false })
+    if (!langs.has(l)) langs.set(l, { level: 'A0', cefr: 'A1', stamps: 0, acquired: 0, touched: false })
     return langs.get(l)!
   }
   for (const [key, value] of kv) {
     const m = /^level(?::([a-z]{2,8}))?$/.exec(key)
     if (m && typeof value === 'string') Object.assign(get(m[1] ?? 'en'), { level: value, touched: true })
+    const c = /^cefr(?::([a-z]{2,8}))?$/.exec(key)
+    if (c && typeof value === 'string' && /^[ABC][12]$/.test(value)) Object.assign(get(c[1] ?? 'en'), { cefr: value, touched: true })
   }
   const stamps = kv.get('stamps')
   if (Array.isArray(stamps)) for (const s of stamps) if (typeof s === 'string') { const l = get(langOfId(s)); l.stamps++; l.touched = true }
@@ -54,7 +56,7 @@ async function buildProfile(db: Db, u: { id: number; pseudo: string; avatar: str
   }
   return {
     pseudo: u.pseudo, avatar: u.avatar, xpTotal: totals.total, xpWeek: totals.week, activeDaysWeek: days.size,
-    langs: [...langs].filter(([, v]) => v.touched).sort(([a], [b]) => (a < b ? -1 : 1)).map(([lang, v]) => ({ lang, level: v.level, stamps: v.stamps, acquired: v.acquired })),
+    langs: [...langs].filter(([, v]) => v.touched).sort(([a], [b]) => (a < b ? -1 : 1)).map(([lang, v]) => ({ lang, level: v.level, cefr: v.cefr, stamps: v.stamps, acquired: v.acquired })),
   }
 }
 

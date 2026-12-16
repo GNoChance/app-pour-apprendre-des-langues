@@ -1,0 +1,14 @@
+{"id":"it-market","title":"Au marché","lang":"it","icon":"🛒","order":10,"cefr":"A2","phrases":[
+{"id":"it-market-01","en":"Buongiorno! Dica pure, cosa le serve oggi?","fr":"Bonjour ! Dites-moi, de quoi avez-vous besoin aujourd'hui ?","audio":"it-market-01.mp3","hint":"Buongiorno! Dica pure, …","vocab":["dica pure","serve"]},
+{"id":"it-market-02","en":"Vorrei un chilo di pomodori, per favore.","fr":"Je voudrais un kilo de tomates, s'il vous plaît.","audio":"it-market-02.mp3","hint":"Vorrei un chilo …","vocab":["chilo","pomodori"]},
+{"id":"it-market-03","en":"Questi sono freschi, li ho raccolti stamattina.","fr":"Ceux-ci sont frais, je les ai cueillis ce matin.","audio":"it-market-03.mp3","hint":"Questi sono freschi, …","vocab":["freschi","stamattina"]},
+{"id":"it-market-04","en":"Scusi, quanto costano queste belle pesche?","fr":"Excusez-moi, combien coûtent ces belles pêches ?","audio":"it-market-04.mp3","hint":"Scusi, quanto costano …","vocab":["quanto costano","pesche"]},
+{"id":"it-market-05","en":"Tre euro al chilo, sono molto dolci.","fr":"Trois euros le kilo, elles sont très sucrées.","audio":"it-market-05.mp3","hint":"Tre euro al …","vocab":["al chilo","dolci"]},
+{"id":"it-market-06","en":"Allora ne prendo mezzo chilo, grazie.","fr":"Alors j'en prends un demi-kilo, merci.","audio":"it-market-06.mp3","hint":"Allora ne prendo …","vocab":["mezzo chilo","prendo"]},
+{"id":"it-market-07","en":"Vuole anche qualcos'altro? Oggi il formaggio è in offerta.","fr":"Vous voulez autre chose ? Aujourd'hui le fromage est en promotion.","audio":"it-market-07.mp3","hint":"Vuole anche qualcos'altro? …","vocab":["formaggio","in offerta"]},
+{"id":"it-market-08","en":"No, grazie, per oggi basta così.","fr":"Non, merci, pour aujourd'hui ça suffit.","audio":"it-market-08.mp3","hint":"No, grazie, per …","vocab":["basta così"]},
+{"id":"it-market-09","en":"Perfetto, sono sei euro e cinquanta in tutto.","fr":"Parfait, cela fait six euros cinquante en tout.","audio":"it-market-09.mp3","hint":"Perfetto, sono sei …","vocab":["in tutto","euro"]},
+{"id":"it-market-10","en":"Ecco a lei, ho solo una banconota da venti.","fr":"Tenez, je n'ai qu'un billet de vingt.","audio":"it-market-10.mp3","hint":"Ecco a lei, …","vocab":["banconota","solo"]},
+{"id":"it-market-11","en":"Nessun problema, ecco il resto e un sacchetto.","fr":"Aucun problème, voici la monnaie et un sac.","audio":"it-market-11.mp3","hint":"Nessun problema, ecco …","vocab":["resto","sacchetto"]},
+{"id":"it-market-12","en":"Grazie mille e buona giornata, arrivederci!","fr":"Merci beaucoup et bonne journée, au revoir !","audio":"it-market-12.mp3","hint":"Grazie mille e …","vocab":["buona giornata","arrivederci"]}
+]}

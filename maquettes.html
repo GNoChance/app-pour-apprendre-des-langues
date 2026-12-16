@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="fr"><head><meta charset="utf-8" /><meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Maquettes des thèmes (aperçu de dev, hors build)</title>
+<style>
+  body { margin: 0; padding: 16px; background: #222; color: #eee; font: 16px system-ui; }
+  h1 { font-size: 22px; } h2 { margin: 28px 0 10px; font-size: 18px; border-bottom: 1px solid #555; padding-bottom: 4px; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fill, 300px); gap: 16px; }
+  .tag { font: 13px monospace; color: #aaa; margin: 0 0 4px; }
+  .m { width: 300px; height: 520px; overflow: hidden; padding: 14px; box-sizing: border-box; display: grid; align-content: start; gap: 10px;
+       background: radial-gradient(color-mix(in srgb, var(--c) var(--dots), transparent) 1px, transparent 1.5px) 0 0 / 16px 16px, radial-gradient(circle at 50% 35%, var(--bg-glow) 0%, var(--bg) 70%);
+       background-color: var(--bg); color: var(--text); font-family: var(--font-ui); font-size: 16px; font-weight: 500; }
+  .pan { position: relative; isolation: isolate; padding: 12px; background: var(--line); border-radius: var(--radius);
+         clip-path: polygon(var(--bevel) 0, 100% 0, 100% calc(100% - var(--bevel)), calc(100% - var(--bevel)) 100%, 0 100%, 0 var(--bevel)); }
+  .pan::before { content: ''; position: absolute; inset: 1px; z-index: -1; border-radius: var(--radius); background: linear-gradient(135deg, var(--panel-a), var(--panel-b));
+         box-shadow: inset 0 0 24px color-mix(in srgb, var(--c) calc(var(--glow) * 0.8), transparent);
+         clip-path: polygon(calc(var(--bevel) - 0.6px) 0, 100% 0, 100% calc(100% - var(--bevel) + 0.6px), calc(100% - var(--bevel) + 0.6px) 100%, 0 100%, 0 calc(var(--bevel) - 0.6px)); }
+  .btn { min-height: 44px; font-size: 13px; width: 100%; }
+  .nodes { display: flex; justify-content: space-around; padding: 6px 0; }
+  .n { width: 46px; height: 46px; border-radius: 50%; display: grid; place-items: center; border: 2px solid var(--node-line); background: var(--panel-b); font-size: 20px; }
+  .n.now { border-color: var(--c2); box-shadow: 0 0 12px var(--c2); } .n.done { border-color: var(--ok); }
+  .bar { height: 10px; border: 1px solid var(--c); } .bar i { display: block; height: 100%; width: 40%; background: linear-gradient(90deg, color-mix(in srgb, var(--c) 40%, transparent), var(--c)); }
+  .bubble { padding: 8px 10px; border: 1px solid var(--line); background: var(--msg-bg); font-size: 15px; }
+  .me { background: var(--ok-bg); border-color: var(--ok); margin-left: 36px; }
+</style></head>
+<body><h1>Maquettes : 6 thèmes × 3 variantes</h1><p class="tag">Écran d'accueil + conversation. Choix définitif dans l'appli : Réglages › Apparence.</p><div id="root"></div>
+<script type="module">
+  import '/src/theme.css'
+  import { THEMES } from '/src/lib/themes.ts'
+  const root = document.getElementById('root')
+  for (const g of [...new Set(THEMES.map((t) => t.group))]) {
+    root.insertAdjacentHTML('beforeend', `<h2>${g}</h2><div class="grid" id="g-${THEMES.findIndex((t) => t.group === g)}"></div>`)
+    const grid = root.lastElementChild
+    for (const t of THEMES.filter((x) => x.group === g)) {
+      const d = document.createElement('div')
+      d.innerHTML = `<p class="tag">${t.id} · ${t.name}</p><div class="m">
+        <button class="btn">👤 Se connecter</button>
+        <div class="pan"><h3 class="label" style="margin:0 0 6px">Pilote · niveau 3</h3><div style="display:flex;justify-content:space-between"><span>XP 640 / 1000</span><span class="muted">Langue A1</span></div><div class="bar"><i></i></div></div>
+        <div class="nodes"><span class="n done">✈️</span><span class="n now">🍽️</span><span class="n">🏨</span></div>
+        <button class="btn btn-primary">▶ Jouer : Au restaurant</button>
+        <div class="pan"><h3 class="label" style="margin:0 0 6px">Conversation</h3>
+          <div class="bubble">Good evening! A table for two?</div><div class="bubble me" style="margin-top:6px">Yes, please.</div></div>
+        <p class="muted" style="margin:0">12 phrases que tu sais dire seul</p></div>`
+      const m = d.querySelector('.m')
+      for (const [k, v] of Object.entries(t.vars)) m.style.setProperty(`--${k}`, v)
+      grid.appendChild(d)
+    }
+  }
+</script></body></html>

@@ -1,0 +1,14 @@
+{"id":"es-market","title":"Au marché","lang":"es","icon":"🛒","order":10,"cefr":"A2","phrases":[
+{"id":"es-market-01","en":"Buenos días, ¿en qué puedo ayudarle?","fr":"Bonjour, en quoi puis-je vous aider ?","audio":"es-market-01.mp3","hint":"Buenos días, …","vocab":["ayudarle"]},
+{"id":"es-market-02","en":"Quería un kilo de tomates, por favor.","fr":"Je voudrais un kilo de tomates, s'il vous plaît.","audio":"es-market-02.mp3","hint":"Quería un kilo …","vocab":["kilo","tomates"]},
+{"id":"es-market-03","en":"¿Los quiere maduros o para ensalada?","fr":"Vous les voulez mûrs ou pour une salade ?","audio":"es-market-03.mp3","hint":"¿Los quiere …","vocab":["maduros","ensalada"]},
+{"id":"es-market-04","en":"Maduros, que los quiero para hoy.","fr":"Mûrs, car je les veux pour aujourd'hui.","audio":"es-market-04.mp3","hint":"Maduros, que los …","vocab":["maduros","hoy"]},
+{"id":"es-market-05","en":"Muy bien. ¿Algo más de fruta?","fr":"Très bien. Autre chose comme fruits ?","audio":"es-market-05.mp3","hint":"Muy bien. …","vocab":["fruta"]},
+{"id":"es-market-06","en":"Sí, ¿a cuánto están las naranjas?","fr":"Oui, elles sont à combien, les oranges ?","audio":"es-market-06.mp3","hint":"Sí, ¿a cuánto …","vocab":["cuánto","naranjas"]},
+{"id":"es-market-07","en":"A dos euros el kilo, están buenísimas.","fr":"À deux euros le kilo, elles sont délicieuses.","audio":"es-market-07.mp3","hint":"A dos euros …","vocab":["euros","buenísimas"]},
+{"id":"es-market-08","en":"Pues póngame dos kilos, por favor.","fr":"Alors mettez-m'en deux kilos, s'il vous plaît.","audio":"es-market-08.mp3","hint":"Pues póngame …","vocab":["póngame","kilos"]},
+{"id":"es-market-09","en":"Son seis euros con cuarenta en total.","fr":"Cela fait six euros quarante en tout.","audio":"es-market-09.mp3","hint":"Son seis euros …","vocab":["seis","total"]},
+{"id":"es-market-10","en":"Tenga, ¿puedo pagar con tarjeta?","fr":"Tenez, je peux payer par carte ?","audio":"es-market-10.mp3","hint":"Tenga, ¿puedo …","vocab":["pagar","tarjeta"]},
+{"id":"es-market-11","en":"Solo en efectivo, lo siento mucho.","fr":"Uniquement en espèces, je suis vraiment désolé.","audio":"es-market-11.mp3","hint":"Solo en …","vocab":["efectivo","siento"]},
+{"id":"es-market-12","en":"No pasa nada, aquí tiene. ¡Hasta luego!","fr":"Ce n'est pas grave, voici. À bientôt !","audio":"es-market-12.mp3","hint":"No pasa nada, …","vocab":["aquí","luego"]}
+]}

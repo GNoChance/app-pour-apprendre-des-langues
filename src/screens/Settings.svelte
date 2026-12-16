@@ -5,9 +5,18 @@
   import { applyTheme, THEMES, type ThemeDef } from '../lib/themes'
   import { exportProgress, importProgress } from '../lib/export'
   import { saveBackup } from '../lib/backup'
-  import { LANG_INFO, LEVELS, type Lang, type Level } from '../content/types'
+  import { AID_LABEL, LANG_INFO, LEVELS, type Lang, type Level } from '../content/types'
+  import { scenariosFor } from '../content'
+  import { warmAudio } from '../lib/audio'
 
-  let { lang, onDone }: { lang: Lang; onDone: () => void } = $props()
+  let { lang, onDone, onPlacement }: { lang: Lang; onDone: () => void; onPlacement: () => void } = $props()
+  let dl = $state('')
+  async function download() {
+    const files = [...new Set(scenariosFor(lang).flatMap((s) => s.variants.A0.map((p) => p.audio)))]
+    dl = `Téléchargement de ${files.length} audios…`
+    const ok = await warmAudio(files)
+    dl = ok === files.length ? `Terminé : ${ok} audios disponibles hors ligne.` : `${ok}/${files.length} audios téléchargés : vérifie le réseau et réessaie.`
+  }
   let level = $state<Level>('A0'), rate = $state(0.9), msg = $state(''), theme = $state('holo-cyan')
   const groups = [...new Set(THEMES.map((t) => t.group))]
 
@@ -27,9 +36,10 @@
   }
 </script>
 
-<Panel title="Niveau · {LANG_INFO[lang].name}">
-  <div class="seg">{#each LEVELS as l}<button class="btn" class:on={level === l} onclick={() => { level = l; void setLevel(l, lang) }}>{l}</button>{/each}</div>
-  <p class="muted">A0 : la phrase est donnée · A1 : indices · A2 : libre.</p>
+<Panel title="Aide · {LANG_INFO[lang].name}">
+  <div class="seg">{#each LEVELS as l}<button class="btn" class:on={level === l} onclick={() => { level = l; void setLevel(l, lang) }}>{AID_LABEL[l]}</button>{/each}</div>
+  <p class="muted">Guidé : la phrase est donnée · Indices : un début de phrase sur demande · Libre : tu la dis de mémoire. L'aide s'ajuste toute seule selon tes résultats.</p>
+  <button class="btn" onclick={onPlacement}>↻ Refaire le test de placement</button>
 </Panel>
 <Panel title="Apparence">
   {#each groups as g}
@@ -46,6 +56,10 @@
 </Panel>
 <Panel title="Vitesse de la voix : {rate.toFixed(1)}×">
   <input type="range" min="0.6" max="1.2" step="0.1" bind:value={rate} onchange={() => setVoiceRate(rate)} aria-label="Vitesse de la voix" />
+</Panel>
+<Panel title="Hors ligne · {LANG_INFO[lang].name}">
+  <button class="btn" onclick={download}>⇩ Télécharger tous les audios</button>
+  {#if dl}<p class="mono amb" role="status">{dl}</p>{/if}
 </Panel>
 <Panel title="Sauvegarde">
   <div class="seg">

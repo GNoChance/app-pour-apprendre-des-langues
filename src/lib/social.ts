@@ -1,6 +1,6 @@
 import { api, ApiError } from './api'
 
-export type LangStat = { lang: string; level: string; stamps: number; acquired: number }
+export type LangStat = { lang: string; level: string; cefr: string; stamps: number; acquired: number }
 export type Profile = { pseudo: string; avatar: string; xpTotal: number; xpWeek: number; activeDaysWeek: number; langs: LangStat[] }
 export type Friends = { friends: { pseudo: string; avatar: string }[]; incoming: { pseudo: string; avatar: string }[]; outgoing: { pseudo: string }[] }
 export type Row = { pseudo: string; avatar: string; xp: number; me: boolean }

@@ -15,12 +15,12 @@
   import Admin from './screens/Admin.svelte'
   import { getAccount, fetchMe, type UserInfo } from './lib/account'
   import { startAutoSync, syncNow, type SyncResult } from './lib/sync'
-  import { getEnabledLangs, getLang, getTheme, isPlaced, setLang } from './lib/progress'
+  import { getCefr, getEnabledLangs, getLang, getTheme, isPlaced, setLang } from './lib/progress'
   import { applyTheme } from './lib/themes'
   import type { Lang } from './content/types'
   import { db, requestPersistence } from './lib/db'
   import { unlockAudio, warmAudio } from './lib/audio'
-  import { listScenarios } from './content'
+  import { scenariosAt } from './content'
 
   type Screen = 'home' | 'session' | 'review' | 'settings' | 'placement' | 'chat' | 'auth' | 'profile' | 'stats' | 'friends' | 'leaderboard' | 'admin'
   let screen = $state<Screen>('home')
@@ -37,9 +37,11 @@
     try {
       await db.open()
       void requestPersistence()
-      const files = listScenarios().flatMap((s) => Object.values(s.variants).flat().map((p) => p.audio))
-      void warmAudio([...new Set(files)])
       await settle()
+      // Précharge seulement les audios du niveau actuel de chaque langue activée (le reste : réglages > hors ligne, ou à la demande).
+      const files: string[] = []
+      for (const l of langs) { const c = await getCefr(l); files.push(...scenariosAt(l, c).flatMap((s) => s.variants.A0.map((p) => p.audio))) }
+      void warmAudio([...new Set(files)])
       ready = true
       if (await getAccount()) {
         void fetchMe().then((u) => (user = u)).catch(() => {})
@@ -113,7 +115,7 @@
   {:else if screen === 'placement'}
     {#key lang}<Placement {lang} onDone={go('home')} />{/key}
   {:else}
-    <Settings {lang} onDone={go('home')} />
+    <Settings {lang} onDone={go('home')} onPlacement={go('placement')} />
   {/if}
 </main>
 

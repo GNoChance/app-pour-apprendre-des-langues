@@ -11,7 +11,7 @@ mkdirSync(out, { recursive: true })
 const todo = new Map()
 for (const f of readdirSync(dir).filter((f) => f.endsWith('.json'))) {
   const s = JSON.parse(readFileSync(new URL(f, dir), 'utf8'))
-  for (const list of Object.values(s.variants)) for (const p of list) todo.set(p.audio, { text: p.en, voice: process.env.TTS_VOICE ?? VOICES[s.lang] ?? VOICES.en })
+  for (const list of s.phrases ? [s.phrases] : Object.values(s.variants)) for (const p of list) todo.set(p.audio, { text: p.en, voice: process.env.TTS_VOICE ?? VOICES[s.lang] ?? VOICES.en })
 }
 
 let made = 0

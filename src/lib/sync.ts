@@ -4,7 +4,7 @@ import { api, ApiError } from './api'
 import { db, type ExtraRow, type SnapRow } from './db'
 
 /** Réglages synchronisés. `lang` (langue affichée en ce moment) reste propre à chaque appareil. */
-export const SYNC_KEY = /^(level|history|placed)(:[a-z]{2,8})?$|^(rate|stamps|langs|theme)$/
+export const SYNC_KEY = /^(level|history|placed|cefr)(:[a-z]{2,8})?$|^(rate|stamps|langs|theme)$/
 
 export type SyncResult = { ok: true } | { ok: false; reason: 'offline' | 'unauthorized' | 'no-account' | 'error' }
 

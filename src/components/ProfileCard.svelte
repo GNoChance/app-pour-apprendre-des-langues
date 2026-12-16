@@ -13,7 +13,7 @@
   <span>Jours actifs cette semaine</span><b>{p.activeDaysWeek} / 7</b>
 </div>
 {#each p.langs as l}
-  <div class="lang"><b>{name(l.lang)}</b> · niveau {l.level} · {l.stamps} tampon{l.stamps > 1 ? 's' : ''} · {l.acquired} phrase{l.acquired > 1 ? 's' : ''} acquise{l.acquired > 1 ? 's' : ''}</div>
+  <div class="lang"><b>{name(l.lang)}</b> · niveau {l.cefr ?? 'A1'} · {l.stamps} tampon{l.stamps > 1 ? 's' : ''} · {l.acquired} phrase{l.acquired > 1 ? 's' : ''} acquise{l.acquired > 1 ? 's' : ''}</div>
 {:else}
   <p class="muted">Pas encore de progression : lance une première étape !</p>
 {/each}

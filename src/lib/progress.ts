@@ -1,5 +1,6 @@
 import { db } from './db'
 import { DEFAULT_THEME, THEMES } from './themes'
+import { CEFRS, type Cefr } from '../content/types'
 
 export async function getXp(): Promise<number> {
   return ((await db.meta.get('xp'))?.value as number | undefined) ?? 0
@@ -74,4 +75,13 @@ export async function getTheme(): Promise<string> {
 
 export async function setTheme(id: string): Promise<void> {
   await db.meta.put({ key: 'theme', value: id })
+}
+
+export async function getCefr(lang: Lang = 'en'): Promise<Cefr> {
+  const v = (await db.meta.get(langKey('cefr', lang)))?.value
+  return CEFRS.includes(v as Cefr) ? (v as Cefr) : 'A1'
+}
+
+export async function setCefr(cefr: Cefr, lang: Lang = 'en'): Promise<void> {
+  await db.meta.put({ key: langKey('cefr', lang), value: cefr })
 }

@@ -1,0 +1,14 @@
+{"id":"aboutme","title":"Parler de soi","lang":"en","icon":"🙋","order":12,"cefr":"A2","phrases":[
+{"id":"aboutme-01","en":"Hi, I'm Sarah. Nice to meet you!","fr":"Salut, moi c'est Sarah. Enchantée !","audio":"aboutme-01.mp3","hint":"Hi, I'm Sarah. …","vocab":["nice","meet"]},
+{"id":"aboutme-02","en":"Nice to meet you too. I'm Paul, from France.","fr":"Enchanté aussi. Je suis Paul, je viens de France.","audio":"aboutme-02.mp3","hint":"Nice to meet you …","vocab":["meet","France"]},
+{"id":"aboutme-03","en":"Oh, cool! Which city do you live in?","fr":"Oh, sympa ! Tu habites dans quelle ville ?","audio":"aboutme-03.mp3","hint":"Oh, cool! Which city …","vocab":["city","live"]},
+{"id":"aboutme-04","en":"I live in Lyon, with my wife and two kids.","fr":"J'habite à Lyon, avec ma femme et mes deux enfants.","audio":"aboutme-04.mp3","hint":"I live in Lyon, …","vocab":["wife","kids"]},
+{"id":"aboutme-05","en":"That sounds lovely. What do you do for work?","fr":"Ça a l'air agréable. Tu fais quoi dans la vie ?","audio":"aboutme-05.mp3","hint":"That sounds lovely. What …","vocab":["lovely","work"]},
+{"id":"aboutme-06","en":"I'm a nurse. I work at a big hospital.","fr":"Je suis infirmier. Je travaille dans un grand hôpital.","audio":"aboutme-06.mp3","hint":"I'm a nurse. I …","vocab":["nurse","hospital"]},
+{"id":"aboutme-07","en":"Wow, that's a hard job. Do you like it?","fr":"Waouh, c'est un métier difficile. Ça te plaît ?","audio":"aboutme-07.mp3","hint":"Wow, that's a hard …","vocab":["hard","like"]},
+{"id":"aboutme-08","en":"Yes, I love helping people, but I'm often tired.","fr":"Oui, j'adore aider les gens, mais je suis souvent fatigué.","audio":"aboutme-08.mp3","hint":"Yes, I love helping …","vocab":["helping","tired"]},
+{"id":"aboutme-09","en":"What do you do in your free time?","fr":"Qu'est-ce que tu fais pendant ton temps libre ?","audio":"aboutme-09.mp3","hint":"What do you do …","vocab":["free","time"]},
+{"id":"aboutme-10","en":"I play soccer on Saturdays, and I like cooking.","fr":"Je joue au foot le samedi, et j'aime cuisiner.","audio":"aboutme-10.mp3","hint":"I play soccer on …","vocab":["soccer","cooking"]},
+{"id":"aboutme-11","en":"Your English is very good. Why are you learning it?","fr":"Ton anglais est très bon. Pourquoi tu l'apprends ?","audio":"aboutme-11.mp3","hint":"Your English is very …","vocab":["good","learning"]},
+{"id":"aboutme-12","en":"Thanks! I want to travel next year. Let's keep in touch!","fr":"Merci ! Je veux voyager l'année prochaine. Restons en contact !","audio":"aboutme-12.mp3","hint":"Thanks! I want to …","vocab":["travel","touch"]}
+]}

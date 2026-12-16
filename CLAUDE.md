@@ -14,7 +14,8 @@ Vite + Svelte 5 + TypeScript, vite-plugin-pwa, Dexie (IndexedDB), `ts-fsrs` (ré
 ## Arborescence
 `src/screens/` (Home, Session, Chat, Review, Placement, Settings), `src/components/` (Panel, Orbit), `src/content/` (scénarios JSON : airport, restaurant, hotel, transport, urgence), `src/lib/` (srs, level, journey, audio, speech, ai, export, api, account, sync, social…), `public/audio/` (MP3), `worker/src/` (API : auth, sync, friends, ai, admin ; `migrations/` SQL D1 ; tests sur une D1 simulée `node:sqlite`), `scripts/` (audio, icônes), `docs/` (spec, plans, `iphone-checklist.md`, `comptes-setup.md`).
 
-État : étapes 1-3 codées + comptes/synchro/amis/classement/admin (branche `feat/comptes`). Thèmes codés (6 x 3, `src/lib/themes.ts`, choix dans Réglages > Apparence, clé `theme` synchronisée). Reste : secrets Cloudflare (`docs/comptes-setup.md`), tests sur iPhone réel ; chantier suivant : niveaux CEFR A1→C2 + placement adaptatif + plus de langues.
+État : étapes 1-3 codées + comptes/synchro/amis/classement/admin (branche `feat/comptes`). Thèmes codés (6 x 3, `src/lib/themes.ts`, choix dans Réglages > Apparence, clé `theme` synchronisée). Reste : secrets Cloudflare (`docs/comptes-setup.md`), tests sur iPhone réel ; chantier suivant : plus de langues (générateur de contenu).
+Niveaux : `Level` A0/A1/A2 = AIDE (Guidé/Indices/Libre, clé `level:<lang>`), `Cefr` A1→C2 = langue (clé `cefr:<lang>`) ; scénarios taggés `cefr` (nouveau format `phrases`), boss par niveau (`boss-it-b1`), placement adaptatif `src/lib/placement.ts`. Design : `docs/superpowers/specs/2026-12-16-niveaux-cecr-design.md`.
 
 ## Conventions
 - API : erreurs `{error}` en français ; session = `Authorization: Bearer` (jeton 32 octets, seul son SHA-256 est stocké) ; la synchro ne perd jamais de données (dernier écrit gagne par élément, tampons en union, XP en journal d'événements).
